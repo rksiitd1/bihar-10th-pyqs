@@ -525,6 +525,29 @@
   ],
   "2024": [
     {
+      "id": "obj_17",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "3",
+      "chapter_name": "The Bet (शर्त)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The old banker had given the party ... years ago.",
+      "prashna": "बूढ़े बैंकर ने ___ साल पहले पार्टी दी थी।",
+      "options": {
+        "A": "15",
+        "B": "16",
+        "C": "20",
+        "D": "25"
+      },
+      "vikalpa": {
+        "A": "15",
+        "B": "16",
+        "C": "20",
+        "D": "25"
+      }
+    },
+    {
       "id": "obj_28",
       "type": "objective",
       "section": "Panorama_Reader",

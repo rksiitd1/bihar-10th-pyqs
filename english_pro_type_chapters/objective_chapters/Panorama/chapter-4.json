@@ -866,6 +866,29 @@
       }
     },
     {
+      "id": "obj_39",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "4",
+      "chapter_name": "What is Wrong with Indian Films? (भारतीय फिल्मों में क्या खराबी है?)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The cinema combines the cold _________ of science.",
+      "prashna": "सिनेमा विज्ञान के ठंडे _________ को जोड़ता है।",
+      "options": {
+        "A": "love",
+        "B": "dream",
+        "C": "logic",
+        "D": "art"
+      },
+      "vikalpa": {
+        "A": "प्यार",
+        "B": "सपने",
+        "C": "तर्क",
+        "D": "कला"
+      }
+    },
+    {
       "id": "obj_42",
       "type": "objective",
       "section": "Panorama",

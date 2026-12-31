@@ -266,6 +266,75 @@
   ],
   "2021": [
     {
+      "id": "obj_8",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "10",
+      "chapter_name": "Ode on Solitude (एकांत पर एक गीत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Hours, days and years slide away………..for the happy man.",
+      "prashna": "सुखी व्यक्ति के लिए घंटे, दिन और वर्ष ........... बीत जाते हैं।",
+      "options": {
+        "A": "hardly",
+        "B": "quickly",
+        "C": "softly",
+        "D": "tensely"
+      },
+      "vikalpa": {
+        "A": "मुश्किल से",
+        "B": "जल्दी से",
+        "C": "धीरे से",
+        "D": "तनावपूर्ण ढंग से"
+      }
+    },
+    {
+      "id": "obj_46",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "10",
+      "chapter_name": "Ode on Solitude (एकांत पर एक गीत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The man is content to get his food from his",
+      "prashna": "व्यक्ति अपने ............ से भोजन प्राप्त करने में संतुष्ट है।",
+      "options": {
+        "A": "cattle",
+        "B": "parents",
+        "C": "fields",
+        "D": "relatives"
+      },
+      "vikalpa": {
+        "A": "मवेशियों",
+        "B": "माता-पिता",
+        "C": "खेतों",
+        "D": "रिश्तेदारों"
+      }
+    },
+    {
+      "id": "obj_14",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "10",
+      "chapter_name": "Ode on Solitude (एकांत पर एक गीत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Where does a happy man live?",
+      "prashna": "एक सुखी मनुष्य कहाँ रहता है?",
+      "options": {
+        "A": "In forests",
+        "B": "In towns",
+        "C": "In his native land",
+        "D": "In metropolitan cites"
+      },
+      "vikalpa": {
+        "A": "जंगलों में",
+        "B": "कस्बों में",
+        "C": "अपनी मातृभूमि में",
+        "D": "महानगरों में"
+      }
+    },
+    {
       "id": "obj_34",
       "type": "objective",
       "section": "Panorama",
@@ -464,9 +533,55 @@
         "C": "खेत",
         "D": "रिश्तेदार"
       }
+    },
+    {
+      "id": "obj_48",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "10",
+      "chapter_name": "Ode on Solitude (एकांत पर एक गीत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "A happy man spends his leisure in………….",
+      "prashna": "एक सुखी व्यक्ति अपना खाली समय ............ में बिताता है।",
+      "options": {
+        "A": "eating",
+        "B": "recreation",
+        "C": "sleeping",
+        "D": "praying"
+      },
+      "vikalpa": {
+        "A": "खाने",
+        "B": "मनोरंजन",
+        "C": "सोने",
+        "D": "प्रार्थना करने"
+      }
     }
   ],
   "2024": [
+    {
+      "id": "obj_35",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "10",
+      "chapter_name": "Ode on Solitude (एकांत पर एक गीत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The trees owned by a ... gives him shade in summer.",
+      "prashna": "गर्मियों में ___ वाले व्यक्ति को पेड़ छाया देते हैं।",
+      "options": {
+        "A": "contented man",
+        "B": "builders",
+        "C": "contractors",
+        "D": "destroyers of nature"
+      },
+      "vikalpa": {
+        "A": "संतुष्ट व्यक्ति",
+        "B": "निर्माता",
+        "C": "ठेकेदार",
+        "D": "प्रकृति के विनाशक"
+      }
+    },
     {
       "id": "obj_41",
       "type": "objective",
@@ -489,6 +604,17 @@
         "C": "संपत्ति",
         "D": "मित्र"
       }
+    },
+    {
+      "id": "short_5",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "10",
+      "chapter_name": "Ode on Solitude (एकांत पर एक गीत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "What do you mean by ‘slide soft away’?",
+      "prashna": "'स्लाइड सॉफ्ट अवे' से आपका क्या मतलब है?"
     },
     {
       "id": "obj_17",
@@ -514,6 +640,29 @@
       }
     },
     {
+      "id": "obj_37",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "10",
+      "chapter_name": "Ode on Solitude (एकांत पर एक गीत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "\"Whose ............ supply him with attire.\"",
+      "prashna": "\"जिसके ............ उसे वस्त्र प्रदान करते हैं।\"",
+      "options": {
+        "A": "fields and groves",
+        "B": "chariots",
+        "C": "machines",
+        "D": "flocks"
+      },
+      "vikalpa": {
+        "A": "खेत और बाग",
+        "B": "रथ",
+        "C": "मशीनें",
+        "D": "झुंड"
+      }
+    },
+    {
       "id": "short_answer_4",
       "type": "short_answer",
       "section": "Panorama",
@@ -526,6 +675,52 @@
     }
   ],
   "2025": [
+    {
+      "id": "obj_14",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "10",
+      "chapter_name": "Ode on Solitude (एकांत पर एक गीत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "A _____ man passes his days smoothly.",
+      "prashna": "एक _____ व्यक्ति अपने दिन सुचारू रूप से बिताता है।",
+      "options": {
+        "A": "happy",
+        "B": "running",
+        "C": "sad",
+        "D": "crooked"
+      },
+      "vikalpa": {
+        "A": "खुश",
+        "B": "दौड़ता हुआ",
+        "C": "दुखी",
+        "D": "कुटिल"
+      }
+    },
+    {
+      "id": "obj_53",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "10",
+      "chapter_name": "Ode on Solitude (एकांत पर एक गीत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "‘Sound sleep by night; study and ease’ is from",
+      "prashna": "'रात में गहरी नींद; अध्ययन और आराम' यह पंक्तियाँ कहाँ से हैं?",
+      "options": {
+        "A": "Koel",
+        "B": "The Empty Heart",
+        "C": "Martha",
+        "D": "Ode on Solitude"
+      },
+      "vikalpa": {
+        "A": "कोयल",
+        "B": "द एम्प्टी हार्ट",
+        "C": "मार्था",
+        "D": "ओड ऑन सॉलिट्यूड"
+      }
+    },
     {
       "id": "poem_1_2",
       "type": "poem",
@@ -652,6 +847,78 @@
         "B": "दुष्ट",
         "C": "गरीब",
         "D": "अमीर"
+      }
+    },
+    {
+      "id": "obj_37",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "10",
+      "chapter_name": "Ode on Solitude (एकांत पर एक गीत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "“Steal from the world, and not a stone” is from",
+      "prashna": "“Steal from the world, and not a stone” किस कविता की पंक्ति है?",
+      "instructions": "Question Nos. 1 to 60 are based on prescribed texts.",
+      "options": {
+        "A": "Ode On Solitude",
+        "B": "God Made the Country",
+        "C": "Polythene Bag",
+        "D": "Martha"
+      },
+      "vikalpa": {
+        "A": "ओड ऑन सॉलिट्यूड",
+        "B": "गॉड मेड द कंट्री",
+        "C": "पॉलीथीन बैग",
+        "D": "मार्था"
+      }
+    },
+    {
+      "id": "obj_48",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "10",
+      "chapter_name": "Ode on Solitude (एकांत पर एक गीत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "What slides softly away ?",
+      "prashna": "क्या धीरे-धीरे सरक जाता है / बीत जाता है?",
+      "instructions": "Question Nos. 1 to 60 are based on prescribed texts.",
+      "options": {
+        "A": "Patience",
+        "B": "Happiness",
+        "C": "Wealth",
+        "D": "Years"
+      },
+      "vikalpa": {
+        "A": "धैर्य",
+        "B": "प्रसन्नता",
+        "C": "धन",
+        "D": "वर्ष / साल"
+      }
+    },
+    {
+      "id": "obj_50",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "10",
+      "chapter_name": "Ode on Solitude (एकांत पर एक गीत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "A man who is content has limited",
+      "prashna": "जो व्यक्ति संतुष्ट होता है उसकी ............... सीमित होती हैं।",
+      "instructions": "Question Nos. 1 to 60 are based on prescribed texts.",
+      "options": {
+        "A": "family",
+        "B": "desires",
+        "C": "friends",
+        "D": "waste"
+      },
+      "vikalpa": {
+        "A": "परिवार",
+        "B": "इच्छाएं",
+        "C": "मित्र",
+        "D": "अपव्यय"
       }
     },
     {

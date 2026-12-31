@@ -563,6 +563,29 @@
         "C": "खेलना",
         "D": "बैठना"
       }
+    },
+    {
+      "id": "obj_60",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "4",
+      "chapter_name": "Quality (गुणवत्ता)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Big firms got their business through",
+      "prashna": "बड़ी कंपनियों ने अपना व्यापार .................... के माध्यम से प्राप्त किया।",
+      "options": {
+        "A": "hardship",
+        "B": "advertisement",
+        "C": "money transactions",
+        "D": "big businessmen"
+      },
+      "vikalpa": {
+        "A": "कठिनाई",
+        "B": "विज्ञापन",
+        "C": "धन लेन-देन",
+        "D": "बड़े व्यापारी"
+      }
     }
   ],
   "2025": [
@@ -572,7 +595,7 @@
       "section": "Panorama_Reader",
       "chapter": "4",
       "chapter_name": "Quality",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)",
       "question": "Mr. Gessler’s shoes lasted ____.",
       "prashna": "मिस्टर गेसलर के जूते ____ तक चले।",

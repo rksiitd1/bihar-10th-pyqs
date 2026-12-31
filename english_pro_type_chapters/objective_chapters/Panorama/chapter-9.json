@@ -191,6 +191,29 @@
       }
     },
     {
+      "id": "obj_45",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "9",
+      "chapter_name": "God Made the Country (ईश्वर ने देहात बनाया)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "\"There only minds like yours can do no harm\" is from",
+      "prashna": "\"वहां केवल तुम्हारे जैसा दिमाग ही कोई नुकसान नहीं पहुंचा सकता\" कहाँ से है?",
+      "options": {
+        "A": "Ode on Solitude",
+        "B": "The Sleeping Porter",
+        "C": "Koel",
+        "D": "God Made the Country"
+      },
+      "vikalpa": {
+        "A": "ओड ऑन सॉलिट्यूड",
+        "B": "द स्लीपिंग पोर्टर",
+        "C": "कोयल",
+        "D": "गॉड मेड द कंट्री"
+      }
+    },
+    {
       "id": "obj_13",
       "type": "objective",
       "section": "Panorama",
@@ -333,6 +356,29 @@
   ],
   "2023": [
     {
+      "id": "obj_15",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "9",
+      "chapter_name": "God Made the Country (ईश्वर ने देहात बनाया)",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "The poet says that life is.............. because it is full of troubles.",
+      "prashna": "कवि कहता है कि जीवन .............. है क्योंकि यह कष्टों से भरा है।",
+      "options": {
+        "A": "joyous",
+        "B": "sweet",
+        "C": "bitter",
+        "D": "uncertain"
+      },
+      "vikalpa": {
+        "A": "आनंदमय",
+        "B": "मधुर",
+        "C": "कड़वा",
+        "D": "अनिश्चित"
+      }
+    },
+    {
       "id": "obj_25",
       "type": "objective",
       "section": "Panorama",
@@ -353,6 +399,77 @@
         "B": "पुरस्कार",
         "C": "अभिशाप",
         "D": "दोष"
+      }
+    }
+  ],
+  "2024": [
+    {
+      "id": "obj_1",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "9",
+      "chapter_name": "God Made the Country (ईश्वर ने देहात बनाया)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "There only minds like yours can do no harm. — is from",
+      "prashna": "वहाँ केवल आपके जैसे दिमाग ही कोई हानि नहीं पहुंचा सकते। — यह पंक्ति किससे है?",
+      "options": {
+        "A": "God Made the Country",
+        "B": "Koel",
+        "C": "Martha",
+        "D": "The Sleeping Porter"
+      },
+      "vikalpa": {
+        "A": "गॉड मेड द कंट्री",
+        "B": "कोयल",
+        "C": "मार्था",
+        "D": "द स्लीपिंग पोर्टर"
+      }
+    },
+    {
+      "id": "obj_6",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "9",
+      "chapter_name": "God Made the Country (ईश्वर ने देहात बनाया)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The scared and offended nightingale is",
+      "prashna": "डरी और अपमानित बुलबुल है",
+      "options": {
+        "A": "natural",
+        "B": "mute",
+        "C": "musical",
+        "D": "peaceful"
+      },
+      "vikalpa": {
+        "A": "प्राकृतिक",
+        "B": "मूक",
+        "C": "संगीतमय",
+        "D": "शांत"
+      }
+    },
+    {
+      "id": "obj_30",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "9",
+      "chapter_name": "God Made the Country (ईश्वर ने देहात बनाया)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "\"There only minds like yours can do no harm.\" — is from",
+      "prashna": "\"वहां केवल आपके जैसे दिमाग नुकसान नहीं पहुंचा सकते।\" — यह किससे लिया गया है?",
+      "options": {
+        "A": "Martha",
+        "B": "God Made the Country",
+        "C": "Polythene Bag",
+        "D": "Ode on Solitude"
+      },
+      "vikalpa": {
+        "A": "मार्था",
+        "B": "गॉड मेड द कंट्री",
+        "C": "पॉलीथीन बैग",
+        "D": "ओड ऑन सॉलिट्यूड"
       }
     }
   ],

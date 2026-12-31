@@ -536,6 +536,29 @@
         "C": "धर्म",
         "D": "तानाशाही"
       }
+    },
+    {
+      "id": "obj_25",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "5",
+      "chapter_name": "Acceptance Speech (स्वीकृति भाषण)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The strivings of ............... should be proved correct.",
+      "prashna": "............... के प्रयासों को सही साबित किया जाना चाहिए।",
+      "options": {
+        "A": "Sarojini Naidu",
+        "B": "Kamala Das",
+        "C": "Martin Luther King, Jr.",
+        "D": "Margaret Mitchell"
+      },
+      "vikalpa": {
+        "A": "सरोजिनी नायडू",
+        "B": "कमला दास",
+        "C": "मार्टिन लूथर किंग, जूनियर",
+        "D": "मार्गरेट मिशेल"
+      }
     }
   ],
   "2023": [
@@ -867,6 +890,30 @@
         "B": "विलासिता",
         "C": "आतंक",
         "D": "भय"
+      }
+    },
+    {
+      "id": "obj_37",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "5",
+      "chapter_name": "Acceptance Speech (स्वीकृति भाषण)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The beauty of genuine brotherhood and peace is more precious than",
+      "prashna": "सच्चे भाईचारे और शांति का सौंदर्य ............... से अधिक बहुमूल्य है।",
+      "instructions": "Question Nos. 1 to 60 are based on prescribed texts.",
+      "options": {
+        "A": "copper",
+        "B": "diamond",
+        "C": "wealth",
+        "D": "platinum"
+      },
+      "vikalpa": {
+        "A": "तांबा",
+        "B": "हीरा",
+        "C": "धन",
+        "D": "प्लैटिनम"
       }
     },
     {

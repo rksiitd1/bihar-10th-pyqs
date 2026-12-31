@@ -187,6 +187,31 @@
       }
     }
   ],
+  "2020": [
+    {
+      "id": "obj_14",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "6",
+      "chapter_name": "Once Upon a Time (एक समय की बात है)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The old woman's house is situated outside of",
+      "prashna": "बूढ़ी औरत का घर किसके बाहर स्थित है?",
+      "options": {
+        "A": "camp",
+        "B": "town",
+        "C": "city",
+        "D": "village"
+      },
+      "vikalpa": {
+        "A": "कैंप",
+        "B": "कस्बा",
+        "C": "शहर",
+        "D": "गाँव"
+      }
+    }
+  ],
   "2021": [
     {
       "id": "obj_2",
@@ -306,6 +331,29 @@
   ],
   "2022": [
     {
+      "id": "obj_24",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "6",
+      "chapter_name": "Once Upon a Time (एक समय की बात है)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The house of the old woman is situated outside of the",
+      "options": {
+        "A": "hamlet",
+        "B": "village",
+        "C": "town",
+        "D": "city"
+      },
+      "prashna": "बूढ़ी औरत का घर ... के बाहर स्थित है।",
+      "vikalpa": {
+        "A": "गाँव",
+        "B": "गाँव",
+        "C": "कस्बा",
+        "D": "शहर"
+      }
+    },
+    {
       "id": "obj_42",
       "type": "objective",
       "section": "Panorama",
@@ -326,6 +374,52 @@
         "B": "लकवा",
         "C": "अंधापन",
         "D": "बहरा"
+      }
+    },
+    {
+      "id": "obj_50",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "6",
+      "chapter_name": "Once Upon a Time (एक समय की बात है)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The old woman is considered to be a",
+      "options": {
+        "A": "sage",
+        "B": "priest",
+        "C": "witch",
+        "D": "rural prophet"
+      },
+      "prashna": "बूढ़ी औरत को एक ... माना जाता है।",
+      "vikalpa": {
+        "A": "महात्मा",
+        "B": "पुजारी",
+        "C": "चुड़ैल",
+        "D": "ग्रामीण भविष्यवक्ता"
+      }
+    },
+    {
+      "id": "obj_12",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "6",
+      "chapter_name": "Once Upon a Time (एक समय की बात है)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The young visitors are reprimanded for asserting their",
+      "prashna": "युवा आगंतुकों को उनकी ............... जताने के लिए फटकार लगाई जाती है।",
+      "options": {
+        "A": "anger",
+        "B": "wisdom",
+        "C": "knowledge",
+        "D": "power"
+      },
+      "vikalpa": {
+        "A": "क्रोध",
+        "B": "बुद्धिमत्ता",
+        "C": "ज्ञान",
+        "D": "शक्ति"
       }
     },
     {
@@ -350,9 +444,55 @@
         "C": "दूसरी",
         "D": "सातवीं"
       }
+    },
+    {
+      "id": "obj_26",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "6",
+      "chapter_name": "Once Upon a Time (एक समय की बात है)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "For parading their power and her helplessness, the young visitors are",
+      "prashna": "अपनी शक्ति और उसकी लाचारी का प्रदर्शन करने के लिए, युवा आगंतुकों को:",
+      "options": {
+        "A": "praised",
+        "B": "commended",
+        "C": "reprimanded",
+        "D": "beaten"
+      },
+      "vikalpa": {
+        "A": "प्रशंसा की गई",
+        "B": "सराहना की गई",
+        "C": "फटकार लगाई गई",
+        "D": "पीटा गया"
+      }
     }
   ],
   "2023": [
+    {
+      "id": "obj_5",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "6",
+      "chapter_name": "Once Upon a Time (एक समय की बात है)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The young people were unable to hold their……………..",
+      "prashna": "युवा लोग अपनी ............ को रोकने में असमर्थ थे।",
+      "options": {
+        "A": "laughter",
+        "B": "anger",
+        "C": "tears",
+        "D": "wealth"
+      },
+      "vikalpa": {
+        "A": "हंसी",
+        "B": "गुस्सा",
+        "C": "आंसू",
+        "D": "धन"
+      }
+    },
     {
       "id": "obj_54",
       "type": "objective",
@@ -399,6 +539,29 @@
         "B": "ब्रिटिश",
         "C": "अफ्रीकी",
         "D": "ब्राह्मण"
+      }
+    },
+    {
+      "id": "obj_27",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "6",
+      "chapter_name": "Once Upon a Time (एक समय की बात है)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The old woman's 'reputation for .................... is without peer'.",
+      "prashna": "बूढ़ी औरत की .................... की प्रतिष्ठा बेजोड़ है।",
+      "options": {
+        "A": "Wisdom",
+        "B": "Violence",
+        "C": "Responsibility",
+        "D": "Scholarship"
+      },
+      "vikalpa": {
+        "A": "बुद्धिमत्ता",
+        "B": "हिंसा",
+        "C": "जिम्मेदारी",
+        "D": "विद्वत्ता"
       }
     },
     {
@@ -519,6 +682,29 @@
       }
     },
     {
+      "id": "obj_20",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "6",
+      "chapter_name": "Once Upon a Time (एक समय की बात है)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The old woman's silence is so ............... that the young people have trouble holding their laughter.",
+      "prashna": "बुढ़िया की खामोशी इतनी ............... है कि युवाओं को अपनी हंसी रोक पाना मुश्किल हो रहा है।",
+      "options": {
+        "A": "long",
+        "B": "deep",
+        "C": "meaningful",
+        "D": "short"
+      },
+      "vikalpa": {
+        "A": "लंबी",
+        "B": "गहरी",
+        "C": "सार्थक",
+        "D": "छोटी"
+      }
+    },
+    {
       "id": "obj_39",
       "type": "objective",
       "section": "Panorama",
@@ -565,6 +751,30 @@
         "B": "शक्ति",
         "C": "हाव-भाव / संकेत",
         "D": "गर्व"
+      }
+    },
+    {
+      "id": "obj_46",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "6",
+      "chapter_name": "Once Upon a Time (एक समय की बात है)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "There is ............... helping for each man.",
+      "prashna": "प्रत्येक व्यक्ति के लिए ............... हिस्सा (भोजन) है।",
+      "instructions": "Question Nos. 1 to 60 are based on prescribed texts.",
+      "options": {
+        "A": "one",
+        "B": "three",
+        "C": "two",
+        "D": "four"
+      },
+      "vikalpa": {
+        "A": "एक",
+        "B": "तीन",
+        "C": "दो",
+        "D": "चार"
       }
     },
     {

@@ -265,6 +265,29 @@
       }
     },
     {
+      "id": "obj_15",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "1",
+      "chapter_name": "January Night (पूस की रात)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Premchand is the pen name of",
+      "prashna": "प्रेमचंद किसका उपनाम है?",
+      "options": {
+        "A": "Dhanpat Pandey",
+        "B": "Dhanpat Rai",
+        "C": "Dhanpat Mistry",
+        "D": "Dhanpat Mishra"
+      },
+      "vikalpa": {
+        "A": "धनपत पांडे",
+        "B": "धनपत राय",
+        "C": "धनपत मिस्त्री",
+        "D": "धनपत मिश्रा"
+      }
+    },
+    {
       "id": "obj_48",
       "type": "objective",
       "section": "Panorama_Reader",

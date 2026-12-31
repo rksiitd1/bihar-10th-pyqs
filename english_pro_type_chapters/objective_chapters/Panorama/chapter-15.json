@@ -609,6 +609,29 @@
         "C": "स्वस्थ",
         "D": "मोटा"
       }
+    },
+    {
+      "id": "obj_29",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "15",
+      "chapter_name": "The Sleeping Porter (सोता हुआ कुली)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The porter has a very .................... mind.",
+      "prashna": "कुली का दिमाग बहुत .................... है।",
+      "options": {
+        "A": "dull",
+        "B": "average",
+        "C": "sharp",
+        "D": "intelligent"
+      },
+      "vikalpa": {
+        "A": "मंद",
+        "B": "औसत",
+        "C": "तेज",
+        "D": "बुद्धिमान"
+      }
     }
   ],
   "2025": [

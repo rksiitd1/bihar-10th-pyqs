@@ -308,6 +308,29 @@
       }
     },
     {
+      "id": "obj_1",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "5",
+      "chapter_name": "Sun and Moon (सन एंड मून)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "‘Nearly all the ............... was taken out of the dining-room.’",
+      "prashna": "‘लगभग सारा ............... भोजन कक्ष से बाहर निकाल लिया गया था।’",
+      "options": {
+        "A": "piano",
+        "B": "furniture",
+        "C": "flower-pots",
+        "D": "chairs"
+      },
+      "vikalpa": {
+        "A": "पियानो",
+        "B": "फर्नीचर",
+        "C": "फूलों के गमले",
+        "D": "कुर्सियां"
+      }
+    },
+    {
       "id": "obj_42",
       "type": "objective",
       "section": "Panorama_Reader",
@@ -379,6 +402,29 @@
       }
     },
     {
+      "id": "obj_20",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "5",
+      "chapter_name": "Sun and Moon (सन एंड मून)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The chairs for the party came in the",
+      "prashna": "पार्टी के लिए कुर्सियाँ .............. में आईं।",
+      "options": {
+        "A": "night",
+        "B": "afternoon",
+        "C": "evening",
+        "D": "morning"
+      },
+      "vikalpa": {
+        "A": "रात",
+        "B": "दोपहर",
+        "C": "शाम",
+        "D": "सुबह"
+      }
+    },
+    {
       "id": "obj_37",
       "type": "objective",
       "section": "Panorama_Reader",
@@ -404,6 +450,29 @@
   ],
   "2024": [
     {
+      "id": "obj_29",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "5",
+      "chapter_name": "Sun and Moon (सन एंड मून)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The flower pots looked like",
+      "prashna": "फूलदानी ___ जैसी दिखती थीं।",
+      "options": {
+        "A": "hats",
+        "B": "umbrellas",
+        "C": "sandals",
+        "D": "gloves"
+      },
+      "vikalpa": {
+        "A": "टोपियाँ",
+        "B": "छतरी",
+        "C": "सैंडल",
+        "D": "दस्ताने"
+      }
+    },
+    {
       "id": "obj_30",
       "type": "objective",
       "section": "Panorama_Reader",
@@ -424,6 +493,29 @@
         "B": "कोई भी",
         "C": "कोई नहीं",
         "D": "सब"
+      }
+    },
+    {
+      "id": "obj_6",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "5",
+      "chapter_name": "Sun and Moon (सन एंड मून)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Who wrote, 'To the Bay' and 'The Fly' ?",
+      "prashna": "'टू द बे' और 'द फ्लाई' किसने लिखा?",
+      "options": {
+        "A": "Binapani Mohanty",
+        "B": "Giridhar Jha",
+        "C": "John Galsworthy",
+        "D": "Katherine Mansfield"
+      },
+      "vikalpa": {
+        "A": "बिनापानी मोहंती",
+        "B": "गिरिधर झा",
+        "C": "जॉन गॉल्सवर्दी",
+        "D": "कैथरीन मैंसफील्ड"
       }
     },
     {
@@ -474,6 +566,29 @@
     }
   ],
   "2025": [
+    {
+      "id": "obj_29",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "5",
+      "chapter_name": "Sun and Moon (सन एंड मून)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "_______were tied up at the table-corners for the party.",
+      "prashna": "पार्टी के लिए मेज के कोनों पर _______ बांधे गए थे।",
+      "options": {
+        "A": "Lilies",
+        "B": "Daisies",
+        "C": "Sunflower",
+        "D": "Roses"
+      },
+      "vikalpa": {
+        "A": "लिली के फूल",
+        "B": "डेज़ी के फूल",
+        "C": "सूरजमुखी",
+        "D": "गुलाब"
+      }
+    },
     {
       "id": "obj_8",
       "type": "objective",
@@ -616,6 +731,30 @@
         "B": "छोटा",
         "C": "पीढ़ीगत (generation)",
         "D": "करीबी"
+      }
+    },
+    {
+      "id": "obj_17",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "5",
+      "chapter_name": "Sun and Moon (सन एंड मून)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "A white-faced man was ............... the piano with his bag of tools.",
+      "prashna": "एक सफेद चेहरे वाला आदमी अपने औजारों के थैले के साथ पियानो की ............... कर रहा था।",
+      "instructions": "Question Nos. 1 to 60 are based on prescribed texts.",
+      "options": {
+        "A": "breaking",
+        "B": "playing",
+        "C": "shifting",
+        "D": "repairing"
+      },
+      "vikalpa": {
+        "A": "तोड़-फोड़",
+        "B": "बजाना",
+        "C": "स्थानांतरित करना",
+        "D": "मरम्मत"
       }
     },
     {

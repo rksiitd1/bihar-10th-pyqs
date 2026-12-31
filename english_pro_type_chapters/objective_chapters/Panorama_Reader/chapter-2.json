@@ -22,6 +22,77 @@
         "C": "एलर्जन",
         "D": "प्रोटीन"
       }
+    },
+    {
+      "id": "obj_26",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "2",
+      "chapter_name": "Allergy (एलर्जी)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Sheets, mattress pad and blanket should be washed .................... in hot water.",
+      "prashna": "चादरें, गद्दी का कवर और कंबल .................... गर्म पानी में धोए जाने चाहिए।",
+      "options": {
+        "A": "monthly",
+        "B": "daily",
+        "C": "weekly",
+        "D": "yearly"
+      },
+      "vikalpa": {
+        "A": "मासिक",
+        "B": "दैनिक",
+        "C": "साप्ताहिक",
+        "D": "वार्षिक"
+      }
+    }
+  ],
+  "2019": [
+    {
+      "id": "obj_30",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "2",
+      "chapter_name": "Allergy (एलर्जी)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Prem Shankar is mentioned in -",
+      "prashna": "प्रेम शंकर का उल्लेख किसमें है -",
+      "options": {
+        "A": "January Night",
+        "B": "The Bet",
+        "C": "Allergy",
+        "D": "Quality"
+      },
+      "vikalpa": {
+        "A": "जनवरी नाइट",
+        "B": "द बेट",
+        "C": "एलर्जी",
+        "D": "क्वालिटी"
+      }
+    },
+    {
+      "id": "obj_27",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "2",
+      "chapter_name": "Allergy (एलर्जी)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Prem Shankar is mentioned in -",
+      "prashna": "प्रेम शंकर का उल्लेख किसमें किया गया है? -",
+      "options": {
+        "A": "January Night",
+        "B": "The Bet",
+        "C": "Allergy",
+        "D": "Quality"
+      },
+      "vikalpa": {
+        "A": "जनवरी नाइट",
+        "B": "द बेट",
+        "C": "एलर्जी",
+        "D": "क्वालिटी"
+      }
     }
   ],
   "2020": [
@@ -427,6 +498,29 @@
       }
     },
     {
+      "id": "obj_33",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "2",
+      "chapter_name": "Allergy (एलर्जी)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The sheets and pillows should be washed ____ in hot water.",
+      "prashna": "चादरों और तकियों को गर्म पानी में ____ धोना चाहिए।",
+      "options": {
+        "A": "monthly",
+        "B": "daily",
+        "C": "yearly",
+        "D": "weekly"
+      },
+      "vikalpa": {
+        "A": "मासिक",
+        "B": "दैनिक",
+        "C": "वार्षिक",
+        "D": "साप्ताहिक"
+      }
+    },
+    {
       "id": "obj_16",
       "type": "objective",
       "section": "Panorama_Reader",
@@ -496,6 +590,30 @@
         "B": "शारीरिक तरल पदार्थ",
         "C": "रक्त",
         "D": "सूजन"
+      }
+    },
+    {
+      "id": "obj_17",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "2",
+      "chapter_name": "Allergy (एलर्जी)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Sheets and blankets should be washed ............... in hot water.",
+      "prashna": "चादरों और कंबलों को गर्म पानी में ............... धोना चाहिए।",
+      "instructions": "Question Nos. 1 to 60 are based on prescribed texts.",
+      "options": {
+        "A": "monthly",
+        "B": "weekly",
+        "C": "daily",
+        "D": "yearly"
+      },
+      "vikalpa": {
+        "A": "मासिक",
+        "B": "साप्ताहिक",
+        "C": "दैनिक",
+        "D": "वार्षिक"
       }
     },
     {

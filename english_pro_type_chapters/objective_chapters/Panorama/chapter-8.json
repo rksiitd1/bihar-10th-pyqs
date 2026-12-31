@@ -777,6 +777,30 @@
       }
     },
     {
+      "id": "obj_45",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "8",
+      "chapter_name": "Little Girls Wiser than Men (पुरुषों से अधिक समझदार छोटी लड़कियाँ)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Sledging was over and ............... lay in the yards.",
+      "prashna": "स्लेजिंग समाप्त हो चुकी थी और आंगनों में ............... पड़ा हुआ था।",
+      "instructions": "Question Nos. 1 to 60 are based on prescribed texts.",
+      "options": {
+        "A": "snow",
+        "B": "mud",
+        "C": "stones",
+        "D": "garbage"
+      },
+      "vikalpa": {
+        "A": "बर्फ",
+        "B": "कीचड़",
+        "C": "पत्थर",
+        "D": "कचरा"
+      }
+    },
+    {
       "id": "obj_2",
       "type": "objective",
       "section": "Panorama",

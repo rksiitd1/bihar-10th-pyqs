@@ -882,6 +882,30 @@
       }
     },
     {
+      "id": "obj_60",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "14",
+      "chapter_name": "Koel (कोयल)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "“The ............... the garden, the brighter burns my heart.”",
+      "prashna": "“बगीचा जितना ............... होगा, मेरा दिल उतना ही तेज जलेगा।”",
+      "instructions": "Question Nos. 1 to 60 are based on prescribed texts.",
+      "options": {
+        "A": "lighter",
+        "B": "greener",
+        "C": "heavier",
+        "D": "darker"
+      },
+      "vikalpa": {
+        "A": "हल्का",
+        "B": "हरा-भरा",
+        "C": "भारी",
+        "D": "गहरा / अंधेरा"
+      }
+    },
+    {
       "id": "obj_29",
       "type": "objective",
       "section": "Panorama",

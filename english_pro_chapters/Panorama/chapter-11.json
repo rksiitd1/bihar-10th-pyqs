@@ -179,6 +179,29 @@
       }
     },
     {
+      "id": "obj_48",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "11",
+      "chapter_name": "Polythene Bag (पॉलिथीन बैग)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "…………..causes pain",
+      "prashna": "............ दर्द का कारण बनता है।",
+      "options": {
+        "A": "Furniture",
+        "B": "Utensils",
+        "C": "House",
+        "D": "Hurt"
+      },
+      "vikalpa": {
+        "A": "फर्नीचर",
+        "B": "बर्तन",
+        "C": "घर",
+        "D": "चोट (हर्ट)"
+      }
+    },
+    {
       "id": "obj_35",
       "type": "objective",
       "section": "Panorama",
@@ -200,9 +223,78 @@
         "C": "कच्ची सब्जियों का जलना",
         "D": "कपड़ों का जलना"
       }
+    },
+    {
+      "id": "obj_41",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "11",
+      "chapter_name": "Polythene Bag (पॉलिथीन बैग)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Where do germs grow?",
+      "prashna": "कीटाणु कहाँ पनपते हैं?",
+      "options": {
+        "A": "In polythene bags",
+        "B": "In soils",
+        "C": "In garbage",
+        "D": "In clothes"
+      },
+      "vikalpa": {
+        "A": "पॉलीथीन बैग में",
+        "B": "मिट्टी में",
+        "C": "कचरे में",
+        "D": "कपड़ों में"
+      }
     }
   ],
   "2022": [
+    {
+      "id": "obj_7",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "11",
+      "chapter_name": "Polythene Bag (पॉलिथीन बैग)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "... causes pain.",
+      "options": {
+        "A": "Heart",
+        "B": "Hurt",
+        "C": "Clothes",
+        "D": "Medicines"
+      },
+      "prashna": "... दर्द का कारण बनता है।",
+      "vikalpa": {
+        "A": "दिल",
+        "B": "चोट",
+        "C": "कपड़े",
+        "D": "दवाईयाँ"
+      }
+    },
+    {
+      "id": "obj_57",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "11",
+      "chapter_name": "Polythene Bag (पॉलिथीन बैग)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "'Sawarani' and 'Rays' have been written by",
+      "options": {
+        "A": "Puran Singh",
+        "B": "Durga Prasad Panda",
+        "C": "Mahadevi Verma",
+        "D": "Vidyapati"
+      },
+      "prashna": "'सवारानी' और 'रेस' ... द्वारा लिखी गई हैं।",
+      "vikalpa": {
+        "A": "पुरान सिंह",
+        "B": "दुर्गा प्रसाद पांडा",
+        "C": "महादेवी वर्मा",
+        "D": "विद्यापति"
+      }
+    },
     {
       "id": "obj_21",
       "type": "objective",
@@ -335,6 +427,29 @@
   ],
   "2024": [
     {
+      "id": "obj_2",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "11",
+      "chapter_name": "Polythene Bag (पॉलिथीन बैग)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "'Sawarani' and 'Rays' are prominent works of",
+      "prashna": "'सवारानी' और 'रेज़' किसकी प्रमुख रचनाएँ हैं?",
+      "options": {
+        "A": "Vidyapati",
+        "B": "Puran Singh",
+        "C": "Durga Prasad Panda",
+        "D": "Laxmi Prasad Devkota"
+      },
+      "vikalpa": {
+        "A": "विद्यापति",
+        "B": "पुराण सिंह",
+        "C": "दुर्गा प्रसाद पांडा",
+        "D": "लक्ष्मी प्रसाद देवकोटा"
+      }
+    },
+    {
       "id": "obj_52",
       "type": "objective",
       "section": "Panorama",
@@ -401,6 +516,29 @@
         "B": "पॉलीथीन",
         "C": "जीवन",
         "D": "तेल"
+      }
+    },
+    {
+      "id": "obj_39",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "11",
+      "chapter_name": "Polythene Bag (पॉलिथीन बैग)",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Whenever there is warmth in a relationship, .................... automatically vanishes.",
+      "prashna": "जब भी रिश्ते में गर्मजोशी होती है, .................... अपने आप गायब हो जाता है।",
+      "options": {
+        "A": "hurt",
+        "B": "love",
+        "C": "care",
+        "D": "affection"
+      },
+      "vikalpa": {
+        "A": "दर्द",
+        "B": "प्रेम",
+        "C": "देखभाल",
+        "D": "स्नेह"
       }
     },
     {
@@ -475,6 +613,29 @@
       }
     },
     {
+      "id": "obj_53",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "11",
+      "chapter_name": "Polythene Bag (पॉलिथीन बैग)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Only the pain caused by ............... comes back again and again.",
+      "prashna": "केवल ............... से होने वाला दर्द बार-बार वापस आता है।",
+      "options": {
+        "A": "disease",
+        "B": "happiness",
+        "C": "someone",
+        "D": "hurt"
+      },
+      "vikalpa": {
+        "A": "बीमारी",
+        "B": "खुशी",
+        "C": "किसी",
+        "D": "चोट"
+      }
+    },
+    {
       "id": "obj_57",
       "type": "objective",
       "section": "Panorama",
@@ -499,6 +660,30 @@
     }
   ],
   "2026": [
+    {
+      "id": "obj_25",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "11",
+      "chapter_name": "Polythene Bag (पॉलिथीन बैग)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The hurt caused by somebody remains within the human",
+      "prashna": "किसी के द्वारा पहुंचाई गई चोट मानव के ............... के भीतर बनी रहती है।",
+      "instructions": "Question Nos. 1 to 60 are based on prescribed texts.",
+      "options": {
+        "A": "personality",
+        "B": "body",
+        "C": "character",
+        "D": "mind"
+      },
+      "vikalpa": {
+        "A": "व्यक्तित्व",
+        "B": "शरीर",
+        "C": "चरित्र",
+        "D": "मन / मस्तिष्क"
+      }
+    },
     {
       "id": "obj_59",
       "type": "objective",
@@ -545,6 +730,30 @@
         "B": "सोता हुआ",
         "C": "मृत",
         "D": "दबा हुआ / गड़ा हुआ"
+      }
+    },
+    {
+      "id": "obj_47",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "11",
+      "chapter_name": "Polythene Bag (पॉलिथीन बैग)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "‘Sawarani’ and ‘Rays’ have been written by",
+      "prashna": "'सवारनी' और 'रेज' किसके द्वारा लिखी गई हैं?",
+      "instructions": "Question Nos. 1 to 60 are based on prescribed texts.",
+      "options": {
+        "A": "Vidyapati",
+        "B": "Mahadevi Verma",
+        "C": "Puran Singh",
+        "D": "Durga Prasad Panda"
+      },
+      "vikalpa": {
+        "A": "विद्यापति",
+        "B": "महादेवी वर्मा",
+        "C": "पूरन सिंह",
+        "D": "दुर्गा प्रसाद पांडा"
       }
     }
   ]

@@ -51,6 +51,29 @@
   ],
   "2020": [
     {
+      "id": "obj_4",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "7",
+      "chapter_name": "Love Defiled (प्रेम का अपमान)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The narrator's ... invited him to her marriage.",
+      "prashna": "कथाकार की ... ने उसे अपनी शादी में आमंत्रित किया।",
+      "options": {
+        "A": "girl friend",
+        "B": "sister",
+        "C": "cousin",
+        "D": "aunt"
+      },
+      "vikalpa": {
+        "A": "प्रेमिका",
+        "B": "बहन",
+        "C": "कजिन",
+        "D": "चाची"
+      }
+    },
+    {
       "id": "obj_20",
       "type": "objective",
       "section": "Panorama_Reader",
@@ -96,6 +119,29 @@
         "B": "कुरुप",
         "C": "आकर्षक",
         "D": "लुभावना"
+      }
+    },
+    {
+      "id": "obj_33",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "7",
+      "chapter_name": "Love Defiled (प्रेम का अपमान)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "'It was so typical of her-witty to the hilt, understanding to a fault'-is from",
+      "prashna": "'यह उसके लिए बहुत विशिष्ट था-पूरी तरह से मजाकिया, अत्यधिक समझदार'-यह कहाँ से है?",
+      "options": {
+        "A": "January Night",
+        "B": "Love Defiled",
+        "C": "Quality",
+        "D": "Two Horizons"
+      },
+      "vikalpa": {
+        "A": "जनवरी नाइट",
+        "B": "लव डिफाइल्ड",
+        "C": "क्वालिटी",
+        "D": "टू हॉराइजन्स"
       }
     },
     {
@@ -248,6 +294,18 @@
         "C": "निर्देशक",
         "D": "पटकथा लेखक"
       }
+    },
+    {
+      "id": "short_10",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "7",
+      "chapter_name": "Love Defiled (प्रेम का अपमान)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Why did the narrator feel that he was mean ?",
+      "prashna": "कथावाचक को ऐसा क्यों लगा कि वह नीच/कमीना था?",
+      "context": "Answer any five of the following questions :"
     }
   ],
   "2023": [

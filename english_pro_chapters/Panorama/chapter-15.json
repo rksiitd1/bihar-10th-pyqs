@@ -438,6 +438,17 @@
         "C": "डॉक्टर",
         "D": "वकील"
       }
+    },
+    {
+      "id": "short_8",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "15",
+      "chapter_name": "The Sleeping Porter (सोता हुआ कुली)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "(h) Who is the proud conqueror of nature?",
+      "prashna": "(h) प्रकृति का गौरवशाली विजेता कौन है?"
     }
   ],
   "2022": [
@@ -555,6 +566,18 @@
         "C": "पिस्सू और जुएं",
         "D": "क्रीम और लोशन"
       }
+    },
+    {
+      "id": "short_8",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "15",
+      "chapter_name": "The Sleeping Porter (सोता हुआ कुली)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Who is the proud conqueror of nature ?",
+      "prashna": "प्रकृति का गौरवान्वित विजेता कौन है?",
+      "context": "Answer any five of the following questions :"
     }
   ],
   "2023": [
@@ -719,6 +742,29 @@
         "B": "कमजोर",
         "C": "स्वस्थ",
         "D": "मोटा"
+      }
+    },
+    {
+      "id": "obj_29",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "15",
+      "chapter_name": "The Sleeping Porter (सोता हुआ कुली)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The porter has a very .................... mind.",
+      "prashna": "कुली का दिमाग बहुत .................... है।",
+      "options": {
+        "A": "dull",
+        "B": "average",
+        "C": "sharp",
+        "D": "intelligent"
+      },
+      "vikalpa": {
+        "A": "मंद",
+        "B": "औसत",
+        "C": "तेज",
+        "D": "बुद्धिमान"
       }
     }
   ],
@@ -886,6 +932,18 @@
         "C": "दुबला-पतला",
         "D": "स्वस्थ"
       }
+    },
+    {
+      "id": "short_4_g",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "15",
+      "chapter_name": "The Sleeping Porter (सोता हुआ कुली)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Who is challenging the mountains ?",
+      "prashna": "पहाड़ों को कौन चुनौती दे रहा है?",
+      "instructions": "Answer any five of the following questions :"
     },
     {
       "id": "obj_51",

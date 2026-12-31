@@ -60,6 +60,17 @@
       "raw_choice": "",
       "question": "(e) What does the poet say about the lamps in a town?",
       "prashna": "(e) कवि शहर के दीपों के बारे में क्या कहता है?"
+    },
+    {
+      "id": "short_6",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "9",
+      "chapter_name": "God Made the Country (ईश्वर ने देहात बनाया)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "(f) How can we make our life sweet and comfortable?",
+      "prashna": "(f) हम अपने जीवन को मधुर और आरामदायक कैसे बना सकते हैं?"
     }
   ],
   "2022": [
@@ -97,6 +108,20 @@
       "raw_choice": "",
       "question": "Why is the nightingale, according to William Cowper, mute in a town?",
       "prashna": "विलियम काउपर के अनुसार, शहर में बुलबुल क्यों मूक होती है?"
+    }
+  ],
+  "2026": [
+    {
+      "id": "short_4_e",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "9",
+      "chapter_name": "God Made the Country (ईश्वर ने देहात बनाया)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "What are the birds scared of ?",
+      "prashna": "पक्षी किससे डरते हैं?",
+      "instructions": "Answer any five of the following questions :"
     }
   ]
 }

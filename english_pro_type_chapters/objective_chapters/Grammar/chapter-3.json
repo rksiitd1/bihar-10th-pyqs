@@ -463,6 +463,29 @@
         "C": "खर्च करना",
         "D": "खर्च किया"
       }
+    },
+    {
+      "id": "obj_74",
+      "type": "objective",
+      "section": "Grammar",
+      "chapter": "3",
+      "chapter_name": "Tenses (काल (टेंस))",
+      "confidence": 0.75,
+      "raw_choice": "Gemini classification",
+      "question": "Choose the correct form of verb: He was sure that I.......... help him.",
+      "prashna": "क्रिया का सही रूप चुनें: उसे यकीन था कि मैं उसकी मदद ..........।",
+      "options": {
+        "A": "shall",
+        "B": "will",
+        "C": "would",
+        "D": "ought"
+      },
+      "vikalpa": {
+        "A": "गा",
+        "B": "गा",
+        "C": "करूँगा",
+        "D": "चाहिए"
+      }
     }
   ],
   "2022": [

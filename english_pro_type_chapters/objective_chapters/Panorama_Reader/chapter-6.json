@@ -237,6 +237,75 @@
         "C": "थकी",
         "D": "परेशान"
       }
+    },
+    {
+      "id": "obj_47",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "6",
+      "chapter_name": "Two Horizons (दो क्षितिज)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The daughter performed her duties without a word of",
+      "options": {
+        "A": "anger",
+        "B": "frustration",
+        "C": "depression",
+        "D": "protest"
+      },
+      "prashna": "बेटी ने अपने कर्तव्यों को बिना किसी ... के किया।",
+      "vikalpa": {
+        "A": "क्रोध",
+        "B": "निराशा",
+        "C": "अवसाद",
+        "D": "विरोध"
+      }
+    },
+    {
+      "id": "obj_2",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "6",
+      "chapter_name": "Two Horizons (दो क्षितिज)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "According to the mother, the companion of my joys and sorrows is only my ............... .",
+      "prashna": "माँ के अनुसार, मेरे सुख-दुःख का साथी केवल मेरा ............... है।",
+      "options": {
+        "A": "husband",
+        "B": "son",
+        "C": "daughter",
+        "D": "God"
+      },
+      "vikalpa": {
+        "A": "पति",
+        "B": "बेटा",
+        "C": "बेटी",
+        "D": "भगवान"
+      }
+    },
+    {
+      "id": "obj_57",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "6",
+      "chapter_name": "Two Horizons (दो क्षितिज)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The daughter could see no reason for this ............... she felt.",
+      "prashna": "बेटी को इस ............... का कोई कारण नहीं सूझ रहा था जो उसने महसूस किया था।",
+      "options": {
+        "A": "revolt",
+        "B": "anger",
+        "C": "suspicion",
+        "D": "weariness"
+      },
+      "vikalpa": {
+        "A": "विद्रोह",
+        "B": "क्रोध",
+        "C": "संदेह",
+        "D": "थकान"
+      }
     }
   ],
   "2023": [
@@ -264,6 +333,29 @@
       }
     },
     {
+      "id": "obj_23",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "6",
+      "chapter_name": "Two Horizons (दो क्षितिज)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The mother tells her daughter that her..........will disappear slowly on its own.",
+      "prashna": "माँ अपनी बेटी से कहती है कि उसकी .......... अपने आप धीरे-धीरे गायब हो जाएगी।",
+      "options": {
+        "A": "dreams",
+        "B": "troubles",
+        "C": "problems",
+        "D": "discontent"
+      },
+      "vikalpa": {
+        "A": "सपने",
+        "B": "कष्ट",
+        "C": "समस्याएं",
+        "D": "असंतोष"
+      }
+    },
+    {
       "id": "obj_38",
       "type": "objective",
       "section": "Panorama_Reader",
@@ -284,6 +376,54 @@
         "B": "रोना",
         "C": "लड़ना",
         "D": "हंसना"
+      }
+    }
+  ],
+  "2024": [
+    {
+      "id": "obj_3",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "6",
+      "chapter_name": "Two Horizons (दो क्षितिज)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "\"The deeper the measure of unfulfilment, the closer to you will be your fulfilment\" is from",
+      "prashna": "\"अपूर्णता का जितना गहरा माप, आपकी पूर्ति उतनी ही निकट होगी\" किससे लिया गया है?",
+      "options": {
+        "A": "Two Horizons",
+        "B": "Sun and Moon",
+        "C": "The Bet",
+        "D": "Allergy"
+      },
+      "vikalpa": {
+        "A": "टू होराइजन्स",
+        "B": "सन एंड मून",
+        "C": "द बेट",
+        "D": "एलर्जी"
+      }
+    },
+    {
+      "id": "obj_56",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "6",
+      "chapter_name": "Two Horizons (दो क्षितिज)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The daughter very much admired her mother's undiminished",
+      "prashna": "बेटी ने अपनी मां के अटूट .................... की बहुत प्रशंसा की।",
+      "options": {
+        "A": "courage",
+        "B": "enthusiasm",
+        "C": "love",
+        "D": "spirit"
+      },
+      "vikalpa": {
+        "A": "साहस",
+        "B": "उत्साह",
+        "C": "प्रेम",
+        "D": "जोश"
       }
     }
   ],
@@ -309,6 +449,29 @@
         "B": "चाहना",
         "C": "इच्छा करना",
         "D": "जरूरत होना"
+      }
+    },
+    {
+      "id": "obj_55",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "6",
+      "chapter_name": "Two Horizons (दो क्षितिज)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The daughter was impressed by her mother’s undiminished_____",
+      "prashna": "बेटी अपनी माँ के अक्षुण्ण _____ से प्रभावित थी।",
+      "options": {
+        "A": "enthusiasm",
+        "B": "love",
+        "C": "jealousy",
+        "D": "hatred"
+      },
+      "vikalpa": {
+        "A": "उत्साह",
+        "B": "प्यार",
+        "C": "ईर्ष्या",
+        "D": "नफरत"
       }
     },
     {

@@ -352,6 +352,29 @@
         "C": "रात",
         "D": "सुबह"
       }
+    },
+    {
+      "id": "obj_50",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "16",
+      "chapter_name": "Martha (मार्था)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "‘Our hearts stood still in the hush of ............... by.’",
+      "prashna": "‘बीते हुए ............... की खामोशी में हमारे दिल थम गए।’",
+      "options": {
+        "A": "an age gone",
+        "B": "a year gone",
+        "C": "a month gone",
+        "D": "an hour gone"
+      },
+      "vikalpa": {
+        "A": "एक बीता हुआ युग",
+        "B": "एक बीता हुआ वर्ष",
+        "C": "एक बीता हुआ महीना",
+        "D": "एक बीता हुआ घंटा"
+      }
     }
   ],
   "2023": [
@@ -376,6 +399,29 @@
         "B": "सपने",
         "C": "खामोशी",
         "D": "जंगल"
+      }
+    },
+    {
+      "id": "obj_60",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "16",
+      "chapter_name": "Martha (मार्था)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The……………of the children stood still in the hush of are gone by.",
+      "prashna": "बच्चों के ............ बीते हुए सन्नाटे में स्थिर खड़े रहे।",
+      "options": {
+        "A": "minds",
+        "B": "eyes",
+        "C": "attention",
+        "D": "hearts"
+      },
+      "vikalpa": {
+        "A": "दिमाग",
+        "B": "आँखें",
+        "C": "ध्यान",
+        "D": "दिल"
       }
     }
   ],
@@ -495,6 +541,29 @@
         "B": "झोपड़ी",
         "C": "हेज़ल ग्लेन (घाटी)",
         "D": "चर्च"
+      }
+    },
+    {
+      "id": "obj_58",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "16",
+      "chapter_name": "Martha (मार्था)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "‘And her beauty far away/ Would fade, as her voice ran on,’ is from",
+      "prashna": "'और उसकी सुंदरता दूर कहीं/ फीकी पड़ जाएगी, जैसे-जैसे उसकी आवाज़ चलती रहेगी,' यह पंक्तियाँ कहाँ से हैं?",
+      "options": {
+        "A": "Koel",
+        "B": "Ode on Autumn",
+        "C": "Martha",
+        "D": "The Sleeping Porter"
+      },
+      "vikalpa": {
+        "A": "कोयल",
+        "B": "ओड ऑन ऑटम",
+        "C": "मार्था",
+        "D": "द स्लीपिंग पोर्टर"
       }
     },
     {

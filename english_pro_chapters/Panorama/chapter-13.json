@@ -215,6 +215,29 @@
       }
     },
     {
+      "id": "obj_49",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "13",
+      "chapter_name": "The Empty Heart (रिक्त हृदय)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "\"Eager and anxiously he shamelessly took........\" What did the man take?",
+      "prashna": "\"उत्सुकता और चिंता में उसने बेशर्मी से लिया.........\" उस व्यक्ति ने क्या लिया?",
+      "options": {
+        "A": "Gold coins",
+        "B": "Fancy clothes",
+        "C": "Beautiful gems",
+        "D": "Property"
+      },
+      "vikalpa": {
+        "A": "सोने के सिक्के",
+        "B": "फैंसी कपड़े",
+        "C": "खूबसूरत रत्न",
+        "D": "संपत्ति"
+      }
+    },
+    {
       "id": "short_7",
       "type": "short_answer",
       "section": "Panorama",
@@ -469,6 +492,29 @@
         "C": "तरकीबें",
         "D": "खेल"
       }
+    },
+    {
+      "id": "obj_55",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "13",
+      "chapter_name": "The Empty Heart (रिक्त हृदय)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The man was rich, but not……………",
+      "prashna": "आदमी अमीर था, लेकिन ............ नहीं था।",
+      "options": {
+        "A": "happy",
+        "B": "content",
+        "C": "sad",
+        "D": "satisfied"
+      },
+      "vikalpa": {
+        "A": "खुश",
+        "B": "संतुष्ट",
+        "C": "उदास",
+        "D": "तृप्त"
+      }
     }
   ],
   "2024": [
@@ -586,6 +632,17 @@
         "C": "पीपल का वृक्ष",
         "D": "सोने का वृक्ष"
       }
+    },
+    {
+      "id": "short_answer_7",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "13",
+      "chapter_name": "The Empty Heart (रिक्त हृदय)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Why is the tree called unkind?",
+      "prashna": "वृक्ष को निर्दयी क्यों कहा जाता है?"
     }
   ],
   "2025": [
@@ -610,6 +667,29 @@
         "B": "इच्छा",
         "C": "वासना",
         "D": "प्रेम"
+      }
+    },
+    {
+      "id": "obj_41",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "13",
+      "chapter_name": "The Empty Heart (रिक्त हृदय)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Though the man was very rich, still he was not _________.",
+      "prashna": "हालाँकि वह आदमी बहुत अमीर था, फिर भी वह _________ नहीं था।",
+      "options": {
+        "A": "satisfied",
+        "B": "greedy",
+        "C": "happy",
+        "D": "sad"
+      },
+      "vikalpa": {
+        "A": "संतुष्ट",
+        "B": "लालची",
+        "C": "खुश",
+        "D": "दुखी"
       }
     },
     {
@@ -690,6 +770,52 @@
         "B": "कुछ",
         "C": "चमकते",
         "D": "कई"
+      }
+    },
+    {
+      "id": "obj_54",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "13",
+      "chapter_name": "The Empty Heart (रिक्त हृदय)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "............... is endless.",
+      "prashna": "............... अंतहीन है।",
+      "options": {
+        "A": "Anger",
+        "B": "Road",
+        "C": "Greed",
+        "D": "Life"
+      },
+      "vikalpa": {
+        "A": "क्रोध",
+        "B": "सड़क",
+        "C": "लालच",
+        "D": "जीवन"
+      }
+    },
+    {
+      "id": "obj_59",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "13",
+      "chapter_name": "The Empty Heart (रिक्त हृदय)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The rich man left home because he wanted to earn more ...............",
+      "prashna": "अमीर आदमी ने घर छोड़ दिया क्योंकि वह और अधिक ............... कमाना चाहता था।",
+      "options": {
+        "A": "respect",
+        "B": "money",
+        "C": "diamond",
+        "D": "gold"
+      },
+      "vikalpa": {
+        "A": "सम्मान",
+        "B": "पैसा",
+        "C": "हीरा",
+        "D": "सोना"
       }
     },
     {
@@ -775,6 +901,30 @@
         "B": "धन",
         "C": "घर",
         "D": "कार्य"
+      }
+    },
+    {
+      "id": "obj_27",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "13",
+      "chapter_name": "The Empty Heart (रिक्त हृदय)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "The man was rich but not",
+      "prashna": "वह आदमी अमीर था लेकिन ............... नहीं था।",
+      "instructions": "Question Nos. 1 to 60 are based on prescribed texts.",
+      "options": {
+        "A": "content",
+        "B": "dissatisfied",
+        "C": "jealous",
+        "D": "anxious"
+      },
+      "vikalpa": {
+        "A": "संतुष्ट",
+        "B": "असंतुष्ट",
+        "C": "ईर्ष्यालु",
+        "D": "चिंतित"
       }
     },
     {

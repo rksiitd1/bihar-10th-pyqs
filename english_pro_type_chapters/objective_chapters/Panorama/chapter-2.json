@@ -444,6 +444,29 @@
       }
     },
     {
+      "id": "obj_4",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "2",
+      "chapter_name": "Me and the Ecology Bit (मैं और पारिस्थितिकी का अंश)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Jim's mother told him that he used up……….by watching television all the time.",
+      "prashna": "जिम की माँ ने उसे बताया कि वह हर समय टेलीविजन देखकर ………. खर्च करता है।",
+      "options": {
+        "A": "petrol",
+        "B": "water",
+        "C": "electricity",
+        "D": "time"
+      },
+      "vikalpa": {
+        "A": "पेट्रोल",
+        "B": "पानी",
+        "C": "बिजली",
+        "D": "समय"
+      }
+    },
+    {
       "id": "obj_25",
       "type": "objective",
       "section": "Panorama",

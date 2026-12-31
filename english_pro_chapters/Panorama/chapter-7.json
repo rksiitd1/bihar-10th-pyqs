@@ -68,6 +68,29 @@
         "C": "चार",
         "D": "कई"
       }
+    },
+    {
+      "id": "obj_14",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "7",
+      "chapter_name": "The Unity of Indian Culture (भारतीय संस्कृति की एकता)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "In India, the difference between the masses and classes is not one of quality but of information and ............",
+      "prashna": "भारत में, जनता और वर्गों के बीच अंतर गुणवत्ता का नहीं बल्कि जानकारी और ............ का है।",
+      "options": {
+        "A": "opportunity",
+        "B": "food",
+        "C": "dress",
+        "D": "hair"
+      },
+      "vikalpa": {
+        "A": "अवसर",
+        "B": "भोजन",
+        "C": "पोशाक",
+        "D": "बाल"
+      }
     }
   ],
   "2019": [
@@ -164,6 +187,17 @@
         "C": "जीवंतता (vitality)",
         "D": "साहस"
       }
+    },
+    {
+      "id": "short_3",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "7",
+      "chapter_name": "The Unity of Indian Culture (भारतीय संस्कृति की एकता)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "What is the difference between civilization and culture?",
+      "prashna": "सभ्यता और संस्कृति में क्या अंतर है?"
     }
   ],
   "2021": [
@@ -493,6 +527,29 @@
       "raw_choice": "",
       "question": "What is, according to Humayun Kabir, preferable to fanatic devotion?",
       "prashna": "हुमायूँ कबीर के अनुसार, कट्टर भक्ति से क्या बेहतर है?"
+    },
+    {
+      "id": "obj_32",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "7",
+      "chapter_name": "The Unity of Indian Culture (भारतीय संस्कृति की एकता)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Only a small section of civilized people have achieved",
+      "prashna": "सभ्य लोगों का केवल एक छोटा हिस्सा .................... प्राप्त कर पाया है।",
+      "options": {
+        "A": "history",
+        "B": "culture",
+        "C": "logic",
+        "D": "courage"
+      },
+      "vikalpa": {
+        "A": "इतिहास",
+        "B": "संस्कृति",
+        "C": "तर्क",
+        "D": "साहस"
+      }
     }
   ],
   "2025": [
@@ -597,6 +654,29 @@
         "B": "रंग",
         "C": "चरित्र",
         "D": "आत्मा"
+      }
+    },
+    {
+      "id": "obj_21",
+      "type": "objective",
+      "section": "Panorama",
+      "chapter": "7",
+      "chapter_name": "The Unity of Indian Culture (भारतीय संस्कृति की एकता)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "There are civilized people among whom only a ............... section has achieved culture.",
+      "prashna": "ऐसे सभ्य लोग हैं जिनमें से केवल एक ............... वर्ग ने ही संस्कृति प्राप्त की है।",
+      "options": {
+        "A": "large",
+        "B": "big",
+        "C": "small",
+        "D": "huge"
+      },
+      "vikalpa": {
+        "A": "बड़ा",
+        "B": "बड़ा",
+        "C": "छोटा",
+        "D": "विशाल"
       }
     },
     {
