@@ -1,0 +1,653 @@
+[
+  {
+    "file": "soc_2011i.json",
+    "index": 35,
+    "year": "2011",
+    "id": "short_22",
+    "type": "short_answer",
+    "question": "Write the full forms of the following.",
+    "prashna": "निम्न के विस्तारित रूप लिखें।",
+    "context": "",
+    "instructions": "",
+    "confidence": 0.1,
+    "raw_choice": "Economics - 2. State and National Income (राज्य एवं राष्ट्र की आय)",
+    "raw_q": {
+      "id": "short_22",
+      "type": "short_answer",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.1,
+      "raw_choice": "Economics - 2. State and National Income (राज्य एवं राष्ट्र की आय)",
+      "question": "Write the full forms of the following.",
+      "prashna": "निम्न के विस्तारित रूप लिखें।",
+      "sub_questions": {
+        "A": "G.D.P.",
+        "B": "W.T.O."
+      },
+      "anuprashna": {
+        "A": "जी.डी.पी. (G.D.P.)",
+        "B": "डब्ल्यू.टी.ओ. (W.T.O.)"
+      }
+    },
+    "sub_questions": [
+      {
+        "key": "A",
+        "question": "G.D.P.",
+        "prashna": "जी.डी.पी. (G.D.P.)"
+      },
+      {
+        "key": "B",
+        "question": "W.T.O.",
+        "prashna": "डब्ल्यू.टी.ओ. (W.T.O.)"
+      }
+    ],
+    "key": "soc_2011i.json#35"
+  },
+  {
+    "file": "soc_2012i.json",
+    "index": 38,
+    "year": "2012",
+    "id": "short_22",
+    "type": "short_answer",
+    "question": "Write the expanded form of the following-",
+    "prashna": "निम्न का विस्तारित रूप लिखें-",
+    "context": "",
+    "instructions": "",
+    "confidence": 0.2,
+    "raw_choice": "Economics - 2. State and National Income (राज्य एवं राष्ट्र की आय)",
+    "raw_q": {
+      "id": "short_22",
+      "type": "short_answer",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.2,
+      "raw_choice": "Economics - 2. State and National Income (राज्य एवं राष्ट्र की आय)",
+      "question": "Write the expanded form of the following-",
+      "prashna": "निम्न का विस्तारित रूप लिखें-",
+      "sub_questions": {
+        "A": "RBI",
+        "B": "GNP"
+      },
+      "anuprashna": {
+        "A": "आर०बी०आई०",
+        "B": "जी० एन०पी०"
+      }
+    },
+    "sub_questions": [
+      {
+        "key": "A",
+        "question": "RBI",
+        "prashna": "आर०बी०आई०"
+      },
+      {
+        "key": "B",
+        "question": "GNP",
+        "prashna": "जी० एन०पी०"
+      }
+    ],
+    "key": "soc_2012i.json#38"
+  },
+  {
+    "file": "soc_2016i.json",
+    "index": 11,
+    "year": "2016",
+    "id": "short_6",
+    "type": "short_answer",
+    "question": "Fill in the blanks with appropriate words :",
+    "prashna": "सही शब्द से रिक्त स्थानों की पूर्ति करें :",
+    "context": "",
+    "instructions": "",
+    "confidence": 0.07,
+    "raw_choice": "Geography - 6. Map Study (मानचित्र अध्ययन)",
+    "raw_q": {
+      "id": "short_6",
+      "type": "short_answer",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.07,
+      "raw_choice": "Geography - 6. Map Study (मानचित्र अध्ययन)",
+      "question": "Fill in the blanks with appropriate words :",
+      "prashna": "सही शब्द से रिक्त स्थानों की पूर्ति करें :",
+      "sub_questions": {
+        "A": "Mandar hill is situated in .......... district.",
+        "B": "Concentration of .......... element has increased due to excess of water exploitation in Bihar."
+      },
+      "anuprashna": {
+        "A": "मन्दार हिल .......... जिला में है।",
+        "B": "बिहार में अति-जल-दोहन से .......... तत्व का संकेन्द्रण बढ़ा है।"
+      }
+    },
+    "sub_questions": [
+      {
+        "key": "A",
+        "question": "Mandar hill is situated in .......... district.",
+        "prashna": "मन्दार हिल .......... जिला में है।"
+      },
+      {
+        "key": "B",
+        "question": "Concentration of .......... element has increased due to excess of water exploitation in Bihar.",
+        "prashna": "बिहार में अति-जल-दोहन से .......... तत्व का संकेन्द्रण बढ़ा है।"
+      }
+    ],
+    "key": "soc_2016i.json#11"
+  },
+  {
+    "file": "soc_2021i.json",
+    "index": 57,
+    "year": "2021",
+    "id": "obj_58",
+    "type": "objective",
+    "question": "Who wrote the book 'Arthashastra'?",
+    "prashna": "'अर्थशास्त्र' पुस्तक किसने लिखी ?",
+    "context": "",
+    "instructions": "",
+    "confidence": 0.34,
+    "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
+    "raw_q": {
+      "id": "obj_58",
+      "type": "objective",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.34,
+      "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
+      "question": "Who wrote the book 'Arthashastra'?",
+      "prashna": "'अर्थशास्त्र' पुस्तक किसने लिखी ?",
+      "options": {
+        "A": "Chandragupta",
+        "B": "Kautilya",
+        "C": "Adam Smith",
+        "D": "Rabindranath Tagore"
+      },
+      "vikalpa": {
+        "A": "चन्द्रगुप्त",
+        "B": "कौटिल्य",
+        "C": "एडम स्मिथ",
+        "D": "रवींद्रनाथ टैगोर"
+      }
+    },
+    "options": {
+      "A": "Chandragupta",
+      "B": "Kautilya",
+      "C": "Adam Smith",
+      "D": "Rabindranath Tagore"
+    },
+    "vikalpa": {
+      "A": "चन्द्रगुप्त",
+      "B": "कौटिल्य",
+      "C": "एडम स्मिथ",
+      "D": "रवींद्रनाथ टैगोर"
+    },
+    "key": "soc_2021i.json#57"
+  },
+  {
+    "file": "soc_2021i.json",
+    "index": 61,
+    "year": "2021",
+    "id": "obj_62",
+    "type": "objective",
+    "question": "The famous festival of Bihar is",
+    "prashna": "बिहार का प्रसिद्ध पर्व है",
+    "context": "",
+    "instructions": "",
+    "confidence": 0.38,
+    "raw_choice": "Geography - 5. Bihar: Agriculture and Forest Resources (बिहार: कृषि एवं वन संसाधन)",
+    "raw_q": {
+      "id": "obj_62",
+      "type": "objective",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.38,
+      "raw_choice": "Geography - 5. Bihar: Agriculture and Forest Resources (बिहार: कृषि एवं वन संसाधन)",
+      "question": "The famous festival of Bihar is",
+      "prashna": "बिहार का प्रसिद्ध पर्व है",
+      "options": {
+        "A": "Durga Puja",
+        "B": "Chhath",
+        "C": "Diwali",
+        "D": "All of these"
+      },
+      "vikalpa": {
+        "A": "दुर्गापूजा",
+        "B": "छठ",
+        "C": "दीवाली",
+        "D": "इनमें से सभी"
+      }
+    },
+    "options": {
+      "A": "Durga Puja",
+      "B": "Chhath",
+      "C": "Diwali",
+      "D": "All of these"
+    },
+    "vikalpa": {
+      "A": "दुर्गापूजा",
+      "B": "छठ",
+      "C": "दीवाली",
+      "D": "इनमें से सभी"
+    },
+    "key": "soc_2021i.json#61"
+  },
+  {
+    "file": "soc_2022i.json",
+    "index": 5,
+    "year": "2022",
+    "id": "obj_6",
+    "type": "objective",
+    "question": "As per 2011 census India's population was",
+    "prashna": "2011 की जनगणना के अनुसार भारत की आबादी थी",
+    "context": "",
+    "instructions": "",
+    "confidence": 0.27,
+    "raw_choice": "Economics - 2. State and National Income (राज्य एवं राष्ट्र की आय)",
+    "raw_q": {
+      "id": "obj_6",
+      "type": "objective",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.27,
+      "raw_choice": "Economics - 2. State and National Income (राज्य एवं राष्ट्र की आय)",
+      "question": "As per 2011 census India's population was",
+      "prashna": "2011 की जनगणना के अनुसार भारत की आबादी थी",
+      "options": {
+        "A": "90 crores",
+        "B": "121 crores",
+        "C": "140 crores",
+        "D": "150 crores"
+      },
+      "vikalpa": {
+        "A": "90 करोड़",
+        "B": "121 करोड़",
+        "C": "140 करोड़",
+        "D": "150 करोड़"
+      }
+    },
+    "options": {
+      "A": "90 crores",
+      "B": "121 crores",
+      "C": "140 crores",
+      "D": "150 crores"
+    },
+    "vikalpa": {
+      "A": "90 करोड़",
+      "B": "121 करोड़",
+      "C": "140 करोड़",
+      "D": "150 करोड़"
+    },
+    "key": "soc_2022i.json#5"
+  },
+  {
+    "file": "soc_2022ii.json",
+    "index": 38,
+    "year": "2022",
+    "id": "obj_39",
+    "type": "objective",
+    "question": "When did Singapore become independent?",
+    "prashna": "सिंगापुर कब आजाद हुआ ?",
+    "context": "",
+    "instructions": "",
+    "confidence": 0.19,
+    "raw_choice": "History - 3. Nationalist Movement in Indo-China (हिंद-चीन में राष्ट्रवादी आंदोलन)",
+    "raw_q": {
+      "id": "obj_39",
+      "type": "objective",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.19,
+      "raw_choice": "History - 3. Nationalist Movement in Indo-China (हिंद-चीन में राष्ट्रवादी आंदोलन)",
+      "question": "When did Singapore become independent?",
+      "prashna": "सिंगापुर कब आजाद हुआ ?",
+      "options": {
+        "A": "1955",
+        "B": "1960",
+        "C": "1962",
+        "D": "1965"
+      },
+      "vikalpa": {
+        "A": "1955",
+        "B": "1960",
+        "C": "1962",
+        "D": "1965"
+      }
+    },
+    "options": {
+      "A": "1955",
+      "B": "1960",
+      "C": "1962",
+      "D": "1965"
+    },
+    "vikalpa": {
+      "A": "1955",
+      "B": "1960",
+      "C": "1962",
+      "D": "1965"
+    },
+    "key": "soc_2022ii.json#38"
+  },
+  {
+    "file": "soc_2022ii.json",
+    "index": 50,
+    "year": "2022",
+    "id": "obj_51",
+    "type": "objective",
+    "question": "Which Indian state has the longest border with Nepal?",
+    "prashna": "नेपाल के साथ भारत के किस राज्य की सबसे लम्बी सीमा है ?",
+    "context": "",
+    "instructions": "",
+    "confidence": 0.48,
+    "raw_choice": "Geography - 6. Map Study (मानचित्र अध्ययन)",
+    "raw_q": {
+      "id": "obj_51",
+      "type": "objective",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.48,
+      "raw_choice": "Geography - 6. Map Study (मानचित्र अध्ययन)",
+      "question": "Which Indian state has the longest border with Nepal?",
+      "prashna": "नेपाल के साथ भारत के किस राज्य की सबसे लम्बी सीमा है ?",
+      "options": {
+        "A": "Uttar Pradesh",
+        "B": "Bihar",
+        "C": "West Bengal",
+        "D": "Jharkhand"
+      },
+      "vikalpa": {
+        "A": "उत्तर प्रदेश",
+        "B": "बिहार",
+        "C": "पश्चिम बंगाल",
+        "D": "झारखण्ड"
+      }
+    },
+    "options": {
+      "A": "Uttar Pradesh",
+      "B": "Bihar",
+      "C": "West Bengal",
+      "D": "Jharkhand"
+    },
+    "vikalpa": {
+      "A": "उत्तर प्रदेश",
+      "B": "बिहार",
+      "C": "पश्चिम बंगाल",
+      "D": "झारखण्ड"
+    },
+    "key": "soc_2022ii.json#50"
+  },
+  {
+    "file": "soc_2022ii.json",
+    "index": 111,
+    "year": "2022",
+    "id": "long_8",
+    "type": "long_answer",
+    "question": "Discuss the food security system adopted by the government to solve the problem of starvation.",
+    "prashna": "भुखमरी की समस्या के निवारण के लिए सरकार द्वारा अपनाई गई खाद्य सुरक्षा प्रणाली की विवेचना कीजिए ।",
+    "context": "",
+    "instructions": "",
+    "confidence": 0.42,
+    "raw_choice": "Geography - 2. Agriculture (कृषि)",
+    "raw_q": {
+      "id": "long_8",
+      "type": "long_answer",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.42,
+      "raw_choice": "Geography - 2. Agriculture (कृषि)",
+      "question": "Discuss the food security system adopted by the government to solve the problem of starvation.",
+      "prashna": "भुखमरी की समस्या के निवारण के लिए सरकार द्वारा अपनाई गई खाद्य सुरक्षा प्रणाली की विवेचना कीजिए ।"
+    },
+    "key": "soc_2022ii.json#111"
+  },
+  {
+    "file": "soc_2023i.json",
+    "index": 14,
+    "year": "2023",
+    "id": "obj_15",
+    "type": "objective",
+    "question": "Nkrumah was elected the President of which country?",
+    "prashna": "एन्क्रूमा कहाँ के राष्ट्रपति चुने गए ?",
+    "context": "",
+    "instructions": "",
+    "confidence": 0.24,
+    "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+    "raw_q": {
+      "id": "obj_15",
+      "type": "objective",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.24,
+      "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+      "question": "Nkrumah was elected the President of which country?",
+      "prashna": "एन्क्रूमा कहाँ के राष्ट्रपति चुने गए ?",
+      "options": {
+        "A": "Poland",
+        "B": "Chile",
+        "C": "Ghana",
+        "D": "Mexico"
+      },
+      "vikalpa": {
+        "A": "पोलैंड",
+        "B": "चिली",
+        "C": "घाना",
+        "D": "मेक्सिको"
+      }
+    },
+    "options": {
+      "A": "Poland",
+      "B": "Chile",
+      "C": "Ghana",
+      "D": "Mexico"
+    },
+    "vikalpa": {
+      "A": "पोलैंड",
+      "B": "चिली",
+      "C": "घाना",
+      "D": "मेक्सिको"
+    },
+    "key": "soc_2023i.json#14"
+  },
+  {
+    "file": "soc_2023i.json",
+    "index": 48,
+    "year": "2023",
+    "id": "obj_49",
+    "type": "objective",
+    "question": "To which country is Aung San Suu Kyi related?",
+    "prashna": "आंग सान सू की का सम्बन्ध किस देश से है ?",
+    "context": "",
+    "instructions": "",
+    "confidence": 0.22,
+    "raw_choice": "Civics - 8. Challenges to Democracy (लोकतंत्र की चुनौतियाँ)",
+    "raw_q": {
+      "id": "obj_49",
+      "type": "objective",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.22,
+      "raw_choice": "Civics - 8. Challenges to Democracy (लोकतंत्र की चुनौतियाँ)",
+      "question": "To which country is Aung San Suu Kyi related?",
+      "prashna": "आंग सान सू की का सम्बन्ध किस देश से है ?",
+      "options": {
+        "A": "South Africa",
+        "B": "Myanmar",
+        "C": "Sri Lanka",
+        "D": "Bhutan"
+      },
+      "vikalpa": {
+        "A": "दक्षिण अफ्रीका",
+        "B": "म्यांमार",
+        "C": "श्रीलंका",
+        "D": "भूटान"
+      }
+    },
+    "options": {
+      "A": "South Africa",
+      "B": "Myanmar",
+      "C": "Sri Lanka",
+      "D": "Bhutan"
+    },
+    "vikalpa": {
+      "A": "दक्षिण अफ्रीका",
+      "B": "म्यांमार",
+      "C": "श्रीलंका",
+      "D": "भूटान"
+    },
+    "key": "soc_2023i.json#48"
+  },
+  {
+    "file": "soc_2025i.json",
+    "index": 13,
+    "year": "2025",
+    "id": "obj_14",
+    "type": "objective",
+    "question": "What was India's position in the world in terms of population in 2011 ?",
+    "prashna": "2011 में जनसंख्या की दृष्टि से भारत का विश्व में कौन स्थान था ?",
+    "context": "",
+    "instructions": "",
+    "confidence": 0.29,
+    "raw_choice": "Geography - 1. India: Resources and Utilization (भारत: संसाधन एवं उपयोग)",
+    "raw_q": {
+      "id": "obj_14",
+      "type": "objective",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.29,
+      "raw_choice": "Geography - 1. India: Resources and Utilization (भारत: संसाधन एवं उपयोग)",
+      "question": "What was India's position in the world in terms of population in 2011 ?",
+      "prashna": "2011 में जनसंख्या की दृष्टि से भारत का विश्व में कौन स्थान था ?",
+      "options": {
+        "A": "First",
+        "B": "Second",
+        "C": "Third",
+        "D": "Fourth"
+      },
+      "vikalpa": {
+        "A": "प्रथम",
+        "B": "द्वितीय",
+        "C": "तृतीय",
+        "D": "चतुर्थ"
+      }
+    },
+    "options": {
+      "A": "First",
+      "B": "Second",
+      "C": "Third",
+      "D": "Fourth"
+    },
+    "vikalpa": {
+      "A": "प्रथम",
+      "B": "द्वितीय",
+      "C": "तृतीय",
+      "D": "चतुर्थ"
+    },
+    "key": "soc_2025i.json#13"
+  },
+  {
+    "file": "soc_2025i.json",
+    "index": 14,
+    "year": "2025",
+    "id": "obj_15",
+    "type": "objective",
+    "question": "By which strait is India separated from Sri Lanka ?",
+    "prashna": "भारत किस जल डमरूमध्य द्वारा श्रीलंका से पृथक होता है ?",
+    "context": "",
+    "instructions": "",
+    "confidence": 0.35,
+    "raw_choice": "Geography - 6. Map Study (मानचित्र अध्ययन)",
+    "raw_q": {
+      "id": "obj_15",
+      "type": "objective",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.35,
+      "raw_choice": "Geography - 6. Map Study (मानचित्र अध्ययन)",
+      "question": "By which strait is India separated from Sri Lanka ?",
+      "prashna": "भारत किस जल डमरूमध्य द्वारा श्रीलंका से पृथक होता है ?",
+      "options": {
+        "A": "Palk Strait",
+        "B": "Malacca Strait",
+        "C": "Bering strait",
+        "D": "Hormuz strait"
+      },
+      "vikalpa": {
+        "A": "पाक जलडमरूमध्य",
+        "B": "मलक्का जलडमरूमध्य",
+        "C": "बेरिंग जलडमरूमध्य",
+        "D": "हॉर्मुज़ जलडमरूमध्य"
+      }
+    },
+    "options": {
+      "A": "Palk Strait",
+      "B": "Malacca Strait",
+      "C": "Bering strait",
+      "D": "Hormuz strait"
+    },
+    "vikalpa": {
+      "A": "पाक जलडमरूमध्य",
+      "B": "मलक्का जलडमरूमध्य",
+      "C": "बेरिंग जलडमरूमध्य",
+      "D": "हॉर्मुज़ जलडमरूमध्य"
+    },
+    "key": "soc_2025i.json#14"
+  },
+  {
+    "file": "soc_2025ii.json",
+    "index": 52,
+    "year": "2025",
+    "id": "obj_53",
+    "type": "objective",
+    "question": "On whose suggestion was the calorie criteria for determining the poverty line decided ?",
+    "prashna": "गरीबी रेखा निर्धारण हेतु कैलोरी मापदण्ड किसके सुझाव पर निर्धारित किया गया ?",
+    "context": "",
+    "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions.",
+    "confidence": 0.38,
+    "raw_choice": "Economics - 2. State and National Income (राज्य एवं राष्ट्र की आय)",
+    "raw_q": {
+      "id": "obj_53",
+      "type": "objective",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.38,
+      "raw_choice": "Economics - 2. State and National Income (राज्य एवं राष्ट्र की आय)",
+      "question": "On whose suggestion was the calorie criteria for determining the poverty line decided ?",
+      "prashna": "गरीबी रेखा निर्धारण हेतु कैलोरी मापदण्ड किसके सुझाव पर निर्धारित किया गया ?",
+      "options": {
+        "A": "Tendulkar Committee",
+        "B": "Lakdawala Committee",
+        "C": "Planning Commission",
+        "D": "Rangarajan Committee"
+      },
+      "vikalpa": {
+        "A": "तेंदुलकर समिति",
+        "B": "लकड़ावाला समिति",
+        "C": "योजना आयोग",
+        "D": "रंगराजन समिति"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    "options": {
+      "A": "Tendulkar Committee",
+      "B": "Lakdawala Committee",
+      "C": "Planning Commission",
+      "D": "Rangarajan Committee"
+    },
+    "vikalpa": {
+      "A": "तेंदुलकर समिति",
+      "B": "लकड़ावाला समिति",
+      "C": "योजना आयोग",
+      "D": "रंगराजन समिति"
+    },
+    "key": "soc_2025ii.json#52"
+  }
+]
