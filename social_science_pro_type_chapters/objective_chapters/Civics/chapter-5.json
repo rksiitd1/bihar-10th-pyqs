@@ -99,6 +99,29 @@
   ],
   "2018": [
     {
+      "id": "obj_24",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "In which decade did public anger against power begin in Indian democracy?",
+      "prashna": "भारतीय लोकतंत्र में सत्ता के विरुद्ध जन आक्रोश किस दशक से प्रारंभ हुआ?",
+      "options": {
+        "A": "From the decade of $1960$",
+        "B": "From the decade of $1970$",
+        "C": "From the decade of $1980$",
+        "D": "From the decade of $1990$"
+      },
+      "vikalpa": {
+        "A": "$1960$ के दशक से",
+        "B": "$1970$ के दशक से",
+        "C": "$1980$ के दशक से",
+        "D": "$1990$ के दशक से"
+      }
+    },
+    {
       "id": "obj_25",
       "type": "objective",
       "section": "Civics",
@@ -142,6 +165,52 @@
         "B": "उत्तर प्रदेश",
         "C": "आन्ध्र प्रदेश",
         "D": "तमिलनाडु"
+      }
+    },
+    {
+      "id": "obj_24",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Why the year $1975$ is well known in Indian politics?",
+      "prashna": "वर्ष $1975$ भारतीय राजनीति में किस लिए जाना जाता है?",
+      "options": {
+        "A": "General elections were held that year.",
+        "B": "Smt. Indira Gandhi became Prime Minister.",
+        "C": "Emergency was declared in the country.",
+        "D": "The Government was formed by Janata Party."
+      },
+      "vikalpa": {
+        "A": "इस वर्ष आम चुनाव हुए थे।",
+        "B": "श्रीमती इंदिरा गाँधी प्रधानमंत्री बनी थीं।",
+        "C": "देश में आपातकाल लागू हुआ था।",
+        "D": "जनता पार्टी की सरकार बनी थी।"
+      }
+    },
+    {
+      "id": "obj_25",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Who lead the Sampoorna Kranti in Bihar?",
+      "prashna": "बिहार में संपूर्ण क्रांति का नेतृत्व निम्नलिखित में से किसने किया?",
+      "options": {
+        "A": "Morarji Desai",
+        "B": "Nitish Kumar",
+        "C": "Indira Gandhi",
+        "D": "Jayprakash Narayan"
+      },
+      "vikalpa": {
+        "A": "मोरारजी देसाई",
+        "B": "नीतीश कुमार",
+        "C": "इंदिरा गाँधी",
+        "D": "जयप्रकाश नारायण"
       }
     },
     {
@@ -308,6 +377,29 @@
         "C": "$2006$ में",
         "D": "$2007$ में"
       }
+    },
+    {
+      "id": "obj_56",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "When was the National Emergency declared in India?",
+      "prashna": "भारत में राष्ट्रीय आपातकाल की घोषणा कब हुई ?",
+      "options": {
+        "A": "$1970$",
+        "B": "$1975$",
+        "C": "$1977$",
+        "D": "$1980$"
+      },
+      "vikalpa": {
+        "A": "$1970$",
+        "B": "$1975$",
+        "C": "$1977$",
+        "D": "$1980$"
+      }
     }
   ],
   "2022": [
@@ -332,6 +424,29 @@
         "B": "पंडित नेहरू",
         "C": "दादाभाई नौरोजी",
         "D": "लाल बहादुर शास्त्री"
+      }
+    },
+    {
+      "id": "obj_71",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "When was the national emergency declared in India?",
+      "prashna": "भारत में राष्ट्रीय आपातकाल की घोषणा कब हुई थी?",
+      "options": {
+        "A": "1975",
+        "B": "1980",
+        "C": "1985",
+        "D": "1990"
+      },
+      "vikalpa": {
+        "A": "1975",
+        "B": "1980",
+        "C": "1985",
+        "D": "1990"
       }
     },
     {
@@ -617,6 +732,29 @@
       }
     },
     {
+      "id": "obj_73",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Where was Shetkari organization established ?",
+      "prashna": "शेतकारी संगठन कहाँ स्थापित हुआ ?",
+      "options": {
+        "A": "Rajasthan",
+        "B": "Uttar Pradesh",
+        "C": "Bihar",
+        "D": "Maharashtra"
+      },
+      "vikalpa": {
+        "A": "राजस्थान",
+        "B": "उत्तर प्रदेश",
+        "C": "बिहार",
+        "D": "महाराष्ट्र"
+      }
+    },
+    {
       "id": "obj_70",
       "type": "objective",
       "section": "Civics",
@@ -687,6 +825,30 @@
         "D": "साम्यवाद"
       },
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_79",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "From which decade did the Public anger against power in Indian democracy begin ?",
+      "prashna": "भारतीय लोकतंत्र में सत्ता के विरुद्ध जन आक्रोश किस दशक से प्रारंभ हुआ ?",
+      "options": {
+        "A": "In the 1960s",
+        "B": "In the 1970s",
+        "C": "In the 1980s",
+        "D": "In the 1990s"
+      },
+      "vikalpa": {
+        "A": "1960 के दशक में",
+        "B": "1970 के दशक में",
+        "C": "1980 के दशक में",
+        "D": "1990 के दशक में"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     }
   ],
   "2026": [
@@ -715,6 +877,29 @@
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
+      "id": "obj_26",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "When was emergency imposed due to internal unrest in India ?",
+      "prashna": "भारत में आंतरिक अशांति के कारण कब आपातकाल लगाया गया ?",
+      "options": {
+        "A": "1962",
+        "B": "1971",
+        "C": "1975",
+        "D": "1990"
+      },
+      "vikalpa": {
+        "A": "1962",
+        "B": "1971",
+        "C": "1975",
+        "D": "1990"
+      }
+    },
+    {
       "id": "obj_40",
       "type": "objective",
       "section": "Civics",
@@ -735,6 +920,29 @@
         "B": "सतलुज",
         "C": "कृष्णा",
         "D": "कावेरी"
+      }
+    },
+    {
+      "id": "obj_54",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Who among the following led the Sampurna Kranti in Bihar ?",
+      "prashna": "निम्नलिखित में से किसने बिहार में संपूर्ण क्रांति का नेतृत्व किया ?",
+      "options": {
+        "A": "Morarji Desai",
+        "B": "Indira Gandhi",
+        "C": "Jayaprakash Narayan",
+        "D": "Sharad Yadav"
+      },
+      "vikalpa": {
+        "A": "मोरारजी देसाई",
+        "B": "इंदिरा गाँधी",
+        "C": "जयप्रकाश नारायण",
+        "D": "शरद यादव"
       }
     }
   ]

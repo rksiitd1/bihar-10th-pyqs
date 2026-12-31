@@ -214,6 +214,56 @@
       }
     }
   ],
+  "2019": [
+    {
+      "id": "obj_4",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "2",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Financial year in India is-",
+      "prashna": "भारत में वित्तीय वर्ष होता है-",
+      "options": {
+        "A": "From $1^{st}$ Jan to $31^{st}$ December",
+        "B": "From $1^{st}$ July to $30$ June",
+        "C": "From $1^{st}$ April to $31^{st}$ March",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "$1$ जनवरी से $31$ दिसम्बर तक",
+        "B": "$1$ जुलाई से $30$ जून तक",
+        "C": "$1$ अप्रैल से $31$ मार्च तक",
+        "D": "इनमें से कोई नहीं"
+      }
+    }
+  ],
+  "2020": [
+    {
+      "id": "obj_32",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "2",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Which of the following is Financial year in India ?",
+      "prashna": "भारत में वित्तीय वर्ष कौन कहा जाता है ?",
+      "options": {
+        "A": "From 1st January to 31st December",
+        "B": "From 1st July to 30th June",
+        "C": "From 1st April to 31st March",
+        "D": "From 1st September to 31st August"
+      },
+      "vikalpa": {
+        "A": "$1$ जनवरी से $31$ दिसम्बर तक",
+        "B": "$1$ जुलाई से $30$ जून तक",
+        "C": "$1$ अप्रैल से $31$ मार्च तक",
+        "D": "$1$ सितम्बर से $31$ अगस्त तक"
+      }
+    }
+  ],
   "2021": [
     {
       "id": "obj_17",

@@ -27,6 +27,34 @@
       "instructions": "निम्नलिखित प्रश्नों में से किन्हीं पाँच प्रश्नों के उत्तर लगभग 20 – 30 शब्दों में दें –"
     }
   ],
+  "2020": [
+    {
+      "id": "short_2",
+      "type": "short_answer",
+      "section": "Godhuli",
+      "chapter": "3",
+      "chapter_name": "Bharat se Hum Kya Seekhe (भारत से हम क्या सीखें)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "(ख) धर्मों की दृष्टि से भारत का क्या महत्व है ?",
+      "prashna": "(ख) धर्मों की दृष्टि से भारत का क्या महत्व है ?",
+      "instructions": "निम्नलिखित प्रश्नों में से किन्हीं पाँच प्रश्नों के उत्तर प्रत्येक लगभग 20 - 30 शब्दों में दें :"
+    }
+  ],
+  "2021": [
+    {
+      "id": "short_3",
+      "type": "short_answer",
+      "section": "Godhuli",
+      "chapter": "3",
+      "chapter_name": "Bharat se Hum Kya Seekhe (भारत से हम क्या सीखें)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "धर्मों की दृष्टि से भारत का क्या महत्त्व है?",
+      "prashna": "धर्मों की दृष्टि से भारत का क्या महत्त्व है?",
+      "instructions": "किन्हीं पाँच प्रश्नों के उत्तर प्रत्येक लगभग 20-30 शब्दों में दें।"
+    }
+  ],
   "2022": [
     {
       "id": "short_3",
@@ -42,6 +70,18 @@
     }
   ],
   "2023": [
+    {
+      "id": "short_3",
+      "type": "short_answer",
+      "section": "Godhuli",
+      "chapter": "3",
+      "chapter_name": "Bharat se Hum Kya Seekhe (भारत से हम क्या सीखें)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "'वेदान्तियों का भी वेदान्ती' किसे कहा गया है और किसने कहा है?",
+      "prashna": "'वेदान्तियों का भी वेदान्ती' किसे कहा गया है और किसने कहा है?",
+      "instructions": "किन्हीं पाँच का उत्तर दें।"
+    },
     {
       "id": "short_4",
       "type": "short_answer",

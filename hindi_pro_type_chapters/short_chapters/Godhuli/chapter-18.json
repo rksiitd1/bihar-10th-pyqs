@@ -13,6 +13,18 @@
       "prashna": "नेताओं के बारे में कवि की क्या राय है ? ( उत्तर 30 शब्दों में दें )"
     },
     {
+      "id": "short_answer_12",
+      "type": "short_answer",
+      "section": "Godhuli",
+      "chapter": "18",
+      "chapter_name": "Janatantra ka Janm (जनतंत्र का जन्म)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "instructions": "16. कवि जनता के स्वप्न का किस तरह चित्र खींचता है ? ( उत्तर 30 शब्दों में दें )",
+      "question": "कवि जनता के स्वप्न का किस तरह चित्र खींचता है ? ( उत्तर 30 शब्दों में दें )",
+      "prashna": "कवि जनता के स्वप्न का किस तरह चित्र खींचता है ? ( उत्तर 30 शब्दों में दें )"
+    },
+    {
       "id": "short_5",
       "type": "short_answer",
       "section": "Godhuli",
@@ -23,6 +35,60 @@
       "instructions": "(उत्तर 30 शब्दों में दें)",
       "question": "नेताओं के बारे में कवि की क्या राय है?",
       "prashna": "नेताओं के बारे में कवि की क्या राय है?"
+    },
+    {
+      "id": "short_8",
+      "type": "short_answer",
+      "section": "Godhuli",
+      "chapter": "18",
+      "chapter_name": "Janatantra ka Janm (जनतंत्र का जन्म)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "instructions": null,
+      "question": "कवि जनता के स्वप्न का किस तरह चित्र खींचता है?",
+      "prashna": "कवि जनता के स्वप्न का किस तरह चित्र खींचता है?"
+    }
+  ],
+  "2018": [
+    {
+      "id": "short_4",
+      "type": "short_answer",
+      "section": "Godhuli",
+      "chapter": "18",
+      "chapter_name": "Janatantra ka Janm (जनतंत्र का जन्म)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "कवि ने जनता को 'दूध मुँही' क्यों कहा है?",
+      "prashna": "कवि ने जनता को 'दूध मुँही' क्यों कहा है?",
+      "instructions": "निम्नलिखित प्रश्नों में से किन्हीं पाँच प्रश्नों के उत्तर लगभग 20-30 शब्दों में दें।"
+    }
+  ],
+  "2020": [
+    {
+      "id": "short_5",
+      "type": "short_answer",
+      "section": "Godhuli",
+      "chapter": "18",
+      "chapter_name": "Janatantra ka Janm (जनतंत्र का जन्म)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "कवि की दृष्टि में आज के देवता कौन हैं और वे कहाँ मिलेंगे?",
+      "prashna": "कवि की दृष्टि में आज के देवता कौन हैं और वे कहाँ मिलेंगे?",
+      "instructions": "किन्हीं पाँच प्रश्नों के उत्तर लगभग 20-30 शब्दों में दें।"
+    }
+  ],
+  "2021": [
+    {
+      "id": "short_5",
+      "type": "short_answer",
+      "section": "Godhuli",
+      "chapter": "18",
+      "chapter_name": "Janatantra ka Janm (जनतंत्र का जन्म)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "कवि की दृष्टि में आज के देवता कौन हैं और वे कहाँ मिलेंगे?",
+      "prashna": "कवि की दृष्टि में आज के देवता कौन हैं और वे कहाँ मिलेंगे?",
+      "instructions": "किन्हीं पाँच प्रश्नों के उत्तर लगभग 20-30 शब्दों में दें।"
     }
   ],
   "2025": [

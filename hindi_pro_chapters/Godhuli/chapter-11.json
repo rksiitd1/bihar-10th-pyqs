@@ -96,6 +96,52 @@
         "C": "मुहर्रम",
         "D": "मिलाद"
       }
+    },
+    {
+      "id": "obj_25",
+      "type": "objective",
+      "section": "Godhuli",
+      "chapter": "11",
+      "chapter_name": "Naubatkhane mein Ibadat (नौबतखाने में इबादत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "काशी किसकी पाठशाला है ?",
+      "prashna": "काशी किसकी पाठशाला है ?",
+      "options": {
+        "A": "संस्कृति की",
+        "B": "नृत्य की",
+        "C": "नर्तन की",
+        "D": "वादन की"
+      },
+      "vikalpa": {
+        "A": "संस्कृति की",
+        "B": "नृत्य की",
+        "C": "नर्तन की",
+        "D": "वादन की"
+      }
+    },
+    {
+      "id": "obj_55",
+      "type": "objective",
+      "section": "Godhuli",
+      "chapter": "11",
+      "chapter_name": "Naubatkhane mein Ibadat (नौबतखाने में इबादत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "रसूलनबाई थी",
+      "prashna": "रसूलनबाई थी",
+      "options": {
+        "A": "कवयित्री",
+        "B": "कथा वाचिका",
+        "C": "गायिका",
+        "D": "नर्तकी"
+      },
+      "vikalpa": {
+        "A": "कवयित्री",
+        "B": "कथा वाचिका",
+        "C": "गायिका",
+        "D": "नर्तकी"
+      }
     }
   ],
   "2021": [
@@ -124,6 +170,52 @@
     }
   ],
   "2022": [
+    {
+      "id": "obj_84",
+      "type": "objective",
+      "section": "Godhuli",
+      "chapter": "11",
+      "chapter_name": "Naubatkhane mein Ibadat (नौबतखाने में इबादत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "'ड्योढ़ी पर आलाप' शीर्षक काव्य-संग्रह किसकी रचना है ?",
+      "prashna": "'ड्योढ़ी पर आलाप' शीर्षक काव्य-संग्रह किसकी रचना है ?",
+      "options": {
+        "A": "अनामिका",
+        "B": "वीरेन डंगवाल",
+        "C": "जीवनानंद दास",
+        "D": "यतींद्र मिश्र"
+      },
+      "vikalpa": {
+        "A": "अनामिका",
+        "B": "वीरेन डंगवाल",
+        "C": "जीवनानंद दास",
+        "D": "यतींद्र मिश्र"
+      }
+    },
+    {
+      "id": "obj_85",
+      "type": "objective",
+      "section": "Godhuli",
+      "chapter": "11",
+      "chapter_name": "Naubatkhane mein Ibadat (नौबतखाने में इबादत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "अरब देश में फूँककर बजाए जाने वाले वाद्य यंत्र, जिसमें नाड़ी (रीड) होती है, को क्या कहते हैं ?",
+      "prashna": "अरब देश में फूँककर बजाए जाने वाले वाद्य यंत्र, जिसमें नाड़ी (रीड) होती है, को क्या कहते हैं ?",
+      "options": {
+        "A": "नय",
+        "B": "लय",
+        "C": "राग",
+        "D": "इनमें से कोई नहीं"
+      },
+      "vikalpa": {
+        "A": "नय",
+        "B": "लय",
+        "C": "राग",
+        "D": "इनमें से कोई नहीं"
+      }
+    },
     {
       "id": "obj_88",
       "type": "objective",
@@ -246,6 +338,30 @@
   ],
   "2025": [
     {
+      "id": "obj_15",
+      "type": "objective",
+      "section": "Godhuli",
+      "chapter": "11",
+      "chapter_name": "Naubatkhane mein Ibadat (नौबतखाने में इबादत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "instructions": "किन्हीं 50 प्रश्नों के उत्तर दें।",
+      "question": "रसूलनबाई कौन थी ?",
+      "prashna": "रसूलनबाई कौन थी ?",
+      "options": {
+        "A": "अभिनेत्री",
+        "B": "लेखिका",
+        "C": "गायिका",
+        "D": "कवयित्री"
+      },
+      "vikalpa": {
+        "A": "अभिनेत्री",
+        "B": "लेखिका",
+        "C": "गायिका",
+        "D": "कवयित्री"
+      }
+    },
+    {
       "id": "obj_16",
       "type": "objective",
       "section": "Godhuli",
@@ -294,6 +410,30 @@
       }
     },
     {
+      "id": "obj_5",
+      "type": "objective",
+      "section": "Godhuli",
+      "chapter": "11",
+      "chapter_name": "Naubatkhane mein Ibadat (नौबतखाने में इबादत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "सींग का बना वाद्ययंत्र क्या कहलाता है ?",
+      "prashna": "सींग का बना वाद्ययंत्र क्या कहलाता है ?",
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
+      "options": {
+        "A": "मृदंग",
+        "B": "शृंगी",
+        "C": "करतााल",
+        "D": "झाल"
+      },
+      "vikalpa": {
+        "A": "मृदंग",
+        "B": "शृंगी",
+        "C": "करतााल",
+        "D": "झाल"
+      }
+    },
+    {
       "id": "obj_80",
       "type": "objective",
       "section": "Godhuli",
@@ -337,6 +477,29 @@
         "B": "बिहार में",
         "C": "उत्तर प्रदेश में",
         "D": "पश्चिम बंगाल में"
+      }
+    },
+    {
+      "id": "obj_99",
+      "type": "objective",
+      "section": "Godhuli",
+      "chapter": "11",
+      "chapter_name": "Naubatkhane mein Ibadat (नौबतखाने में इबादत)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "सुलोचना कौन थी ?",
+      "prashna": "सुलोचना कौन थी ?",
+      "options": {
+        "A": "लेखिका",
+        "B": "कवयित्री",
+        "C": "अभिनेत्री",
+        "D": "हलवाइन"
+      },
+      "vikalpa": {
+        "A": "लेखिका",
+        "B": "कवयित्री",
+        "C": "अभिनेत्री",
+        "D": "हलवाइन"
       }
     }
   ],

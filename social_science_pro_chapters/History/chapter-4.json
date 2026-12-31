@@ -1335,6 +1335,29 @@
       }
     },
     {
+      "id": "obj_66",
+      "type": "objective",
+      "section": "History",
+      "chapter": "4",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "raw_choice": "Gemini classification",
+      "question": "When was the Communist Party of India established?",
+      "prashna": "भारतीय कम्युनिस्ट पार्टी की स्थापना कब हुई?",
+      "options": {
+        "A": "1925",
+        "B": "1964",
+        "C": "1984",
+        "D": "1999"
+      },
+      "vikalpa": {
+        "A": "1925",
+        "B": "1964",
+        "C": "1984",
+        "D": "1999"
+      }
+    },
+    {
       "id": "short_3",
       "type": "short_answer",
       "section": "History",
@@ -1667,6 +1690,29 @@
     }
   ],
   "2024": [
+    {
+      "id": "obj_3",
+      "type": "objective",
+      "section": "History",
+      "chapter": "4",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "raw_choice": "Gemini classification",
+      "question": "Where was the Communist Party of India established?",
+      "prashna": "भारतीय कम्युनिस्ट पार्टी की स्थापना कहाँ हुई ?",
+      "options": {
+        "A": "Lucknow",
+        "B": "Berlin",
+        "C": "Delhi",
+        "D": "Tashkent"
+      },
+      "vikalpa": {
+        "A": "लखनऊ",
+        "B": "बर्लिन",
+        "C": "दिल्ली",
+        "D": "ताशकंद"
+      }
+    },
     {
       "id": "obj_5",
       "type": "objective",
@@ -2421,6 +2467,30 @@
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
+      "id": "obj_34",
+      "type": "objective",
+      "section": "History",
+      "chapter": "4",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.75,
+      "raw_choice": "Gemini classification",
+      "question": "During whose reign was the Calcutta Corporation Act passed ?",
+      "prashna": "कलकत्ता कॉरपोरेशन एक्ट किसके शासनकाल में पारित हुआ ?",
+      "options": {
+        "A": "Lord Dalhousie",
+        "B": "Lord Curzon",
+        "C": "Lord Ripon",
+        "D": "Lord Lytton"
+      },
+      "vikalpa": {
+        "A": "लॉर्ड डलहौजी",
+        "B": "लॉर्ड कर्जन",
+        "C": "लॉर्ड रिपन",
+        "D": "लॉर्ड लिटन"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
       "id": "short_3",
       "type": "short_answer",
       "section": "History",
@@ -2611,6 +2681,30 @@
         "B": "562",
         "C": "620",
         "D": "728"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_54",
+      "type": "objective",
+      "section": "History",
+      "chapter": "4",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.75,
+      "raw_choice": "Gemini classification",
+      "question": "By which Act was the number of elected members in the municipality reduced ?",
+      "prashna": "किस अधिनियम द्वारा नगरपालिका में निर्वाचित सदस्यों की संख्या घटा दी गई ?",
+      "options": {
+        "A": "Vernacular Press Act",
+        "B": "Ilbert Bill",
+        "C": "Calcutta Corporation Act",
+        "D": "Bombay Corporation Act"
+      },
+      "vikalpa": {
+        "A": "वर्नाक्यूलर प्रेस एक्ट",
+        "B": "इलबर्ट बिल",
+        "C": "कलकत्ता कॉरपोरेशन एक्ट",
+        "D": "बॉम्बे कॉरपोरेशन एक्ट"
       },
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },

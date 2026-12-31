@@ -1,4 +1,17 @@
 {
+  "2011": [
+    {
+      "id": "long_1_2",
+      "type": "long_answer",
+      "section": "History",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "What do you understand by colonialism? How did industrialization give birth to colonialism?",
+      "prashna": "उपनिवेशवाद से आप क्या समझते हैं? औद्योगिकीकरण ने कैसे उपनिवेशवाद को जन्म दिया ?"
+    }
+  ],
   "2012": [
     {
       "id": "long_1_2",
@@ -10,6 +23,17 @@
       "raw_choice": "",
       "question": "Throw light on the changes occurring as a result of industrialization.",
       "prashna": "औद्योगीकरण के परिणामस्वरूप होने वाले परिवर्तनों पर प्रकाश डालें।"
+    },
+    {
+      "id": "short_5",
+      "type": "short_answer",
+      "section": "History",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "When was the Industrial Commission appointed? What were its objectives?",
+      "prashna": "औद्योगिक आयोग की नियुक्ति कब हुई? इसके क्या उद्देश्य थे ?"
     }
   ],
   "2015": [
@@ -36,6 +60,41 @@
       "raw_choice": "",
       "question": "How did industrialization affect the livelihood of laborers?",
       "prashna": "औद्योगिकीकरण ने मजदूरों की आजीविका को किस तरह प्रभावित किया था?"
+    }
+  ],
+  "2016": [
+    {
+      "id": "short_2",
+      "type": "short_answer",
+      "section": "History",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "In $1838$ the chartist movement began in ..........",
+      "prashna": "सन् $1838$ में .......... में चार्टिस्ट आन्दोलन की शुरुआत हुई।"
+    },
+    {
+      "id": "long_1_1",
+      "type": "long_answer",
+      "section": "History",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "What do you mean by colonization ? How did industrialisation give birth to colonization ? Explain.",
+      "prashna": "उपनिवेशवाद से आप क्या समझते हैं ? औद्योगिकीकरण ने उपनिवेशवाद को कैसे जन्म दिया ? वर्णन करें।"
+    },
+    {
+      "id": "long_1_1",
+      "type": "long_answer",
+      "section": "History",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "What do you understand by colonialism? How did industrialization give birth to colonialism?",
+      "prashna": "उपनिवेशवाद से आप क्या समझते हैं? औद्योगीकरण ने उपनिवेशवाद को कैसे जन्म दिया ?"
     }
   ],
   "2017": [
@@ -122,6 +181,29 @@
     }
   ],
   "2018": [
+    {
+      "id": "obj_5",
+      "type": "objective",
+      "section": "History",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "When did all women and men in England get adult franchise?",
+      "prashna": "इंग्लैंड में सभी स्त्री एवं पुरुषों को वयस्क मताधिकार कब प्राप्त हुआ?",
+      "options": {
+        "A": "$1838$",
+        "B": "$1881$",
+        "C": "$1928$",
+        "D": "$1932$"
+      },
+      "vikalpa": {
+        "A": "$1838$",
+        "B": "$1881$",
+        "C": "$1928$",
+        "D": "$1932$"
+      }
+    },
     {
       "id": "short_3",
       "type": "short_answer",
@@ -247,6 +329,29 @@
         "B": "जेम्स हारग्रीव्स",
         "C": "हंफ्री डेवी",
         "D": "जॉन के"
+      }
+    },
+    {
+      "id": "obj_7",
+      "type": "objective",
+      "section": "History",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.9,
+      "raw_choice": "Gemini classification",
+      "question": "In which year the International Labour Organization was established?",
+      "prashna": "अंतर्राष्ट्रीय श्रमिक संगठन की स्थापना किस वर्ष हुई?",
+      "options": {
+        "A": "1917",
+        "B": "1919",
+        "C": "1921",
+        "D": "1923"
+      },
+      "vikalpa": {
+        "A": "1917",
+        "B": "1919",
+        "C": "1921",
+        "D": "1923"
       }
     }
   ],
@@ -551,6 +656,17 @@
         "C": "एडमण्ड कार्टराईट",
         "D": "क्रॉम्पटन"
       }
+    },
+    {
+      "id": "short_3",
+      "type": "short_answer",
+      "section": "History",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "What do you understand by de-industrialization?",
+      "prashna": "विऔद्योगिकीकरण से आप क्या समझते हैं?"
     }
   ],
   "2023": [

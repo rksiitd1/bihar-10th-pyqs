@@ -109,6 +109,29 @@
       }
     },
     {
+      "id": "obj_11",
+      "type": "objective",
+      "section": "Varnika",
+      "chapter": "4",
+      "chapter_name": "Nagar (नगर)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "\"आइ वांट दैट गर्ल एडमिटेड नाउ\" किसने कहा ?",
+      "prashna": "\"आइ वांट दैट गर्ल एडमिटेड नाउ\" किसने कहा ?",
+      "options": {
+        "A": "छोटे डॉक्टर",
+        "B": "बड़े डॉक्टर",
+        "C": "प्रशिक्षु डॉक्टर",
+        "D": "नर्स"
+      },
+      "vikalpa": {
+        "A": "छोटे डॉक्टर",
+        "B": "बड़े डॉक्टर",
+        "C": "प्रशिक्षु डॉक्टर",
+        "D": "नर्स"
+      }
+    },
+    {
       "id": "obj_12",
       "type": "objective",
       "section": "Varnika",
@@ -129,6 +152,29 @@
         "B": "साँवर दइया",
         "C": "श्रीनिवास",
         "D": "सातकोड़ी होता"
+      }
+    },
+    {
+      "id": "obj_60",
+      "type": "objective",
+      "section": "Varnika",
+      "chapter": "4",
+      "chapter_name": "Nagar (नगर)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "एस० रंगराजन वास्तविक नाम है",
+      "prashna": "एस० रंगराजन वास्तविक नाम है",
+      "options": {
+        "A": "साँवर दइया का",
+        "B": "सुजाता का",
+        "C": "श्रीनिवास का",
+        "D": "घनानंद का"
+      },
+      "vikalpa": {
+        "A": "साँवर दइया का",
+        "B": "सुजाता का",
+        "C": "श्रीनिवास का",
+        "D": "घनानंद का"
       }
     }
   ],
@@ -203,6 +249,29 @@
       }
     },
     {
+      "id": "obj_89",
+      "type": "objective",
+      "section": "Varnika",
+      "chapter": "4",
+      "chapter_name": "Nagar (नगर)",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "'तुलनात्मक व्याकरण' किसकी रचना है?",
+      "prashna": "'तुलनात्मक व्याकरण' किसकी रचना है?",
+      "options": {
+        "A": "सातकोड़ी होता की",
+        "B": "सुजाता की",
+        "C": "काल्डवेल की",
+        "D": "साँवर दइया की"
+      },
+      "vikalpa": {
+        "A": "सातकोड़ी होता की",
+        "B": "सुजाता की",
+        "C": "काल्डवेल की",
+        "D": "साँवर दइया की"
+      }
+    },
+    {
       "id": "obj_31",
       "type": "objective",
       "section": "Varnika",
@@ -223,6 +292,29 @@
         "B": "मेदोरा",
         "C": "मदिरा",
         "D": "मंदिरा"
+      }
+    },
+    {
+      "id": "obj_59",
+      "type": "objective",
+      "section": "Varnika",
+      "chapter": "4",
+      "chapter_name": "Nagar (नगर)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "एस. रंगराजन किस लेखक का पूरा नाम है?",
+      "prashna": "एस. रंगराजन किस लेखक का पूरा नाम है?",
+      "options": {
+        "A": "सुजाता",
+        "B": "सातकोड़ी होता है",
+        "C": "श्रीनिवास",
+        "D": "ईश्वर पेटलीकर"
+      },
+      "vikalpa": {
+        "A": "सुजाता",
+        "B": "सातकोड़ी होता है",
+        "C": "श्रीनिवास",
+        "D": "ईश्वर पेटलीकर"
       }
     }
   ],

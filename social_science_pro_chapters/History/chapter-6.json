@@ -75,6 +75,19 @@
       }
     },
     {
+      "id": "short_2",
+      "type": "short_answer",
+      "section": "History",
+      "chapter": "6",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "What is the meaning of 'Ghetto' in European history?",
+      "prashna": "यूरोपीय इतिहास में 'घेटो' का क्या अर्थ है?",
+      "options": null,
+      "vikalpa": null
+    },
+    {
       "id": "obj_1",
       "type": "objective",
       "section": "History",
@@ -150,6 +163,29 @@
   ],
   "2018": [
     {
+      "id": "obj_6",
+      "type": "objective",
+      "section": "History",
+      "chapter": "6",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Which social class emerged as the intellectual class?",
+      "prashna": "कौन-सा सामाजिक वर्ग बुद्धिजीवी वर्ग के रूप में उभर कर आया ?",
+      "options": {
+        "A": "Industrialist class",
+        "B": "Capitalist class",
+        "C": "Worker class",
+        "D": "Middle class"
+      },
+      "vikalpa": {
+        "A": "उद्योगपति वर्ग",
+        "B": "पूँजीपति वर्ग",
+        "C": "श्रमिक वर्ग",
+        "D": "मध्यम वर्ग"
+      }
+    },
+    {
       "id": "short_4",
       "type": "short_answer",
       "section": "History",
@@ -220,6 +256,17 @@
         "C": "रूढ़िवादी प्रवृत्ति",
         "D": "शोषणकारी प्रवृत्ति"
       }
+    },
+    {
+      "id": "short_5",
+      "type": "short_answer",
+      "section": "History",
+      "chapter": "6",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.9,
+      "raw_choice": "Gemini classification",
+      "question": "Mention the characteristics of agro-economic activities of villages.",
+      "prashna": "गाँव के कृषिजन्य आर्थिक क्रियाकलापों की विशेषता को दर्शायें।"
     },
     {
       "id": "obj_27",
@@ -377,6 +424,30 @@
         "B": "राँची",
         "C": "जमशेदपुर",
         "D": "गया"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_78",
+      "type": "objective",
+      "section": "History",
+      "chapter": "6",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "Who gave Bombay to British ?",
+      "prashna": "ब्रिटिश को बॉम्बे किसने दिया था ?",
+      "options": {
+        "A": "France",
+        "B": "Portugal",
+        "C": "Spain",
+        "D": "India"
+      },
+      "vikalpa": {
+        "A": "फ्रांस ने",
+        "B": "पुर्तगाल ने",
+        "C": "स्पेन ने",
+        "D": "भारत ने"
       },
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },

@@ -64,6 +64,29 @@
       "type": "objective",
       "section": "History",
       "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "When did all women and men in England get adult franchise?",
+      "prashna": "इंग्लैंड में सभी स्त्री एवं पुरुषों को वयस्क मताधिकार कब प्राप्त हुआ?",
+      "options": {
+        "A": "$1838$",
+        "B": "$1881$",
+        "C": "$1928$",
+        "D": "$1932$"
+      },
+      "vikalpa": {
+        "A": "$1838$",
+        "B": "$1881$",
+        "C": "$1928$",
+        "D": "$1932$"
+      }
+    },
+    {
+      "id": "obj_5",
+      "type": "objective",
+      "section": "History",
+      "chapter": "5",
       "chapter_name": "Economy and Livelihood",
       "confidence": 0.95,
       "raw_choice": "",
@@ -151,6 +174,29 @@
         "B": "जेम्स हारग्रीव्स",
         "C": "हंफ्री डेवी",
         "D": "जॉन के"
+      }
+    },
+    {
+      "id": "obj_7",
+      "type": "objective",
+      "section": "History",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.9,
+      "raw_choice": "Gemini classification",
+      "question": "In which year the International Labour Organization was established?",
+      "prashna": "अंतर्राष्ट्रीय श्रमिक संगठन की स्थापना किस वर्ष हुई?",
+      "options": {
+        "A": "1917",
+        "B": "1919",
+        "C": "1921",
+        "D": "1923"
+      },
+      "vikalpa": {
+        "A": "1917",
+        "B": "1919",
+        "C": "1921",
+        "D": "1923"
       }
     }
   ],

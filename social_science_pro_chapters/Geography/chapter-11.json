@@ -25,6 +25,31 @@
       "prashna": "प्राकृतिक आपदा में उपयोग होने वाली किसी एक वैकल्पिक संचार माध्यम की चर्चा कीजिए।"
     }
   ],
+  "2020": [
+    {
+      "id": "obj_29",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "11",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "For which purpose is remote sensing satellite used ?",
+      "prashna": "सुदूर संवेदी उपग्रह (रिमोट सेंसिंग उपग्रह) का प्रयोग किसलिए होता है ?",
+      "options": {
+        "A": "For telecommunication",
+        "B": "For meteorology",
+        "C": "For searching the resources",
+        "D": "For television"
+      },
+      "vikalpa": {
+        "A": "दूर संचार के लिए",
+        "B": "मौसम विज्ञान के लिए",
+        "C": "संसाधनों की खोज के लिए",
+        "D": "दूरदर्शन के लिए"
+      }
+    }
+  ],
   "2022": [
     {
       "id": "short_24",

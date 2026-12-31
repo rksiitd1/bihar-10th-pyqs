@@ -792,6 +792,29 @@
   ],
   "2021": [
     {
+      "id": "obj_11",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "6",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "Who is called the 'Soul of Democracy'?",
+      "prashna": "'लोकतंत्र का प्राण' किसे कहा जाता है?",
+      "options": {
+        "A": "Government",
+        "B": "Judiciary",
+        "C": "Constitution",
+        "D": "Political party"
+      },
+      "vikalpa": {
+        "A": "सरकार",
+        "B": "न्यायपालिका",
+        "C": "संविधान",
+        "D": "राजनीतिक दल"
+      }
+    },
+    {
       "id": "obj_13",
       "type": "objective",
       "section": "Civics",

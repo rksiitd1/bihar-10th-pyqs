@@ -289,6 +289,31 @@
       }
     }
   ],
+  "2024": [
+    {
+      "id": "obj_32",
+      "type": "objective",
+      "section": "History",
+      "chapter": "7",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "In which country was the 'corn law' passed ?",
+      "prashna": "'कॉर्न लॉ' किस देश में पारित किया गया था ?",
+      "options": {
+        "A": "Britain",
+        "B": "Russia",
+        "C": "Germany",
+        "D": "France"
+      },
+      "vikalpa": {
+        "A": "ब्रिटेन में",
+        "B": "रूस में",
+        "C": "जर्मनी में",
+        "D": "फ्रांस में"
+      }
+    }
+  ],
   "2026": [
     {
       "id": "obj_71",

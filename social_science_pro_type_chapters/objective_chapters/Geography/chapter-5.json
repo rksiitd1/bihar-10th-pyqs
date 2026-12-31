@@ -1,4 +1,29 @@
 {
+  "2012": [
+    {
+      "id": "obj_4",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "What was the population of Bihar in the year 2001?",
+      "prashna": "सन् 2001 में बिहार की जनसंख्या निम्न में से क्या थी?",
+      "options": {
+        "A": "Less than 8 crore",
+        "B": "Less than 9 crore",
+        "C": "More than 8 crore",
+        "D": "More than 9 crore"
+      },
+      "vikalpa": {
+        "A": "आठ करोड़ से कम",
+        "B": "नौ करोड़ से कम",
+        "C": "आठ करोड़ से अधिक",
+        "D": "नौ करोड़ से अधिक"
+      }
+    }
+  ],
   "2013": [
     {
       "id": "obj_4",
@@ -122,6 +147,29 @@
       }
     },
     {
+      "id": "obj_20",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "According to the $2001$ census, the urban population of Bihar is:",
+      "prashna": "2001 की जनगणना के अनुसार बिहार की नगरीय आबादी है",
+      "options": {
+        "A": "$20.5$ percent",
+        "B": "$15.5$ percent",
+        "C": "$10.5$ percent",
+        "D": "$25.5$ percent"
+      },
+      "vikalpa": {
+        "A": "$20.5$ प्रतिशत",
+        "B": "$15.5$ प्रतिशत",
+        "C": "$10.5$ प्रतिशत",
+        "D": "$25.5$ प्रतिशत"
+      }
+    },
+    {
       "id": "obj_14",
       "type": "objective",
       "section": "Geography",
@@ -168,6 +216,52 @@
         "C": "बिहार शरीफ",
         "D": "पटना"
       }
+    },
+    {
+      "id": "obj_27",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.7,
+      "raw_choice": "Gemini classification",
+      "question": "The $10^{th}$ and the last Guru of Sikhs, Sri Gobind Singh, was born in which city of Bihar?",
+      "prashna": "सिखों के दसवें और अंतिम गुरु श्री गोबिन्द सिंह का जन्म बिहार के किस नगर में हुआ था?",
+      "options": {
+        "A": "Munger",
+        "B": "Khagaria",
+        "C": "Patna",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "मुंगेर",
+        "B": "खगड़िया",
+        "C": "पटना",
+        "D": "इनमें से कोई नहीं"
+      }
+    },
+    {
+      "id": "obj_20",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "Mandar Hill is situated in which district?",
+      "prashna": "मन्दार हिल किस जिले में स्थित है?",
+      "options": {
+        "A": "Munger",
+        "B": "Bhagalpur",
+        "C": "Banka",
+        "D": "Buxar"
+      },
+      "vikalpa": {
+        "A": "मुंगेर",
+        "B": "भागलपुर",
+        "C": "बांका",
+        "D": "बक्सर"
+      }
     }
   ],
   "2020": [
@@ -195,6 +289,29 @@
       }
     },
     {
+      "id": "obj_28",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "In which district is Kushweshwarathan located?",
+      "prashna": "कुश्वेश्वरस्थान किस जिला में स्थित है?",
+      "options": {
+        "A": "Vaishali",
+        "B": "Begusarai",
+        "C": "Bhagalpur",
+        "D": "Darbhanga"
+      },
+      "vikalpa": {
+        "A": "वैशाली",
+        "B": "बेगूसराय",
+        "C": "भागलपुर",
+        "D": "दरभंगा"
+      }
+    },
+    {
       "id": "obj_36",
       "type": "objective",
       "section": "Geography",
@@ -219,6 +336,29 @@
     }
   ],
   "2021": [
+    {
+      "id": "obj_27",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "In which district is the Kanti Thermal Power Project located?",
+      "prashna": "काँटी तापीय विद्युत परियोजना किस जिला में स्थित है ?",
+      "options": {
+        "A": "Purnia",
+        "B": "Siwan",
+        "C": "Muzaffarpur",
+        "D": "East Champaran"
+      },
+      "vikalpa": {
+        "A": "पूर्णिया",
+        "B": "सीवान",
+        "C": "मुजफ्फरपुर",
+        "D": "पूर्वी चंपारण"
+      }
+    },
     {
       "id": "obj_34",
       "type": "objective",
@@ -335,6 +475,29 @@
       }
     },
     {
+      "id": "obj_40",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.75,
+      "raw_choice": "Gemini classification",
+      "question": "How many districts are there in Bihar?",
+      "prashna": "बिहार में कितने जिले हैं?",
+      "options": {
+        "A": "$32$",
+        "B": "$34$",
+        "C": "$36$",
+        "D": "$38$"
+      },
+      "vikalpa": {
+        "A": "$32$",
+        "B": "$34$",
+        "C": "$36$",
+        "D": "$38$"
+      }
+    },
+    {
       "id": "obj_52",
       "type": "objective",
       "section": "Geography",
@@ -355,6 +518,29 @@
         "B": "नवादा",
         "C": "मुंगेर",
         "D": "नालंदा"
+      }
+    },
+    {
+      "id": "obj_53",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.75,
+      "raw_choice": "Gemini classification",
+      "question": "Which country's border is connected with Bihar?",
+      "prashna": "किस देश की सीमा बिहार से जुड़ी है?",
+      "options": {
+        "A": "Nepal",
+        "B": "Bhutan",
+        "C": "Bangladesh",
+        "D": "China"
+      },
+      "vikalpa": {
+        "A": "नेपाल",
+        "B": "भूटान",
+        "C": "बांग्लादेश",
+        "D": "चीन"
       }
     },
     {
@@ -382,6 +568,75 @@
     }
   ],
   "2022": [
+    {
+      "id": "obj_51",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.7,
+      "raw_choice": "Gemini classification",
+      "question": "Which of the following Sikh Gurus was born in Patna?",
+      "prashna": "निम्न में से किस सिख गुरु का जन्म पटना में हुआ था?",
+      "options": {
+        "A": "Fifth",
+        "B": "Fourth",
+        "C": "First",
+        "D": "Tenth"
+      },
+      "vikalpa": {
+        "A": "पांचवें",
+        "B": "चौथे",
+        "C": "पहले",
+        "D": "दसवें"
+      }
+    },
+    {
+      "id": "obj_79",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "Mandar hill is situated in which district?",
+      "prashna": "मन्दार पहाड़ी किस जिले में है?",
+      "options": {
+        "A": "Munger",
+        "B": "Bhagalpur",
+        "C": "Banka",
+        "D": "Buxar"
+      },
+      "vikalpa": {
+        "A": "मुंगेर",
+        "B": "भागलपुर",
+        "C": "बांका",
+        "D": "बक्सर"
+      }
+    },
+    {
+      "id": "obj_21",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "Which district of Bihar has the highest population density?",
+      "prashna": "बिहार का सर्वाधिक जनसंख्या घनत्व वाला जिला कौन है?",
+      "options": {
+        "A": "Aurangabad",
+        "B": "Purnia",
+        "C": "Patna",
+        "D": "Vaishali"
+      },
+      "vikalpa": {
+        "A": "औरंगाबाद",
+        "B": "पूर्णिया",
+        "C": "पटना",
+        "D": "वैशाली"
+      }
+    },
     {
       "id": "obj_24",
       "type": "objective",
@@ -545,6 +800,29 @@
         "B": "द्वितीय",
         "C": "तृतीय",
         "D": "चतुर्थ"
+      }
+    },
+    {
+      "id": "obj_48",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "According to census 2011, which district of Bihar has the highest density of population ?",
+      "prashna": "2011 की जनगणना के अनुसार बिहार के किस जिले का जनसंख्या घनत्व सबसे अधिक है ?",
+      "options": {
+        "A": "Sheohar",
+        "B": "Patna",
+        "C": "Kaimur",
+        "D": "Nalanda"
+      },
+      "vikalpa": {
+        "A": "शिवहर",
+        "B": "पटना",
+        "C": "कैमूर",
+        "D": "नालंदा"
       }
     }
   ],

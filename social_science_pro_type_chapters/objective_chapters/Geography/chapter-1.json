@@ -243,6 +243,25 @@
       }
     },
     {
+      "id": "obj_7",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Fill in the blanks with appropriate words:",
+      "prashna": "सही शब्द से रिक्त स्थानों की पूर्ति करें :",
+      "sub_questions": {
+        "A": "Mathura oil refinery is situated in ...............state.",
+        "B": "...............State is major producer of coal in India."
+      },
+      "anuprashna": {
+        "A": "मथुरा तेल शोधक कारखाना ......... राज्य में स्थित है।",
+        "B": "भारत में कोयले का प्रमुख उत्पादक ......... राज्य है।"
+      }
+    },
+    {
       "id": "obj_3",
       "type": "objective",
       "section": "Geography",
@@ -357,6 +376,52 @@
         "B": "पीट",
         "C": "लिग्नाइट",
         "D": "बिटुमिनस"
+      }
+    },
+    {
+      "id": "obj_11",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.9,
+      "raw_choice": "Gemini classification",
+      "question": "Which of the following chemicals is responsible for damaging of breading process in Frogs?",
+      "prashna": "मेंढक के प्रजनन प्रक्रिया को बाधित करने वाला रसायन कौन सा है?",
+      "options": {
+        "A": "Benzene",
+        "B": "Urea",
+        "C": "Andrin",
+        "D": "Phosphorus"
+      },
+      "vikalpa": {
+        "A": "बेंजीन",
+        "B": "यूरिया",
+        "C": "एड्रिन",
+        "D": "फासफोरस"
+      }
+    },
+    {
+      "id": "obj_12",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Concentration of which of the following element has increased in water because of excessive exploitation of underground water in Bihar.",
+      "prashna": "बिहार में अति जल-दोहन से भूमिगत जल में किस तत्व का संकेन्द्रण बढ़ा है?",
+      "options": {
+        "A": "Fluoride",
+        "B": "Chloride",
+        "C": "Arsenic",
+        "D": "Iron"
+      },
+      "vikalpa": {
+        "A": "फ्लोराइड",
+        "B": "क्लोराइड",
+        "C": "आर्सेनिक",
+        "D": "लौह"
       }
     },
     {
@@ -477,6 +542,29 @@
       }
     },
     {
+      "id": "obj_23",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.9,
+      "raw_choice": "Gemini classification",
+      "question": "The national bird of India is-",
+      "prashna": "भारत का राष्ट्रीय पक्षी है-",
+      "options": {
+        "A": "Pigeon",
+        "B": "Swan",
+        "C": "Peacock",
+        "D": "Parrot"
+      },
+      "vikalpa": {
+        "A": "कबूतर",
+        "B": "हंस",
+        "C": "मोर",
+        "D": "तोता"
+      }
+    },
+    {
       "id": "obj_25",
       "type": "objective",
       "section": "Geography",
@@ -543,6 +631,29 @@
         "B": "लीची के लिए",
         "C": "गेहूँ के लिए",
         "D": "बाजरा के लिए"
+      }
+    },
+    {
+      "id": "obj_12",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "Highest rainfall occurs in -",
+      "prashna": "सर्वाधिक वर्षा होती है -",
+      "options": {
+        "A": "Purnia",
+        "B": "Cherrapunji",
+        "C": "Kochi",
+        "D": "Mawsynram"
+      },
+      "vikalpa": {
+        "A": "पूर्णिया में",
+        "B": "चेरापूंजी में",
+        "C": "कोच्चि में",
+        "D": "मावसिनराम में"
       }
     },
     {
@@ -849,6 +960,52 @@
       }
     },
     {
+      "id": "obj_50",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.9,
+      "raw_choice": "Gemini classification",
+      "question": "The national bird of India is",
+      "prashna": "भारत का राष्ट्रीय पक्षी है।",
+      "options": {
+        "A": "Pigeon",
+        "B": "Swan",
+        "C": "Peacock",
+        "D": "Parrot"
+      },
+      "vikalpa": {
+        "A": "कबूतर",
+        "B": "हंस",
+        "C": "मयूर",
+        "D": "तोता"
+      }
+    },
+    {
+      "id": "obj_51",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Which of the following is used to produce thermal power in thermal power plants?",
+      "prashna": "निम्न में से किसका प्रयोग ताप शक्ति संयंत्रों में तापीय विद्युत का उत्पादन करने के लिए किया जाता है?",
+      "options": {
+        "A": "Coal",
+        "B": "Petroleum",
+        "C": "Natural gas",
+        "D": "All of these"
+      },
+      "vikalpa": {
+        "A": "कोयला",
+        "B": "पेट्रोलियम",
+        "C": "प्राकृतिक गैस",
+        "D": "इनमें से सभी"
+      }
+    },
+    {
       "id": "obj_52",
       "type": "objective",
       "section": "Geography",
@@ -869,6 +1026,29 @@
         "B": "हीराकुंड परियोजना",
         "C": "कोसी परियोजना",
         "D": "रिहन्द परियोजना"
+      }
+    },
+    {
+      "id": "obj_55",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.9,
+      "raw_choice": "Gemini classification",
+      "question": "What is the source of Angora wool?",
+      "prashna": "अंगोरा ऊन का स्रोत क्या है?",
+      "options": {
+        "A": "Sheep",
+        "B": "Goat",
+        "C": "Rabbit",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "भेड़",
+        "B": "बकरी",
+        "C": "खरगोश",
+        "D": "इनमें से कोई नहीं"
       }
     },
     {
@@ -987,6 +1167,29 @@
       }
     },
     {
+      "id": "obj_80",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Taxol is used in",
+      "prashna": "टेक्सोल का उपयोग होता है",
+      "options": {
+        "A": "In Malaria",
+        "B": "In AIDS",
+        "C": "In Cancer",
+        "D": "In T.B."
+      },
+      "vikalpa": {
+        "A": "मलेरिया में",
+        "B": "एड्स में",
+        "C": "कैंसर में",
+        "D": "टी०बी० में"
+      }
+    },
+    {
       "id": "obj_11",
       "type": "objective",
       "section": "Geography",
@@ -1053,6 +1256,29 @@
         "B": "काली मिट्टी",
         "C": "जलोढ़ मिट्टी",
         "D": "लैटेराइट मिट्टी"
+      }
+    },
+    {
+      "id": "obj_26",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.9,
+      "raw_choice": "Gemini classification",
+      "question": "Who is known as the father of Ayurveda?",
+      "prashna": "आयुर्वेद का जनक किन्हें कहा जाता है?",
+      "options": {
+        "A": "Patanjali",
+        "B": "Charak",
+        "C": "Sushruta",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "पतंजलि",
+        "B": "चरक",
+        "C": "सुश्रुत",
+        "D": "इनमें से कोई नहीं"
       }
     },
     {
@@ -1403,6 +1629,29 @@
       }
     },
     {
+      "id": "obj_17",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "The concentration of which element has increased in Bihar due to over-exploitation of groundwater?",
+      "prashna": "बिहार में अति जल दोहन से किस तत्त्व का संकेन्द्रण बढ़ा है?",
+      "options": {
+        "A": "Fluoride",
+        "B": "Chloride",
+        "C": "Arsenic",
+        "D": "Iron"
+      },
+      "vikalpa": {
+        "A": "फ्लोराइड",
+        "B": "क्लोराइड",
+        "C": "आर्सेनिक",
+        "D": "लौह"
+      }
+    },
+    {
       "id": "obj_19",
       "type": "objective",
       "section": "Geography",
@@ -1423,6 +1672,29 @@
         "B": "जीवाश्म ईंधन",
         "C": "जल विद्युत",
         "D": "पवन ऊर्जा"
+      }
+    },
+    {
+      "id": "obj_20",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Where was the first hydroelectric plant established in India?",
+      "prashna": "भारत में प्रथम जल विद्युत संयंत्र की स्थापना कहाँ हुई थी?",
+      "options": {
+        "A": "Shillong",
+        "B": "Shivanasamudra",
+        "C": "Darjeeling",
+        "D": "Agartala"
+      },
+      "vikalpa": {
+        "A": "शिलांग",
+        "B": "शिवसमुद्रम",
+        "C": "दार्जिलिंग",
+        "D": "अगरतला"
       }
     },
     {
@@ -1492,6 +1764,29 @@
         "B": "सुदूर संवेदी उपग्रह",
         "C": "नेविगेशन उपग्रह",
         "D": "ध्रुवीय उपग्रह"
+      }
+    },
+    {
+      "id": "obj_34",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Which is the oldest coal mine in India?",
+      "prashna": "भारत की प्राचीनतम कोयले की खान कौन है ?",
+      "options": {
+        "A": "Raniganj",
+        "B": "Jharia",
+        "C": "Dhanbad",
+        "D": "Korba"
+      },
+      "vikalpa": {
+        "A": "रानीगंज",
+        "B": "झरिया",
+        "C": "धनबाद",
+        "D": "कोरबा"
       }
     },
     {
@@ -1632,6 +1927,52 @@
         "B": "1952",
         "C": "1948",
         "D": "1954"
+      }
+    },
+    {
+      "id": "obj_26",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.9,
+      "raw_choice": "Gemini classification",
+      "question": "Who is the father of Ayurveda?",
+      "prashna": "आयुर्वेद के जनक कौन हैं ?",
+      "options": {
+        "A": "Charak",
+        "B": "Dhanwantari",
+        "C": "Patanjali",
+        "D": "Sushruta"
+      },
+      "vikalpa": {
+        "A": "चरक",
+        "B": "धन्वन्तरी",
+        "C": "पतंजलि",
+        "D": "सुश्रुत"
+      }
+    },
+    {
+      "id": "obj_27",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Texol is used in",
+      "prashna": "टेक्सोल का उपयोग होता है",
+      "options": {
+        "A": "Malaria",
+        "B": "AIDS",
+        "C": "Cancer",
+        "D": "T.B."
+      },
+      "vikalpa": {
+        "A": "मलेरिया में",
+        "B": "एड्स में",
+        "C": "कैंसर में",
+        "D": "टी. बी. में"
       }
     },
     {
@@ -1816,6 +2157,29 @@
         "B": "पेट्रोलियम",
         "C": "प्राकृतिक गैस",
         "D": "इनमें से सभी"
+      }
+    },
+    {
+      "id": "obj_79",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "When was the Tiger Project started?",
+      "prashna": "बाघ परियोजना की शुरुआत कब हुई ?",
+      "options": {
+        "A": "1970",
+        "B": "1973",
+        "C": "1975",
+        "D": "1978"
+      },
+      "vikalpa": {
+        "A": "1970",
+        "B": "1973",
+        "C": "1975",
+        "D": "1978"
       }
     },
     {
@@ -2210,9 +2574,78 @@
         "C": "बॉक्साइट",
         "D": "अभ्रक"
       }
+    },
+    {
+      "id": "obj_45",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "In which state is Damodar Valley Project located ?",
+      "prashna": "दामोदर घाटी परियोजना किस राज्य में स्थित है ?",
+      "options": {
+        "A": "Jharkhand",
+        "B": "West Bengal",
+        "C": "Bihar",
+        "D": "Odisha"
+      },
+      "vikalpa": {
+        "A": "झारखंड",
+        "B": "पश्चिम बंगाल",
+        "C": "बिहार",
+        "D": "ओडिशा"
+      }
+    },
+    {
+      "id": "obj_54",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Aswan Dam is built on which river ?",
+      "prashna": "आस्वान बाँध किस नदी पर बना है ?",
+      "options": {
+        "A": "Nile",
+        "B": "Amazon",
+        "C": "Krishna",
+        "D": "Godavari"
+      },
+      "vikalpa": {
+        "A": "नील",
+        "B": "आमेजन",
+        "C": "कृष्णा",
+        "D": "गोदावरी"
+      }
     }
   ],
   "2025": [
+    {
+      "id": "obj_9",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Where was the first hydropower plant established in India ?",
+      "prashna": "भारत में प्रथम जल विद्युत संयंत्र की स्थापना कहाँ की गई थी ?",
+      "options": {
+        "A": "Gangtok",
+        "B": "Darjeeling",
+        "C": "Dibrugarh",
+        "D": "Calcutta"
+      },
+      "vikalpa": {
+        "A": "गंगटोक",
+        "B": "दार्जीलिंग",
+        "C": "डिब्रूगढ़",
+        "D": "कलकत्ता"
+      }
+    },
     {
       "id": "obj_12",
       "type": "objective",
@@ -2234,6 +2667,29 @@
         "B": "पंत सागर",
         "C": "सरदार सरोवर",
         "D": "कृष्णा सागर"
+      }
+    },
+    {
+      "id": "obj_13",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "On which river is Aswan Dam built ?",
+      "prashna": "आस्वान बाँध किस नदी पर बना है ?",
+      "options": {
+        "A": "Nile River",
+        "B": "Brahmaputra River",
+        "C": "Amazon River",
+        "D": "Ganga River"
+      },
+      "vikalpa": {
+        "A": "नील नदी",
+        "B": "ब्रह्मपुत्र नदी",
+        "C": "अमेजन नदी",
+        "D": "गंगा नदी"
       }
     },
     {
@@ -2447,6 +2903,54 @@
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
+      "id": "obj_11",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "In which state is Indira Gandhi canal located ?",
+      "prashna": "इंदिरा गाँधी नहर किस राज्य में स्थित है ?",
+      "options": {
+        "A": "Rajasthan",
+        "B": "Gujarat",
+        "C": "Uttar Pradesh",
+        "D": "Bihar"
+      },
+      "vikalpa": {
+        "A": "राजस्थान",
+        "B": "गुजरात",
+        "C": "उत्तर प्रदेश",
+        "D": "बिहार"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_12",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Which of the following oil producing regions is located in Gujarat ?",
+      "prashna": "निम्न तेल उत्पादक क्षेत्रों में कौन गुजरात में स्थित है ?",
+      "options": {
+        "A": "Rudrasagar",
+        "B": "Naharkatiya",
+        "C": "Ankleshwar",
+        "D": "Digboi"
+      },
+      "vikalpa": {
+        "A": "रुद्रसागर",
+        "B": "नहरकटिया",
+        "C": "अंकलेश्वर",
+        "D": "डिगबोई"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
       "id": "obj_13",
       "type": "objective",
       "section": "Geography",
@@ -2491,6 +2995,30 @@
         "B": "18",
         "C": "15",
         "D": "20"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_17",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "In which state is Hirakud Dam located ?",
+      "prashna": "हीराकुड बाँध किस राज्य में अवस्थित है ?",
+      "options": {
+        "A": "Odisha",
+        "B": "Uttarakhand",
+        "C": "Madhya Pradesh",
+        "D": "Karnataka"
+      },
+      "vikalpa": {
+        "A": "ओडिशा",
+        "B": "उत्तराखण्ड",
+        "C": "मध्य प्रदेश",
+        "D": "कर्नाटक"
       },
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
@@ -2732,6 +3260,29 @@
         "B": "नवीकरणीय संसाधन",
         "C": "परंपरागत संसाधन",
         "D": "अनवीकरणीय संसाधन"
+      }
+    },
+    {
+      "id": "obj_36",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Joint Forest Management was started from which state ?",
+      "prashna": "संयुक्त वन प्रबंधन की शुरुआत किस राज्य से हुई थी ?",
+      "options": {
+        "A": "Bihar",
+        "B": "Kerala",
+        "C": "Madhya Pradesh",
+        "D": "Odisha"
+      },
+      "vikalpa": {
+        "A": "बिहार",
+        "B": "केरल",
+        "C": "मध्य प्रदेश",
+        "D": "ओडिशा"
       }
     },
     {

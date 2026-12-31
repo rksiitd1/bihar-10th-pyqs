@@ -145,6 +145,29 @@
       }
     },
     {
+      "id": "obj_34",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "4",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Which city has been called the financial capital of India?",
+      "prashna": "भारत की वित्तीय राजधानी किस शहर को कहा गया है ?",
+      "options": {
+        "A": "Mumbai",
+        "B": "Delhi",
+        "C": "Patna",
+        "D": "Bengaluru"
+      },
+      "vikalpa": {
+        "A": "मुम्बई",
+        "B": "दिल्ली",
+        "C": "पटना",
+        "D": "बेंगलुरू"
+      }
+    },
+    {
       "id": "obj_33",
       "type": "objective",
       "section": "Economics",
@@ -287,6 +310,29 @@
       }
     },
     {
+      "id": "obj_24",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "4",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Which is the financial capital of India ?",
+      "prashna": "भारत की वित्तीय राजधानी किस शहर को कहा गया है ?",
+      "options": {
+        "A": "Mumbai",
+        "B": "Delhi",
+        "C": "Patna",
+        "D": "Bengaluru"
+      },
+      "vikalpa": {
+        "A": "मुंबई",
+        "B": "दिल्ली",
+        "C": "पटना",
+        "D": "बंगलूरू"
+      }
+    },
+    {
       "id": "obj_5",
       "type": "objective",
       "section": "Economics",
@@ -378,6 +424,29 @@
         "B": "जिला स्तर पर",
         "C": "राज्य स्तर पर",
         "D": "राष्ट्रीय स्तर पर"
+      }
+    },
+    {
+      "id": "obj_37",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "4",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Which city is called the financial capital of India?",
+      "prashna": "किस शहर को भारत की वित्तीय राजधानी कहते हैं ?",
+      "options": {
+        "A": "Kolkata",
+        "B": "Delhi",
+        "C": "Chennai",
+        "D": "Mumbai"
+      },
+      "vikalpa": {
+        "A": "कोलकाता",
+        "B": "दिल्ली",
+        "C": "चेन्नई",
+        "D": "मुम्बई"
       }
     },
     {
@@ -567,6 +636,29 @@
       }
     },
     {
+      "id": "obj_26",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "4",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Which city is known as the financial capital of India?",
+      "prashna": "भारत की वित्तीय राजधानी किस नगर को कहा जाता है ?",
+      "options": {
+        "A": "Delhi",
+        "B": "Patna",
+        "C": "Bengaluru",
+        "D": "Mumbai"
+      },
+      "vikalpa": {
+        "A": "दिल्ली",
+        "B": "पटना",
+        "C": "बेंगलुरु",
+        "D": "मुंबई"
+      }
+    },
+    {
       "id": "obj_79",
       "type": "objective",
       "section": "Economics",
@@ -614,6 +706,29 @@
     }
   ],
   "2023": [
+    {
+      "id": "obj_33",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "4",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "When did cooperative become the transferable subject of regional governments?",
+      "prashna": "सहकारिता प्रांतीय सरकारों का हस्तांतरणयोग्य विषय कब बनी ?",
+      "options": {
+        "A": "1929",
+        "B": "1919",
+        "C": "1918",
+        "D": "1914"
+      },
+      "vikalpa": {
+        "A": "1929",
+        "B": "1919",
+        "C": "1918",
+        "D": "1914"
+      }
+    },
     {
       "id": "obj_66",
       "type": "objective",
@@ -920,6 +1035,30 @@
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
+      "id": "obj_54",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "4",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "When did co-operation become a transferred subject of provincial governments ?",
+      "prashna": "सहकारिता प्रांतीय सरकारों का हस्तांतरित विषय कब बना ?",
+      "options": {
+        "A": "1904",
+        "B": "1912",
+        "C": "1914",
+        "D": "1919"
+      },
+      "vikalpa": {
+        "A": "1904",
+        "B": "1912",
+        "C": "1914",
+        "D": "1919"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
       "id": "obj_64",
       "type": "objective",
       "section": "Economics",
@@ -1085,6 +1224,29 @@
         "B": "सहकारी बैंक",
         "C": "नाबार्ड",
         "D": "भूमि विकास बैंक"
+      }
+    },
+    {
+      "id": "obj_3",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "4",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "What was the purpose of setting up of the Maclagan Committee ?",
+      "prashna": "मेक्लेगन समिति के गठन का क्या उद्देश्य था ?",
+      "options": {
+        "A": "Tax Reform",
+        "B": "Review of Cooperative",
+        "C": "Consumer protection",
+        "D": "Reduction of unemployment"
+      },
+      "vikalpa": {
+        "A": "कर सुधार",
+        "B": "सहकारिता की समीक्षा",
+        "C": "उपभोक्ता संरक्षण",
+        "D": "बेरोजगारी कम करना"
       }
     }
   ]

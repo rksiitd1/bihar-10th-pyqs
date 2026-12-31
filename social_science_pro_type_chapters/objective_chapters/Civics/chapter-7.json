@@ -47,9 +47,55 @@
         "C": "संवैधानिक उपचार का अधिकार",
         "D": "इनमें से कोई नहीं"
       }
+    },
+    {
+      "id": "obj_29",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "7",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.75,
+      "raw_choice": "Gemini classification",
+      "question": "The Lichchhavi Republic was located in which state of India?",
+      "prashna": "लिच्छवि गणतंत्र भारत के किस राज्य में अवस्थित था?",
+      "options": {
+        "A": "Bihar",
+        "B": "Rajasthan",
+        "C": "Maharashtra",
+        "D": "Tripura"
+      },
+      "vikalpa": {
+        "A": "बिहार",
+        "B": "राजस्थान",
+        "C": "महाराष्ट्र",
+        "D": "त्रिपुरा"
+      }
     }
   ],
   "2020": [
+    {
+      "id": "obj_3",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "7",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.7,
+      "raw_choice": "Gemini classification",
+      "question": "What is the minimum age to be a voter in India ?",
+      "prashna": "भारत में मतदाता होने की न्यूनतम आयु क्या है ?",
+      "options": {
+        "A": "16 years",
+        "B": "17 years",
+        "C": "18 years",
+        "D": "19 years"
+      },
+      "vikalpa": {
+        "A": "$16$ वर्ष",
+        "B": "$17$ वर्ष",
+        "C": "$18$ वर्ष",
+        "D": "$19$ वर्ष"
+      }
+    },
     {
       "id": "obj_9",
       "type": "objective",
@@ -71,6 +117,29 @@
         "B": "स्वतंत्र एवं निष्पक्ष चुनाव",
         "C": "उत्तरदायी शासन व्यवस्था",
         "D": "बहुसंख्यकों का शासन"
+      }
+    },
+    {
+      "id": "obj_10",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "7",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "Success of democracy depends on",
+      "prashna": "लोकतंत्र की सफलता निर्भर करती है",
+      "options": {
+        "A": "disinterest of citizens",
+        "B": "illegal activities of citizens",
+        "C": "active participation of the citizens",
+        "D": "secure the benefits of their caste by the citizens"
+      },
+      "vikalpa": {
+        "A": "नागरिकों की उदासीनता पर",
+        "B": "नागरिकों की गैर-कानूनी कार्रवाई पर",
+        "C": "नागरिकों की विवेकपूर्ण सहभागिता पर",
+        "D": "नागरिकों द्वारा अपनी जाति के हितों की रक्षा पर"
       }
     },
     {
@@ -143,7 +212,126 @@
       }
     }
   ],
+  "2021": [
+    {
+      "id": "obj_8",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "7",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.8,
+      "raw_choice": "Gemini classification",
+      "question": "The Government of India has declared which type of education as a fundamental right?",
+      "prashna": "भारत सरकार ने किस प्रकार की शिक्षा को मौलिक अधिकार घोषित कर दिया है?",
+      "options": {
+        "A": "Primary education",
+        "B": "Secondary education",
+        "C": "Higher education",
+        "D": "Technical education"
+      },
+      "vikalpa": {
+        "A": "प्रारंभिक शिक्षा",
+        "B": "माध्यमिक शिक्षा",
+        "C": "उच्च शिक्षा",
+        "D": "तकनीकी शिक्षा"
+      }
+    },
+    {
+      "id": "obj_6",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "7",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "Who said \"Democracy is the government of the people, by the people and for the people\"?",
+      "prashna": "किसने कहा था \"लोकतंत्र जनता का, जनता के द्वारा तथा जनता के लिए शासन है\"?",
+      "options": {
+        "A": "Aristotle",
+        "B": "Abraham Lincoln",
+        "C": "Rousseau",
+        "D": "Socrates"
+      },
+      "vikalpa": {
+        "A": "अरस्तू",
+        "B": "अब्राहम लिंकन",
+        "C": "रूसो",
+        "D": "सुकरात"
+      }
+    }
+  ],
+  "2022": [
+    {
+      "id": "obj_67",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "7",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "Who said \"Democracy is of the people, for the people and by the people\"?",
+      "prashna": "किसने कहा \"लोकतंत्र जनता का, जनता के लिए तथा जनता के द्वारा शासन है\"?",
+      "options": {
+        "A": "Aristotle",
+        "B": "Abraham Lincoln",
+        "C": "Rousseau",
+        "D": "Hegel"
+      },
+      "vikalpa": {
+        "A": "अरस्तू",
+        "B": "अब्राहम लिंकन",
+        "C": "रूसो",
+        "D": "हीगल"
+      }
+    },
+    {
+      "id": "obj_69",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "7",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.7,
+      "raw_choice": "Gemini classification",
+      "question": "What is the minimum age to cast vote in India?",
+      "prashna": "भारत में वोट देने के लिए न्यूनतम आयु क्या है?",
+      "options": {
+        "A": "16 years",
+        "B": "18 years",
+        "C": "21 years",
+        "D": "25 years"
+      },
+      "vikalpa": {
+        "A": "16 वर्ष",
+        "B": "18 वर्ष",
+        "C": "21 वर्ष",
+        "D": "25 वर्ष"
+      }
+    }
+  ],
   "2024": [
+    {
+      "id": "obj_63",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "7",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.8,
+      "raw_choice": "Gemini classification",
+      "question": "In which of the following countries is direct democracy found ?",
+      "prashna": "निम्न में से किस देश में प्रत्यक्ष लोकतंत्र पाया जाता है ?",
+      "options": {
+        "A": "Switzerland",
+        "B": "India",
+        "C": "America",
+        "D": "Belgium"
+      },
+      "vikalpa": {
+        "A": "स्विट्जरलैंड",
+        "B": "भारत",
+        "C": "अमेरिका",
+        "D": "बेल्जियम"
+      }
+    },
     {
       "id": "obj_64",
       "type": "objective",
@@ -214,6 +402,29 @@
         "B": "शिक्षा का अधिकार",
         "C": "मौलिक कर्त्तव्य",
         "D": "स्वतंत्रता का अधिकार"
+      }
+    },
+    {
+      "id": "obj_31",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "7",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.75,
+      "raw_choice": "Gemini classification",
+      "question": "Which of the following is the basis of democracy ?",
+      "prashna": "निम्न में से क्या लोकतंत्र का आधार है ?",
+      "options": {
+        "A": "Casteism",
+        "B": "Communalism",
+        "C": "Public opinion",
+        "D": "All of these"
+      },
+      "vikalpa": {
+        "A": "जातिवाद",
+        "B": "संप्रदायवाद",
+        "C": "जनमत",
+        "D": "इनमें से सभी"
       }
     }
   ]

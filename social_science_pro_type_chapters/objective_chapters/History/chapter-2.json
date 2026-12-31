@@ -381,6 +381,29 @@
       }
     },
     {
+      "id": "obj_3",
+      "type": "objective",
+      "section": "History",
+      "chapter": "2",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.9,
+      "raw_choice": "Gemini classification",
+      "question": "When is International Labour Day celebrated?",
+      "prashna": "अन्तरराष्ट्रीय मजदूर दिवस कब मनाया जाता है?",
+      "options": {
+        "A": "$1^{st}$ April",
+        "B": "$1^{st}$ May",
+        "C": "$1^{st}$ June",
+        "D": "$1^{st}$ July"
+      },
+      "vikalpa": {
+        "A": "$1$ अप्रैल",
+        "B": "$1$ मई",
+        "C": "$1$ जून",
+        "D": "$1$ जुलाई"
+      }
+    },
+    {
       "id": "obj_16",
       "type": "objective",
       "section": "History",
@@ -523,6 +546,29 @@
       }
     },
     {
+      "id": "obj_6",
+      "type": "objective",
+      "section": "History",
+      "chapter": "2",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.9,
+      "raw_choice": "Gemini classification",
+      "question": "When is International Labour Day celebrated?",
+      "prashna": "अन्तर्राष्ट्रीय मजदूर दिवस कब मनाया जाता है ?",
+      "options": {
+        "A": "1st May",
+        "B": "1st June",
+        "C": "5th June",
+        "D": "8th March"
+      },
+      "vikalpa": {
+        "A": "1 मई",
+        "B": "1 जून",
+        "C": "5 जून",
+        "D": "8 मार्च"
+      }
+    },
+    {
       "id": "obj_7",
       "type": "objective",
       "section": "History",
@@ -593,6 +639,29 @@
     }
   ],
   "2024": [
+    {
+      "id": "obj_2",
+      "type": "objective",
+      "section": "History",
+      "chapter": "2",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "The Parliament of Russia is called",
+      "prashna": "रूस की संसद को कहते हैं",
+      "options": {
+        "A": "Diet",
+        "B": "Parliament",
+        "C": "Duma",
+        "D": "Senate"
+      },
+      "vikalpa": {
+        "A": "डायट",
+        "B": "संसद",
+        "C": "ड्युमा",
+        "D": "सीनेट"
+      }
+    },
     {
       "id": "obj_26",
       "type": "objective",
@@ -898,6 +967,30 @@
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
+      "id": "obj_37",
+      "type": "objective",
+      "section": "History",
+      "chapter": "2",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "By how many days is the Gregorian Calendar ahead of the Julian Calendar ?",
+      "prashna": "ग्रेगोरियन कैलेंडर जूलियन कैलेंडर से कितने दिन आगे चलता है ?",
+      "options": {
+        "A": "10 days",
+        "B": "12 days",
+        "C": "13 days",
+        "D": "15 days"
+      },
+      "vikalpa": {
+        "A": "10 दिन",
+        "B": "12 दिन",
+        "C": "13 दिन",
+        "D": "15 दिन"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
       "id": "obj_39",
       "type": "objective",
       "section": "History",
@@ -944,6 +1037,30 @@
         "B": "जर्मनी",
         "C": "पोलैंड",
         "D": "अमेरिका"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_51",
+      "type": "objective",
+      "section": "History",
+      "chapter": "2",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "How many days does the Gregorian Calendar run ahead of the Julian Calendar ?",
+      "prashna": "ग्रेगोरियन कैलेंडर, जूलियन कैलेंडर से कितने दिन आगे चलता है ?",
+      "options": {
+        "A": "10 days",
+        "B": "12 days",
+        "C": "13 days",
+        "D": "15 days"
+      },
+      "vikalpa": {
+        "A": "10 दिन",
+        "B": "12 दिन",
+        "C": "13 दिन",
+        "D": "15 दिन"
       },
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },

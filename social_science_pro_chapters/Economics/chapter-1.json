@@ -1581,6 +1581,17 @@
       "prashna": "मानव विकास सूचकांक के घटक बताइए।"
     },
     {
+      "id": "short_12",
+      "type": "short_answer",
+      "section": "Economics",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Why is sustainable development necessary?",
+      "prashna": "सतत् विकास क्यों आवश्यक है ?"
+    },
+    {
       "id": "obj_17",
       "type": "objective",
       "section": "Economics",
@@ -1924,6 +1935,30 @@
         "B": "प्रो० मार्शल",
         "C": "रेगनर नर्क्स",
         "D": "एडम स्मिथ"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_55",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "1",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Which of the following is a hindrance in the development of Bihar ?",
+      "prashna": "निम्न में से क्या बिहार के विकास में बाधक है ?",
+      "options": {
+        "A": "Poverty",
+        "B": "Unemployment",
+        "C": "Flood",
+        "D": "All of these"
+      },
+      "vikalpa": {
+        "A": "गरीबी",
+        "B": "बेरोजगारी",
+        "C": "बाढ़",
+        "D": "इनमें से सभी"
       },
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },

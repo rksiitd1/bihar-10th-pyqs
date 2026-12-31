@@ -72,6 +72,31 @@
       }
     }
   ],
+  "2018": [
+    {
+      "id": "obj_6",
+      "type": "objective",
+      "section": "History",
+      "chapter": "6",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Which social class emerged as the intellectual class?",
+      "prashna": "कौन-सा सामाजिक वर्ग बुद्धिजीवी वर्ग के रूप में उभर कर आया ?",
+      "options": {
+        "A": "Industrialist class",
+        "B": "Capitalist class",
+        "C": "Worker class",
+        "D": "Middle class"
+      },
+      "vikalpa": {
+        "A": "उद्योगपति वर्ग",
+        "B": "पूँजीपति वर्ग",
+        "C": "श्रमिक वर्ग",
+        "D": "मध्यम वर्ग"
+      }
+    }
+  ],
   "2019": [
     {
       "id": "obj_8",
@@ -266,6 +291,30 @@
         "B": "राँची",
         "C": "जमशेदपुर",
         "D": "गया"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_78",
+      "type": "objective",
+      "section": "History",
+      "chapter": "6",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "Who gave Bombay to British ?",
+      "prashna": "ब्रिटिश को बॉम्बे किसने दिया था ?",
+      "options": {
+        "A": "France",
+        "B": "Portugal",
+        "C": "Spain",
+        "D": "India"
+      },
+      "vikalpa": {
+        "A": "फ्रांस ने",
+        "B": "पुर्तगाल ने",
+        "C": "स्पेन ने",
+        "D": "भारत ने"
       },
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },

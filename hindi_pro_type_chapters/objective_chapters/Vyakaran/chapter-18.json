@@ -124,6 +124,29 @@
   ],
   "2021": [
     {
+      "id": "obj_12",
+      "type": "objective",
+      "section": "Vyakaran",
+      "chapter": "18",
+      "chapter_name": "Sentence Correction (वाक्य शुद्धि)",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "निम्न में शुद्ध शब्द कौन है?",
+      "prashna": "निम्न में शुद्ध शब्द कौन है?",
+      "options": {
+        "A": "अनाधिकार",
+        "B": "अनधिकार",
+        "C": "नधिकार",
+        "D": "अनाधीकार"
+      },
+      "vikalpa": {
+        "A": "अनाधिकार",
+        "B": "अनधिकार",
+        "C": "नधिकार",
+        "D": "अनाधीकार"
+      }
+    },
+    {
       "id": "obj_75",
       "type": "objective",
       "section": "Vyakaran",

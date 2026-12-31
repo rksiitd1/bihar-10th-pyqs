@@ -314,6 +314,32 @@
       }
     }
   ],
+  "2025": [
+    {
+      "id": "obj_73",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "4",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.8,
+      "raw_choice": "Gemini classification",
+      "question": "Which of the following has a reservation system for women ?",
+      "prashna": "निम्न में से कहाँ महिलाओं के लिए आरक्षण की व्यवस्था है ?",
+      "options": {
+        "A": "Lok Sabha",
+        "B": "Vidhan Sabha",
+        "C": "Panchayati Raj",
+        "D": "All of these"
+      },
+      "vikalpa": {
+        "A": "लोकसभा",
+        "B": "विधानसभा",
+        "C": "पंचायती राज",
+        "D": "इनमें से सभी"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    }
+  ],
   "2026": [
     {
       "id": "obj_32",

@@ -941,6 +941,29 @@
       }
     },
     {
+      "id": "obj_50",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "2",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "How many other languages are recognised as scheduled languages by the constitution besides Hindi?",
+      "prashna": "हिन्दी के अलावा अन्य कितनी भाषाओं को संविधान द्वारा अनुसूचित भाषा के रूप में मान्यता प्राप्त है ?",
+      "options": {
+        "A": "20",
+        "B": "21",
+        "C": "18",
+        "D": "19"
+      },
+      "vikalpa": {
+        "A": "$20$",
+        "B": "$21$",
+        "C": "$18$",
+        "D": "$19$"
+      }
+    },
+    {
       "id": "obj_53",
       "type": "objective",
       "section": "Civics",
@@ -1191,6 +1214,29 @@
         "B": "$74$ वाँ",
         "C": "$73$ वाँ",
         "D": "$72$ वाँ"
+      }
+    },
+    {
+      "id": "obj_60",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "2",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.6,
+      "raw_choice": "Gemini classification",
+      "question": "Who declares emergency ?",
+      "prashna": "आपातकाल की घोषणा कौन करता है ?",
+      "options": {
+        "A": "President",
+        "B": "Prime Minister",
+        "C": "Chief Justice",
+        "D": "None of them"
+      },
+      "vikalpa": {
+        "A": "राष्ट्रपति",
+        "B": "प्रधानमंत्री",
+        "C": "मुख्य न्यायाधीश",
+        "D": "इनमें से कोई नहीं"
       }
     },
     {
@@ -1449,6 +1495,29 @@
       }
     },
     {
+      "id": "obj_79",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "2",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "How many languages are included in the Eighth Schedule of the Constitution of India ?",
+      "prashna": "भारतीय संविधान की 8 वीं अनुसूची में कितनी भाषाएँ शामिल हैं ?",
+      "options": {
+        "A": "15",
+        "B": "22",
+        "C": "25",
+        "D": "21"
+      },
+      "vikalpa": {
+        "A": "15",
+        "B": "22",
+        "C": "25",
+        "D": "21"
+      }
+    },
+    {
       "id": "obj_66",
       "type": "objective",
       "section": "Civics",
@@ -1667,6 +1736,30 @@
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
+      "id": "obj_37",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "2",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "At what level is the Gram Raksha Dal formed ?",
+      "prashna": "ग्राम रक्षादल का गठन किस स्तर पर होता है ?",
+      "options": {
+        "A": "At the gram panchayat level",
+        "B": "At the block level",
+        "C": "At the district level",
+        "D": "At the state level"
+      },
+      "vikalpa": {
+        "A": "ग्राम पंचायत स्तर पर",
+        "B": "प्रखंड स्तर पर",
+        "C": "जिला स्तर पर",
+        "D": "राज्य स्तर पर"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
       "id": "obj_58",
       "type": "objective",
       "section": "Civics",
@@ -1739,6 +1832,29 @@
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
+      "id": "obj_27",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "2",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "Which of the following languages is included in the Eighth Schedule of the Constitution ?",
+      "prashna": "निम्न में कौन-सी भाषा संविधान की आठवीं अनुसूची में शामिल है ?",
+      "options": {
+        "A": "Bhojpuri",
+        "B": "Maithili",
+        "C": "Angika",
+        "D": "Bajjika"
+      },
+      "vikalpa": {
+        "A": "भोजपुरी",
+        "B": "मैथिली",
+        "C": "अंगिका",
+        "D": "बज्जिका"
+      }
+    },
+    {
       "id": "obj_28",
       "type": "objective",
       "section": "Civics",
@@ -1782,6 +1898,29 @@
         "B": "पंचायत सचिव",
         "C": "प्रखण्ड विकास पदाधिकारी",
         "D": "महापौर"
+      }
+    },
+    {
+      "id": "obj_30",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "2",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.95,
+      "raw_choice": "Gemini classification",
+      "question": "In which of the following countries is dual citizenship found ?",
+      "prashna": "निम्न में से किस देश में दोहरी नागरिकता पाई जाती है ?",
+      "options": {
+        "A": "India",
+        "B": "China",
+        "C": "Singapore",
+        "D": "America"
+      },
+      "vikalpa": {
+        "A": "भारत",
+        "B": "चीन",
+        "C": "सिंगापुर",
+        "D": "अमेरिका"
       }
     }
   ]

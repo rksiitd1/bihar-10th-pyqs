@@ -1,4 +1,18 @@
 {
+  "2019": [
+    {
+      "id": "short_8",
+      "type": "short_answer",
+      "section": "Godhuli",
+      "chapter": "13",
+      "chapter_name": "Ram Binu Birthe Jagi Janma (राम बिनु बिरथे जगि जनमा)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "वाणी कब विष के समान हो जाती है?",
+      "prashna": "वाणी कब विष के समान हो जाती है?",
+      "instructions": "निम्नलिखित प्रश्नों में से किन्हीं पाँच प्रश्नों के उत्तर लगभग 20 – 30 शब्दों में दें –"
+    }
+  ],
   "2020": [
     {
       "id": "short_4",
@@ -39,6 +53,20 @@
       "instructions": "किन्हीं पाँच प्रश्नों के उत्तर दें।",
       "question": "कवि गुरु नानक किसके बिना जगत में यह जन्म व्यर्थ मानते हैं ?",
       "prashna": "कवि गुरु नानक किसके बिना जगत में यह जन्म व्यर्थ मानते हैं ?"
+    }
+  ],
+  "2024": [
+    {
+      "id": "short_6",
+      "type": "short_answer",
+      "section": "Godhuli",
+      "chapter": "13",
+      "chapter_name": "Ram Binu Birthe Jagi Janma (राम बिनु बिरथे जगि जनमा)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "instructions": "निम्नलिखित प्रश्नों में से किन्हीं पाँच प्रश्नों के उत्तर प्रत्येक लगभग 20 - 30 शब्दों में दें :",
+      "question": "गुरु की कृपा से किस युक्ति की पहचान हो पाती है ?",
+      "prashna": "गुरु की कृपा से किस युक्ति की पहचान हो पाती है ?"
     }
   ],
   "2026": [

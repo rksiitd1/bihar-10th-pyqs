@@ -150,6 +150,30 @@
       }
     },
     {
+      "id": "obj_21",
+      "type": "objective",
+      "section": "Godhuli",
+      "chapter": "3",
+      "chapter_name": "Bharat se Hum Kya Seekhe (भारत से हम क्या सीखें)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "'मेघदूत' का जर्मन में अनुवाद किसने किया ?",
+      "prashna": "'मेघदूत' का जर्मन में अनुवाद किसने किया ?",
+      "instructions": "प्रश्न संख्या 1 से 60 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 60 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
+      "options": {
+        "A": "ईश्वर पेटलीकर ने",
+        "B": "रूसो ने",
+        "C": "मैक्स मूलर ने",
+        "D": "सातोकोड़ी होता ने"
+      },
+      "vikalpa": {
+        "A": "ईश्वर पेटलीकर ने",
+        "B": "रूसो ने",
+        "C": "मैक्स मूलर ने",
+        "D": "सातोकोड़ी होता ने"
+      }
+    },
+    {
       "id": "obj_43",
       "type": "objective",
       "section": "Godhuli",
@@ -172,6 +196,30 @@
         "C": "ग्रामीण भारत में",
         "D": "कोलकाता में"
       }
+    },
+    {
+      "id": "short_2",
+      "type": "short_answer",
+      "section": "Godhuli",
+      "chapter": "3",
+      "chapter_name": "Bharat se Hum Kya Seekhe (भारत से हम क्या सीखें)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "(ख) धर्मों की दृष्टि से भारत का क्या महत्व है ?",
+      "prashna": "(ख) धर्मों की दृष्टि से भारत का क्या महत्व है ?",
+      "instructions": "निम्नलिखित प्रश्नों में से किन्हीं पाँच प्रश्नों के उत्तर प्रत्येक लगभग 20 - 30 शब्दों में दें :"
+    },
+    {
+      "id": "long_1_1",
+      "type": "long_answer",
+      "section": "Godhuli",
+      "chapter": "3",
+      "chapter_name": "Bharat se Hum Kya Seekhe (भारत से हम क्या सीखें)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "(क) लेखक ने नया सिकंदर किसे कहा है ? ऐसा कहना क्या उचित है ? लेखक का अभिप्राय स्पष्ट कीजिए।",
+      "prashna": "(क) लेखक ने नया सिकंदर किसे कहा है ? ऐसा कहना क्या उचित है ? लेखक का अभिप्राय स्पष्ट कीजिए।",
+      "instructions": "निम्नलिखित प्रश्नों में से किसी एक प्रश्न का उत्तर लिखिए (शब्द सीमा लगभग 100) :"
     }
   ],
   "2021": [
@@ -220,6 +268,18 @@
         "C": "गुणाकर मुले ने",
         "D": "अमरकांत ने"
       }
+    },
+    {
+      "id": "short_3",
+      "type": "short_answer",
+      "section": "Godhuli",
+      "chapter": "3",
+      "chapter_name": "Bharat se Hum Kya Seekhe (भारत से हम क्या सीखें)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "धर्मों की दृष्टि से भारत का क्या महत्त्व है?",
+      "prashna": "धर्मों की दृष्टि से भारत का क्या महत्त्व है?",
+      "instructions": "किन्हीं पाँच प्रश्नों के उत्तर प्रत्येक लगभग 20-30 शब्दों में दें।"
     },
     {
       "id": "long_1",
@@ -374,6 +434,29 @@
       }
     },
     {
+      "id": "obj_94",
+      "type": "objective",
+      "section": "Godhuli",
+      "chapter": "3",
+      "chapter_name": "Bharat se Hum Kya Seekhe (भारत से हम क्या सीखें)",
+      "confidence": 0.85,
+      "raw_choice": "Gemini classification",
+      "question": "हड़प्पा क्या थे ?",
+      "prashna": "हड़प्पा क्या थे ?",
+      "options": {
+        "A": "ज्योतिषाचार्य",
+        "B": "खगोल वैज्ञानिक",
+        "C": "भूगर्भशास्त्री",
+        "D": "वनस्पति वैज्ञानिक"
+      },
+      "vikalpa": {
+        "A": "ज्योतिषाचार्य",
+        "B": "खगोल वैज्ञानिक",
+        "C": "भूगर्भशास्त्री",
+        "D": "वनस्पति वैज्ञानिक"
+      }
+    },
+    {
       "id": "short_3",
       "type": "short_answer",
       "section": "Godhuli",
@@ -460,6 +543,30 @@
       }
     },
     {
+      "id": "obj_30",
+      "type": "objective",
+      "section": "Godhuli",
+      "chapter": "3",
+      "chapter_name": "Bharat se Hum Kya Seekhe (भारत से हम क्या सीखें)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "'प्रत्न मानव' का अर्थ क्या है?",
+      "prashna": "'प्रत्न मानव' का अर्थ क्या है?",
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
+      "options": {
+        "A": "आधुनिक मानव",
+        "B": "मध्यकालीन मानव",
+        "C": "धार्मिक मानव",
+        "D": "प्राचीन मानव"
+      },
+      "vikalpa": {
+        "A": "आधुनिक मानव",
+        "B": "मध्यकालीन मानव",
+        "C": "धार्मिक मानव",
+        "D": "प्राचीन मानव"
+      }
+    },
+    {
       "id": "obj_47",
       "type": "objective",
       "section": "Godhuli",
@@ -482,6 +589,18 @@
         "C": "यतीन्द्र मिश्र ने",
         "D": "अमरकांत ने"
       }
+    },
+    {
+      "id": "short_3",
+      "type": "short_answer",
+      "section": "Godhuli",
+      "chapter": "3",
+      "chapter_name": "Bharat se Hum Kya Seekhe (भारत से हम क्या सीखें)",
+      "confidence": 0.98,
+      "raw_choice": "Gemini classification",
+      "question": "'वेदान्तियों का भी वेदान्ती' किसे कहा गया है और किसने कहा है?",
+      "prashna": "'वेदान्तियों का भी वेदान्ती' किसे कहा गया है और किसने कहा है?",
+      "instructions": "किन्हीं पाँच का उत्तर दें।"
     },
     {
       "id": "short_4",
