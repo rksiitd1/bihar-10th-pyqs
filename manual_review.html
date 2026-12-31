@@ -1106,7 +1106,7 @@ function initApp() {
 
     for (const q of qs) {
       q._subject = subj;
-      q._key = `${subj}::${q.file}::${q.index}`;
+      q._key = `${subj}::${q.file}::${q.index}${q.subquestion_key !== undefined ? `::${q.subquestion_key}` : ''}`;
       allQuestions.push(q);
     }
   }
@@ -1125,6 +1125,7 @@ function initApp() {
         subject: q._subject,
         file: q.file,
         index: q.index,
+        ...(q.subquestion_key !== undefined ? { subquestion_key: q.subquestion_key } : {}),
         status: 'pending'
       };
     }
@@ -1590,6 +1591,7 @@ function confirmClassification() {
     subject: q._subject,
     file: q.file,
     index: q.index,
+    ...(q.subquestion_key !== undefined ? { subquestion_key: q.subquestion_key } : {}),
     section: activeSelectedChapter.section || '',
     chapter: activeSelectedChapter.number,
     chapter_name: activeSelectedChapter.name_en,
@@ -1658,7 +1660,7 @@ function skipQuestion() {
 function resetCurrentQuestion() {
   if (activeIndex < 0) return;
   const q = allQuestions[activeIndex];
-  decisions[q._key] = { subject: q._subject, file: q.file, index: q.index, status: 'pending' };
+  decisions[q._key] = { subject: q._subject, file: q.file, index: q.index, ...(q.subquestion_key !== undefined ? { subquestion_key: q.subquestion_key } : {}), status: 'pending' };
   activeSelectedChapter = null;
   saveToStorage();
   updateGlobalStats();
@@ -1882,7 +1884,7 @@ document.getElementById('resumeFileInput').addEventListener('change', e => {
       const data = JSON.parse(ev.target.result);
       const list = data.classifications || [];
       for (const item of list) {
-        const key = `${item.subject}::${item.file}::${item.index}`;
+        const key = `${item.subject}::${item.file}::${item.index}${item.subquestion_key !== undefined ? `::${item.subquestion_key}` : ''}`;
         decisions[key] = item;
       }
       saveToStorage();

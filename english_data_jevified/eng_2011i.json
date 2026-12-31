@@ -156,6 +156,50 @@
             "4": "(iv) मार्था की आँखों का रंग क्या है?",
             "5": "(v) बीमारियों के कीटाणु कैसे पनपते हैं?",
             "6": "(vi) राधा की सहेली भगवान कृष्ण के पास क्यों दौड़ी?"
+        },
+        "sub_question_classifications": {
+            "6": {
+                "section": "Panorama",
+                "chapter": "12",
+                "chapter_name": "Thinner Than a Crescent",
+                "confidence": 0.97,
+                "raw_choice": "Panorama - 12. Thinner Than a Crescent (अर्धचंद्र से भी पतला)"
+            },
+            "2": {
+                "section": "Panorama",
+                "chapter": "14",
+                "chapter_name": "Koel",
+                "confidence": 1.0,
+                "raw_choice": "Panorama - 14. Koel (कोयल)"
+            },
+            "1": {
+                "section": "Panorama",
+                "chapter": "9",
+                "chapter_name": "God Made the Country",
+                "confidence": 0.97,
+                "raw_choice": "Panorama - 9. God Made the Country (ईश्वर ने देहात बनाया)"
+            },
+            "4": {
+                "section": "Panorama",
+                "chapter": "16",
+                "chapter_name": "Martha",
+                "confidence": 0.98,
+                "raw_choice": "Panorama - 16. Martha (मार्था)"
+            },
+            "3": {
+                "section": "Panorama",
+                "chapter": "10",
+                "chapter_name": "Ode on Solitude",
+                "confidence": 0.76,
+                "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)"
+            },
+            "5": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.33,
+                "raw_choice": "Grammar - 18. Translation (अनुवाद)"
+            }
         }
     },
     {
@@ -179,6 +223,36 @@
             "2": "(ii) अपनी बेटी का पत्र पढ़ने के बाद माँ ने क्या महसूस किया?",
             "3": "(iii) मिस्टर गेस्लर अपने व्यापार में सफल नहीं थे। क्यों?",
             "4": "(iv) क्या किसी की अच्छाई ने कभी आपको बहुत नीचा महसूस कराया है? व्याख्या करें।"
+        },
+        "sub_question_classifications": {
+            "4": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.11,
+                "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)"
+            },
+            "2": {
+                "section": "Panorama_Reader",
+                "chapter": "6",
+                "chapter_name": "Two Horizons",
+                "confidence": 0.96,
+                "raw_choice": "Panorama_Reader - 6. Two Horizons (दो क्षितिज)"
+            },
+            "3": {
+                "section": "Panorama_Reader",
+                "chapter": "4",
+                "chapter_name": "Quality",
+                "confidence": 1.0,
+                "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)"
+            },
+            "1": {
+                "section": "Panorama_Reader",
+                "chapter": "1",
+                "chapter_name": "January Night",
+                "confidence": 1.0,
+                "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+            }
         }
     },
     {
@@ -202,6 +276,36 @@
             "2": "(ii) मून के जूते कैसे दिखते थे?",
             "3": "(iii) मुन्नी ने हल्कू को बटाई खेती छोड़ने का सुझाव क्यों दिया?",
             "4": "(iv) एलर्जी से बचने का एक संभावित तरीका सुझाएं।"
+        },
+        "sub_question_classifications": {
+            "3": {
+                "section": "Panorama_Reader",
+                "chapter": "1",
+                "chapter_name": "January Night",
+                "confidence": 1.0,
+                "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+            },
+            "2": {
+                "section": "Panorama_Reader",
+                "chapter": "5",
+                "chapter_name": "Sun and Moon",
+                "confidence": 0.96,
+                "raw_choice": "Panorama_Reader - 5. Sun and Moon (सन एंड मून)"
+            },
+            "4": {
+                "section": "Panorama_Reader",
+                "chapter": "2",
+                "chapter_name": "Allergy",
+                "confidence": 0.97,
+                "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)"
+            },
+            "1": {
+                "section": "Panorama_Reader",
+                "chapter": "3",
+                "chapter_name": "The Bet",
+                "confidence": 0.97,
+                "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)"
+            }
         }
     },
     {

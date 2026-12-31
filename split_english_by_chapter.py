@@ -2,6 +2,7 @@ import os
 import json
 import re
 from typing import Dict, List, Any
+from english_subquestions import expand_english_subquestions
 
 
 def slugify(value: str) -> str:
@@ -27,7 +28,8 @@ def main() -> None:
     for year, items in data.items():
         if not isinstance(items, list):
             continue
-        for item in items:
+        for parent in items:
+          for item in expand_english_subquestions(parent):
             if not isinstance(item, dict):
                 continue
             section = item.get("section")

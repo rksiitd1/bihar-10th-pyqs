@@ -187,6 +187,36 @@
             "2": "कुछ युवा उससे मिलने क्यों आए?",
             "3": "अकुल्या मलाशा पर क्यों चिल्लाई?",
             "4": "जब पुरुषों ने लड़ना शुरू किया तो दोनों लड़कियों ने क्या किया?"
+        },
+        "sub_question_classifications": {
+            "1": {
+                "section": "Panorama",
+                "chapter": "6",
+                "chapter_name": "Once Upon a Time",
+                "confidence": 0.98,
+                "raw_choice": "Panorama - 6. Once Upon a Time (एक समय की बात है)"
+            },
+            "2": {
+                "section": "Panorama",
+                "chapter": "6",
+                "chapter_name": "Once Upon a Time",
+                "confidence": 0.59,
+                "raw_choice": "Panorama - 6. Once Upon a Time (एक समय की बात है)"
+            },
+            "3": {
+                "section": "Panorama",
+                "chapter": "8",
+                "chapter_name": "Little Girls Wiser than Men",
+                "confidence": 0.99,
+                "raw_choice": "Panorama - 8. Little Girls Wiser than Men (पुरुषों से अधिक समझदार छोटी लड़कियाँ)"
+            },
+            "4": {
+                "section": "Panorama",
+                "chapter": "8",
+                "chapter_name": "Little Girls Wiser than Men",
+                "confidence": 0.97,
+                "raw_choice": "Panorama - 8. Little Girls Wiser than Men (पुरुषों से अधिक समझदार छोटी लड़कियाँ)"
+            }
         }
     },
     {
@@ -234,6 +264,36 @@
             "2": "सुखी व्यक्ति कौन है?",
             "3": "आपको स्वास्थ्य और गुण कहाँ मिलते हैं?",
             "4": "पॉलीथिन बैग कब शोर करता है?"
+        },
+        "sub_question_classifications": {
+            "1": {
+                "section": "Panorama",
+                "chapter": "13",
+                "chapter_name": "The Empty Heart",
+                "confidence": 0.73,
+                "raw_choice": "Panorama - 13. The Empty Heart (रिक्त हृदय)"
+            },
+            "3": {
+                "section": "Panorama",
+                "chapter": "9",
+                "chapter_name": "God Made the Country",
+                "confidence": 0.88,
+                "raw_choice": "Panorama - 9. God Made the Country (ईश्वर ने देहात बनाया)"
+            },
+            "4": {
+                "section": "Panorama",
+                "chapter": "11",
+                "chapter_name": "Polythene Bag",
+                "confidence": 0.91,
+                "raw_choice": "Panorama - 11. Polythene Bag (पॉलिथीन बैग)"
+            },
+            "2": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.47,
+                "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)"
+            }
         }
     },
     {
@@ -253,6 +313,22 @@
         "anuprashna": {
             "1": "बैंकर शर्त पूरी करने से क्यों डर रहा था?",
             "2": "मिस्टर गेसलर अपने व्यापार में सफल क्यों नहीं हुए?"
+        },
+        "sub_question_classifications": {
+            "1": {
+                "section": "Panorama_Reader",
+                "chapter": "3",
+                "chapter_name": "The Bet",
+                "confidence": 1.0,
+                "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)"
+            },
+            "2": {
+                "section": "Panorama_Reader",
+                "chapter": "4",
+                "chapter_name": "Quality",
+                "confidence": 0.99,
+                "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)"
+            }
         }
     },
     {
@@ -276,6 +352,36 @@
             "2": "वकील को मारने के लिए बैंकर ने क्या किया?",
             "3": "'एलर्जी मार्च' क्या है? व्याख्या करें।",
             "4": "'जनवरी नाइट' (पूस की रात) कहानी में जबरा की भूमिका का विस्तार से वर्णन करें।"
+        },
+        "sub_question_classifications": {
+            "3": {
+                "section": "Panorama_Reader",
+                "chapter": "2",
+                "chapter_name": "Allergy",
+                "confidence": 0.94,
+                "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)"
+            },
+            "1": {
+                "section": "Panorama_Reader",
+                "chapter": "4",
+                "chapter_name": "Quality",
+                "confidence": 0.99,
+                "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)"
+            },
+            "4": {
+                "section": "Panorama_Reader",
+                "chapter": "1",
+                "chapter_name": "January Night",
+                "confidence": 1.0,
+                "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+            },
+            "2": {
+                "section": "Panorama_Reader",
+                "chapter": "3",
+                "chapter_name": "The Bet",
+                "confidence": 0.95,
+                "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)"
+            }
         }
     }
 ]

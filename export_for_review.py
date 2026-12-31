@@ -11,6 +11,7 @@ import json
 sys.stdout.reconfigure(encoding='utf-8')
 
 import chapter_config
+from english_subquestions import get_english_children
 
 def main():
     subjects = ["mathematics", "science", "social_science", "english", "hindi", "sanskrit"]
@@ -69,6 +70,24 @@ def main():
             export["corpus_total"] += len(questions)
             
             for i, q in enumerate(questions):
+                if subj == "english" and isinstance(q.get("sub_question_classifications"), dict):
+                    child_map = q["sub_question_classifications"]
+                    for child in get_english_children(q):
+                        meta = child_map.get(child["key"], {})
+                        child_chapter = str(meta.get("chapter", "UNCLASSIFIED")).strip()
+                        if child_chapter.upper() not in ("UNCLASSIFIED", "UNKNOWN", "", "NONE"):
+                            continue
+                        subj_questions.append({
+                            "file": fname, "index": i, "subquestion_key": child["key"],
+                            "parent_id": q.get("id", ""), "year": year,
+                            "id": f"{q.get('id', '')}__sub_{child['key']}",
+                            "type": q.get("type", ""), "question": child["question"],
+                            "prashna": child["prashna"], "context": q.get("context", ""),
+                            "instructions": q.get("instructions", ""),
+                            "confidence": float(meta.get("confidence", 0.0)),
+                            "raw_choice": meta.get("raw_choice", ""),
+                        })
+                    continue
                 ch = str(q.get("chapter", "")).strip()
                 if ch.upper() in ("UNCLASSIFIED", "UNKNOWN", "", "NONE"):
                     entry = {

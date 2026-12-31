@@ -175,6 +175,36 @@
             "2": "कथावाचक शनिवार और रविवार को क्या करता है?",
             "3": "गिल्लू कैसे सूचित करता था कि वह भूखा है?",
             "4": "अलेक्जेंडर एरिस ने अपनी माँ की ओर से नोबेल शांति पुरस्कार क्यों स्वीकार किया?"
+        },
+        "sub_question_classifications": {
+            "1": {
+                "section": "Panorama",
+                "chapter": "1",
+                "chapter_name": "The Pace for Living",
+                "confidence": 0.97,
+                "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)"
+            },
+            "2": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.44,
+                "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)"
+            },
+            "4": {
+                "section": "Panorama",
+                "chapter": "5",
+                "chapter_name": "Acceptance Speech",
+                "confidence": 0.99,
+                "raw_choice": "Panorama - 5. Acceptance Speech (स्वीकृति भाषण)"
+            },
+            "3": {
+                "section": "Panorama",
+                "chapter": "3",
+                "chapter_name": "Gillu",
+                "confidence": 0.94,
+                "raw_choice": "Panorama - 3. Gillu (गिल्लू)"
+            }
         }
     },
     {
@@ -220,6 +250,29 @@
             "1": "पक्षी किससे डरे हुए हैं? व्याख्या करें।",
             "2": "पॉलीथीन बैग हमारे पर्यावरण को कैसे प्रदूषित करता है?",
             "3": "क्या आपको लगता है कि कोयल सच्चे प्यार का प्रतीक है?"
+        },
+        "sub_question_classifications": {
+            "1": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.3,
+                "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)"
+            },
+            "3": {
+                "section": "Panorama",
+                "chapter": "14",
+                "chapter_name": "Koel",
+                "confidence": 0.97,
+                "raw_choice": "Panorama - 14. Koel (कोयल)"
+            },
+            "2": {
+                "section": "Panorama",
+                "chapter": "11",
+                "chapter_name": "Polythene Bag",
+                "confidence": 0.95,
+                "raw_choice": "Panorama - 11. Polythene Bag (पॉलिथीन बैग)"
+            }
         }
     },
     {
@@ -239,6 +292,22 @@
         "anuprashna": {
             "1": "शर्त के नियम और शर्तें क्या थीं? क्या आप उन्हें उचित समझते हैं?",
             "2": "मिस्टर गेस्लर की कार्यशैली अनूठी थी। क्यों?"
+        },
+        "sub_question_classifications": {
+            "1": {
+                "section": "Panorama_Reader",
+                "chapter": "3",
+                "chapter_name": "The Bet",
+                "confidence": 0.96,
+                "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)"
+            },
+            "2": {
+                "section": "Panorama_Reader",
+                "chapter": "4",
+                "chapter_name": "Quality",
+                "confidence": 0.99,
+                "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)"
+            }
         }
     },
     {
@@ -262,6 +331,36 @@
             "2": "कुछ विशेष बीमारियों के नाम बताएं जो मौसम परिवर्तन के कारण होती हैं?",
             "3": "मिस्टर गेस्लर कौन थे? लेखक उन्हें कैसे जानता था?",
             "4": "क्या आपको लगता है कि छोटे बच्चों को भी विशेष रूप से वयस्कों के लिए तैयार की गई पार्टी में शामिल होने का अधिकार होना चाहिए? क्यों नहीं? कारण बताएं।"
+        },
+        "sub_question_classifications": {
+            "1": {
+                "section": "Panorama_Reader",
+                "chapter": "3",
+                "chapter_name": "The Bet",
+                "confidence": 0.94,
+                "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)"
+            },
+            "3": {
+                "section": "Panorama_Reader",
+                "chapter": "4",
+                "chapter_name": "Quality",
+                "confidence": 0.99,
+                "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)"
+            },
+            "2": {
+                "section": "Panorama_Reader",
+                "chapter": "2",
+                "chapter_name": "Allergy",
+                "confidence": 0.51,
+                "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)"
+            },
+            "4": {
+                "section": "Panorama_Reader",
+                "chapter": "5",
+                "chapter_name": "Sun and Moon",
+                "confidence": 0.5,
+                "raw_choice": "Panorama_Reader - 5. Sun and Moon (सन एंड मून)"
+            }
         }
     }
 ]

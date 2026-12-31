@@ -220,6 +220,29 @@
             "1": "एक माँ बिछुआ (nettles) और बेलें खोज रही है। वह कौन है? वह ऐसी चीजें क्यों खोज रही है?",
             "2": "कवि की मनोदशा स्पष्ट करें जब वह कहता है \"बीते युग की झाड़ी के पास हमारे दिल थम गए थे\"",
             "3": "निम्नलिखित पंक्तियों की व्याख्या करें: \"आधे भरे हुए बटुए में कुछ भी गलत नहीं है।\" \"यह हृदय का खालीपन ही है जो अभिशाप है।\""
+        },
+        "sub_question_classifications": {
+            "2": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.24,
+                "raw_choice": "Panorama - 9. God Made the Country (ईश्वर ने देहात बनाया)"
+            },
+            "1": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.2,
+                "raw_choice": "Panorama - 3. Gillu (गिल्लू)"
+            },
+            "3": {
+                "section": "Panorama",
+                "chapter": "13",
+                "chapter_name": "The Empty Heart",
+                "confidence": 0.76,
+                "raw_choice": "Panorama - 13. The Empty Heart (रिक्त हृदय)"
+            }
         }
     },
     {
@@ -265,6 +288,36 @@
             "2": "बदलते मौसम के कारण होने वाली कुछ विशेष बीमारियों के नाम बताएं।",
             "3": "शर्त (bet) के नियमों और शर्तों के बारे में आप क्या सोचते हैं?",
             "4": "कहानी \"जनवरी की रात\" (पूस की रात) में जबरा की भूमिका पर प्रकाश डालें।"
+        },
+        "sub_question_classifications": {
+            "2": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.36,
+                "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)"
+            },
+            "1": {
+                "section": "Panorama_Reader",
+                "chapter": "6",
+                "chapter_name": "Two Horizons",
+                "confidence": 0.76,
+                "raw_choice": "Panorama_Reader - 6. Two Horizons (दो क्षितिज)"
+            },
+            "3": {
+                "section": "Panorama_Reader",
+                "chapter": "3",
+                "chapter_name": "The Bet",
+                "confidence": 0.91,
+                "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)"
+            },
+            "4": {
+                "section": "Panorama_Reader",
+                "chapter": "1",
+                "chapter_name": "January Night",
+                "confidence": 1.0,
+                "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+            }
         }
     }
 ]

@@ -175,6 +175,36 @@
             "2": "क्या कथावाचक सुश्री ग्रीन को पारिस्थितिकी (ecology) के बारे में कुछ करने के लिए राजी करने में सफल रहा?",
             "3": "लेखक खुद को एक विचारक के रूप में कैसे वर्गीकृत करता है?",
             "4": "गिल्लू का पसंदीदा भोजन क्या था? भूखा होने पर गिल्लू कैसे सूचित करता था?"
+        },
+        "sub_question_classifications": {
+            "3": {
+                "section": "Panorama",
+                "chapter": "1",
+                "chapter_name": "The Pace for Living",
+                "confidence": 0.9,
+                "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)"
+            },
+            "4": {
+                "section": "Panorama",
+                "chapter": "3",
+                "chapter_name": "Gillu",
+                "confidence": 0.98,
+                "raw_choice": "Panorama - 3. Gillu (गिल्लू)"
+            },
+            "1": {
+                "section": "Panorama",
+                "chapter": "7",
+                "chapter_name": "The Unity of Indian Culture",
+                "confidence": 1.0,
+                "raw_choice": "Panorama - 7. The Unity of Indian Culture (भारतीय संस्कृति की एकता)"
+            },
+            "2": {
+                "section": "Panorama",
+                "chapter": "2",
+                "chapter_name": "Me and the Ecology Bit",
+                "confidence": 0.99,
+                "raw_choice": "Panorama - 2. Me and the Ecology Bit (मैं और पारिस्थितिकी का अंश)"
+            }
         }
     },
     {
@@ -222,6 +252,36 @@
             "2": "कविता में 'सिल्वर पिचर' (Silver Pitcher) किसका प्रतीक है?",
             "3": "राधा की सखी भगवान कृष्ण के पास क्यों जाती है?",
             "4": "कुली की सांस क्यों फूल रही है?"
+        },
+        "sub_question_classifications": {
+            "3": {
+                "section": "Panorama",
+                "chapter": "12",
+                "chapter_name": "Thinner Than a Crescent",
+                "confidence": 0.98,
+                "raw_choice": "Panorama - 12. Thinner Than a Crescent (अर्धचंद्र से भी पतला)"
+            },
+            "4": {
+                "section": "Panorama",
+                "chapter": "15",
+                "chapter_name": "The Sleeping Porter",
+                "confidence": 0.93,
+                "raw_choice": "Panorama - 15. The Sleeping Porter (सोता हुआ कुली)"
+            },
+            "2": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.44,
+                "raw_choice": "Panorama - 13. The Empty Heart (रिक्त हृदय)"
+            },
+            "1": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.3,
+                "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)"
+            }
         }
     },
     {
@@ -241,6 +301,22 @@
         "anuprashna": {
             "1": "माँ और उसकी बेटी के बीच के बंधन पर टिप्पणी करें।",
             "2": "\"जानवरों में भी मानवीय भावनाओं को समझने की क्षमता होती है।\" 'जनवरी की रात' (January Night) कहानी में जबरा की भूमिका को ध्यान में रखते हुए इस कथन की विस्तार से व्याख्या करें।"
+        },
+        "sub_question_classifications": {
+            "1": {
+                "section": "Panorama_Reader",
+                "chapter": "6",
+                "chapter_name": "Two Horizons",
+                "confidence": 0.67,
+                "raw_choice": "Panorama_Reader - 6. Two Horizons (दो क्षितिज)"
+            },
+            "2": {
+                "section": "Panorama_Reader",
+                "chapter": "1",
+                "chapter_name": "January Night",
+                "confidence": 1.0,
+                "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+            }
         }
     },
     {
@@ -264,6 +340,36 @@
             "2": "बेटी ने अपनी माँ से क्या सीखा?",
             "3": "सूरज और चाँद (Sun and Moon) ने दोपहर में क्या देखा?",
             "4": "क्या कभी किसी की अच्छाई ने आपको बहुत नीचा महसूस कराया है? संक्षेप में इसकी व्याख्या करें।"
+        },
+        "sub_question_classifications": {
+            "4": {
+                "section": "Grammar",
+                "chapter": "20",
+                "chapter_name": "Paragraph and Essay Writing",
+                "confidence": 0.55,
+                "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)"
+            },
+            "1": {
+                "section": "Panorama_Reader",
+                "chapter": "1",
+                "chapter_name": "January Night",
+                "confidence": 0.99,
+                "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+            },
+            "2": {
+                "section": "Panorama_Reader",
+                "chapter": "6",
+                "chapter_name": "Two Horizons",
+                "confidence": 0.69,
+                "raw_choice": "Panorama_Reader - 6. Two Horizons (दो क्षितिज)"
+            },
+            "3": {
+                "section": "Panorama_Reader",
+                "chapter": "5",
+                "chapter_name": "Sun and Moon",
+                "confidence": 0.95,
+                "raw_choice": "Panorama_Reader - 5. Sun and Moon (सन एंड मून)"
+            }
         }
     }
 ]

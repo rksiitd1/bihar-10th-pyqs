@@ -1,4 +1,19 @@
 {
+  "2011": [
+    {
+      "id": "short_answer_3__sub_4",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "2",
+      "chapter_name": "Allergy",
+      "confidence": 0.97,
+      "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)",
+      "question": "(iv) Suggest a possible way to avoid allergy.",
+      "prashna": "(iv) एलर्जी से बचने का एक संभावित तरीका सुझाएं।",
+      "parent_id": "short_answer_3",
+      "subquestion_key": "4"
+    }
+  ],
   "2013": [
     {
       "id": "short_answer_3",
@@ -10,6 +25,51 @@
       "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)",
       "question": "Answer any two of the questions given below in about 50 words: (i) What is allergy march? Explain (ii) What did the banker do to know that the lawyer had escaped? (iii) Who was Mr. Gessler? How did the author know him? (iv) 'It was only your existence inside me that made me laugh. Why does the daughter say so? Why does she mean by laugh on\"?",
       "prashna": "नीचे दिए गए प्रश्नों में से किन्हीं दो के उत्तर लगभग 50 शब्दों में दें: (i) एलर्जी मार्च क्या है? व्याख्या करें (ii) बैंकर ने यह जानने के लिए क्या किया कि वकील भाग गया था? (iii) श्री गेस्लर कौन थे? लेखक उन्हें कैसे जानता था? (iv) 'यह केवल मेरे भीतर तुम्हारा अस्तित्व था जिसने मुझे हंसाया।' बेटी ऐसा क्यों कहती है? 'हंसने' से उसका क्या मतलब है?"
+    }
+  ],
+  "2014": [
+    {
+      "id": "short_3__sub_2",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "2",
+      "chapter_name": "Allergy",
+      "confidence": 0.94,
+      "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)",
+      "question": "Suggest a few possible ways to avoid allergy.",
+      "prashna": "एलर्जी से बचने के कुछ संभावित उपाय सुझाएं।",
+      "parent_id": "short_3",
+      "subquestion_key": "2"
+    }
+  ],
+  "2016": [
+    {
+      "id": "short_3__sub_3",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "2",
+      "chapter_name": "Allergy",
+      "confidence": 0.94,
+      "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)",
+      "question": "What is 'Allergy March'? Explain.",
+      "prashna": "'एलर्जी मार्च' क्या है? व्याख्या करें।",
+      "parent_id": "short_3",
+      "subquestion_key": "3"
+    }
+  ],
+  "2017": [
+    {
+      "id": "short_answer_3__sub_2",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "2",
+      "chapter_name": "Allergy",
+      "confidence": 0.51,
+      "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)",
+      "question": "Name some particular diseases which are caused due to change of weather?",
+      "prashna": "कुछ विशेष बीमारियों के नाम बताएं जो मौसम परिवर्तन के कारण होती हैं?",
+      "parent_id": "short_answer_3",
+      "subquestion_key": "2"
     }
   ],
   "2018": [
@@ -142,6 +202,19 @@
         "C": "चार",
         "D": "पाँच"
       }
+    },
+    {
+      "id": "short_1__sub_f",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "2",
+      "chapter_name": "Allergy",
+      "confidence": 0.91,
+      "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)",
+      "question": "How can allergy be treated?",
+      "prashna": "एलर्जी का इलाज कैसे किया जा सकता है?",
+      "parent_id": "short_1",
+      "subquestion_key": "f"
     },
     {
       "id": "obj_36",

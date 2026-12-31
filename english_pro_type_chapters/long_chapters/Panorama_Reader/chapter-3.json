@@ -23,6 +23,34 @@
       "raw_choice": "",
       "question": "Answer any one of the following questions: i) Why was the Banker afraid of honouring the Bet? ii) Mr. Gessler was not successful in his trade, why?",
       "prashna": "निम्नलिखित में से किसी एक प्रश्न का उत्तर दें: i) बैंकर शर्त को निभाने से क्यों डर रहा था? ii) श्री गेसलर अपने व्यापार में सफल क्यों नहीं थे?"
+    },
+    {
+      "id": "long_2__sub_1",
+      "type": "long_answer",
+      "section": "Panorama_Reader",
+      "chapter": "3",
+      "chapter_name": "The Bet",
+      "confidence": 1.0,
+      "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)",
+      "question": "Why was the Banker afraid of honouring the bet?",
+      "prashna": "बैंकर शर्त पूरी करने से क्यों डर रहा था?",
+      "parent_id": "long_2",
+      "subquestion_key": "1"
+    }
+  ],
+  "2017": [
+    {
+      "id": "long_answer_2__sub_1",
+      "type": "long_answer",
+      "section": "Panorama_Reader",
+      "chapter": "3",
+      "chapter_name": "The Bet",
+      "confidence": 0.96,
+      "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)",
+      "question": "What were the terms and conditions of bet? Do you think them proper?",
+      "prashna": "शर्त के नियम और शर्तें क्या थीं? क्या आप उन्हें उचित समझते हैं?",
+      "parent_id": "long_answer_2",
+      "subquestion_key": "1"
     }
   ]
 }

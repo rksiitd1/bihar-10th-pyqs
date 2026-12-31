@@ -1,4 +1,19 @@
 {
+  "2011": [
+    {
+      "id": "short_answer_3__sub_1",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "3",
+      "chapter_name": "The Bet",
+      "confidence": 0.97,
+      "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)",
+      "question": "(i) What did the banker do to kill the lawyer?",
+      "prashna": "(i) वकील को मारने के लिए बैंकर ने क्या किया?",
+      "parent_id": "short_answer_3",
+      "subquestion_key": "1"
+    }
+  ],
   "2013": [
     {
       "id": "short_answer_1_2",
@@ -12,6 +27,49 @@
       "prashna": "शर्त के नियम और शर्तें क्या थीं?"
     }
   ],
+  "2014": [
+    {
+      "id": "short_4__sub_2",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "3",
+      "chapter_name": "The Bet",
+      "confidence": 0.95,
+      "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)",
+      "question": "What did the banker do to kill the lawyer?",
+      "prashna": "बैंक मैनेजर ने वकील को मारने के लिए क्या किया?",
+      "parent_id": "short_4",
+      "subquestion_key": "2"
+    },
+    {
+      "id": "short_answer_3__sub_3",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "3",
+      "chapter_name": "The Bet",
+      "confidence": 0.91,
+      "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)",
+      "question": "What do you think about the terms and conditions of the bet?",
+      "prashna": "शर्त (bet) के नियमों और शर्तों के बारे में आप क्या सोचते हैं?",
+      "parent_id": "short_answer_3",
+      "subquestion_key": "3"
+    }
+  ],
+  "2016": [
+    {
+      "id": "short_3__sub_2",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "3",
+      "chapter_name": "The Bet",
+      "confidence": 0.95,
+      "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)",
+      "question": "What did the Banker do to kill the lawyer?",
+      "prashna": "वकील को मारने के लिए बैंकर ने क्या किया?",
+      "parent_id": "short_3",
+      "subquestion_key": "2"
+    }
+  ],
   "2017": [
     {
       "id": "short_3",
@@ -23,6 +81,34 @@
       "raw_choice": "",
       "question": "Answer any two of the following questions: (i) What did the banker do to kill the lawyer? (ii) Name some particular diseases which are caused due to change of weather? (iii) Who was Mr. Gessler? How did the author know him? (iv) Do you think young children should also have rights to amend the party's rights?",
       "prashna": "निम्नलिखित में से किसी दो प्रश्न का उत्तर दीजिए: (i) बैंकर ने वकील को मारने के लिए क्या किया? (ii) मौसम परिवर्तन के कारण होने वाली कुछ विशेष बीमारियों के नाम बताइए। (iii) श्री गेसलर कौन थे? लेखक उन्हें कैसे जानता था? (iv) क्या आप सोचते हैं कि छोटे बच्चों को पार्टी के अधिकार संशोधित करने का अधिकार भी होना चाहिए?"
+    },
+    {
+      "id": "short_answer_3__sub_1",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "3",
+      "chapter_name": "The Bet",
+      "confidence": 0.94,
+      "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)",
+      "question": "What did the banker do to kill the lawyer?",
+      "prashna": "वकील को मारने के लिए बैंकर ने क्या किया?",
+      "parent_id": "short_answer_3",
+      "subquestion_key": "1"
+    }
+  ],
+  "2018": [
+    {
+      "id": "short_1__sub_vii",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "3",
+      "chapter_name": "The Bet",
+      "confidence": 0.6,
+      "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)",
+      "question": "What made the banker weep?",
+      "prashna": "बैंकर को किस बात ने रुला दिया?",
+      "parent_id": "short_1",
+      "subquestion_key": "vii"
     }
   ],
   "2021": [

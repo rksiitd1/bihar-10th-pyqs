@@ -97,6 +97,19 @@ def main():
             new_chapter = item.get("chapter")
             new_chapter_name = item.get("chapter_name", "")
 
+            subquestion_key = item.get("subquestion_key")
+            if subj == "english" and subquestion_key is not None:
+                annotations = q.setdefault("sub_question_classifications", {})
+                annotations[str(subquestion_key)] = {
+                    "section": new_section or "UNCLASSIFIED",
+                    "chapter": str(new_chapter) if new_chapter is not None else "UNCLASSIFIED",
+                    "chapter_name": new_chapter_name or "UNCLASSIFIED",
+                    "confidence": 1.0,
+                    "raw_choice": f"manual_review::{new_chapter_name}",
+                }
+                applied_count += 1
+                continue
+
             # Update question metadata
             if is_multi:
                 q["section"] = new_section or "UNCLASSIFIED"

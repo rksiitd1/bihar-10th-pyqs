@@ -1,6 +1,32 @@
 {
   "2011": [
     {
+      "id": "short_answer_2__sub_1",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "1",
+      "chapter_name": "January Night",
+      "confidence": 1.0,
+      "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)",
+      "question": "(i) Sketch the character of Halku.",
+      "prashna": "(i) हल्कू का चरित्र चित्रण करें।",
+      "parent_id": "short_answer_2",
+      "subquestion_key": "1"
+    },
+    {
+      "id": "short_answer_3__sub_3",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "1",
+      "chapter_name": "January Night",
+      "confidence": 1.0,
+      "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)",
+      "question": "(iii) Why did Munni suggested Halku to give up tenant farming?",
+      "prashna": "(iii) मुन्नी ने हल्कू को बटाई खेती छोड़ने का सुझाव क्यों दिया?",
+      "parent_id": "short_answer_3",
+      "subquestion_key": "3"
+    },
+    {
       "id": "short_answer_4_2",
       "type": "short_answer",
       "section": "Panorama_Reader",
@@ -40,6 +66,19 @@
   ],
   "2014": [
     {
+      "id": "short_4__sub_3",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "1",
+      "chapter_name": "January Night",
+      "confidence": 0.89,
+      "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)",
+      "question": "Suppose you are Munni. The landlord comes to your house and asks you to pay the rent. What will you do then?",
+      "prashna": "मान लीजिए आप मुन्नी हैं। मकान मालिक आपके घर आता है और आपसे किराया मांगता है। तब आप क्या करेंगे?",
+      "parent_id": "short_4",
+      "subquestion_key": "3"
+    },
+    {
       "id": "short_answer_1_2",
       "type": "short_answer",
       "section": "Panorama_Reader",
@@ -49,6 +88,88 @@
       "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)",
       "question": "Wrote a few lines from the text which highlights the plight of women and the depressed class.",
       "prashna": "पाठ से कुछ पंक्तियाँ लिखें जो महिलाओं और दलित वर्ग की दुर्दशा पर प्रकाश डालती हैं।"
+    },
+    {
+      "id": "short_answer_3__sub_4",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "1",
+      "chapter_name": "January Night",
+      "confidence": 1.0,
+      "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)",
+      "question": "Focus the role of Jabra in the story \"January Night.\"",
+      "prashna": "कहानी \"जनवरी की रात\" (पूस की रात) में जबरा की भूमिका पर प्रकाश डालें।",
+      "parent_id": "short_answer_3",
+      "subquestion_key": "4"
+    }
+  ],
+  "2015": [
+    {
+      "id": "long_answer_1__sub_2",
+      "type": "long_answer",
+      "section": "Panorama_Reader",
+      "chapter": "1",
+      "chapter_name": "January Night",
+      "confidence": 1.0,
+      "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)",
+      "question": "\"Animals also possess the ability to understand human feeling.\" Elaborate this statement, keeping in view the role of Jabra in the story 'January Night'.",
+      "prashna": "\"पशु भी मानवीय भावनाओं को समझने की क्षमता रखते हैं।\" इस कथन को विस्तार से समझाइए, 'जनवरी नाइट' कहानी में जबरा की भूमिका को ध्यान में रखते हुए।",
+      "parent_id": "long_answer_1",
+      "subquestion_key": "2"
+    },
+    {
+      "id": "short_answer_8__sub_1",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "1",
+      "chapter_name": "January Night",
+      "confidence": 0.99,
+      "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)",
+      "question": "How were Halku's crops destroyed ?",
+      "prashna": "हल्कू की फसल कैसे नष्ट हो गई?",
+      "parent_id": "short_answer_8",
+      "subquestion_key": "1"
+    },
+    {
+      "id": "long_answer_2__sub_2",
+      "type": "long_answer",
+      "section": "Panorama_Reader",
+      "chapter": "1",
+      "chapter_name": "January Night",
+      "confidence": 1.0,
+      "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)",
+      "question": "\"Animals also possess the ability to understand human feeling.\" Elaborate this statement, keeping in view the role of Jabra in the story 'January Night'.",
+      "prashna": "\"जानवरों में भी मानवीय भावनाओं को समझने की क्षमता होती है।\" 'जनवरी की रात' (January Night) कहानी में जबरा की भूमिका को ध्यान में रखते हुए इस कथन की विस्तार से व्याख्या करें।",
+      "parent_id": "long_answer_2",
+      "subquestion_key": "2"
+    },
+    {
+      "id": "short_answer_3__sub_1",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "1",
+      "chapter_name": "January Night",
+      "confidence": 0.99,
+      "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)",
+      "question": "How were Halku's crops destroyed?",
+      "prashna": "हल्कू की फसलें कैसे नष्ट हुईं?",
+      "parent_id": "short_answer_3",
+      "subquestion_key": "1"
+    }
+  ],
+  "2016": [
+    {
+      "id": "short_3__sub_4",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "1",
+      "chapter_name": "January Night",
+      "confidence": 1.0,
+      "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)",
+      "question": "Elaborate the role of Jabra in the story 'January Night'.",
+      "prashna": "'जनवरी नाइट' (पूस की रात) कहानी में जबरा की भूमिका का विस्तार से वर्णन करें।",
+      "parent_id": "short_3",
+      "subquestion_key": "4"
     }
   ],
   "2018": [

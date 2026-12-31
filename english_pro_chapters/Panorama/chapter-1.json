@@ -1,4 +1,60 @@
 {
+  "2014": [
+    {
+      "id": "short_1__sub_1",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "1",
+      "chapter_name": "The Pace for Living",
+      "confidence": 0.91,
+      "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)",
+      "question": "Write few sentences about the elderly corn merchant.",
+      "prashna": "बुजुर्ग अनाज व्यापारी के बारे में कुछ वाक्य लिखिए।",
+      "parent_id": "short_1",
+      "subquestion_key": "1"
+    },
+    {
+      "id": "short_1__sub_2",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "1",
+      "chapter_name": "The Pace for Living",
+      "confidence": 0.5,
+      "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)",
+      "question": "Why did Mr. Johnson think that the narrator did not follow the principle of walking?",
+      "prashna": "मिस्टर जॉनसन को ऐसा क्यों लगा कि कथावाचक ने पैदल चलने के सिद्धांत का पालन नहीं किया?",
+      "parent_id": "short_1",
+      "subquestion_key": "2"
+    }
+  ],
+  "2015": [
+    {
+      "id": "short_answer_6__sub_3",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "1",
+      "chapter_name": "The Pace for Living",
+      "confidence": 0.93,
+      "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)",
+      "question": "How does the writer classify himself as a thinker ?",
+      "prashna": "लेखक स्वयं को चिंतक के रूप में कैसे वर्गीकृत करता है?",
+      "parent_id": "short_answer_6",
+      "subquestion_key": "3"
+    },
+    {
+      "id": "short_answer_1__sub_3",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "1",
+      "chapter_name": "The Pace for Living",
+      "confidence": 0.9,
+      "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)",
+      "question": "How does the writer classify himself as a thinker?",
+      "prashna": "लेखक खुद को एक विचारक के रूप में कैसे वर्गीकृत करता है?",
+      "parent_id": "short_answer_1",
+      "subquestion_key": "3"
+    }
+  ],
   "2017": [
     {
       "id": "short_1",
@@ -10,6 +66,19 @@
       "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)",
       "question": "Answer any two of the following questions in about 30 words each: (i) In which situation does the writer find himself in the cinema? (ii) What does the narrator do on Saturday and Sunday? (iii) How would Gillu inform that he was hungry? (iv) Why did Alexander Aris accepted the Novel Peace Prize on behalf of his mother?",
       "prashna": "निम्नलिखित में से किसी दो प्रश्न का लगभग 30 शब्दों में उत्तर दीजिए: (i) सिनेमा में लेखक खुद को किस स्थिति में पाता है? (ii) लेखक शनिवार और रविवार को क्या करता है? (iii) गिल्लू कैसे बताता था कि उसे भूख लगी है? (iv) अलेक्जेंडर अरिस ने अपनी माँ की ओर से नोबेल शांति पुरस्कार क्यों स्वीकार किया?"
+    },
+    {
+      "id": "short_answer_1__sub_1",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "1",
+      "chapter_name": "The Pace for Living",
+      "confidence": 0.97,
+      "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)",
+      "question": "In which situation does the writer find himself in the cinema?",
+      "prashna": "सिनेमा में लेखक खुद को किस स्थिति में पाता है?",
+      "parent_id": "short_answer_1",
+      "subquestion_key": "1"
     }
   ],
   "2018": [
@@ -280,6 +349,19 @@
         "C": "नृत्य कार्यक्रम",
         "D": "गायन प्रतियोगिता"
       }
+    },
+    {
+      "id": "short_1__sub_a",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "1",
+      "chapter_name": "The Pace for Living",
+      "confidence": 0.96,
+      "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)",
+      "question": "Who was the chief character in the play 'Hutchinson Watched'?",
+      "prashna": "'हचिंसन वॉच्ड' नाटक में मुख्य पात्र कौन था?",
+      "parent_id": "short_1",
+      "subquestion_key": "a"
     },
     {
       "id": "obj_12",

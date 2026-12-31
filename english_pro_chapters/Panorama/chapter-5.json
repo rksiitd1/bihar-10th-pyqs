@@ -12,6 +12,21 @@
       "prashna": "निम्नलिखित का उत्तर लगभग 80 शब्दों में दें: एलेक्जेंडर एरिस ने अपनी माँ की ओर से नोबेल शांति पुरस्कार क्यों स्वीकार किया था?"
     }
   ],
+  "2017": [
+    {
+      "id": "short_answer_1__sub_4",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "5",
+      "chapter_name": "Acceptance Speech",
+      "confidence": 0.99,
+      "raw_choice": "Panorama - 5. Acceptance Speech (स्वीकृति भाषण)",
+      "question": "Why did Alexander Aris accepted the Novel Peace Prize on behalf of his mother?",
+      "prashna": "अलेक्जेंडर एरिस ने अपनी माँ की ओर से नोबेल शांति पुरस्कार क्यों स्वीकार किया?",
+      "parent_id": "short_answer_1",
+      "subquestion_key": "4"
+    }
+  ],
   "2018": [
     {
       "id": "obj_9",
@@ -58,6 +73,19 @@
         "C": "जॉन लेक्सौ",
         "D": "लियो टॉल्स्टॉय"
       }
+    },
+    {
+      "id": "short_1__sub_ii",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "5",
+      "chapter_name": "Acceptance Speech",
+      "confidence": 0.98,
+      "raw_choice": "Panorama - 5. Acceptance Speech (स्वीकृति भाषण)",
+      "question": "What does Aris say about the fight going on in Rangoon?",
+      "prashna": "रंगून में चल रही लड़ाई के बारे में एरिस क्या कहते हैं?",
+      "parent_id": "short_1",
+      "subquestion_key": "ii"
     },
     {
       "id": "obj_9",

@@ -145,6 +145,22 @@
       "anuprashna": {
         "1": "माँ और पुत्री के बीच के संबंध पर टिप्पणी कीजिए।",
         "2": "\"पशु भी मानवीय भावनाओं को समझने की क्षमता रखते हैं।\" इस कथन को विस्तार से समझाइए, 'जनवरी नाइट' कहानी में जबरा की भूमिका को ध्यान में रखते हुए।"
+      },
+      "sub_question_classifications": {
+        "2": {
+          "section": "Panorama_Reader",
+          "chapter": "1",
+          "chapter_name": "January Night",
+          "confidence": 1.0,
+          "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+        },
+        "1": {
+          "section": "Panorama_Reader",
+          "chapter": "6",
+          "chapter_name": "Two Horizons",
+          "confidence": 0.81,
+          "raw_choice": "Panorama_Reader - 6. Two Horizons (दो क्षितिज)"
+        }
       }
     },
     {
@@ -185,6 +201,22 @@
       "anuprashna": {
         "1": "माँ और उसकी बेटी के बीच के बंधन पर टिप्पणी करें।",
         "2": "\"जानवरों में भी मानवीय भावनाओं को समझने की क्षमता होती है।\" 'जनवरी की रात' (January Night) कहानी में जबरा की भूमिका को ध्यान में रखते हुए इस कथन की विस्तार से व्याख्या करें।"
+      },
+      "sub_question_classifications": {
+        "1": {
+          "section": "Panorama_Reader",
+          "chapter": "6",
+          "chapter_name": "Two Horizons",
+          "confidence": 0.67,
+          "raw_choice": "Panorama_Reader - 6. Two Horizons (दो क्षितिज)"
+        },
+        "2": {
+          "section": "Panorama_Reader",
+          "chapter": "1",
+          "chapter_name": "January Night",
+          "confidence": 1.0,
+          "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+        }
       }
     }
   ],
@@ -249,6 +281,22 @@
       "anuprashna": {
         "1": "बैंकर शर्त पूरी करने से क्यों डर रहा था?",
         "2": "मिस्टर गेसलर अपने व्यापार में सफल क्यों नहीं हुए?"
+      },
+      "sub_question_classifications": {
+        "1": {
+          "section": "Panorama_Reader",
+          "chapter": "3",
+          "chapter_name": "The Bet",
+          "confidence": 1.0,
+          "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)"
+        },
+        "2": {
+          "section": "Panorama_Reader",
+          "chapter": "4",
+          "chapter_name": "Quality",
+          "confidence": 0.99,
+          "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)"
+        }
       }
     }
   ],
@@ -313,6 +361,22 @@
       "anuprashna": {
         "1": "शर्त के नियम और शर्तें क्या थीं? क्या आप उन्हें उचित समझते हैं?",
         "2": "मिस्टर गेस्लर की कार्यशैली अनूठी थी। क्यों?"
+      },
+      "sub_question_classifications": {
+        "1": {
+          "section": "Panorama_Reader",
+          "chapter": "3",
+          "chapter_name": "The Bet",
+          "confidence": 0.96,
+          "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)"
+        },
+        "2": {
+          "section": "Panorama_Reader",
+          "chapter": "4",
+          "chapter_name": "Quality",
+          "confidence": 0.99,
+          "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)"
+        }
       }
     }
   ],

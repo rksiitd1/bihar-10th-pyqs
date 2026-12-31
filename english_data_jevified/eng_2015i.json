@@ -135,6 +135,36 @@
             "2": "इसे जल्दी कीजिए। (निष्क्रिय वाच्य में बदलिए)",
             "3": "वह ट्रेन के लिए बहुत देर से है। (too हटाइए)",
             "4": "अशोक भारत के सबसे महान राजाओं में से एक था। (सकारात्मक डिग्री में बदलिए)"
+        },
+        "sub_question_classifications": {
+            "1": {
+                "section": "Grammar",
+                "chapter": "10",
+                "chapter_name": "Transformation of Sentences (Simple, Complex, Compound)",
+                "confidence": 0.93,
+                "raw_choice": "Grammar - 10. Transformation of Sentences (Simple, Complex, Compound) (वाक्य रूपांतरण (सरल, मिश्रित, संयुक्त))"
+            },
+            "4": {
+                "section": "Grammar",
+                "chapter": "11",
+                "chapter_name": "Degrees of Comparison",
+                "confidence": 0.99,
+                "raw_choice": "Grammar - 11. Degrees of Comparison (तुलना की अवस्थाएँ (Degrees))"
+            },
+            "2": {
+                "section": "Grammar",
+                "chapter": "5",
+                "chapter_name": "Voice (Active and Passive)",
+                "confidence": 1.0,
+                "raw_choice": "Grammar - 5. Voice (Active and Passive) (वाच्य)"
+            },
+            "3": {
+                "section": "Grammar",
+                "chapter": "10",
+                "chapter_name": "Transformation of Sentences (Simple, Complex, Compound)",
+                "confidence": 0.99,
+                "raw_choice": "Grammar - 10. Transformation of Sentences (Simple, Complex, Compound) (वाक्य रूपांतरण (सरल, मिश्रित, संयुक्त))"
+            }
         }
     },
     {
@@ -329,6 +359,36 @@
             "2": "क्या कथावाचक Ms ग्रीन को पारिस्थितिकी के बारे में कुछ करने के लिए राजी कर सका?",
             "3": "लेखक स्वयं को चिंतक के रूप में कैसे वर्गीकृत करता है?",
             "4": "गिल्लू का प्रिय भोजन क्या था? गिल्लू भूखा होने की सूचना कैसे देता था?"
+        },
+        "sub_question_classifications": {
+            "4": {
+                "section": "Panorama",
+                "chapter": "3",
+                "chapter_name": "Gillu",
+                "confidence": 0.98,
+                "raw_choice": "Panorama - 3. Gillu (गिल्लू)"
+            },
+            "2": {
+                "section": "Panorama",
+                "chapter": "2",
+                "chapter_name": "Me and the Ecology Bit",
+                "confidence": 0.99,
+                "raw_choice": "Panorama - 2. Me and the Ecology Bit (मैं और पारिस्थितिकी का अंश)"
+            },
+            "3": {
+                "section": "Panorama",
+                "chapter": "1",
+                "chapter_name": "The Pace for Living",
+                "confidence": 0.93,
+                "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)"
+            },
+            "1": {
+                "section": "Panorama",
+                "chapter": "7",
+                "chapter_name": "The Unity of Indian Culture",
+                "confidence": 1.0,
+                "raw_choice": "Panorama - 7. The Unity of Indian Culture (भारतीय संस्कृति की एकता)"
+            }
         }
     },
     {
@@ -376,6 +436,36 @@
             "2": "कविता में 'Silver pitcher' का प्रतीक क्या है?",
             "3": "राधा की सखी भगवान कृष्ण के पास क्यों जाती है?",
             "4": "कुली साँस क्यों फूल रही है?"
+        },
+        "sub_question_classifications": {
+            "3": {
+                "section": "Panorama",
+                "chapter": "12",
+                "chapter_name": "Thinner Than a Crescent",
+                "confidence": 0.98,
+                "raw_choice": "Panorama - 12. Thinner Than a Crescent (अर्धचंद्र से भी पतला)"
+            },
+            "1": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.39,
+                "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)"
+            },
+            "2": {
+                "section": "Panorama",
+                "chapter": "13",
+                "chapter_name": "The Empty Heart",
+                "confidence": 0.58,
+                "raw_choice": "Panorama - 13. The Empty Heart (रिक्त हृदय)"
+            },
+            "4": {
+                "section": "Panorama",
+                "chapter": "15",
+                "chapter_name": "The Sleeping Porter",
+                "confidence": 0.93,
+                "raw_choice": "Panorama - 15. The Sleeping Porter (सोता हुआ कुली)"
+            }
         }
     },
     {
@@ -395,6 +485,22 @@
         "anuprashna": {
             "1": "माँ और पुत्री के बीच के संबंध पर टिप्पणी कीजिए।",
             "2": "\"पशु भी मानवीय भावनाओं को समझने की क्षमता रखते हैं।\" इस कथन को विस्तार से समझाइए, 'जनवरी नाइट' कहानी में जबरा की भूमिका को ध्यान में रखते हुए।"
+        },
+        "sub_question_classifications": {
+            "2": {
+                "section": "Panorama_Reader",
+                "chapter": "1",
+                "chapter_name": "January Night",
+                "confidence": 1.0,
+                "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+            },
+            "1": {
+                "section": "Panorama_Reader",
+                "chapter": "6",
+                "chapter_name": "Two Horizons",
+                "confidence": 0.81,
+                "raw_choice": "Panorama_Reader - 6. Two Horizons (दो क्षितिज)"
+            }
         }
     },
     {
@@ -418,6 +524,36 @@
             "2": "बेटी ने अपनी माँ से क्या सीखा?",
             "3": "सन और मून ने दोपहर में क्या देखा?",
             "4": "क्या किसी की अच्छाई ने आपको कभी बहुत छोटा महसूस कराया? संक्षेप में समझाइए।"
+        },
+        "sub_question_classifications": {
+            "1": {
+                "section": "Panorama_Reader",
+                "chapter": "1",
+                "chapter_name": "January Night",
+                "confidence": 0.99,
+                "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+            },
+            "3": {
+                "section": "Panorama_Reader",
+                "chapter": "5",
+                "chapter_name": "Sun and Moon",
+                "confidence": 0.97,
+                "raw_choice": "Panorama_Reader - 5. Sun and Moon (सन एंड मून)"
+            },
+            "4": {
+                "section": "Grammar",
+                "chapter": "20",
+                "chapter_name": "Paragraph and Essay Writing",
+                "confidence": 0.5,
+                "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)"
+            },
+            "2": {
+                "section": "Panorama_Reader",
+                "chapter": "6",
+                "chapter_name": "Two Horizons",
+                "confidence": 0.67,
+                "raw_choice": "Panorama_Reader - 6. Two Horizons (दो क्षितिज)"
+            }
         }
     }
 ]

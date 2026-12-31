@@ -51,6 +51,49 @@
       }
     }
   ],
+  "2014": [
+    {
+      "id": "short_2__sub_4",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "15",
+      "chapter_name": "The Sleeping Porter",
+      "confidence": 0.96,
+      "raw_choice": "Panorama - 15. The Sleeping Porter (सोता हुआ कुली)",
+      "question": "How Sleeping Porter is the hero of the mountain?",
+      "prashna": "स्लीपिंग पोर्टर (सोता हुआ कुली) पहाड़ का नायक कैसे है?",
+      "parent_id": "short_2",
+      "subquestion_key": "4"
+    }
+  ],
+  "2015": [
+    {
+      "id": "short_answer_7__sub_4",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "15",
+      "chapter_name": "The Sleeping Porter",
+      "confidence": 0.93,
+      "raw_choice": "Panorama - 15. The Sleeping Porter (सोता हुआ कुली)",
+      "question": "Why is the porter out of breath ?",
+      "prashna": "कुली साँस क्यों फूल रही है?",
+      "parent_id": "short_answer_7",
+      "subquestion_key": "4"
+    },
+    {
+      "id": "short_answer_2__sub_4",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "15",
+      "chapter_name": "The Sleeping Porter",
+      "confidence": 0.93,
+      "raw_choice": "Panorama - 15. The Sleeping Porter (सोता हुआ कुली)",
+      "question": "Why is the porter out of breath?",
+      "prashna": "कुली की सांस क्यों फूल रही है?",
+      "parent_id": "short_answer_2",
+      "subquestion_key": "4"
+    }
+  ],
   "2016": [
     {
       "id": "poem_1",
@@ -252,6 +295,19 @@
         "C": "अलेक्जेंडर पोप",
         "D": "लक्ष्मी प्रसाद देवकोटा"
       }
+    },
+    {
+      "id": "short_1__sub_g",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "15",
+      "chapter_name": "The Sleeping Porter",
+      "confidence": 0.99,
+      "raw_choice": "Panorama - 15. The Sleeping Porter (सोता हुआ कुली)",
+      "question": "What does the poet say about the porter?",
+      "prashna": "कवि कुली (पॉटर) के बारे में क्या कहता है?",
+      "parent_id": "short_1",
+      "subquestion_key": "g"
     },
     {
       "id": "obj_2",
