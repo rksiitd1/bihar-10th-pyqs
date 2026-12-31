@@ -45,6 +45,40 @@
       "prashna": "रासायनिक गुणों के आधार पर धातु और अधातु में अन्तर स्पष्ट करें।"
     },
     {
+      "id": "long_2_1",
+      "type": "long_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Metals and Non-metals",
+      "question": "Match Column I and Column II-",
+      "prashna": "स्तंभ I तथा स्तंभ II का मिलान करें-",
+      "sub_questions": {
+        "i": "Baking Soda",
+        "ii": "Washing Soda",
+        "iii": "Glauber's salt",
+        "iv": "Blue Vitriol",
+        "v": "Gypsum",
+        "a": "$CaSO_4 \\cdot 2H_2O$",
+        "b": "$CuSO_4 \\cdot 5H_2O$",
+        "c": "$NaHCO_3$",
+        "d": "$Na_2CO_3 \\cdot 10H_2O$",
+        "e": "$Na_2SO_4 \\cdot 10H_2O$"
+      },
+      "anuprashna": {
+        "i": "बेकिंग सोडा",
+        "ii": "धोने का सोडा",
+        "iii": "ग्लौबर लवण",
+        "iv": "नीला थोथा",
+        "v": "जिप्सम",
+        "a": "$CaSO_4 \\cdot 2H_2O$",
+        "b": "$CuSO_4 \\cdot 5H_2O$",
+        "c": "$NaHCO_3$",
+        "d": "$Na_2CO_3 \\cdot 10H_2O$",
+        "e": "$Na_2SO_4 \\cdot 10H_2O$"
+      }
+    },
+    {
       "id": "long_2_2",
       "type": "long_answer",
       "chapter": "3",

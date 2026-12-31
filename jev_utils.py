@@ -61,13 +61,17 @@ HINDI_EXCLUSIVE_CHAPTER_TYPES = {
 # English composition and reading question types have fixed Grammar chapters.
 ENGLISH_TYPE_CHAPTER_ROUTES = {
     "letter_writing": {"section": "Grammar", "chapter": "19", "chapter_name": "Letter and Application Writing", "raw_choice": "Grammar - 19. Letter and Application Writing"},
+    "message": {"section": "Grammar", "chapter": "19", "chapter_name": "Letter and Application Writing", "raw_choice": "Grammar - 19. Letter and Application Writing"},
+    "notice": {"section": "Grammar", "chapter": "19", "chapter_name": "Letter and Application Writing", "raw_choice": "Grammar - 19. Letter and Application Writing"},
     "essay": {"section": "Grammar", "chapter": "20", "chapter_name": "Paragraph and Essay Writing", "raw_choice": "Grammar - 20. Paragraph and Essay Writing"},
+    "speech": {"section": "Grammar", "chapter": "20", "chapter_name": "Paragraph and Essay Writing", "raw_choice": "Grammar - 20. Paragraph and Essay Writing"},
+    "report": {"section": "Grammar", "chapter": "20", "chapter_name": "Paragraph and Essay Writing", "raw_choice": "Grammar - 20. Paragraph and Essay Writing"},
     "passage": {"section": "Grammar", "chapter": "21", "chapter_name": "Unseen Passage", "raw_choice": "Grammar - 21. Unseen Passage"},
 }
 ENGLISH_EXCLUSIVE_CHAPTER_TYPES = {
-    ("Grammar", "19"): "letter_writing",
-    ("Grammar", "20"): "essay",
-    ("Grammar", "21"): "passage",
+    ("Grammar", "19"): {"letter_writing", "message", "notice"},
+    ("Grammar", "20"): {"essay", "speech", "report"},
+    ("Grammar", "21"): {"passage"},
 }
 
 
@@ -113,10 +117,14 @@ def apply_english_forced_chapter(q: Dict[str, Any]) -> Dict[str, Any]:
         q["raw_choice"] = route["raw_choice"]
         return q
     chapter_key = (str(q.get("section", "")), str(q.get("chapter", "")))
-    if chapter_key in ENGLISH_EXCLUSIVE_CHAPTER_TYPES:
-        q["section"] = q["chapter"] = q["chapter_name"] = "UNCLASSIFIED"
-        q["confidence"] = 0.0
-        q["raw_choice"] = f"cleared_exclusive_chapter::{chapter_key[0]}-{chapter_key[1]}"
+    allowed_types = ENGLISH_EXCLUSIVE_CHAPTER_TYPES.get(chapter_key)
+    if allowed_types:
+        if isinstance(allowed_types, str):
+            allowed_types = {allowed_types}
+        if q_type not in allowed_types:
+            q["section"] = q["chapter"] = q["chapter_name"] = "UNCLASSIFIED"
+            q["confidence"] = 0.0
+            q["raw_choice"] = f"cleared_exclusive_chapter::{chapter_key[0]}-{chapter_key[1]}"
     return q
 
 

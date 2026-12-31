@@ -23,6 +23,24 @@
       "type": "long_answer",
       "chapter": "8",
       "chapter_name": "Introduction to Trigonometry",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Introduction to Trigonometry",
+      "question": "Prove that -",
+      "prashna": "सिद्ध करें -",
+      "sub_questions": {
+        "i": "$\\sin A (1 + \tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
+        "ii": "$\frac{\\sin \theta - \\cos \theta + 1}, {\\sin \theta + \\cos \theta - 1} = \frac{1}, {\\sec \theta - \tan \theta}$"
+      },
+      "anuprashna": {
+        "i": "$\\sin A (1 + \tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
+        "ii": "$\frac{\\sin \theta - \\cos \theta + 1}, {\\sin \theta + \\cos \theta - 1} = \frac{1}, {\\sec \theta - \tan \theta}$"
+      }
+    },
+    {
+      "id": "long_3_1",
+      "type": "long_answer",
+      "chapter": "8",
+      "chapter_name": "Introduction to Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
       "question": "Prove that - (i) $\\sin A (1 + \tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$, (ii) $\\frac{\\sin\theta - \\cos\theta + 1}{\\sin\theta + \\cos\theta - 1} = \\frac{1}{\\sec\theta - \tan\theta}$.",

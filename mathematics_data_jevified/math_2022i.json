@@ -68,10 +68,10 @@
     {
         "id": "obj_4",
         "type": "objective",
-        "chapter": "UNCLASSIFIED",
-        "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.47,
-        "raw_choice": "2. Polynomials (बहुपद)",
+        "chapter": "2",
+        "chapter_name": "Polynomials",
+        "confidence": 1.0,
+        "raw_choice": "manual_review::Polynomials",
         "question": "The graph of polynomial $ax^2 + bx + c, a \neq 0$ is",
         "prashna": "बहुपद $ax^2 + bx + c, a \neq 0$ का आलेख होता है",
         "options": {

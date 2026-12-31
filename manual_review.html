@@ -7,8 +7,8 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" onload="if(typeof renderMath==='function') renderMath();"></script>
-<!-- Preloaded data for zero-click instant loading without drop overlay -->
-<script src="manual_review_data.js"></script>
+<!-- Preloaded data with cache-buster for immediate update -->
+<script src="manual_review_data.js?v=20261108c"></script>
 <style>
   :root {
     --bg-main: #0b0f17;
@@ -307,8 +307,53 @@
     padding: 10px 14px;
     background: var(--bg-main);
     border-radius: 6px;
-    border-left: 3px solid var(--border-bright);
+    border-left: 3px solid var(--accent);
     font-size: 14px;
+  }
+  .subq-badge {
+    display: inline-block;
+    background: var(--accent-bg);
+    color: var(--accent-hover);
+    border: 1px solid var(--accent);
+    padding: 1px 7px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-right: 6px;
+  }
+  .raw-json-details {
+    margin-top: 14px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .raw-json-details summary {
+    padding: 8px 14px;
+    background: var(--bg-card);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    cursor: pointer;
+    user-select: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .raw-json-details summary:hover {
+    color: var(--text-primary);
+  }
+  .raw-json-pre {
+    margin: 0;
+    padding: 12px 14px;
+    font-family: 'Consolas', 'Monaco', monospace;
+    font-size: 12px;
+    background: #06090e;
+    color: #a5d6ff;
+    overflow-x: auto;
+    max-height: 320px;
+    white-space: pre-wrap;
+    word-break: break-all;
   }
 
   /* Jev suggestion box */
@@ -1063,15 +1108,7 @@ function initApp() {
       q._subject = subj;
       q._key = `${subj}::${q.file}::${q.index}`;
       allQuestions.push(q);
-      if (q.type) typeSet.add(q.type);
     }
-  }
-
-  // Populate types dropdown
-  const typeSelect = document.getElementById('filterType');
-  typeSelect.innerHTML = '<option value="all">All Types</option>';
-  for (const t of [...typeSet].sort()) {
-    typeSelect.innerHTML += `<option value="${t}">${t.replace(/_/g, ' ')}</option>`;
   }
 
   // Restore saved decisions from localStorage
@@ -1094,15 +1131,52 @@ function initApp() {
   }
 
   // Setup listeners
-  document.getElementById('filterSubject').addEventListener('change', applyFilters);
+  document.getElementById('filterSubject').addEventListener('change', () => {
+    updateTypeDropdown();
+    applyFilters();
+  });
   document.getElementById('filterType').addEventListener('change', applyFilters);
   document.getElementById('filterStatus').addEventListener('change', applyFilters);
   document.getElementById('filterSearch').addEventListener('input', applyFilters);
   document.getElementById('paletteChapterSearch').addEventListener('input', renderChapterPalette);
 
+  updateTypeDropdown();
   applyFilters();
   updateGlobalStats();
   renderBreakdownTab();
+}
+
+// ─── Dynamic Type Dropdown (Subject-Aware with Counts) ───
+function updateTypeDropdown() {
+  const currentSubj = document.getElementById('filterSubject').value;
+  const typeSelect = document.getElementById('filterType');
+  const prevVal = typeSelect.value;
+
+  // Count remaining/unclassified questions by type for this subject
+  const typeCounts = {};
+  for (const q of allQuestions) {
+    if (currentSubj !== 'all' && q._subject !== currentSubj) continue;
+    const t = q.type || 'unknown';
+    typeCounts[t] = (typeCounts[t] || 0) + 1;
+  }
+
+  typeSelect.innerHTML = '<option value="all">All Types</option>';
+  const sortedTypes = Object.keys(typeCounts).sort();
+  for (const t of sortedTypes) {
+    const count = typeCounts[t];
+    // Only show types that have > 0 questions for the selected subject
+    if (count > 0) {
+      const label = t.replace(/_/g, ' ');
+      typeSelect.innerHTML += `<option value="${t}">${label} (${count})</option>`;
+    }
+  }
+
+  // Restore previous selection if still available, else default to 'all'
+  if (typeCounts[prevVal]) {
+    typeSelect.value = prevVal;
+  } else {
+    typeSelect.value = 'all';
+  }
 }
 
 // ─── Tab Switching ───
@@ -1123,6 +1197,7 @@ function jumpToSubject(subj) {
   document.getElementById('filterStatus').value = 'pending';
   document.getElementById('filterType').value = 'all';
   document.getElementById('filterSearch').value = '';
+  updateTypeDropdown();
   switchTab('workspace');
   applyFilters();
 }
@@ -1348,11 +1423,14 @@ function renderQuestionDetails(q) {
 
   // Sub questions
   if (q.sub_questions && q.sub_questions.length > 0) {
-    html += `<div class="detail-card"><div class="detail-card-title">Sub-Questions</div>`;
+    html += `<div class="detail-card"><div class="detail-card-title">Sub-Questions / उप-प्रश्न</div>`;
     for (const sq of q.sub_questions) {
       html += `<div class="subq-box">`;
-      if (sq.question) html += `<div>${escHtml(formatMathString(sq.question))}</div>`;
-      if (sq.prashna) html += `<div class="hindi" style="color:var(--text-secondary);margin-top:2px">${escHtml(formatMathString(sq.prashna))}</div>`;
+      if (sq.key) html += `<span class="subq-badge">(${escHtml(sq.key)})</span>`;
+      if (sq.question) html += `<div style="display:inline">${escHtml(formatMathString(sq.question))}</div>`;
+      if (sq.prashna && sq.prashna !== sq.question) {
+        html += `<div class="hindi" style="color:var(--text-secondary);margin-top:4px">${escHtml(formatMathString(sq.prashna))}</div>`;
+      }
       html += `</div>`;
     }
     html += `</div>`;
@@ -1373,6 +1451,15 @@ function renderQuestionDetails(q) {
       </div>
     `;
   }
+
+  // Direct Raw JSON Grok Inspector
+  const rawObj = q.raw_q || q;
+  html += `
+    <details class="raw-json-details">
+      <summary>🔍 Inspect Raw JSON Code</summary>
+      <pre class="raw-json-pre"><code>${escHtml(JSON.stringify(rawObj, null, 2))}</code></pre>
+    </details>
+  `;
 
   col.innerHTML = html;
   renderMath();

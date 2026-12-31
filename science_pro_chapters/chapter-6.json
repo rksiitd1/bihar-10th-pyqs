@@ -31,6 +31,28 @@
       "prashna": "मनुष्य में दोहरे रक्त संचरण की व्याख्या कीजिए तथा इसके महत्व पर प्रकाश डालिए।"
     },
     {
+      "id": "obj_6",
+      "type": "objective",
+      "chapter": "6",
+      "chapter_name": "Life Processes",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Life Processes",
+      "question": "How is the balance of oxygen maintained in nature?",
+      "prashna": "प्रकृति में ऑक्सीजन का संतुलन कैसे बना रहता है?",
+      "options": {
+        "A": "Combination reaction",
+        "B": "Photosynthesis",
+        "C": "Decomposition",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "संयोजन क्रिया",
+        "B": "प्रकाश संश्लेषण",
+        "C": "अपघटन",
+        "D": "इनमें से कोई नहीं"
+      }
+    },
+    {
       "id": "obj_7",
       "type": "objective",
       "chapter": "6",
@@ -739,6 +761,16 @@
       "raw_choice": "",
       "question": "What is the function of kidney in man?",
       "prashna": "मनुष्य में वृक्क कौन-सा कार्य करता है ?"
+    },
+    {
+      "id": "short_23",
+      "type": "short_answer",
+      "chapter": "6",
+      "chapter_name": "Life Processes",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Life Processes",
+      "question": "Tanin is stored in which part of the plant?",
+      "prashna": "पौधों में टैनिन नामक पदार्थ कहाँ संचित रहता है ?"
     },
     {
       "id": "short_24",
@@ -1713,6 +1745,28 @@
   ],
   "2020": [
     {
+      "id": "obj_33",
+      "type": "objective",
+      "chapter": "6",
+      "chapter_name": "Life Processes",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Life Processes",
+      "question": "Which disease is caused by the deficiency of iodine?",
+      "prashna": "आयोडीन की कमी से कौन-सा रोग होता है ?",
+      "options": {
+        "A": "Goitre",
+        "B": "Diabetes",
+        "C": "Scurvy",
+        "D": "AIDS"
+      },
+      "vikalpa": {
+        "A": "घेंघा",
+        "B": "मधुमेह",
+        "C": "स्कर्वी",
+        "D": "एड्स"
+      }
+    },
+    {
       "id": "obj_37",
       "type": "objective",
       "chapter": "6",
@@ -2531,6 +2585,28 @@
       "raw_choice": "",
       "question": "How does the transport of oxygen and carbon dioxide take place in humans?",
       "prashna": "मनुष्य में ऑक्सीजन तथा कार्बन डाइऑक्साइड का परिवहन कैसे होता है?"
+    },
+    {
+      "id": "obj_33",
+      "type": "objective",
+      "chapter": "6",
+      "chapter_name": "Life Processes",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Life Processes",
+      "question": "The word 'nucleus' was given by whom?",
+      "prashna": "'न्यूक्लियस' शब्द किनके द्वारा दी गई है ?",
+      "options": {
+        "A": "Robert Brown",
+        "B": "Robert Hooke",
+        "C": "Palade",
+        "D": "Virchow"
+      },
+      "vikalpa": {
+        "A": "रॉबर्ट ब्राउन",
+        "B": "रॉबर्ट हुक",
+        "C": "पालाड",
+        "D": "विर्चाऊ"
+      }
     },
     {
       "id": "obj_34",
@@ -3379,6 +3455,28 @@
         "A": "बीतयी",
         "B": "फाहयी",
         "C": "ऩाश्िथ",
+        "D": "इनभें से सबी"
+      }
+    },
+    {
+      "id": "obj_49",
+      "type": "objective",
+      "chapter": "6",
+      "chapter_name": "Life Processes",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Life Processes",
+      "question": "Latex is generally found in",
+      "prashna": "रैटेक्स साभानमत् कहाॉ ऩामा जाता है ?",
+      "options": {
+        "A": "Peepal",
+        "B": "Yellow oleander",
+        "C": "Banyan",
+        "D": "All of these"
+      },
+      "vikalpa": {
+        "A": "ऩीऩर भें",
+        "B": "ऩीरा कनेय भें",
+        "C": "फयगद भें",
         "D": "इनभें से सबी"
       }
     },

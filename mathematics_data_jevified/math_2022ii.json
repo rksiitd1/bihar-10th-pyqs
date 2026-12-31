@@ -2136,10 +2136,10 @@
     {
         "id": "obj_98",
         "type": "objective",
-        "chapter": "UNCLASSIFIED",
-        "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.49,
-        "raw_choice": "2. Polynomials (बहुपद)",
+        "chapter": "2",
+        "chapter_name": "Polynomials",
+        "confidence": 1.0,
+        "raw_choice": "manual_review::Polynomials",
         "question": "If $x^2 + \\frac{1}{x^2} = 14$, then the value of $x + \\frac{1}{x}$ is",
         "prashna": "यदि $x^2 + \\frac{1}{x^2} = 14$ हो तो $x + \\frac{1}{x}$ का मान होगा",
         "options": {

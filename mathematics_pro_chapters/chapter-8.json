@@ -533,6 +533,24 @@
       "prashna": "यदि $\\sin(A+B) = \\sin A \\cos B + \\cos A \\sin B$ तो $\\sin 75^\\circ$ मान निकालें।"
     },
     {
+      "id": "long_3_1",
+      "type": "long_answer",
+      "chapter": "8",
+      "chapter_name": "Introduction to Trigonometry",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Introduction to Trigonometry",
+      "question": "Prove that -",
+      "prashna": "सिद्ध करें -",
+      "sub_questions": {
+        "i": "$\\sin A (1 + \tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
+        "ii": "$\frac{\\sin \theta - \\cos \theta + 1}, {\\sin \theta + \\cos \theta - 1} = \frac{1}, {\\sec \theta - \tan \theta}$"
+      },
+      "anuprashna": {
+        "i": "$\\sin A (1 + \tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
+        "ii": "$\frac{\\sin \theta - \\cos \theta + 1}, {\\sin \theta + \\cos \theta - 1} = \frac{1}, {\\sec \theta - \tan \theta}$"
+      }
+    },
+    {
       "id": "obj_16",
       "type": "objective",
       "chapter": "8",

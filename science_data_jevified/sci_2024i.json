@@ -486,10 +486,10 @@
     {
         "id": "obj_23",
         "type": "objective",
-        "chapter": "UNCLASSIFIED",
-        "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.41,
-        "raw_choice": "12. Electricity (विद्युत)",
+        "chapter": "12",
+        "chapter_name": "Electricity",
+        "confidence": 1.0,
+        "raw_choice": "manual_review::Electricity",
         "question": "What is present in cathode rays ?",
         "prashna": "कैथोड किरणों में क्या उपस्थित रहते हैं ?",
         "options": {

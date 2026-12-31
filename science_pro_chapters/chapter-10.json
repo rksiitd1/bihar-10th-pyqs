@@ -169,6 +169,28 @@
   ],
   "2014": [
     {
+      "id": "obj_57",
+      "type": "objective",
+      "chapter": "10",
+      "chapter_name": "Light – Reflection and Refraction",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Light – Reflection and Refraction",
+      "question": "Oily paper is",
+      "prashna": "तैलीय कागज होता है",
+      "options": {
+        "A": "Transparent",
+        "B": "Opaque",
+        "C": "Translucent",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "पारदर्शक",
+        "B": "अपारदर्शक",
+        "C": "पारभासक",
+        "D": "इनमें से कोई नहीं"
+      }
+    },
+    {
       "id": "obj_58",
       "type": "objective",
       "chapter": "10",
@@ -1601,9 +1623,51 @@
       "raw_choice": "",
       "question": "Why is convex lens called converging lens ?",
       "prashna": "उत्तल लेंस को अभिसारी लेंस क्यों कहा जाता है ?"
+    },
+    {
+      "id": "long_1_2",
+      "type": "long_answer",
+      "chapter": "10",
+      "chapter_name": "Light – Reflection and Refraction",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Light – Reflection and Refraction",
+      "question": "Explain the reasons of the following :",
+      "prashna": "निम्न का कारण बतायें :",
+      "sub_questions": {
+        "A": "Why is concave mirror used as shaving mirror ?",
+        "B": "Why is convex mirror used as side mirror ?",
+        "C": "Why is concave mirror used in solar cooker ?"
+      },
+      "anuprashna": {
+        "A": "अवतल दर्पण का उपयोग हजामती दर्पण के रूप में क्यों किया जाता है ?",
+        "B": "उत्तल दर्पण का उपयोग साइड मिरर के रूप में क्यों किया जाता है ?",
+        "C": "अवतल दर्पण का उपयोग सोलर कुकर में क्यों किया जाता है ?"
+      }
     }
   ],
   "2021": [
+    {
+      "id": "obj_57",
+      "type": "objective",
+      "chapter": "10",
+      "chapter_name": "Light – Reflection and Refraction",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Light – Reflection and Refraction",
+      "question": "Oily paper is",
+      "prashna": "तैलीय कागज होता है",
+      "options": {
+        "A": "Transparent",
+        "B": "Opaque",
+        "C": "Translucent",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "पारदर्शक",
+        "B": "अपारदर्शक",
+        "C": "पारभासक",
+        "D": "इनमें से कोई नहीं"
+      }
+    },
     {
       "id": "obj_58",
       "type": "objective",
@@ -2130,6 +2194,28 @@
     }
   ],
   "2022": [
+    {
+      "id": "obj_14",
+      "type": "objective",
+      "chapter": "10",
+      "chapter_name": "Light – Reflection and Refraction",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Light – Reflection and Refraction",
+      "question": "Wavelength is commonly expressed in",
+      "prashna": "तरंगदैर्ध्य को सामान्यतः व्यक्त किया जाता है",
+      "options": {
+        "A": "metre",
+        "B": "hertz",
+        "C": "metre/sec",
+        "D": "none of these"
+      },
+      "vikalpa": {
+        "A": "मीटर में",
+        "B": "हर्ट्ज में",
+        "C": "मीटर/से० में",
+        "D": "इनमें से कोई नहीं"
+      }
+    },
     {
       "id": "obj_28",
       "type": "objective",
@@ -3419,6 +3505,28 @@
       "raw_choice": "",
       "question": "What is called absolute refractive index?",
       "prashna": "निरपेक्ष अपवर्तनांक किसे कहते हैं ?"
+    },
+    {
+      "id": "obj_41",
+      "type": "objective",
+      "chapter": "10",
+      "chapter_name": "Light – Reflection and Refraction",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Light – Reflection and Refraction",
+      "question": "Oiled paper is",
+      "prashna": "तेल लगा कागज होता है",
+      "options": {
+        "A": "Opaque",
+        "B": "Transparent",
+        "C": "Translucent",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "अपारदर्शक",
+        "B": "पारदर्शक",
+        "C": "पारभासी",
+        "D": "इनमें से कोई नहीं"
+      }
     },
     {
       "id": "obj_42",

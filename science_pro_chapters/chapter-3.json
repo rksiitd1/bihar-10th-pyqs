@@ -179,6 +179,28 @@
       }
     },
     {
+      "id": "obj_62",
+      "type": "objective",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Metals and Non-metals",
+      "question": "A good conductor of electricity is",
+      "prashna": "विद्युत का अच्छा चालक है",
+      "options": {
+        "A": "Wood",
+        "B": "Plastic",
+        "C": "Carbon",
+        "D": "Silver"
+      },
+      "vikalpa": {
+        "A": "लकड़ी",
+        "B": "प्लास्टिक",
+        "C": "कार्बन",
+        "D": "चाँदी"
+      }
+    },
+    {
       "id": "short_11",
       "type": "short_answer",
       "chapter": "3",
@@ -217,6 +239,28 @@
       "raw_choice": "",
       "question": "Copper is used to make hot water tanks, but steel is not. Why? Give reasons.",
       "prashna": "गर्म जल का टैंक बनाने में ताँबे का उपयोग होता है, परंतु इस्पात का नहीं क्यों? कारण दें।"
+    },
+    {
+      "id": "obj_9",
+      "type": "objective",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Metals and Non-metals",
+      "question": "On passing electric current through an aqueous solution of sodium chloride, it decomposes to form sodium hydroxide. This process is called",
+      "prashna": "सोडियम क्लोराइड के जलीय विलयन से विद्युत धारा प्रवाहित करने पर यह वियोजित होकर सोडियम हाइड्रॉक्साइड बनाता है। इस प्रक्रिया को कहते हैं",
+      "options": {
+        "A": "Chlor-alkali process",
+        "B": "Chlor reaction",
+        "C": "Decomposition reaction",
+        "D": "Combination reaction"
+      },
+      "vikalpa": {
+        "A": "क्लोर-क्षार अभिक्रिया",
+        "B": "क्लोर अभिक्रिया",
+        "C": "वियोजन अभिक्रिया",
+        "D": "संयोजन अभिक्रिया"
+      }
     },
     {
       "id": "obj_11",
@@ -264,6 +308,16 @@
     }
   ],
   "2015": [
+    {
+      "id": "short_11",
+      "type": "short_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Metals and Non-metals",
+      "question": "What is the colour of $Na$ in the flame test?",
+      "prashna": "लौ परीक्षण में सोडियम का रंग कैसा होता है ?"
+    },
     {
       "id": "short_12",
       "type": "short_answer",
@@ -529,6 +583,40 @@
       }
     },
     {
+      "id": "long_2_1",
+      "type": "long_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Metals and Non-metals",
+      "question": "Match Column I and Column II-",
+      "prashna": "स्तंभ I तथा स्तंभ II का मिलान करें-",
+      "sub_questions": {
+        "i": "Baking Soda",
+        "ii": "Washing Soda",
+        "iii": "Glauber's salt",
+        "iv": "Blue Vitriol",
+        "v": "Gypsum",
+        "a": "$CaSO_4 \\cdot 2H_2O$",
+        "b": "$CuSO_4 \\cdot 5H_2O$",
+        "c": "$NaHCO_3$",
+        "d": "$Na_2CO_3 \\cdot 10H_2O$",
+        "e": "$Na_2SO_4 \\cdot 10H_2O$"
+      },
+      "anuprashna": {
+        "i": "बेकिंग सोडा",
+        "ii": "धोने का सोडा",
+        "iii": "ग्लौबर लवण",
+        "iv": "नीला थोथा",
+        "v": "जिप्सम",
+        "a": "$CaSO_4 \\cdot 2H_2O$",
+        "b": "$CuSO_4 \\cdot 5H_2O$",
+        "c": "$NaHCO_3$",
+        "d": "$Na_2CO_3 \\cdot 10H_2O$",
+        "e": "$Na_2SO_4 \\cdot 10H_2O$"
+      }
+    },
+    {
       "id": "long_2_2",
       "type": "long_answer",
       "chapter": "3",
@@ -644,6 +732,24 @@
       "anuprashna": {
         "a": "सोडियम, पोटेशियम एवं लीथियम तेल के अंदर संग्रहीत किया जाता है।",
         "b": "ऐल्युमिनियम अत्यंत अभिक्रियाशील धातु है, फिर भी इसका उपयोग खाना बनाने वाले बर्तन बनाने के लिए किया जाता है।"
+      }
+    },
+    {
+      "id": "short_10",
+      "type": "short_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Metals and Non-metals",
+      "question": "Draw the electron dot structure for - (a) $H_2S$, (b) $F_2$",
+      "prashna": "इलेक्ट्रॉन बिंदु संरचना बनाइए: (a) $H_2S$, (b) $F_2$",
+      "sub_questions": {
+        "a": "$H_2S$",
+        "b": "$F_2$"
+      },
+      "anuprashna": {
+        "a": "$H_2S$",
+        "b": "$F_2$"
       }
     },
     {
@@ -899,6 +1005,28 @@
       }
     },
     {
+      "id": "obj_29",
+      "type": "objective",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Metals and Non-metals",
+      "question": "Which of the following gases turns lime water milky?",
+      "prashna": "निम्नलिखित में से कौन गैस चूने के पानी को दूधिया कर देता है ?",
+      "options": {
+        "A": "$Cl_2$",
+        "B": "$SO_2$",
+        "C": "$CO_2$",
+        "D": "$O_2$"
+      },
+      "vikalpa": {
+        "A": "$Cl_2$",
+        "B": "$SO_2$",
+        "C": "$CO_2$",
+        "D": "$O_2$"
+      }
+    },
+    {
       "id": "short_13",
       "type": "short_answer",
       "chapter": "3",
@@ -1115,6 +1243,16 @@
         "C": "कार्बन",
         "D": "चाँदी"
       }
+    },
+    {
+      "id": "short_9",
+      "type": "short_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Metals and Non-metals",
+      "question": "What happens when $CO_2$ (gas) is passed through lime water: (i) in small amount (ii) in excess amount?",
+      "prashna": "क्या होता है जब $CO_2$ (गैस) चूना जल में प्रवाहित किया जाता है, (i) कम मात्रा में (ii) ज्यादा मात्रा में?"
     },
     {
       "id": "short_11",
@@ -1429,6 +1567,28 @@
       }
     },
     {
+      "id": "obj_79",
+      "type": "objective",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Metals and Non-metals",
+      "question": "Which of the following is formed by hydrolysis of $Al_4C_3$?",
+      "prashna": "$Al_4C_3$ के जर अऩघटन से ननम्नाॊककत भें कौन फनता है?",
+      "options": {
+        "A": "Ethane",
+        "B": "Methane",
+        "C": "Alkyne",
+        "D": "Alkene"
+      },
+      "vikalpa": {
+        "A": "एथेन",
+        "B": "भेथेन",
+        "C": "एल्काइन",
+        "D": "एल्कीन"
+      }
+    },
+    {
       "id": "obj_80",
       "type": "objective",
       "chapter": "3",
@@ -1449,6 +1609,16 @@
         "C": "$Fe$",
         "D": "$Cu$"
       }
+    },
+    {
+      "id": "short_12",
+      "type": "short_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Metals and Non-metals",
+      "question": "Give any two examples of amphoteric oxides. Write their chemical equations for the reaction with acid and base.",
+      "prashna": "उबमधभी ऑक्साइड के कोई दो उदाहयर् दें। इनकी अम्र एिॊ ऺायक से अमबकक्रमा यासामननक सभीकयर् मरखी"
     },
     {
       "id": "long_4",
@@ -1482,6 +1652,28 @@
         "B": "पीतल",
         "C": "जर्मन सिल्वर",
         "D": "काँसा"
+      }
+    },
+    {
+      "id": "obj_52",
+      "type": "objective",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Metals and Non-metals",
+      "question": "How many bonds are there between two atoms of one molecule of oxygen gas ?",
+      "prashna": "ऑक्सीजन गैस के एक अणु के दो परमाणुओं के बीच कितने आबंध पाए जाते हैं?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "No bond"
+      },
+      "vikalpa": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "कोई आबंध नहीं"
       }
     },
     {

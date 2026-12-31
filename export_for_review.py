@@ -83,21 +83,43 @@ def main():
                         "instructions": q.get("instructions", ""),
                         "confidence": q.get("confidence", 0.0),
                         "raw_choice": q.get("raw_choice", ""),
+                        "raw_q": q,
                     }
                     # Include options if present
                     if q.get("options"):
                         entry["options"] = q["options"]
                     if q.get("vikalpa"):
                         entry["vikalpa"] = q["vikalpa"]
-                    # Include sub-questions if present
+                    # Include sub-questions if present (supports both list and dict formats)
                     if q.get("sub_questions"):
+                        sq_raw = q["sub_questions"]
                         subs = []
-                        for sq in q["sub_questions"]:
-                            if isinstance(sq, dict):
+                        if isinstance(sq_raw, list):
+                            for sq in sq_raw:
+                                if isinstance(sq, dict):
+                                    subs.append({
+                                        "key": sq.get("sub_id", sq.get("id", "")),
+                                        "question": sq.get("question", ""),
+                                        "prashna": sq.get("prashna", "")
+                                    })
+                        elif isinstance(sq_raw, dict):
+                            anu_raw = q.get("anuprashna", {}) if isinstance(q.get("anuprashna"), dict) else {}
+                            for k, v in sq_raw.items():
                                 subs.append({
-                                    "question": sq.get("question", ""),
-                                    "prashna": sq.get("prashna", "")
+                                    "key": str(k),
+                                    "question": str(v) if v else "",
+                                    "prashna": str(anu_raw.get(k, "")) if anu_raw else ""
                                 })
+                        if subs:
+                            entry["sub_questions"] = subs
+                    elif q.get("anuprashna") and isinstance(q["anuprashna"], dict):
+                        subs = []
+                        for k, v in q["anuprashna"].items():
+                            subs.append({
+                                "key": str(k),
+                                "question": "",
+                                "prashna": str(v) if v else ""
+                            })
                         if subs:
                             entry["sub_questions"] = subs
                     

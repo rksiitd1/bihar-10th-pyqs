@@ -933,6 +933,28 @@
       }
     },
     {
+      "id": "obj_4",
+      "type": "objective",
+      "chapter": "2",
+      "chapter_name": "Polynomials",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Polynomials",
+      "question": "The graph of polynomial $ax^2 + bx + c, a \neq 0$ is",
+      "prashna": "बहुपद $ax^2 + bx + c, a \neq 0$ का आलेख होता है",
+      "options": {
+        "A": "circle",
+        "B": "parabola",
+        "C": "straight line",
+        "D": "hyperbola"
+      },
+      "vikalpa": {
+        "A": "वृत्त",
+        "B": "परवलय",
+        "C": "सरल रेखा",
+        "D": "अतिपरवलय"
+      }
+    },
+    {
       "id": "obj_5",
       "type": "objective",
       "chapter": "2",
@@ -1260,6 +1282,28 @@
         "B": "$-2$",
         "C": "3",
         "D": "$-3$"
+      }
+    },
+    {
+      "id": "obj_98",
+      "type": "objective",
+      "chapter": "2",
+      "chapter_name": "Polynomials",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Polynomials",
+      "question": "If $x^2 + \\frac{1}{x^2} = 14$, then the value of $x + \\frac{1}{x}$ is",
+      "prashna": "यदि $x^2 + \\frac{1}{x^2} = 14$ हो तो $x + \\frac{1}{x}$ का मान होगा",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "-2"
+      },
+      "vikalpa": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "-2"
       }
     }
   ],

@@ -1234,10 +1234,10 @@
     {
         "id": "obj_57",
         "type": "objective",
-        "chapter": "UNCLASSIFIED",
-        "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.25,
-        "raw_choice": "10. Light – Reflection and Refraction (प्रकाश – परावर्तन तथा अपवर्तन)",
+        "chapter": "10",
+        "chapter_name": "Light – Reflection and Refraction",
+        "confidence": 1.0,
+        "raw_choice": "manual_review::Light – Reflection and Refraction",
         "question": "Oily paper is",
         "prashna": "तैलीय कागज होता है",
         "options": {
@@ -1344,10 +1344,10 @@
     {
         "id": "obj_62",
         "type": "objective",
-        "chapter": "UNCLASSIFIED",
-        "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.49,
-        "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+        "chapter": "3",
+        "chapter_name": "Metals and Non-metals",
+        "confidence": 1.0,
+        "raw_choice": "manual_review::Metals and Non-metals",
         "question": "A good conductor of electricity is",
         "prashna": "विद्युत का अच्छा चालक है",
         "options": {
@@ -1862,10 +1862,10 @@
     {
         "id": "short_9",
         "type": "short_answer",
-        "chapter": "UNCLASSIFIED",
-        "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.43,
-        "raw_choice": "2. Acids, Bases and Salts (अम्ल, क्षारक एवं लवण)",
+        "chapter": "2",
+        "chapter_name": "Acids, Bases and Salts",
+        "confidence": 1.0,
+        "raw_choice": "manual_review::Acids, Bases and Salts",
         "question": "What happens when $\text{CO}_2$ (gas) is passed through lime water: (i) In limited quantity (ii) In excess quantity?",
         "prashna": "क्या होता है जब $\text{CO}_2$ (गैस) चूना जल में प्रवाहित किया जाता है (i) कम मात्रा में (ii) ज्यादा मात्रा में?"
     },

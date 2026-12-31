@@ -838,10 +838,10 @@
     {
         "id": "obj_39",
         "type": "objective",
-        "chapter": "UNCLASSIFIED",
-        "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.49,
-        "raw_choice": "12. Electricity (विद्युत)",
+        "chapter": "12",
+        "chapter_name": "Electricity",
+        "confidence": 1.0,
+        "raw_choice": "manual_review::Electricity",
         "question": "How many calories are there in 1 joule?",
         "prashna": "1 जूल में कितनी कैलोरी होती है ?",
         "options": {
@@ -1212,10 +1212,10 @@
     {
         "id": "obj_56",
         "type": "objective",
-        "chapter": "UNCLASSIFIED",
-        "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.44,
-        "raw_choice": "2. Acids, Bases and Salts (अम्ल, क्षारक एवं लवण)",
+        "chapter": "2",
+        "chapter_name": "Acids, Bases and Salts",
+        "confidence": 1.0,
+        "raw_choice": "manual_review::Acids, Bases and Salts",
         "question": "Which of the following compounds would be the most basic?",
         "prashna": "निम्नलिखित में से कौन यौगिक सबसे अधिक क्षारकीय होगा ?",
         "options": {
@@ -1630,10 +1630,10 @@
     {
         "id": "obj_75",
         "type": "objective",
-        "chapter": "UNCLASSIFIED",
-        "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.45,
-        "raw_choice": "16. Our Environment (हमारा पर्यावरण)",
+        "chapter": "16",
+        "chapter_name": "Our Environment",
+        "confidence": 1.0,
+        "raw_choice": "manual_review::Our Environment",
         "question": "Which of the following is not an ancient method of water harvesting?",
         "prashna": "निम्नलिखित में कौन जल संचयन की प्राचीन विधि नहीं है ?",
         "options": {
@@ -1802,10 +1802,10 @@
     {
         "id": "short_5",
         "type": "short_answer",
-        "chapter": "UNCLASSIFIED",
-        "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.48,
-        "raw_choice": "12. Electricity (विद्युत)",
+        "chapter": "12",
+        "chapter_name": "Electricity",
+        "confidence": 1.0,
+        "raw_choice": "manual_review::Electricity",
         "question": "Why is inert gas filled in electric bulb?",
         "prashna": "विद्युत बल्ब में निष्क्रिय गैस क्यों भरी जाती है ?"
     },

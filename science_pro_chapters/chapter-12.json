@@ -2281,6 +2281,16 @@
       }
     },
     {
+      "id": "short_5",
+      "type": "short_answer",
+      "chapter": "12",
+      "chapter_name": "Electricity",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Electricity",
+      "question": "Why are inert gases filled in electric bulbs?",
+      "prashna": "विद्मतु फल्ि भें ननजष्क्रम गैस क्मों बयी जाती ह?ै"
+    },
+    {
       "id": "short_6",
       "type": "short_answer",
       "chapter": "12",
@@ -2392,6 +2402,28 @@
     }
   ],
   "2024": [
+    {
+      "id": "obj_23",
+      "type": "objective",
+      "chapter": "12",
+      "chapter_name": "Electricity",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Electricity",
+      "question": "What is present in cathode rays ?",
+      "prashna": "कैथोड किरणों में क्या उपस्थित रहते हैं ?",
+      "options": {
+        "A": "Electron",
+        "B": "Proton",
+        "C": "Neutron",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "इलेक्ट्रॉन",
+        "B": "प्रोटॉन",
+        "C": "न्यूट्रॉन",
+        "D": "इनमें से कोई नहीं"
+      }
+    },
     {
       "id": "obj_49",
       "type": "objective",
@@ -2731,6 +2763,28 @@
       }
     },
     {
+      "id": "obj_39",
+      "type": "objective",
+      "chapter": "12",
+      "chapter_name": "Electricity",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Electricity",
+      "question": "How many calories are there in 1 joule?",
+      "prashna": "1 जूल में कितनी कैलोरी होती है ?",
+      "options": {
+        "A": "$0.23$",
+        "B": "$0.19$",
+        "C": "$0.21$",
+        "D": "$0.25$"
+      },
+      "vikalpa": {
+        "A": "$0.23$",
+        "B": "$0.19$",
+        "C": "$0.21$",
+        "D": "$0.25$"
+      }
+    },
+    {
       "id": "obj_40",
       "type": "objective",
       "chapter": "12",
@@ -2751,6 +2805,16 @@
         "C": "टंगस्टन",
         "D": "ताँबा"
       }
+    },
+    {
+      "id": "short_5",
+      "type": "short_answer",
+      "chapter": "12",
+      "chapter_name": "Electricity",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Electricity",
+      "question": "Why is inert gas filled in electric bulb?",
+      "prashna": "विद्युत बल्ब में निष्क्रिय गैस क्यों भरी जाती है ?"
     },
     {
       "id": "short_6",

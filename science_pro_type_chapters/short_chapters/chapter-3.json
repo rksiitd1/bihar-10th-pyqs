@@ -57,6 +57,16 @@
   ],
   "2015": [
     {
+      "id": "short_11",
+      "type": "short_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Metals and Non-metals",
+      "question": "What is the colour of $Na$ in the flame test?",
+      "prashna": "लौ परीक्षण में सोडियम का रंग कैसा होता है ?"
+    },
+    {
       "id": "short_12",
       "type": "short_answer",
       "chapter": "3",
@@ -159,6 +169,24 @@
         "a": "सोडियम, पोटेशियम एवं लीथियम तेल के अंदर संग्रहीत किया जाता है।",
         "b": "ऐल्युमिनियम अत्यंत अभिक्रियाशील धातु है, फिर भी इसका उपयोग खाना बनाने वाले बर्तन बनाने के लिए किया जाता है।"
       }
+    },
+    {
+      "id": "short_10",
+      "type": "short_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Metals and Non-metals",
+      "question": "Draw the electron dot structure for - (a) $H_2S$, (b) $F_2$",
+      "prashna": "इलेक्ट्रॉन बिंदु संरचना बनाइए: (a) $H_2S$, (b) $F_2$",
+      "sub_questions": {
+        "a": "$H_2S$",
+        "b": "$F_2$"
+      },
+      "anuprashna": {
+        "a": "$H_2S$",
+        "b": "$F_2$"
+      }
     }
   ],
   "2019": [
@@ -226,6 +254,16 @@
     }
   ],
   "2021": [
+    {
+      "id": "short_9",
+      "type": "short_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Metals and Non-metals",
+      "question": "What happens when $CO_2$ (gas) is passed through lime water: (i) in small amount (ii) in excess amount?",
+      "prashna": "क्या होता है जब $CO_2$ (गैस) चूना जल में प्रवाहित किया जाता है, (i) कम मात्रा में (ii) ज्यादा मात्रा में?"
+    },
     {
       "id": "short_11",
       "type": "short_answer",
@@ -297,6 +335,16 @@
       "raw_choice": "",
       "question": "How is iron protected from rusting ?",
       "prashna": "लोहे को जंग लगने से किस प्रकार बचाया जाता है ?"
+    },
+    {
+      "id": "short_12",
+      "type": "short_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Metals and Non-metals",
+      "question": "Give any two examples of amphoteric oxides. Write their chemical equations for the reaction with acid and base.",
+      "prashna": "उबमधभी ऑक्साइड के कोई दो उदाहयर् दें। इनकी अम्र एिॊ ऺायक से अमबकक्रमा यासामननक सभीकयर् मरखी"
     }
   ],
   "2024": [
