@@ -198,6 +198,54 @@
         "C": "मैदान",
         "D": "जल"
       }
+    },
+    {
+      "id": "obj_51",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "6",
+      "chapter_name": "Map Study",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Map Study",
+      "question": "Which Indian state has the longest border with Nepal?",
+      "prashna": "नेपाल के साथ भारत के किस राज्य की सबसे लम्बी सीमा है ?",
+      "options": {
+        "A": "Uttar Pradesh",
+        "B": "Bihar",
+        "C": "West Bengal",
+        "D": "Jharkhand"
+      },
+      "vikalpa": {
+        "A": "उत्तर प्रदेश",
+        "B": "बिहार",
+        "C": "पश्चिम बंगाल",
+        "D": "झारखण्ड"
+      }
+    }
+  ],
+  "2025": [
+    {
+      "id": "obj_15",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "6",
+      "chapter_name": "Map Study",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Map Study",
+      "question": "By which strait is India separated from Sri Lanka ?",
+      "prashna": "भारत किस जल डमरूमध्य द्वारा श्रीलंका से पृथक होता है ?",
+      "options": {
+        "A": "Palk Strait",
+        "B": "Malacca Strait",
+        "C": "Bering strait",
+        "D": "Hormuz strait"
+      },
+      "vikalpa": {
+        "A": "पाक जलडमरूमध्य",
+        "B": "मलक्का जलडमरूमध्य",
+        "C": "बेरिंग जलडमरूमध्य",
+        "D": "हॉर्मुज़ जलडमरूमध्य"
+      }
     }
   ],
   "2026": [

@@ -357,6 +357,30 @@
       }
     },
     {
+      "id": "obj_42",
+      "type": "objective",
+      "section": "Piyusham",
+      "chapter": "2",
+      "chapter_name": "Patliputra-vaibhavam",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Patliputra-vaibhavam",
+      "question": "सरस्वती का कुलगृह कौन सा महानगर था?",
+      "prashna": "सरस्वती का कुलगृह कौन सा महानगर था?",
+      "instructions": "प्रश्न संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से एक सही है। अपने द्वारा चुने गए सही विकल्प को OMR - शीट पर चिन्हित करें।",
+      "options": {
+        "A": "भागलपुर",
+        "B": "नालन्दा",
+        "C": "पाटलिपुत्र",
+        "D": "दरभंगा"
+      },
+      "vikalpa": {
+        "A": "भागलपुर",
+        "B": "नालन्दा",
+        "C": "पाटलिपुत्र",
+        "D": "दरभंगा"
+      }
+    },
+    {
       "id": "short_15",
       "type": "short_answer",
       "section": "Piyusham",

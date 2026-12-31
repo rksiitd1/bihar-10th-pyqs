@@ -25,6 +25,30 @@
       }
     },
     {
+      "id": "obj_43",
+      "type": "objective",
+      "section": "Piyusham",
+      "chapter": "13",
+      "chapter_name": "Vishwa-shantih",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Vishwa-shantih",
+      "question": "एक देश दूसरे देश को क्या देखकर जलता है?",
+      "prashna": "एक देश दूसरे देश को क्या देखकर जलता है?",
+      "instructions": "प्रश्न संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से एक सही है। अपने द्वारा चुने गए सही विकल्प को OMR - शीट पर चिन्हित करें।",
+      "options": {
+        "A": "अपकर्ष",
+        "B": "उत्कर्ष",
+        "C": "आकर्ष",
+        "D": "परापकर्ष"
+      },
+      "vikalpa": {
+        "A": "अपकर्ष",
+        "B": "उत्कर्ष",
+        "C": "आकर्ष",
+        "D": "परापकर्ष"
+      }
+    },
+    {
       "id": "obj_50",
       "type": "objective",
       "section": "Piyusham",

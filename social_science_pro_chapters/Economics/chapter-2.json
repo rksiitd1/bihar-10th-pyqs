@@ -1,4 +1,25 @@
 {
+  "2011": [
+    {
+      "id": "short_22",
+      "type": "short_answer",
+      "section": "Economics",
+      "chapter": "2",
+      "chapter_name": "State and National Income",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::State and National Income",
+      "question": "Write the full forms of the following.",
+      "prashna": "निम्न के विस्तारित रूप लिखें।",
+      "sub_questions": {
+        "A": "G.D.P.",
+        "B": "W.T.O."
+      },
+      "anuprashna": {
+        "A": "जी.डी.पी. (G.D.P.)",
+        "B": "डब्ल्यू.टी.ओ. (W.T.O.)"
+      }
+    }
+  ],
   "2013": [
     {
       "id": "short_10",
@@ -510,6 +531,29 @@
   ],
   "2022": [
     {
+      "id": "obj_6",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "2",
+      "chapter_name": "State and National Income",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::State and National Income",
+      "question": "As per 2011 census India's population was",
+      "prashna": "2011 की जनगणना के अनुसार भारत की आबादी थी",
+      "options": {
+        "A": "90 crores",
+        "B": "121 crores",
+        "C": "140 crores",
+        "D": "150 crores"
+      },
+      "vikalpa": {
+        "A": "90 करोड़",
+        "B": "121 करोड़",
+        "C": "140 करोड़",
+        "D": "150 करोड़"
+      }
+    },
+    {
       "id": "obj_8",
       "type": "objective",
       "section": "Economics",
@@ -972,6 +1016,30 @@
         "B": "दादाभाई नौरोजी",
         "C": "एम. एस. स्वामीनाथन",
         "D": "साइमन कुजनेट्स"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_53",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "2",
+      "chapter_name": "State and National Income",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::State and National Income",
+      "question": "On whose suggestion was the calorie criteria for determining the poverty line decided ?",
+      "prashna": "गरीबी रेखा निर्धारण हेतु कैलोरी मापदण्ड किसके सुझाव पर निर्धारित किया गया ?",
+      "options": {
+        "A": "Tendulkar Committee",
+        "B": "Lakdawala Committee",
+        "C": "Planning Commission",
+        "D": "Rangarajan Committee"
+      },
+      "vikalpa": {
+        "A": "तेंदुलकर समिति",
+        "B": "लकड़ावाला समिति",
+        "C": "योजना आयोग",
+        "D": "रंगराजन समिति"
       },
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },

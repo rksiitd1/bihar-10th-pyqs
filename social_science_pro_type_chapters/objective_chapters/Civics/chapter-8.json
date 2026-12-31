@@ -73,5 +73,30 @@
         "D": "इनमें से सभी"
       }
     }
+  ],
+  "2023": [
+    {
+      "id": "obj_49",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "8",
+      "chapter_name": "Challenges to Democracy",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Challenges to Democracy",
+      "question": "To which country is Aung San Suu Kyi related?",
+      "prashna": "आंग सान सू की का सम्बन्ध किस देश से है ?",
+      "options": {
+        "A": "South Africa",
+        "B": "Myanmar",
+        "C": "Sri Lanka",
+        "D": "Bhutan"
+      },
+      "vikalpa": {
+        "A": "दक्षिण अफ्रीका",
+        "B": "म्यांमार",
+        "C": "श्रीलंका",
+        "D": "भूटान"
+      }
+    }
   ]
 }
