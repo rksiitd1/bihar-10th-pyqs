@@ -248,13 +248,43 @@
     {
         "id": "short_1",
         "type": "short_answer",
-        "section": "Panorama",
-        "chapter": "1",
-        "chapter_name": "The Pace for Living",
-        "confidence": 0.53,
-        "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)",
+        "section": "UNCLASSIFIED",
+        "chapter": "UNCLASSIFIED",
+        "chapter_name": "UNCLASSIFIED",
+        "confidence": 0.0,
+        "raw_choice": "Split inline English subquestions",
         "question": "Answer any two of the following questions in about 30 words each: (i) In which situation does the writer find himself in the cinema? (ii) What does the narrator do on Saturday and Sunday? (iii) How would Gillu inform that he was hungry? (iv) Why did Alexander Aris accepted the Novel Peace Prize on behalf of his mother?",
-        "prashna": "निम्नलिखित में से किसी दो प्रश्न का लगभग 30 शब्दों में उत्तर दीजिए: (i) सिनेमा में लेखक खुद को किस स्थिति में पाता है? (ii) लेखक शनिवार और रविवार को क्या करता है? (iii) गिल्लू कैसे बताता था कि उसे भूख लगी है? (iv) अलेक्जेंडर अरिस ने अपनी माँ की ओर से नोबेल शांति पुरस्कार क्यों स्वीकार किया?"
+        "prashna": "निम्नलिखित में से किसी दो प्रश्न का लगभग 30 शब्दों में उत्तर दीजिए: (i) सिनेमा में लेखक खुद को किस स्थिति में पाता है? (ii) लेखक शनिवार और रविवार को क्या करता है? (iii) गिल्लू कैसे बताता था कि उसे भूख लगी है? (iv) अलेक्जेंडर अरिस ने अपनी माँ की ओर से नोबेल शांति पुरस्कार क्यों स्वीकार किया?",
+        "sub_question_classifications": {
+            "i": {
+                "section": "Panorama",
+                "chapter": "1",
+                "chapter_name": "The Pace for Living",
+                "confidence": 0.97,
+                "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)"
+            },
+            "ii": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.37,
+                "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)"
+            },
+            "iii": {
+                "section": "Panorama",
+                "chapter": "3",
+                "chapter_name": "Gillu",
+                "confidence": 0.94,
+                "raw_choice": "Panorama - 3. Gillu (गिल्लू)"
+            },
+            "iv": {
+                "section": "Panorama",
+                "chapter": "5",
+                "chapter_name": "Acceptance Speech",
+                "confidence": 0.98,
+                "raw_choice": "Panorama - 5. Acceptance Speech (स्वीकृति भाषण)"
+            }
+        }
     },
     {
         "id": "poem_1",
@@ -284,10 +314,33 @@
         "section": "UNCLASSIFIED",
         "chapter": "UNCLASSIFIED",
         "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.44,
-        "raw_choice": "Panorama - 14. Koel (कोयल)",
+        "confidence": 0.0,
+        "raw_choice": "Split inline English subquestions",
         "question": "Answer any two of the following questions in about 40 words: (i) What are the birds scared of? Explain. (ii) How does a polythene bag pollute our environment? (iii) Do you think that the Koel symbolises true love?",
-        "prashna": "निम्नलिखित में से किसी दो प्रश्न का लगभग 40 शब्दों में उत्तर दीजिए: (i) पक्षी किससे डरते हैं? समझाइए। (ii) पॉलीथीन बैग हमारे पर्यावरण को कैसे प्रदूषित करता है? (iii) क्या आपको लगता है कि कोयल सच्चे प्यार का प्रतीक है?"
+        "prashna": "निम्नलिखित में से किसी दो प्रश्न का लगभग 40 शब्दों में उत्तर दीजिए: (i) पक्षी किससे डरते हैं? समझाइए। (ii) पॉलीथीन बैग हमारे पर्यावरण को कैसे प्रदूषित करता है? (iii) क्या आपको लगता है कि कोयल सच्चे प्यार का प्रतीक है?",
+        "sub_question_classifications": {
+            "ii": {
+                "section": "Panorama",
+                "chapter": "11",
+                "chapter_name": "Polythene Bag",
+                "confidence": 0.95,
+                "raw_choice": "Panorama - 11. Polythene Bag (पॉलिथीन बैग)"
+            },
+            "i": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.39,
+                "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)"
+            },
+            "iii": {
+                "section": "Panorama",
+                "chapter": "14",
+                "chapter_name": "Koel",
+                "confidence": 0.98,
+                "raw_choice": "Panorama - 14. Koel (कोयल)"
+            }
+        }
     },
     {
         "id": "long_2",
@@ -303,12 +356,42 @@
     {
         "id": "short_3",
         "type": "short_answer",
-        "section": "Panorama_Reader",
-        "chapter": "3",
-        "chapter_name": "The Bet",
-        "confidence": 0.95,
-        "raw_choice": "",
+        "section": "UNCLASSIFIED",
+        "chapter": "UNCLASSIFIED",
+        "chapter_name": "UNCLASSIFIED",
+        "confidence": 0.0,
+        "raw_choice": "Split inline English subquestions",
         "question": "Answer any two of the following questions: (i) What did the banker do to kill the lawyer? (ii) Name some particular diseases which are caused due to change of weather? (iii) Who was Mr. Gessler? How did the author know him? (iv) Do you think young children should also have rights to amend the party's rights?",
-        "prashna": "निम्नलिखित में से किसी दो प्रश्न का उत्तर दीजिए: (i) बैंकर ने वकील को मारने के लिए क्या किया? (ii) मौसम परिवर्तन के कारण होने वाली कुछ विशेष बीमारियों के नाम बताइए। (iii) श्री गेसलर कौन थे? लेखक उन्हें कैसे जानता था? (iv) क्या आप सोचते हैं कि छोटे बच्चों को पार्टी के अधिकार संशोधित करने का अधिकार भी होना चाहिए?"
+        "prashna": "निम्नलिखित में से किसी दो प्रश्न का उत्तर दीजिए: (i) बैंकर ने वकील को मारने के लिए क्या किया? (ii) मौसम परिवर्तन के कारण होने वाली कुछ विशेष बीमारियों के नाम बताइए। (iii) श्री गेसलर कौन थे? लेखक उन्हें कैसे जानता था? (iv) क्या आप सोचते हैं कि छोटे बच्चों को पार्टी के अधिकार संशोधित करने का अधिकार भी होना चाहिए?",
+        "sub_question_classifications": {
+            "iii": {
+                "section": "Panorama_Reader",
+                "chapter": "4",
+                "chapter_name": "Quality",
+                "confidence": 1.0,
+                "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)"
+            },
+            "ii": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.43,
+                "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)"
+            },
+            "i": {
+                "section": "Panorama_Reader",
+                "chapter": "3",
+                "chapter_name": "The Bet",
+                "confidence": 0.94,
+                "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)"
+            },
+            "iv": {
+                "section": "Grammar",
+                "chapter": "18",
+                "chapter_name": "Translation",
+                "confidence": 0.64,
+                "raw_choice": "Grammar - 18. Translation (अनुवाद)"
+            }
+        }
     }
 ]

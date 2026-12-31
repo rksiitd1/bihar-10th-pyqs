@@ -133,13 +133,43 @@
     {
         "id": "short_1",
         "type": "short_answer",
-        "section": "Panorama",
-        "chapter": "10",
-        "chapter_name": "Ode on Solitude",
-        "confidence": 0.65,
-        "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)",
+        "section": "UNCLASSIFIED",
+        "chapter": "UNCLASSIFIED",
+        "chapter_name": "UNCLASSIFIED",
+        "confidence": 0.0,
+        "raw_choice": "Split inline English subquestions",
         "question": "Answer any two questions in about 50 words each: (i) What is an ode? (ii) Who is the happy man? (iii) Why is the Koel restless? (iv) What type of cap is the 'Porter wearing'?",
-        "prashna": "किन्हीं दो प्रश्नों के उत्तर लगभग 50 शब्दों में दें: (i) ओड (ode) क्या है? (ii) सुखी व्यक्ति कौन है? (iii) कोयल बेचैन क्यों है? (iv) कुली (Porter) ने किस प्रकार की टोपी पहनी है?"
+        "prashna": "किन्हीं दो प्रश्नों के उत्तर लगभग 50 शब्दों में दें: (i) ओड (ode) क्या है? (ii) सुखी व्यक्ति कौन है? (iii) कोयल बेचैन क्यों है? (iv) कुली (Porter) ने किस प्रकार की टोपी पहनी है?",
+        "sub_question_classifications": {
+            "i": {
+                "section": "Panorama",
+                "chapter": "10",
+                "chapter_name": "Ode on Solitude",
+                "confidence": 0.82,
+                "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)"
+            },
+            "iv": {
+                "section": "Panorama",
+                "chapter": "15",
+                "chapter_name": "The Sleeping Porter",
+                "confidence": 0.92,
+                "raw_choice": "Panorama - 15. The Sleeping Porter (सोता हुआ कुली)"
+            },
+            "iii": {
+                "section": "Panorama",
+                "chapter": "14",
+                "chapter_name": "Koel",
+                "confidence": 0.99,
+                "raw_choice": "Panorama - 14. Koel (कोयल)"
+            },
+            "ii": {
+                "section": "Panorama",
+                "chapter": "10",
+                "chapter_name": "Ode on Solitude",
+                "confidence": 0.73,
+                "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)"
+            }
+        }
     },
     {
         "id": "long_1",
@@ -155,13 +185,36 @@
     {
         "id": "short_2",
         "type": "short_answer",
-        "section": "Panorama_Reader",
-        "chapter": "1",
-        "chapter_name": "January Night",
-        "confidence": 0.55,
-        "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)",
+        "section": "UNCLASSIFIED",
+        "chapter": "UNCLASSIFIED",
+        "chapter_name": "UNCLASSIFIED",
+        "confidence": 0.0,
+        "raw_choice": "Split inline English subquestions",
         "question": "Answer any one of the following questions in about 50 words: (i) How were Halku's crops destroyed? (ii) How can asthma be treated? (iii) What were the two special qualities of Mr. Gessler's shoes?",
-        "prashna": "निम्नलिखित में से किसी एक प्रश्न का उत्तर लगभग 50 शब्दों में दें: (i) हल्कू की फसलें कैसे नष्ट हुईं? (ii) अस्थमा का इलाज कैसे किया जा सकता है? (iii) मिस्टर गेस्लर के जूतों की दो विशेष विशेषताएं क्या थीं?"
+        "prashna": "निम्नलिखित में से किसी एक प्रश्न का उत्तर लगभग 50 शब्दों में दें: (i) हल्कू की फसलें कैसे नष्ट हुईं? (ii) अस्थमा का इलाज कैसे किया जा सकता है? (iii) मिस्टर गेस्लर के जूतों की दो विशेष विशेषताएं क्या थीं?",
+        "sub_question_classifications": {
+            "ii": {
+                "section": "Panorama_Reader",
+                "chapter": "2",
+                "chapter_name": "Allergy",
+                "confidence": 0.64,
+                "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)"
+            },
+            "i": {
+                "section": "Panorama_Reader",
+                "chapter": "1",
+                "chapter_name": "January Night",
+                "confidence": 0.99,
+                "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+            },
+            "iii": {
+                "section": "Panorama_Reader",
+                "chapter": "4",
+                "chapter_name": "Quality",
+                "confidence": 0.99,
+                "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)"
+            }
+        }
     },
     {
         "id": "short_3",
@@ -169,10 +222,40 @@
         "section": "UNCLASSIFIED",
         "chapter": "UNCLASSIFIED",
         "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.38,
-        "raw_choice": "Panorama - 2. Me and the Ecology Bit (मैं और पारिस्थितिकी का अंश)",
+        "confidence": 0.0,
+        "raw_choice": "Split inline English subquestions",
         "question": "Write answer of the two questions given below in about 40 words each: (i) Write the name of any film which you like most with its salient features. (ii) What is the better. Town life or Country life ? (iii) The fast life of the western society is compelling the westerners to turn to India. Discuss? (iv) Which animal messes up with Ms. Greene's yard?",
-        "prashna": "नीचे दिए गए दो प्रश्नों के उत्तर लगभग 40 शब्दों में लिखें: (i) अपनी पसंद की किसी फिल्म का नाम उसकी मुख्य विशेषताओं के साथ लिखें। (ii) क्या बेहतर है: शहर का जीवन या गांव का जीवन? (iii) पश्चिमी समाज का तेज जीवन पश्चिमी लोगों को भारत की ओर रुख करने के लिए मजबूर कर रहा है। चर्चा करें? (iv) कौन सा जानवर सुश्री ग्रीन के आंगन को गंदा करता है?"
+        "prashna": "नीचे दिए गए दो प्रश्नों के उत्तर लगभग 40 शब्दों में लिखें: (i) अपनी पसंद की किसी फिल्म का नाम उसकी मुख्य विशेषताओं के साथ लिखें। (ii) क्या बेहतर है: शहर का जीवन या गांव का जीवन? (iii) पश्चिमी समाज का तेज जीवन पश्चिमी लोगों को भारत की ओर रुख करने के लिए मजबूर कर रहा है। चर्चा करें? (iv) कौन सा जानवर सुश्री ग्रीन के आंगन को गंदा करता है?",
+        "sub_question_classifications": {
+            "ii": {
+                "section": "Panorama",
+                "chapter": "9",
+                "chapter_name": "God Made the Country",
+                "confidence": 0.6,
+                "raw_choice": "Panorama - 9. God Made the Country (ईश्वर ने देहात बनाया)"
+            },
+            "i": {
+                "section": "Grammar",
+                "chapter": "20",
+                "chapter_name": "Paragraph and Essay Writing",
+                "confidence": 0.82,
+                "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)"
+            },
+            "iii": {
+                "section": "Panorama",
+                "chapter": "1",
+                "chapter_name": "The Pace for Living",
+                "confidence": 0.72,
+                "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)"
+            },
+            "iv": {
+                "section": "Panorama",
+                "chapter": "2",
+                "chapter_name": "Me and the Ecology Bit",
+                "confidence": 0.97,
+                "raw_choice": "Panorama - 2. Me and the Ecology Bit (मैं और पारिस्थितिकी का अंश)"
+            }
+        }
     },
     {
         "id": "short_4",
@@ -180,9 +263,39 @@
         "section": "UNCLASSIFIED",
         "chapter": "UNCLASSIFIED",
         "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.39,
-        "raw_choice": "Panorama - 3. Gillu (गिल्लू)",
+        "confidence": 0.0,
+        "raw_choice": "Split inline English subquestions",
         "question": "Answer any one of the questions given below in about 50 words: (i) What was Gillu's favourite food? (ii) Who was awarded the Nobel Peace Prize in 1991? (iii) Who is the father of that old woman? (iv) Where have old civilization and culture grown and changed?",
-        "prashna": "नीचे दिए गए प्रश्नों में से किसी एक का उत्तर लगभग 50 शब्दों में दें: (i) गिल्लू का पसंदीदा भोजन क्या था? (ii) 1991 में नोबेल शांति पुरस्कार किसे दिया गया था? (iii) उस बूढ़ी औरत का पिता कौन है? (iv) पुरानी सभ्यता और संस्कृति कहाँ विकसित और परिवर्तित हुई है?"
+        "prashna": "नीचे दिए गए प्रश्नों में से किसी एक का उत्तर लगभग 50 शब्दों में दें: (i) गिल्लू का पसंदीदा भोजन क्या था? (ii) 1991 में नोबेल शांति पुरस्कार किसे दिया गया था? (iii) उस बूढ़ी औरत का पिता कौन है? (iv) पुरानी सभ्यता और संस्कृति कहाँ विकसित और परिवर्तित हुई है?",
+        "sub_question_classifications": {
+            "ii": {
+                "section": "Panorama",
+                "chapter": "5",
+                "chapter_name": "Acceptance Speech",
+                "confidence": 0.95,
+                "raw_choice": "Panorama - 5. Acceptance Speech (स्वीकृति भाषण)"
+            },
+            "iii": {
+                "section": "Grammar",
+                "chapter": "18",
+                "chapter_name": "Translation",
+                "confidence": 0.71,
+                "raw_choice": "Grammar - 18. Translation (अनुवाद)"
+            },
+            "i": {
+                "section": "Panorama",
+                "chapter": "3",
+                "chapter_name": "Gillu",
+                "confidence": 0.98,
+                "raw_choice": "Panorama - 3. Gillu (गिल्लू)"
+            },
+            "iv": {
+                "section": "Panorama",
+                "chapter": "7",
+                "chapter_name": "The Unity of Indian Culture",
+                "confidence": 0.51,
+                "raw_choice": "Panorama - 7. The Unity of Indian Culture (भारतीय संस्कृति की एकता)"
+            }
+        }
     }
 ]

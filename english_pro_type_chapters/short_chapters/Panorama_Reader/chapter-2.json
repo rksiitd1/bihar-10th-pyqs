@@ -14,17 +14,34 @@
       "subquestion_key": "4"
     }
   ],
-  "2013": [
+  "2012": [
     {
-      "id": "short_answer_3",
+      "id": "short_2__sub_ii",
       "type": "short_answer",
       "section": "Panorama_Reader",
       "chapter": "2",
       "chapter_name": "Allergy",
-      "confidence": 0.53,
+      "confidence": 0.64,
       "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)",
-      "question": "Answer any two of the questions given below in about 50 words: (i) What is allergy march? Explain (ii) What did the banker do to know that the lawyer had escaped? (iii) Who was Mr. Gessler? How did the author know him? (iv) 'It was only your existence inside me that made me laugh. Why does the daughter say so? Why does she mean by laugh on\"?",
-      "prashna": "नीचे दिए गए प्रश्नों में से किन्हीं दो के उत्तर लगभग 50 शब्दों में दें: (i) एलर्जी मार्च क्या है? व्याख्या करें (ii) बैंकर ने यह जानने के लिए क्या किया कि वकील भाग गया था? (iii) श्री गेस्लर कौन थे? लेखक उन्हें कैसे जानता था? (iv) 'यह केवल मेरे भीतर तुम्हारा अस्तित्व था जिसने मुझे हंसाया।' बेटी ऐसा क्यों कहती है? 'हंसने' से उसका क्या मतलब है?"
+      "question": "How can asthma be treated?",
+      "prashna": "अस्थमा का इलाज कैसे किया जा सकता है?",
+      "parent_id": "short_2",
+      "subquestion_key": "ii"
+    }
+  ],
+  "2013": [
+    {
+      "id": "short_answer_3__sub_i",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "2",
+      "chapter_name": "Allergy",
+      "confidence": 0.97,
+      "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)",
+      "question": "What is allergy march? Explain",
+      "prashna": "एलर्जी मार्च क्या है? व्याख्या करें",
+      "parent_id": "short_answer_3",
+      "subquestion_key": "i"
     }
   ],
   "2014": [

@@ -1,4 +1,19 @@
 {
+  "2012": [
+    {
+      "id": "short_3__sub_iii",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "1",
+      "chapter_name": "The Pace for Living",
+      "confidence": 0.72,
+      "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)",
+      "question": "The fast life of the western society is compelling the westerners to turn to India. Discuss?",
+      "prashna": "पश्चिमी समाज का तेज जीवन पश्चिमी लोगों को भारत की ओर रुख करने के लिए मजबूर कर रहा है। चर्चा करें?",
+      "parent_id": "short_3",
+      "subquestion_key": "iii"
+    }
+  ],
   "2014": [
     {
       "id": "short_1__sub_1",
@@ -57,15 +72,17 @@
   ],
   "2017": [
     {
-      "id": "short_1",
+      "id": "short_1__sub_i",
       "type": "short_answer",
       "section": "Panorama",
       "chapter": "1",
       "chapter_name": "The Pace for Living",
-      "confidence": 0.53,
+      "confidence": 0.97,
       "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)",
-      "question": "Answer any two of the following questions in about 30 words each: (i) In which situation does the writer find himself in the cinema? (ii) What does the narrator do on Saturday and Sunday? (iii) How would Gillu inform that he was hungry? (iv) Why did Alexander Aris accepted the Novel Peace Prize on behalf of his mother?",
-      "prashna": "निम्नलिखित में से किसी दो प्रश्न का लगभग 30 शब्दों में उत्तर दीजिए: (i) सिनेमा में लेखक खुद को किस स्थिति में पाता है? (ii) लेखक शनिवार और रविवार को क्या करता है? (iii) गिल्लू कैसे बताता था कि उसे भूख लगी है? (iv) अलेक्जेंडर अरिस ने अपनी माँ की ओर से नोबेल शांति पुरस्कार क्यों स्वीकार किया?"
+      "question": "In which situation does the writer find himself in the cinema?",
+      "prashna": "सिनेमा में लेखक खुद को किस स्थिति में पाता है?",
+      "parent_id": "short_1",
+      "subquestion_key": "i"
     },
     {
       "id": "short_answer_1__sub_1",

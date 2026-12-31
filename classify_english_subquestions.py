@@ -7,25 +7,10 @@ import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import jev_utils
+from english_subquestions import get_english_children, has_inline_english_children
 
 CONF_THRESHOLD = 0.50
 MAX_WORKERS = 6
-
-
-def get_children(question):
-    raw = question.get("sub_questions")
-    anu = question.get("anuprashna", {})
-    children = []
-    if isinstance(raw, dict):
-        for key, value in raw.items():
-            children.append((str(key), str(value or ""), str(anu.get(key, "") if isinstance(anu, dict) else "")))
-    elif isinstance(raw, list):
-        for index, value in enumerate(raw):
-            if not isinstance(value, dict):
-                continue
-            key = str(value.get("sub_id", value.get("id", index + 1)))
-            children.append((key, str(value.get("question", "")), str(value.get("prashna", ""))))
-    return children
 
 
 def main():
@@ -35,15 +20,21 @@ def main():
             questions = json.load(handle)
         changed = False
         for parent in questions:
-            if str(parent.get("chapter", "")).strip().upper() not in ("UNCLASSIFIED", "UNKNOWN", "", "NONE"):
+            inline_group = has_inline_english_children(parent)
+            if not inline_group and str(parent.get("chapter", "")).strip().upper() not in ("UNCLASSIFIED", "UNKNOWN", "", "NONE"):
                 continue
-            children = get_children(parent)
+            children = get_english_children(parent)
             if not children:
                 continue
+            if inline_group:
+                parent.update(section="UNCLASSIFIED", chapter="UNCLASSIFIED",
+                              chapter_name="UNCLASSIFIED", confidence=0.0,
+                              raw_choice="Split inline English subquestions")
             old = parent.get("sub_question_classifications", {})
             if not isinstance(old, dict):
                 old = {}
-            pending = [(key, text, hindi) for key, text, hindi in children if key not in old]
+            pending = [(child["key"], child["question"], child["prashna"])
+                       for child in children if child["key"] not in old]
             if not pending:
                 continue
             total += len(pending)
@@ -80,7 +71,7 @@ def main():
                     else:
                         failed += 1
             parent["sub_question_classifications"] = old
-            usable = [old.get(key, {}) for key, _, _ in children]
+            usable = [old.get(child["key"], {}) for child in children]
             if usable and all(x.get("chapter") not in (None, "UNCLASSIFIED") for x in usable):
                 destinations = {(x.get("section", ""), str(x.get("chapter", "")), x.get("chapter_name", "")) for x in usable}
                 if len(destinations) == 1:

@@ -1158,10 +1158,68 @@
         "section": "UNCLASSIFIED",
         "chapter": "UNCLASSIFIED",
         "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.37,
-        "raw_choice": "Panorama - 4. What is Wrong with Indian Films? (भारतीय फिल्मों में क्या खराबी है?)",
+        "confidence": 0.0,
+        "raw_choice": "Split inline English subquestions",
         "question": "Answer any five of the following questions:\n(a) What does Indian Cinema need today?\n(b) Who delivered the 'Acceptance Speech' on behalf of Aung San Suu Kyi?\n(c) Where do the two little girls meet in the story of Leo Tolstoy?\n(d) What is the source of light in villages in the evening according to the poem \"God Made the Country\"?\n(e) What is Pope's idea of a happy man in the poem 'Ode on Solitude'?\n(f) What distance is covered by the 'Porter'?\n(g) What did Halku do to save himself from shivering cold in \"January Night\"?\n(h) Describe the relation between the mother and the daughter in 'Two Horizons'.",
-        "prashna": "निम्नलिखित में से किन्हीं पाँच प्रश्नों के उत्तर दें:\n(a) आज भारतीय सिनेमा को क्या आवश्यकता है?\n(b) आंग सान सू की की ओर से 'एक्सेप्टेंस स्पीच' किसने दिया?\n(c) लियो टॉलस्टॉय की कहानी में दो नन्हीं लड़कियाँ कहाँ मिलती हैं?\n(d) \"गॉड मेड द कंट्री\" कविता के अनुसार शाम को गाँवों में प्रकाश का स्रोत क्या है?\n(e) 'ओड ऑन सॉलिट्यूड' कविता में सुखी व्यक्ति के बारे में पोप का क्या विचार है?\n(f) 'कुली' द्वारा कितनी दूरी तय की जाती है?\n(g) \"जनवरी नाइट\" में खुद को कड़कड़ाती ठंड से बचाने के लिए हल्कू ने क्या किया?\n(h) 'टू होराइजन्स' में माँ और बेटी के बीच के संबंध का वर्णन करें।"
+        "prashna": "निम्नलिखित में से किन्हीं पाँच प्रश्नों के उत्तर दें:\n(a) आज भारतीय सिनेमा को क्या आवश्यकता है?\n(b) आंग सान सू की की ओर से 'एक्सेप्टेंस स्पीच' किसने दिया?\n(c) लियो टॉलस्टॉय की कहानी में दो नन्हीं लड़कियाँ कहाँ मिलती हैं?\n(d) \"गॉड मेड द कंट्री\" कविता के अनुसार शाम को गाँवों में प्रकाश का स्रोत क्या है?\n(e) 'ओड ऑन सॉलिट्यूड' कविता में सुखी व्यक्ति के बारे में पोप का क्या विचार है?\n(f) 'कुली' द्वारा कितनी दूरी तय की जाती है?\n(g) \"जनवरी नाइट\" में खुद को कड़कड़ाती ठंड से बचाने के लिए हल्कू ने क्या किया?\n(h) 'टू होराइजन्स' में माँ और बेटी के बीच के संबंध का वर्णन करें।",
+        "sub_question_classifications": {
+            "b": {
+                "section": "Panorama",
+                "chapter": "5",
+                "chapter_name": "Acceptance Speech",
+                "confidence": 1.0,
+                "raw_choice": "Panorama - 5. Acceptance Speech (स्वीकृति भाषण)"
+            },
+            "d": {
+                "section": "Panorama",
+                "chapter": "9",
+                "chapter_name": "God Made the Country",
+                "confidence": 1.0,
+                "raw_choice": "Panorama - 9. God Made the Country (ईश्वर ने देहात बनाया)"
+            },
+            "a": {
+                "section": "Panorama",
+                "chapter": "4",
+                "chapter_name": "What is Wrong with Indian Films?",
+                "confidence": 0.9,
+                "raw_choice": "Panorama - 4. What is Wrong with Indian Films? (भारतीय फिल्मों में क्या खराबी है?)"
+            },
+            "e": {
+                "section": "Panorama",
+                "chapter": "10",
+                "chapter_name": "Ode on Solitude",
+                "confidence": 1.0,
+                "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)"
+            },
+            "c": {
+                "section": "Panorama",
+                "chapter": "8",
+                "chapter_name": "Little Girls Wiser than Men",
+                "confidence": 1.0,
+                "raw_choice": "Panorama - 8. Little Girls Wiser than Men (पुरुषों से अधिक समझदार छोटी लड़कियाँ)"
+            },
+            "f": {
+                "section": "Panorama",
+                "chapter": "15",
+                "chapter_name": "The Sleeping Porter",
+                "confidence": 0.92,
+                "raw_choice": "Panorama - 15. The Sleeping Porter (सोता हुआ कुली)"
+            },
+            "g": {
+                "section": "Panorama_Reader",
+                "chapter": "1",
+                "chapter_name": "January Night",
+                "confidence": 1.0,
+                "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+            },
+            "h": {
+                "section": "Panorama_Reader",
+                "chapter": "6",
+                "chapter_name": "Two Horizons",
+                "confidence": 1.0,
+                "raw_choice": "Panorama_Reader - 6. Two Horizons (दो क्षितिज)"
+            }
+        }
     },
     {
         "id": "essay_1",

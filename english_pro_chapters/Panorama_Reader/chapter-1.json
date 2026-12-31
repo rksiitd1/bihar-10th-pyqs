@@ -40,28 +40,32 @@
   ],
   "2012": [
     {
-      "id": "short_2",
+      "id": "short_2__sub_i",
       "type": "short_answer",
       "section": "Panorama_Reader",
       "chapter": "1",
       "chapter_name": "January Night",
-      "confidence": 0.55,
+      "confidence": 0.99,
       "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)",
-      "question": "Answer any one of the following questions in about 50 words: (i) How were Halku's crops destroyed? (ii) How can asthma be treated? (iii) What were the two special qualities of Mr. Gessler's shoes?",
-      "prashna": "निम्नलिखित में से किसी एक प्रश्न का उत्तर लगभग 50 शब्दों में दें: (i) हल्कू की फसलें कैसे नष्ट हुईं? (ii) अस्थमा का इलाज कैसे किया जा सकता है? (iii) मिस्टर गेस्लर के जूतों की दो विशेष विशेषताएं क्या थीं?"
+      "question": "How were Halku's crops destroyed?",
+      "prashna": "हल्कू की फसलें कैसे नष्ट हुईं?",
+      "parent_id": "short_2",
+      "subquestion_key": "i"
     }
   ],
   "2013": [
     {
-      "id": "short_answer_4",
+      "id": "short_answer_4__sub_i",
       "type": "short_answer",
       "section": "Panorama_Reader",
       "chapter": "1",
       "chapter_name": "January Night",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Answer any two of the following questions in about 20 words: (i) How many characters are there in the story. 'January Night'? List them. (ii) Why did the banker weep to read the notes of the lawyer? (iii) What did the mother feel after going through her daughter's letter? (iv) Why did the narrator leave the girl he loved so passionately?",
-      "prashna": "निम्नलिखित प्रश्नों में से किन्हीं दो के उत्तर लगभग 20 शब्दों में दें: (i) 'जनवरी नाइट' कहानी में कितने पात्र हैं? उन्हें सूचीबद्ध करें। (ii) वकील के नोटों को पढ़कर बैंकर क्यों रोया? (iii) अपनी बेटी का पत्र पढ़ने के बाद माँ ने क्या महसूस किया? (iv) कथावाचक ने उस लड़की को क्यों छोड़ दिया जिससे वह इतना प्यार करता था?"
+      "confidence": 0.98,
+      "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)",
+      "question": "How many characters are there in the story. 'January Night'? List them.",
+      "prashna": "'जनवरी नाइट' कहानी में कितने पात्र हैं? उन्हें सूचीबद्ध करें।",
+      "parent_id": "short_answer_4",
+      "subquestion_key": "i"
     }
   ],
   "2014": [
@@ -232,6 +236,19 @@
     }
   ],
   "2019": [
+    {
+      "id": "short_1__sub_g",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "1",
+      "chapter_name": "January Night",
+      "confidence": 1.0,
+      "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)",
+      "question": "What did Halku do to save himself from shivering cold in \"January Night\"?",
+      "prashna": "\"जनवरी नाइट\" में खुद को कड़कड़ाती ठंड से बचाने के लिए हल्कू ने क्या किया?",
+      "parent_id": "short_1",
+      "subquestion_key": "g"
+    },
     {
       "id": "short_7",
       "type": "short_answer",

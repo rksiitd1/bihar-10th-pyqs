@@ -12,7 +12,35 @@
       "prashna": "निम्नलिखित का उत्तर लगभग 80 शब्दों में दें: एलेक्जेंडर एरिस ने अपनी माँ की ओर से नोबेल शांति पुरस्कार क्यों स्वीकार किया था?"
     }
   ],
+  "2012": [
+    {
+      "id": "short_4__sub_ii",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "5",
+      "chapter_name": "Acceptance Speech",
+      "confidence": 0.95,
+      "raw_choice": "Panorama - 5. Acceptance Speech (स्वीकृति भाषण)",
+      "question": "Who was awarded the Nobel Peace Prize in 1991?",
+      "prashna": "1991 में नोबेल शांति पुरस्कार किसे दिया गया था?",
+      "parent_id": "short_4",
+      "subquestion_key": "ii"
+    }
+  ],
   "2017": [
+    {
+      "id": "short_1__sub_iv",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "5",
+      "chapter_name": "Acceptance Speech",
+      "confidence": 0.98,
+      "raw_choice": "Panorama - 5. Acceptance Speech (स्वीकृति भाषण)",
+      "question": "Why did Alexander Aris accepted the Novel Peace Prize on behalf of his mother?",
+      "prashna": "अलेक्जेंडर अरिस ने अपनी माँ की ओर से नोबेल शांति पुरस्कार क्यों स्वीकार किया?",
+      "parent_id": "short_1",
+      "subquestion_key": "iv"
+    },
     {
       "id": "short_answer_1__sub_4",
       "type": "short_answer",
@@ -180,6 +208,19 @@
         "C": "चाँदी",
         "D": "उपरोक्त सभी"
       }
+    },
+    {
+      "id": "short_1__sub_b",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "5",
+      "chapter_name": "Acceptance Speech",
+      "confidence": 1.0,
+      "raw_choice": "Panorama - 5. Acceptance Speech (स्वीकृति भाषण)",
+      "question": "Who delivered the 'Acceptance Speech' on behalf of Aung San Suu Kyi?",
+      "prashna": "आंग सान सू की की ओर से 'एक्सेप्टेंस स्पीच' किसने दिया?",
+      "parent_id": "short_1",
+      "subquestion_key": "b"
     },
     {
       "id": "obj_15",

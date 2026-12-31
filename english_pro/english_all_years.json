@@ -138,7 +138,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.42,
+      "confidence": 0.39,
       "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
       "question": "Answer only four questions given below:",
       "prashna": "नीचे दिए गए प्रश्नों में से केवल चार के उत्तर दें:",
@@ -209,7 +209,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.38,
+      "confidence": 0.32,
       "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)",
       "question": "Answer any two of the following questions given below in about 50 words:",
       "prashna": "नीचे दिए गए निम्नलिखित प्रश्नों में से किन्हीं दो के उत्तर लगभग 50 शब्दों में दें:",
@@ -262,7 +262,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.29,
+      "confidence": 0.28,
       "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)",
       "question": "Answer any two of the following questions in about 20 words:",
       "prashna": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर लगभग 20 शब्दों में दें:",
@@ -513,13 +513,43 @@
     {
       "id": "short_1",
       "type": "short_answer",
-      "section": "Panorama",
-      "chapter": "10",
-      "chapter_name": "Ode on Solitude",
-      "confidence": 0.65,
-      "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.0,
+      "raw_choice": "Split inline English subquestions",
       "question": "Answer any two questions in about 50 words each: (i) What is an ode? (ii) Who is the happy man? (iii) Why is the Koel restless? (iv) What type of cap is the 'Porter wearing'?",
-      "prashna": "किन्हीं दो प्रश्नों के उत्तर लगभग 50 शब्दों में दें: (i) ओड (ode) क्या है? (ii) सुखी व्यक्ति कौन है? (iii) कोयल बेचैन क्यों है? (iv) कुली (Porter) ने किस प्रकार की टोपी पहनी है?"
+      "prashna": "किन्हीं दो प्रश्नों के उत्तर लगभग 50 शब्दों में दें: (i) ओड (ode) क्या है? (ii) सुखी व्यक्ति कौन है? (iii) कोयल बेचैन क्यों है? (iv) कुली (Porter) ने किस प्रकार की टोपी पहनी है?",
+      "sub_question_classifications": {
+        "i": {
+          "section": "Panorama",
+          "chapter": "10",
+          "chapter_name": "Ode on Solitude",
+          "confidence": 0.82,
+          "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)"
+        },
+        "iv": {
+          "section": "Panorama",
+          "chapter": "15",
+          "chapter_name": "The Sleeping Porter",
+          "confidence": 0.92,
+          "raw_choice": "Panorama - 15. The Sleeping Porter (सोता हुआ कुली)"
+        },
+        "iii": {
+          "section": "Panorama",
+          "chapter": "14",
+          "chapter_name": "Koel",
+          "confidence": 0.99,
+          "raw_choice": "Panorama - 14. Koel (कोयल)"
+        },
+        "ii": {
+          "section": "Panorama",
+          "chapter": "10",
+          "chapter_name": "Ode on Solitude",
+          "confidence": 0.73,
+          "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)"
+        }
+      }
     },
     {
       "id": "long_1",
@@ -535,13 +565,36 @@
     {
       "id": "short_2",
       "type": "short_answer",
-      "section": "Panorama_Reader",
-      "chapter": "1",
-      "chapter_name": "January Night",
-      "confidence": 0.55,
-      "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.0,
+      "raw_choice": "Split inline English subquestions",
       "question": "Answer any one of the following questions in about 50 words: (i) How were Halku's crops destroyed? (ii) How can asthma be treated? (iii) What were the two special qualities of Mr. Gessler's shoes?",
-      "prashna": "निम्नलिखित में से किसी एक प्रश्न का उत्तर लगभग 50 शब्दों में दें: (i) हल्कू की फसलें कैसे नष्ट हुईं? (ii) अस्थमा का इलाज कैसे किया जा सकता है? (iii) मिस्टर गेस्लर के जूतों की दो विशेष विशेषताएं क्या थीं?"
+      "prashna": "निम्नलिखित में से किसी एक प्रश्न का उत्तर लगभग 50 शब्दों में दें: (i) हल्कू की फसलें कैसे नष्ट हुईं? (ii) अस्थमा का इलाज कैसे किया जा सकता है? (iii) मिस्टर गेस्लर के जूतों की दो विशेष विशेषताएं क्या थीं?",
+      "sub_question_classifications": {
+        "ii": {
+          "section": "Panorama_Reader",
+          "chapter": "2",
+          "chapter_name": "Allergy",
+          "confidence": 0.64,
+          "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)"
+        },
+        "i": {
+          "section": "Panorama_Reader",
+          "chapter": "1",
+          "chapter_name": "January Night",
+          "confidence": 0.99,
+          "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+        },
+        "iii": {
+          "section": "Panorama_Reader",
+          "chapter": "4",
+          "chapter_name": "Quality",
+          "confidence": 0.99,
+          "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)"
+        }
+      }
     },
     {
       "id": "short_3",
@@ -549,10 +602,40 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.38,
-      "raw_choice": "Panorama - 2. Me and the Ecology Bit (मैं और पारिस्थितिकी का अंश)",
+      "confidence": 0.0,
+      "raw_choice": "Split inline English subquestions",
       "question": "Write answer of the two questions given below in about 40 words each: (i) Write the name of any film which you like most with its salient features. (ii) What is the better. Town life or Country life ? (iii) The fast life of the western society is compelling the westerners to turn to India. Discuss? (iv) Which animal messes up with Ms. Greene's yard?",
-      "prashna": "नीचे दिए गए दो प्रश्नों के उत्तर लगभग 40 शब्दों में लिखें: (i) अपनी पसंद की किसी फिल्म का नाम उसकी मुख्य विशेषताओं के साथ लिखें। (ii) क्या बेहतर है: शहर का जीवन या गांव का जीवन? (iii) पश्चिमी समाज का तेज जीवन पश्चिमी लोगों को भारत की ओर रुख करने के लिए मजबूर कर रहा है। चर्चा करें? (iv) कौन सा जानवर सुश्री ग्रीन के आंगन को गंदा करता है?"
+      "prashna": "नीचे दिए गए दो प्रश्नों के उत्तर लगभग 40 शब्दों में लिखें: (i) अपनी पसंद की किसी फिल्म का नाम उसकी मुख्य विशेषताओं के साथ लिखें। (ii) क्या बेहतर है: शहर का जीवन या गांव का जीवन? (iii) पश्चिमी समाज का तेज जीवन पश्चिमी लोगों को भारत की ओर रुख करने के लिए मजबूर कर रहा है। चर्चा करें? (iv) कौन सा जानवर सुश्री ग्रीन के आंगन को गंदा करता है?",
+      "sub_question_classifications": {
+        "ii": {
+          "section": "Panorama",
+          "chapter": "9",
+          "chapter_name": "God Made the Country",
+          "confidence": 0.6,
+          "raw_choice": "Panorama - 9. God Made the Country (ईश्वर ने देहात बनाया)"
+        },
+        "i": {
+          "section": "Grammar",
+          "chapter": "20",
+          "chapter_name": "Paragraph and Essay Writing",
+          "confidence": 0.82,
+          "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)"
+        },
+        "iii": {
+          "section": "Panorama",
+          "chapter": "1",
+          "chapter_name": "The Pace for Living",
+          "confidence": 0.72,
+          "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)"
+        },
+        "iv": {
+          "section": "Panorama",
+          "chapter": "2",
+          "chapter_name": "Me and the Ecology Bit",
+          "confidence": 0.97,
+          "raw_choice": "Panorama - 2. Me and the Ecology Bit (मैं और पारिस्थितिकी का अंश)"
+        }
+      }
     },
     {
       "id": "short_4",
@@ -560,10 +643,40 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.39,
-      "raw_choice": "Panorama - 3. Gillu (गिल्लू)",
+      "confidence": 0.0,
+      "raw_choice": "Split inline English subquestions",
       "question": "Answer any one of the questions given below in about 50 words: (i) What was Gillu's favourite food? (ii) Who was awarded the Nobel Peace Prize in 1991? (iii) Who is the father of that old woman? (iv) Where have old civilization and culture grown and changed?",
-      "prashna": "नीचे दिए गए प्रश्नों में से किसी एक का उत्तर लगभग 50 शब्दों में दें: (i) गिल्लू का पसंदीदा भोजन क्या था? (ii) 1991 में नोबेल शांति पुरस्कार किसे दिया गया था? (iii) उस बूढ़ी औरत का पिता कौन है? (iv) पुरानी सभ्यता और संस्कृति कहाँ विकसित और परिवर्तित हुई है?"
+      "prashna": "नीचे दिए गए प्रश्नों में से किसी एक का उत्तर लगभग 50 शब्दों में दें: (i) गिल्लू का पसंदीदा भोजन क्या था? (ii) 1991 में नोबेल शांति पुरस्कार किसे दिया गया था? (iii) उस बूढ़ी औरत का पिता कौन है? (iv) पुरानी सभ्यता और संस्कृति कहाँ विकसित और परिवर्तित हुई है?",
+      "sub_question_classifications": {
+        "ii": {
+          "section": "Panorama",
+          "chapter": "5",
+          "chapter_name": "Acceptance Speech",
+          "confidence": 0.95,
+          "raw_choice": "Panorama - 5. Acceptance Speech (स्वीकृति भाषण)"
+        },
+        "iii": {
+          "section": "Grammar",
+          "chapter": "18",
+          "chapter_name": "Translation",
+          "confidence": 0.71,
+          "raw_choice": "Grammar - 18. Translation (अनुवाद)"
+        },
+        "i": {
+          "section": "Panorama",
+          "chapter": "3",
+          "chapter_name": "Gillu",
+          "confidence": 0.98,
+          "raw_choice": "Panorama - 3. Gillu (गिल्लू)"
+        },
+        "iv": {
+          "section": "Panorama",
+          "chapter": "7",
+          "chapter_name": "The Unity of Indian Culture",
+          "confidence": 0.51,
+          "raw_choice": "Panorama - 7. The Unity of Indian Culture (भारतीय संस्कृति की एकता)"
+        }
+      }
     }
   ],
   "2013": [
@@ -756,35 +869,139 @@
     {
       "id": "short_answer_2",
       "type": "short_answer",
-      "section": "Panorama",
-      "chapter": "9",
-      "chapter_name": "God Made the Country",
-      "confidence": 0.57,
-      "raw_choice": "Panorama - 9. God Made the Country (ईश्वर ने देहात बनाया)",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.0,
+      "raw_choice": "Split inline English subquestions",
       "question": "Answer any four questions given below: (i) Where do you find heath and virtue? (ii) What does the poet wish after death? (iii) Who is a happy men? (iv) What does he do to satisfy his ambition? (v) What makes a thousand memories in heart? (vi) What is meant by lid of night?",
-      "prashna": "नीचे दिए गए किन्हीं चार प्रश्नों के उत्तर दें: (i) आपको स्वास्थ्य और गुण कहाँ मिलते हैं? (ii) कवि मृत्यु के बाद क्या चाहता है? (iii) सुखी मनुष्य कौन है? (iv) वह अपनी महत्वाकांक्षा को पूरा करने के लिए क्या करता है? (v) हृदय में हज़ारों यादें क्या बनाती हैं? (vi) 'रात का ढक्कन' (lid of night) से क्या तात्पर्य है?"
+      "prashna": "नीचे दिए गए किन्हीं चार प्रश्नों के उत्तर दें: (i) आपको स्वास्थ्य और गुण कहाँ मिलते हैं? (ii) कवि मृत्यु के बाद क्या चाहता है? (iii) सुखी मनुष्य कौन है? (iv) वह अपनी महत्वाकांक्षा को पूरा करने के लिए क्या करता है? (v) हृदय में हज़ारों यादें क्या बनाती हैं? (vi) 'रात का ढक्कन' (lid of night) से क्या तात्पर्य है?",
+      "sub_question_classifications": {
+        "iii": {
+          "section": "UNCLASSIFIED",
+          "chapter": "UNCLASSIFIED",
+          "chapter_name": "UNCLASSIFIED",
+          "confidence": 0.47,
+          "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)"
+        },
+        "ii": {
+          "section": "Panorama",
+          "chapter": "10",
+          "chapter_name": "Ode on Solitude",
+          "confidence": 0.74,
+          "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)"
+        },
+        "v": {
+          "section": "Grammar",
+          "chapter": "18",
+          "chapter_name": "Translation",
+          "confidence": 0.5,
+          "raw_choice": "Grammar - 18. Translation (अनुवाद)"
+        },
+        "i": {
+          "section": "Panorama",
+          "chapter": "9",
+          "chapter_name": "God Made the Country",
+          "confidence": 0.9,
+          "raw_choice": "Panorama - 9. God Made the Country (ईश्वर ने देहात बनाया)"
+        },
+        "iv": {
+          "section": "UNCLASSIFIED",
+          "chapter": "UNCLASSIFIED",
+          "chapter_name": "UNCLASSIFIED",
+          "confidence": 0.39,
+          "raw_choice": "Grammar - 18. Translation (अनुवाद)"
+        },
+        "vi": {
+          "section": "UNCLASSIFIED",
+          "chapter": "UNCLASSIFIED",
+          "chapter_name": "UNCLASSIFIED",
+          "confidence": 0.39,
+          "raw_choice": "Grammar - 15. Idioms and Phrases (मुहावरे और वाक्यांश)"
+        }
+      }
     },
     {
       "id": "short_answer_3",
       "type": "short_answer",
-      "section": "Panorama_Reader",
-      "chapter": "2",
-      "chapter_name": "Allergy",
-      "confidence": 0.53,
-      "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.0,
+      "raw_choice": "Split inline English subquestions",
       "question": "Answer any two of the questions given below in about 50 words: (i) What is allergy march? Explain (ii) What did the banker do to know that the lawyer had escaped? (iii) Who was Mr. Gessler? How did the author know him? (iv) 'It was only your existence inside me that made me laugh. Why does the daughter say so? Why does she mean by laugh on\"?",
-      "prashna": "नीचे दिए गए प्रश्नों में से किन्हीं दो के उत्तर लगभग 50 शब्दों में दें: (i) एलर्जी मार्च क्या है? व्याख्या करें (ii) बैंकर ने यह जानने के लिए क्या किया कि वकील भाग गया था? (iii) श्री गेस्लर कौन थे? लेखक उन्हें कैसे जानता था? (iv) 'यह केवल मेरे भीतर तुम्हारा अस्तित्व था जिसने मुझे हंसाया।' बेटी ऐसा क्यों कहती है? 'हंसने' से उसका क्या मतलब है?"
+      "prashna": "नीचे दिए गए प्रश्नों में से किन्हीं दो के उत्तर लगभग 50 शब्दों में दें: (i) एलर्जी मार्च क्या है? व्याख्या करें (ii) बैंकर ने यह जानने के लिए क्या किया कि वकील भाग गया था? (iii) श्री गेस्लर कौन थे? लेखक उन्हें कैसे जानता था? (iv) 'यह केवल मेरे भीतर तुम्हारा अस्तित्व था जिसने मुझे हंसाया।' बेटी ऐसा क्यों कहती है? 'हंसने' से उसका क्या मतलब है?",
+      "sub_question_classifications": {
+        "i": {
+          "section": "Panorama_Reader",
+          "chapter": "2",
+          "chapter_name": "Allergy",
+          "confidence": 0.97,
+          "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)"
+        },
+        "iv": {
+          "section": "Panorama_Reader",
+          "chapter": "6",
+          "chapter_name": "Two Horizons",
+          "confidence": 0.62,
+          "raw_choice": "Panorama_Reader - 6. Two Horizons (दो क्षितिज)"
+        },
+        "ii": {
+          "section": "Panorama_Reader",
+          "chapter": "3",
+          "chapter_name": "The Bet",
+          "confidence": 0.97,
+          "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)"
+        },
+        "iii": {
+          "section": "Panorama_Reader",
+          "chapter": "4",
+          "chapter_name": "Quality",
+          "confidence": 1.0,
+          "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)"
+        }
+      }
     },
     {
       "id": "short_answer_4",
       "type": "short_answer",
-      "section": "Panorama_Reader",
-      "chapter": "1",
-      "chapter_name": "January Night",
-      "confidence": 0.95,
-      "raw_choice": "",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.0,
+      "raw_choice": "Split inline English subquestions",
       "question": "Answer any two of the following questions in about 20 words: (i) How many characters are there in the story. 'January Night'? List them. (ii) Why did the banker weep to read the notes of the lawyer? (iii) What did the mother feel after going through her daughter's letter? (iv) Why did the narrator leave the girl he loved so passionately?",
-      "prashna": "निम्नलिखित प्रश्नों में से किन्हीं दो के उत्तर लगभग 20 शब्दों में दें: (i) 'जनवरी नाइट' कहानी में कितने पात्र हैं? उन्हें सूचीबद्ध करें। (ii) वकील के नोटों को पढ़कर बैंकर क्यों रोया? (iii) अपनी बेटी का पत्र पढ़ने के बाद माँ ने क्या महसूस किया? (iv) कथावाचक ने उस लड़की को क्यों छोड़ दिया जिससे वह इतना प्यार करता था?"
+      "prashna": "निम्नलिखित प्रश्नों में से किन्हीं दो के उत्तर लगभग 20 शब्दों में दें: (i) 'जनवरी नाइट' कहानी में कितने पात्र हैं? उन्हें सूचीबद्ध करें। (ii) वकील के नोटों को पढ़कर बैंकर क्यों रोया? (iii) अपनी बेटी का पत्र पढ़ने के बाद माँ ने क्या महसूस किया? (iv) कथावाचक ने उस लड़की को क्यों छोड़ दिया जिससे वह इतना प्यार करता था?",
+      "sub_question_classifications": {
+        "iv": {
+          "section": "Panorama_Reader",
+          "chapter": "7",
+          "chapter_name": "Love Defiled",
+          "confidence": 0.89,
+          "raw_choice": "Panorama_Reader - 7. Love Defiled (प्रेम का अपमान)"
+        },
+        "i": {
+          "section": "Panorama_Reader",
+          "chapter": "1",
+          "chapter_name": "January Night",
+          "confidence": 0.98,
+          "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+        },
+        "iii": {
+          "section": "Panorama_Reader",
+          "chapter": "6",
+          "chapter_name": "Two Horizons",
+          "confidence": 0.97,
+          "raw_choice": "Panorama_Reader - 6. Two Horizons (दो क्षितिज)"
+        },
+        "ii": {
+          "section": "Panorama_Reader",
+          "chapter": "3",
+          "chapter_name": "The Bet",
+          "confidence": 0.97,
+          "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)"
+        }
+      }
     }
   ],
   "2014": [
@@ -949,7 +1166,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.35,
+      "confidence": 0.33,
       "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)",
       "question": "Answer any two of the following in about 30 words:",
       "prashna": "निम्नलिखित में से किन्हीं दो के उत्तर लगभग 30 शब्दों में दें:",
@@ -1026,7 +1243,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.43,
+      "confidence": 0.37,
       "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)",
       "question": "Answer any two of the following question in about 40 words:",
       "prashna": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर लगभग 40 शब्दों में दें:",
@@ -1079,7 +1296,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.24,
+      "confidence": 0.25,
       "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
       "question": "Answer any one of the following questions:",
       "prashna": "निम्नलिखित में से किसी एक प्रश्न का उत्तर दें:",
@@ -1114,7 +1331,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.32,
+      "confidence": 0.35,
       "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
       "question": "Answer any two of the following questions:",
       "prashna": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर दें:",
@@ -1369,7 +1586,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.33,
+      "confidence": 0.31,
       "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
       "question": "Answer any two of the following questions:",
       "prashna": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर दें:",
@@ -1435,7 +1652,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.3,
+      "confidence": 0.31,
       "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
       "question": "Answer any two of the following questions:",
       "prashna": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर दें:",
@@ -1605,7 +1822,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.42,
+      "confidence": 0.47,
       "raw_choice": "Grammar - 18. Translation (अनुवाद)",
       "question": "Do as directed :",
       "prashna": "निर्देशानुसार कीजिए :",
@@ -1906,7 +2123,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.39,
+      "confidence": 0.33,
       "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)",
       "question": "Answer any two of the following questions in about 30 words :",
       "prashna": "निम्नलिखित प्रश्नों में से किसी दो के उत्तर लगभग 30 शब्दों में दीजिए :",
@@ -1960,7 +2177,7 @@
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
       "confidence": 0.25,
-      "raw_choice": "Grammar - 18. Translation (अनुवाद)",
+      "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
       "question": "Answer any one of the following questions :",
       "prashna": "निम्नलिखित प्रश्नों में से किसी एक का उत्तर दीजिए :",
       "sub_questions": {
@@ -1994,7 +2211,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.37,
+      "confidence": 0.31,
       "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
       "question": "Answer any two of the following questions :",
       "prashna": "निम्नलिखित प्रश्नों में से किसी दो के उत्तर दीजिए :",
@@ -2202,7 +2419,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.35,
+      "confidence": 0.29,
       "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)",
       "question": "Answer any two of the following questions in about 30 words:",
       "prashna": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर लगभग 30 शब्दों में दें:",
@@ -2279,7 +2496,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.47,
+      "confidence": 0.4,
       "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)",
       "question": "Answer any two of the following questions in about 40 words:",
       "prashna": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर लगभग 40 शब्दों में दें:",
@@ -2367,7 +2584,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.38,
+      "confidence": 0.36,
       "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
       "question": "Answer any two of the following questions:",
       "prashna": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर दें:",
@@ -2868,7 +3085,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.32,
+      "confidence": 0.37,
       "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)",
       "question": "Answer any two of the following questions in about 30 words:",
       "prashna": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर लगभग 30 शब्दों में दें:",
@@ -2945,7 +3162,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.39,
+      "confidence": 0.36,
       "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)",
       "question": "Answer any two of the following questions in about 40 words:",
       "prashna": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर लगभग 40 शब्दों में दें:",
@@ -2998,7 +3215,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.26,
+      "confidence": 0.24,
       "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
       "question": "Answer any one of the following questions:",
       "prashna": "निम्नलिखित में से किसी एक प्रश्न का उत्तर दें:",
@@ -3033,7 +3250,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.36,
+      "confidence": 0.33,
       "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
       "question": "Answer any two of the following questions:",
       "prashna": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर दें:",
@@ -3331,13 +3548,43 @@
     {
       "id": "short_1",
       "type": "short_answer",
-      "section": "Panorama",
-      "chapter": "1",
-      "chapter_name": "The Pace for Living",
-      "confidence": 0.53,
-      "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.0,
+      "raw_choice": "Split inline English subquestions",
       "question": "Answer any two of the following questions in about 30 words each: (i) In which situation does the writer find himself in the cinema? (ii) What does the narrator do on Saturday and Sunday? (iii) How would Gillu inform that he was hungry? (iv) Why did Alexander Aris accepted the Novel Peace Prize on behalf of his mother?",
-      "prashna": "निम्नलिखित में से किसी दो प्रश्न का लगभग 30 शब्दों में उत्तर दीजिए: (i) सिनेमा में लेखक खुद को किस स्थिति में पाता है? (ii) लेखक शनिवार और रविवार को क्या करता है? (iii) गिल्लू कैसे बताता था कि उसे भूख लगी है? (iv) अलेक्जेंडर अरिस ने अपनी माँ की ओर से नोबेल शांति पुरस्कार क्यों स्वीकार किया?"
+      "prashna": "निम्नलिखित में से किसी दो प्रश्न का लगभग 30 शब्दों में उत्तर दीजिए: (i) सिनेमा में लेखक खुद को किस स्थिति में पाता है? (ii) लेखक शनिवार और रविवार को क्या करता है? (iii) गिल्लू कैसे बताता था कि उसे भूख लगी है? (iv) अलेक्जेंडर अरिस ने अपनी माँ की ओर से नोबेल शांति पुरस्कार क्यों स्वीकार किया?",
+      "sub_question_classifications": {
+        "i": {
+          "section": "Panorama",
+          "chapter": "1",
+          "chapter_name": "The Pace for Living",
+          "confidence": 0.97,
+          "raw_choice": "Panorama - 1. The Pace for Living (जीवन की गति)"
+        },
+        "ii": {
+          "section": "UNCLASSIFIED",
+          "chapter": "UNCLASSIFIED",
+          "chapter_name": "UNCLASSIFIED",
+          "confidence": 0.37,
+          "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)"
+        },
+        "iii": {
+          "section": "Panorama",
+          "chapter": "3",
+          "chapter_name": "Gillu",
+          "confidence": 0.94,
+          "raw_choice": "Panorama - 3. Gillu (गिल्लू)"
+        },
+        "iv": {
+          "section": "Panorama",
+          "chapter": "5",
+          "chapter_name": "Acceptance Speech",
+          "confidence": 0.98,
+          "raw_choice": "Panorama - 5. Acceptance Speech (स्वीकृति भाषण)"
+        }
+      }
     },
     {
       "id": "poem_1",
@@ -3367,10 +3614,33 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.44,
-      "raw_choice": "Panorama - 14. Koel (कोयल)",
+      "confidence": 0.0,
+      "raw_choice": "Split inline English subquestions",
       "question": "Answer any two of the following questions in about 40 words: (i) What are the birds scared of? Explain. (ii) How does a polythene bag pollute our environment? (iii) Do you think that the Koel symbolises true love?",
-      "prashna": "निम्नलिखित में से किसी दो प्रश्न का लगभग 40 शब्दों में उत्तर दीजिए: (i) पक्षी किससे डरते हैं? समझाइए। (ii) पॉलीथीन बैग हमारे पर्यावरण को कैसे प्रदूषित करता है? (iii) क्या आपको लगता है कि कोयल सच्चे प्यार का प्रतीक है?"
+      "prashna": "निम्नलिखित में से किसी दो प्रश्न का लगभग 40 शब्दों में उत्तर दीजिए: (i) पक्षी किससे डरते हैं? समझाइए। (ii) पॉलीथीन बैग हमारे पर्यावरण को कैसे प्रदूषित करता है? (iii) क्या आपको लगता है कि कोयल सच्चे प्यार का प्रतीक है?",
+      "sub_question_classifications": {
+        "ii": {
+          "section": "Panorama",
+          "chapter": "11",
+          "chapter_name": "Polythene Bag",
+          "confidence": 0.95,
+          "raw_choice": "Panorama - 11. Polythene Bag (पॉलिथीन बैग)"
+        },
+        "i": {
+          "section": "UNCLASSIFIED",
+          "chapter": "UNCLASSIFIED",
+          "chapter_name": "UNCLASSIFIED",
+          "confidence": 0.39,
+          "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)"
+        },
+        "iii": {
+          "section": "Panorama",
+          "chapter": "14",
+          "chapter_name": "Koel",
+          "confidence": 0.98,
+          "raw_choice": "Panorama - 14. Koel (कोयल)"
+        }
+      }
     },
     {
       "id": "long_2",
@@ -3386,13 +3656,43 @@
     {
       "id": "short_3",
       "type": "short_answer",
-      "section": "Panorama_Reader",
-      "chapter": "3",
-      "chapter_name": "The Bet",
-      "confidence": 0.95,
-      "raw_choice": "",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.0,
+      "raw_choice": "Split inline English subquestions",
       "question": "Answer any two of the following questions: (i) What did the banker do to kill the lawyer? (ii) Name some particular diseases which are caused due to change of weather? (iii) Who was Mr. Gessler? How did the author know him? (iv) Do you think young children should also have rights to amend the party's rights?",
-      "prashna": "निम्नलिखित में से किसी दो प्रश्न का उत्तर दीजिए: (i) बैंकर ने वकील को मारने के लिए क्या किया? (ii) मौसम परिवर्तन के कारण होने वाली कुछ विशेष बीमारियों के नाम बताइए। (iii) श्री गेसलर कौन थे? लेखक उन्हें कैसे जानता था? (iv) क्या आप सोचते हैं कि छोटे बच्चों को पार्टी के अधिकार संशोधित करने का अधिकार भी होना चाहिए?"
+      "prashna": "निम्नलिखित में से किसी दो प्रश्न का उत्तर दीजिए: (i) बैंकर ने वकील को मारने के लिए क्या किया? (ii) मौसम परिवर्तन के कारण होने वाली कुछ विशेष बीमारियों के नाम बताइए। (iii) श्री गेसलर कौन थे? लेखक उन्हें कैसे जानता था? (iv) क्या आप सोचते हैं कि छोटे बच्चों को पार्टी के अधिकार संशोधित करने का अधिकार भी होना चाहिए?",
+      "sub_question_classifications": {
+        "iii": {
+          "section": "Panorama_Reader",
+          "chapter": "4",
+          "chapter_name": "Quality",
+          "confidence": 1.0,
+          "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)"
+        },
+        "ii": {
+          "section": "UNCLASSIFIED",
+          "chapter": "UNCLASSIFIED",
+          "chapter_name": "UNCLASSIFIED",
+          "confidence": 0.43,
+          "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)"
+        },
+        "i": {
+          "section": "Panorama_Reader",
+          "chapter": "3",
+          "chapter_name": "The Bet",
+          "confidence": 0.94,
+          "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)"
+        },
+        "iv": {
+          "section": "Grammar",
+          "chapter": "18",
+          "chapter_name": "Translation",
+          "confidence": 0.64,
+          "raw_choice": "Grammar - 18. Translation (अनुवाद)"
+        }
+      }
     },
     {
       "id": "passage_1",
@@ -3555,7 +3855,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.31,
+      "confidence": 0.32,
       "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)",
       "question": "Answer any two of the following questions in about 30 words:",
       "prashna": "लगभग 30 शब्दों में निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर दें:",
@@ -3632,7 +3932,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.37,
+      "confidence": 0.36,
       "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)",
       "question": "Answer any two of the following questions in about 40 words:",
       "prashna": "लगभग 40 शब्दों में निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर दें:",
@@ -3711,7 +4011,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.27,
+      "confidence": 0.33,
       "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
       "question": "Answer any two of the following questions:",
       "prashna": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर दें:",
@@ -5075,7 +5375,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.31,
+      "confidence": 0.38,
       "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
       "question": "Answer any five of the following questions:",
       "prashna": "निम्नलिखित में से किन्हीं पाँच प्रश्नों के उत्तर दें:",
@@ -7704,10 +8004,68 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.37,
-      "raw_choice": "Panorama - 4. What is Wrong with Indian Films? (भारतीय फिल्मों में क्या खराबी है?)",
+      "confidence": 0.0,
+      "raw_choice": "Split inline English subquestions",
       "question": "Answer any five of the following questions:\n(a) What does Indian Cinema need today?\n(b) Who delivered the 'Acceptance Speech' on behalf of Aung San Suu Kyi?\n(c) Where do the two little girls meet in the story of Leo Tolstoy?\n(d) What is the source of light in villages in the evening according to the poem \"God Made the Country\"?\n(e) What is Pope's idea of a happy man in the poem 'Ode on Solitude'?\n(f) What distance is covered by the 'Porter'?\n(g) What did Halku do to save himself from shivering cold in \"January Night\"?\n(h) Describe the relation between the mother and the daughter in 'Two Horizons'.",
-      "prashna": "निम्नलिखित में से किन्हीं पाँच प्रश्नों के उत्तर दें:\n(a) आज भारतीय सिनेमा को क्या आवश्यकता है?\n(b) आंग सान सू की की ओर से 'एक्सेप्टेंस स्पीच' किसने दिया?\n(c) लियो टॉलस्टॉय की कहानी में दो नन्हीं लड़कियाँ कहाँ मिलती हैं?\n(d) \"गॉड मेड द कंट्री\" कविता के अनुसार शाम को गाँवों में प्रकाश का स्रोत क्या है?\n(e) 'ओड ऑन सॉलिट्यूड' कविता में सुखी व्यक्ति के बारे में पोप का क्या विचार है?\n(f) 'कुली' द्वारा कितनी दूरी तय की जाती है?\n(g) \"जनवरी नाइट\" में खुद को कड़कड़ाती ठंड से बचाने के लिए हल्कू ने क्या किया?\n(h) 'टू होराइजन्स' में माँ और बेटी के बीच के संबंध का वर्णन करें।"
+      "prashna": "निम्नलिखित में से किन्हीं पाँच प्रश्नों के उत्तर दें:\n(a) आज भारतीय सिनेमा को क्या आवश्यकता है?\n(b) आंग सान सू की की ओर से 'एक्सेप्टेंस स्पीच' किसने दिया?\n(c) लियो टॉलस्टॉय की कहानी में दो नन्हीं लड़कियाँ कहाँ मिलती हैं?\n(d) \"गॉड मेड द कंट्री\" कविता के अनुसार शाम को गाँवों में प्रकाश का स्रोत क्या है?\n(e) 'ओड ऑन सॉलिट्यूड' कविता में सुखी व्यक्ति के बारे में पोप का क्या विचार है?\n(f) 'कुली' द्वारा कितनी दूरी तय की जाती है?\n(g) \"जनवरी नाइट\" में खुद को कड़कड़ाती ठंड से बचाने के लिए हल्कू ने क्या किया?\n(h) 'टू होराइजन्स' में माँ और बेटी के बीच के संबंध का वर्णन करें।",
+      "sub_question_classifications": {
+        "b": {
+          "section": "Panorama",
+          "chapter": "5",
+          "chapter_name": "Acceptance Speech",
+          "confidence": 1.0,
+          "raw_choice": "Panorama - 5. Acceptance Speech (स्वीकृति भाषण)"
+        },
+        "d": {
+          "section": "Panorama",
+          "chapter": "9",
+          "chapter_name": "God Made the Country",
+          "confidence": 1.0,
+          "raw_choice": "Panorama - 9. God Made the Country (ईश्वर ने देहात बनाया)"
+        },
+        "a": {
+          "section": "Panorama",
+          "chapter": "4",
+          "chapter_name": "What is Wrong with Indian Films?",
+          "confidence": 0.9,
+          "raw_choice": "Panorama - 4. What is Wrong with Indian Films? (भारतीय फिल्मों में क्या खराबी है?)"
+        },
+        "e": {
+          "section": "Panorama",
+          "chapter": "10",
+          "chapter_name": "Ode on Solitude",
+          "confidence": 1.0,
+          "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)"
+        },
+        "c": {
+          "section": "Panorama",
+          "chapter": "8",
+          "chapter_name": "Little Girls Wiser than Men",
+          "confidence": 1.0,
+          "raw_choice": "Panorama - 8. Little Girls Wiser than Men (पुरुषों से अधिक समझदार छोटी लड़कियाँ)"
+        },
+        "f": {
+          "section": "Panorama",
+          "chapter": "15",
+          "chapter_name": "The Sleeping Porter",
+          "confidence": 0.92,
+          "raw_choice": "Panorama - 15. The Sleeping Porter (सोता हुआ कुली)"
+        },
+        "g": {
+          "section": "Panorama_Reader",
+          "chapter": "1",
+          "chapter_name": "January Night",
+          "confidence": 1.0,
+          "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+        },
+        "h": {
+          "section": "Panorama_Reader",
+          "chapter": "6",
+          "chapter_name": "Two Horizons",
+          "confidence": 1.0,
+          "raw_choice": "Panorama_Reader - 6. Two Horizons (दो क्षितिज)"
+        }
+      }
     },
     {
       "id": "essay_1",
@@ -10769,7 +11127,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.36,
+      "confidence": 0.33,
       "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
       "question": "Answer any five of the following questions:",
       "prashna": "निम्नलिखित में से किन्हीं पाँच प्रश्नों के उत्तर दें:",

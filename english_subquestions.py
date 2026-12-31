@@ -1,5 +1,6 @@
 """Helpers for treating bundled English short questions as chapter-level units."""
 
+import re
 from typing import Any, Dict, List
 
 
@@ -17,7 +18,38 @@ def get_english_children(item: Dict[str, Any]) -> List[Dict[str, str]]:
                 result.append({"key": str(child.get("sub_id", child.get("id", index + 1))),
                                "question": str(child.get("question", "")),
                                "prashna": str(child.get("prashna", ""))})
-    return result
+    if result:
+        return result
+    # Some older extractions kept (i)/(ii) or (a)/(b) parts inline in one string.
+    marker = re.compile(r"\(([ivxlcdm]+|[a-h])\)\s*", re.IGNORECASE)
+
+    def split_inline(text):
+        text = str(text or "")
+        matches = list(marker.finditer(text))
+        if len(matches) < 2:
+            return []
+        parts = []
+        for index, match in enumerate(matches):
+            start = match.end()
+            end = matches[index + 1].start() if index + 1 < len(matches) else len(text)
+            value = text[start:end].strip()
+            if value:
+                parts.append((match.group(1).lower(), value))
+        return parts
+
+    english_parts = split_inline(item.get("question", ""))
+    hindi_parts = split_inline(item.get("prashna", ""))
+    if len(english_parts) >= 2:
+        hindi_by_key = {key: text for key, text in hindi_parts}
+        return [{"key": key, "question": text, "prashna": hindi_by_key.get(key, "")}
+                for key, text in english_parts]
+    return []
+
+
+def has_inline_english_children(item: Dict[str, Any]) -> bool:
+    return (str(item.get("type", "")).strip().lower() == "short_answer"
+            and not item.get("sub_questions")
+            and len(get_english_children(item)) >= 2)
 
 
 def expand_english_subquestions(item: Dict[str, Any]) -> List[Dict[str, Any]]:

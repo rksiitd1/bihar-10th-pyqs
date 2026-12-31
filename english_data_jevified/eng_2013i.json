@@ -188,34 +188,138 @@
     {
         "id": "short_answer_2",
         "type": "short_answer",
-        "section": "Panorama",
-        "chapter": "9",
-        "chapter_name": "God Made the Country",
-        "confidence": 0.57,
-        "raw_choice": "Panorama - 9. God Made the Country (ईश्वर ने देहात बनाया)",
+        "section": "UNCLASSIFIED",
+        "chapter": "UNCLASSIFIED",
+        "chapter_name": "UNCLASSIFIED",
+        "confidence": 0.0,
+        "raw_choice": "Split inline English subquestions",
         "question": "Answer any four questions given below: (i) Where do you find heath and virtue? (ii) What does the poet wish after death? (iii) Who is a happy men? (iv) What does he do to satisfy his ambition? (v) What makes a thousand memories in heart? (vi) What is meant by lid of night?",
-        "prashna": "नीचे दिए गए किन्हीं चार प्रश्नों के उत्तर दें: (i) आपको स्वास्थ्य और गुण कहाँ मिलते हैं? (ii) कवि मृत्यु के बाद क्या चाहता है? (iii) सुखी मनुष्य कौन है? (iv) वह अपनी महत्वाकांक्षा को पूरा करने के लिए क्या करता है? (v) हृदय में हज़ारों यादें क्या बनाती हैं? (vi) 'रात का ढक्कन' (lid of night) से क्या तात्पर्य है?"
+        "prashna": "नीचे दिए गए किन्हीं चार प्रश्नों के उत्तर दें: (i) आपको स्वास्थ्य और गुण कहाँ मिलते हैं? (ii) कवि मृत्यु के बाद क्या चाहता है? (iii) सुखी मनुष्य कौन है? (iv) वह अपनी महत्वाकांक्षा को पूरा करने के लिए क्या करता है? (v) हृदय में हज़ारों यादें क्या बनाती हैं? (vi) 'रात का ढक्कन' (lid of night) से क्या तात्पर्य है?",
+        "sub_question_classifications": {
+            "iii": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.47,
+                "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)"
+            },
+            "ii": {
+                "section": "Panorama",
+                "chapter": "10",
+                "chapter_name": "Ode on Solitude",
+                "confidence": 0.74,
+                "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)"
+            },
+            "v": {
+                "section": "Grammar",
+                "chapter": "18",
+                "chapter_name": "Translation",
+                "confidence": 0.5,
+                "raw_choice": "Grammar - 18. Translation (अनुवाद)"
+            },
+            "i": {
+                "section": "Panorama",
+                "chapter": "9",
+                "chapter_name": "God Made the Country",
+                "confidence": 0.9,
+                "raw_choice": "Panorama - 9. God Made the Country (ईश्वर ने देहात बनाया)"
+            },
+            "iv": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.39,
+                "raw_choice": "Grammar - 18. Translation (अनुवाद)"
+            },
+            "vi": {
+                "section": "UNCLASSIFIED",
+                "chapter": "UNCLASSIFIED",
+                "chapter_name": "UNCLASSIFIED",
+                "confidence": 0.39,
+                "raw_choice": "Grammar - 15. Idioms and Phrases (मुहावरे और वाक्यांश)"
+            }
+        }
     },
     {
         "id": "short_answer_3",
         "type": "short_answer",
-        "section": "Panorama_Reader",
-        "chapter": "2",
-        "chapter_name": "Allergy",
-        "confidence": 0.53,
-        "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)",
+        "section": "UNCLASSIFIED",
+        "chapter": "UNCLASSIFIED",
+        "chapter_name": "UNCLASSIFIED",
+        "confidence": 0.0,
+        "raw_choice": "Split inline English subquestions",
         "question": "Answer any two of the questions given below in about 50 words: (i) What is allergy march? Explain (ii) What did the banker do to know that the lawyer had escaped? (iii) Who was Mr. Gessler? How did the author know him? (iv) 'It was only your existence inside me that made me laugh. Why does the daughter say so? Why does she mean by laugh on\"?",
-        "prashna": "नीचे दिए गए प्रश्नों में से किन्हीं दो के उत्तर लगभग 50 शब्दों में दें: (i) एलर्जी मार्च क्या है? व्याख्या करें (ii) बैंकर ने यह जानने के लिए क्या किया कि वकील भाग गया था? (iii) श्री गेस्लर कौन थे? लेखक उन्हें कैसे जानता था? (iv) 'यह केवल मेरे भीतर तुम्हारा अस्तित्व था जिसने मुझे हंसाया।' बेटी ऐसा क्यों कहती है? 'हंसने' से उसका क्या मतलब है?"
+        "prashna": "नीचे दिए गए प्रश्नों में से किन्हीं दो के उत्तर लगभग 50 शब्दों में दें: (i) एलर्जी मार्च क्या है? व्याख्या करें (ii) बैंकर ने यह जानने के लिए क्या किया कि वकील भाग गया था? (iii) श्री गेस्लर कौन थे? लेखक उन्हें कैसे जानता था? (iv) 'यह केवल मेरे भीतर तुम्हारा अस्तित्व था जिसने मुझे हंसाया।' बेटी ऐसा क्यों कहती है? 'हंसने' से उसका क्या मतलब है?",
+        "sub_question_classifications": {
+            "i": {
+                "section": "Panorama_Reader",
+                "chapter": "2",
+                "chapter_name": "Allergy",
+                "confidence": 0.97,
+                "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)"
+            },
+            "iv": {
+                "section": "Panorama_Reader",
+                "chapter": "6",
+                "chapter_name": "Two Horizons",
+                "confidence": 0.62,
+                "raw_choice": "Panorama_Reader - 6. Two Horizons (दो क्षितिज)"
+            },
+            "ii": {
+                "section": "Panorama_Reader",
+                "chapter": "3",
+                "chapter_name": "The Bet",
+                "confidence": 0.97,
+                "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)"
+            },
+            "iii": {
+                "section": "Panorama_Reader",
+                "chapter": "4",
+                "chapter_name": "Quality",
+                "confidence": 1.0,
+                "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)"
+            }
+        }
     },
     {
         "id": "short_answer_4",
         "type": "short_answer",
-        "section": "Panorama_Reader",
-        "chapter": "1",
-        "chapter_name": "January Night",
-        "confidence": 0.95,
-        "raw_choice": "",
+        "section": "UNCLASSIFIED",
+        "chapter": "UNCLASSIFIED",
+        "chapter_name": "UNCLASSIFIED",
+        "confidence": 0.0,
+        "raw_choice": "Split inline English subquestions",
         "question": "Answer any two of the following questions in about 20 words: (i) How many characters are there in the story. 'January Night'? List them. (ii) Why did the banker weep to read the notes of the lawyer? (iii) What did the mother feel after going through her daughter's letter? (iv) Why did the narrator leave the girl he loved so passionately?",
-        "prashna": "निम्नलिखित प्रश्नों में से किन्हीं दो के उत्तर लगभग 20 शब्दों में दें: (i) 'जनवरी नाइट' कहानी में कितने पात्र हैं? उन्हें सूचीबद्ध करें। (ii) वकील के नोटों को पढ़कर बैंकर क्यों रोया? (iii) अपनी बेटी का पत्र पढ़ने के बाद माँ ने क्या महसूस किया? (iv) कथावाचक ने उस लड़की को क्यों छोड़ दिया जिससे वह इतना प्यार करता था?"
+        "prashna": "निम्नलिखित प्रश्नों में से किन्हीं दो के उत्तर लगभग 20 शब्दों में दें: (i) 'जनवरी नाइट' कहानी में कितने पात्र हैं? उन्हें सूचीबद्ध करें। (ii) वकील के नोटों को पढ़कर बैंकर क्यों रोया? (iii) अपनी बेटी का पत्र पढ़ने के बाद माँ ने क्या महसूस किया? (iv) कथावाचक ने उस लड़की को क्यों छोड़ दिया जिससे वह इतना प्यार करता था?",
+        "sub_question_classifications": {
+            "iv": {
+                "section": "Panorama_Reader",
+                "chapter": "7",
+                "chapter_name": "Love Defiled",
+                "confidence": 0.89,
+                "raw_choice": "Panorama_Reader - 7. Love Defiled (प्रेम का अपमान)"
+            },
+            "i": {
+                "section": "Panorama_Reader",
+                "chapter": "1",
+                "chapter_name": "January Night",
+                "confidence": 0.98,
+                "raw_choice": "Panorama_Reader - 1. January Night (पूस की रात)"
+            },
+            "iii": {
+                "section": "Panorama_Reader",
+                "chapter": "6",
+                "chapter_name": "Two Horizons",
+                "confidence": 0.97,
+                "raw_choice": "Panorama_Reader - 6. Two Horizons (दो क्षितिज)"
+            },
+            "ii": {
+                "section": "Panorama_Reader",
+                "chapter": "3",
+                "chapter_name": "The Bet",
+                "confidence": 0.97,
+                "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)"
+            }
+        }
     }
 ]

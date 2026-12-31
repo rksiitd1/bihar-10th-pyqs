@@ -16,15 +16,45 @@
   ],
   "2012": [
     {
-      "id": "short_1",
+      "id": "short_1__sub_i",
       "type": "short_answer",
       "section": "Panorama",
       "chapter": "10",
       "chapter_name": "Ode on Solitude",
-      "confidence": 0.65,
+      "confidence": 0.82,
       "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)",
-      "question": "Answer any two questions in about 50 words each: (i) What is an ode? (ii) Who is the happy man? (iii) Why is the Koel restless? (iv) What type of cap is the 'Porter wearing'?",
-      "prashna": "किन्हीं दो प्रश्नों के उत्तर लगभग 50 शब्दों में दें: (i) ओड (ode) क्या है? (ii) सुखी व्यक्ति कौन है? (iii) कोयल बेचैन क्यों है? (iv) कुली (Porter) ने किस प्रकार की टोपी पहनी है?"
+      "question": "What is an ode?",
+      "prashna": "ओड (ode) क्या है?",
+      "parent_id": "short_1",
+      "subquestion_key": "i"
+    },
+    {
+      "id": "short_1__sub_ii",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "10",
+      "chapter_name": "Ode on Solitude",
+      "confidence": 0.73,
+      "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)",
+      "question": "Who is the happy man?",
+      "prashna": "सुखी व्यक्ति कौन है?",
+      "parent_id": "short_1",
+      "subquestion_key": "ii"
+    }
+  ],
+  "2013": [
+    {
+      "id": "short_answer_2__sub_ii",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "10",
+      "chapter_name": "Ode on Solitude",
+      "confidence": 0.74,
+      "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)",
+      "question": "What does the poet wish after death?",
+      "prashna": "कवि मृत्यु के बाद क्या चाहता है?",
+      "parent_id": "short_answer_2",
+      "subquestion_key": "ii"
     }
   ],
   "2014": [
@@ -172,6 +202,19 @@
         "C": "रेवड़ों से पोशाक",
         "D": "पेड़ों से पैसा"
       }
+    },
+    {
+      "id": "short_1__sub_e",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "10",
+      "chapter_name": "Ode on Solitude",
+      "confidence": 1.0,
+      "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)",
+      "question": "What is Pope's idea of a happy man in the poem 'Ode on Solitude'?",
+      "prashna": "'ओड ऑन सॉलिट्यूड' कविता में सुखी व्यक्ति के बारे में पोप का क्या विचार है?",
+      "parent_id": "short_1",
+      "subquestion_key": "e"
     },
     {
       "id": "obj_26",
