@@ -1,4 +1,19 @@
 {
+  "2013": [
+    {
+      "id": "short_answer_2__sub_iv",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "13",
+      "chapter_name": "The Empty Heart",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::The Empty Heart",
+      "question": "What does he do to satisfy his ambition?",
+      "prashna": "वह अपनी महत्वाकांक्षा को पूरा करने के लिए क्या करता है?",
+      "parent_id": "short_answer_2",
+      "subquestion_key": "iv"
+    }
+  ],
   "2014": [
     {
       "id": "short_answer_2__sub_3",
@@ -27,6 +42,19 @@
       "prashna": "कविता में 'Silver pitcher' का प्रतीक क्या है?",
       "parent_id": "short_answer_7",
       "subquestion_key": "2"
+    },
+    {
+      "id": "short_answer_2__sub_2",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "13",
+      "chapter_name": "The Empty Heart",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::The Empty Heart",
+      "question": "What does 'Silver Pitcher' symbolize in the poem?",
+      "prashna": "कविता में 'सिल्वर पिचर' (Silver Pitcher) किसका प्रतीक है?",
+      "parent_id": "short_answer_2",
+      "subquestion_key": "2"
     }
   ],
   "2016": [
@@ -53,6 +81,21 @@
       "prashna": "अमीर होने के बावजूद वह आदमी संतुष्ट क्यों नहीं था?",
       "parent_id": "short_2",
       "subquestion_key": "1"
+    }
+  ],
+  "2018": [
+    {
+      "id": "short_1__sub_vi",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "13",
+      "chapter_name": "The Empty Heart",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::The Empty Heart",
+      "question": "Why was the tree called unkind.",
+      "prashna": "पेड़ को निर्दयी क्यों कहा गया?",
+      "parent_id": "short_1",
+      "subquestion_key": "vi"
     }
   ],
   "2020": [

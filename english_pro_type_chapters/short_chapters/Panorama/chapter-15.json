@@ -14,6 +14,21 @@
       "subquestion_key": "iv"
     }
   ],
+  "2013": [
+    {
+      "id": "short_answer_2__sub_vi",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "15",
+      "chapter_name": "The Sleeping Porter",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::The Sleeping Porter",
+      "question": "What is meant by lid of night?",
+      "prashna": "'रात का ढक्कन' (lid of night) से क्या तात्पर्य है?",
+      "parent_id": "short_answer_2",
+      "subquestion_key": "vi"
+    }
+  ],
   "2014": [
     {
       "id": "short_2__sub_4",
@@ -27,6 +42,19 @@
       "prashna": "स्लीपिंग पोर्टर (सोता हुआ कुली) पहाड़ का नायक कैसे है?",
       "parent_id": "short_2",
       "subquestion_key": "4"
+    },
+    {
+      "id": "short_answer_2__sub_1",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "15",
+      "chapter_name": "The Sleeping Porter",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::The Sleeping Porter",
+      "question": "A mother searching for nettles and vines. Who is she? Why is she searching such things?",
+      "prashna": "एक माँ बिछुआ (nettles) और बेलें खोज रही है। वह कौन है? वह ऐसी चीजें क्यों खोज रही है?",
+      "parent_id": "short_answer_2",
+      "subquestion_key": "1"
     }
   ],
   "2015": [

@@ -1,32 +1,4 @@
 {
-  "2011": [
-    {
-      "id": "short_answer_1__sub_5",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.33,
-      "raw_choice": "Grammar - 18. Translation (अनुवाद)",
-      "question": "(v) How do the germs of diseases grow?",
-      "prashna": "(v) बीमारियों के कीटाणु कैसे पनपते हैं?",
-      "parent_id": "short_answer_1",
-      "subquestion_key": "5"
-    },
-    {
-      "id": "short_answer_2__sub_4",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.11,
-      "raw_choice": "Panorama_Reader - 4. Quality (गुणवत्ता)",
-      "question": "(iv) Has the goodness of some one ever made you feel very mean? Explain.",
-      "prashna": "(iv) क्या किसी की अच्छाई ने कभी आपको बहुत नीचा महसूस कराया है? व्याख्या करें।",
-      "parent_id": "short_answer_2",
-      "subquestion_key": "4"
-    }
-  ],
   "2012": [
     {
       "id": "poem_1",
@@ -64,45 +36,6 @@
       "raw_choice": "cleared_exclusive_chapter::Grammar-20",
       "question": "Name some particular disease which is caused due to weather. Also mention its remedial measures.",
       "prashna": "मौसम के कारण होने वाली कुछ विशेष बीमारियों के नाम बताइए। इसके उपचारात्मक उपायों का भी उल्लेख करें।"
-    },
-    {
-      "id": "short_answer_2__sub_iii",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.47,
-      "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)",
-      "question": "Who is a happy men?",
-      "prashna": "सुखी मनुष्य कौन है?",
-      "parent_id": "short_answer_2",
-      "subquestion_key": "iii"
-    },
-    {
-      "id": "short_answer_2__sub_iv",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.39,
-      "raw_choice": "Grammar - 18. Translation (अनुवाद)",
-      "question": "What does he do to satisfy his ambition?",
-      "prashna": "वह अपनी महत्वाकांक्षा को पूरा करने के लिए क्या करता है?",
-      "parent_id": "short_answer_2",
-      "subquestion_key": "iv"
-    },
-    {
-      "id": "short_answer_2__sub_vi",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.39,
-      "raw_choice": "Grammar - 15. Idioms and Phrases (मुहावरे और वाक्यांश)",
-      "question": "What is meant by lid of night?",
-      "prashna": "'रात का ढक्कन' (lid of night) से क्या तात्पर्य है?",
-      "parent_id": "short_answer_2",
-      "subquestion_key": "vi"
     }
   ],
   "2014": [
@@ -126,58 +59,6 @@
         "2": "क्या आपको लगता है कि जिम वास्तव में एक पारिस्थितिकी के अनुकूल (ecology friendly) लड़का है? अपनी राय दें।",
         "3": "भारतीय फिल्मों पर सबसे प्रभावशाली प्रभाव क्या है?"
       }
-    },
-    {
-      "id": "short_1__sub_4",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.46,
-      "raw_choice": "Panorama - 6. Once Upon a Time (एक समय की बात है)",
-      "question": "Do you think that language is crucial to a writer? Give your opinion in short.",
-      "prashna": "क्या आपको लगता है कि एक लेखक के लिए भाषा अत्यंत महत्वपूर्ण है? संक्षेप में अपनी राय दें।",
-      "parent_id": "short_1",
-      "subquestion_key": "4"
-    },
-    {
-      "id": "short_answer_2__sub_1",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.2,
-      "raw_choice": "Panorama - 3. Gillu (गिल्लू)",
-      "question": "A mother searching for nettles and vines. Who is she? Why is she searching such things?",
-      "prashna": "एक माँ बिछुआ (nettles) और बेलें खोज रही है। वह कौन है? वह ऐसी चीजें क्यों खोज रही है?",
-      "parent_id": "short_answer_2",
-      "subquestion_key": "1"
-    },
-    {
-      "id": "short_answer_2__sub_2",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.24,
-      "raw_choice": "Panorama - 9. God Made the Country (ईश्वर ने देहात बनाया)",
-      "question": "Explain the mood of the poet when he says \"Our hearts stood still the bush of a age gone by\"",
-      "prashna": "कवि की मनोदशा स्पष्ट करें जब वह कहता है \"बीते युग की झाड़ी के पास हमारे दिल थम गए थे\"",
-      "parent_id": "short_answer_2",
-      "subquestion_key": "2"
-    },
-    {
-      "id": "short_answer_3__sub_2",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.36,
-      "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)",
-      "question": "Name some particular diseases which are caused due to changed weather.",
-      "prashna": "बदलते मौसम के कारण होने वाली कुछ विशेष बीमारियों के नाम बताएं।",
-      "parent_id": "short_answer_3",
-      "subquestion_key": "2"
     }
   ],
   "2015": [
@@ -203,19 +84,6 @@
       }
     },
     {
-      "id": "short_answer_7__sub_1",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.39,
-      "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
-      "question": "What are the birds scared of ? Explain in brief.",
-      "prashna": "पक्षी किससे डरते हैं? संक्षेप में समझाइए।",
-      "parent_id": "short_answer_7",
-      "subquestion_key": "1"
-    },
-    {
       "id": "long_answer_1",
       "type": "long_answer",
       "section": "UNCLASSIFIED",
@@ -235,32 +103,6 @@
         "2": "मिस्टर जॉनसन द्वारा बताए गए पेड़ का क्या हुआ?",
         "3": "कथावाचक ने नन्ही गिलहरी के बच्चे को स्वस्थ और पुष्ट कैसे बनाया?"
       }
-    },
-    {
-      "id": "short_answer_2__sub_1",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.3,
-      "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
-      "question": "What are the birds scared of? Explain in brief.",
-      "prashna": "पक्षी किससे डरे हुए हैं? संक्षेप में समझाएं।",
-      "parent_id": "short_answer_2",
-      "subquestion_key": "1"
-    },
-    {
-      "id": "short_answer_2__sub_2",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.44,
-      "raw_choice": "Panorama - 13. The Empty Heart (रिक्त हृदय)",
-      "question": "What does 'Silver Pitcher' symbolize in the poem?",
-      "prashna": "कविता में 'सिल्वर पिचर' (Silver Pitcher) किसका प्रतीक है?",
-      "parent_id": "short_answer_2",
-      "subquestion_key": "2"
     }
   ],
   "2016": [
@@ -284,61 +126,9 @@
         "2": "भारतीय फिल्मों के लिए आवश्यक एक विशेषता का उल्लेख करें।",
         "3": "कथावाचक ने बिजली के किस रूप का उपयोग किया?"
       }
-    },
-    {
-      "id": "short_2__sub_2",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.47,
-      "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)",
-      "question": "Who is a happy man?",
-      "prashna": "सुखी व्यक्ति कौन है?",
-      "parent_id": "short_2",
-      "subquestion_key": "2"
     }
   ],
   "2017": [
-    {
-      "id": "short_1__sub_ii",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.37,
-      "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
-      "question": "What does the narrator do on Saturday and Sunday?",
-      "prashna": "लेखक शनिवार और रविवार को क्या करता है?",
-      "parent_id": "short_1",
-      "subquestion_key": "ii"
-    },
-    {
-      "id": "short_2__sub_i",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.39,
-      "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
-      "question": "What are the birds scared of? Explain.",
-      "prashna": "पक्षी किससे डरते हैं? समझाइए।",
-      "parent_id": "short_2",
-      "subquestion_key": "i"
-    },
-    {
-      "id": "short_3__sub_ii",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.43,
-      "raw_choice": "Panorama_Reader - 2. Allergy (एलर्जी)",
-      "question": "Name some particular diseases which are caused due to change of weather?",
-      "prashna": "मौसम परिवर्तन के कारण होने वाली कुछ विशेष बीमारियों के नाम बताइए।",
-      "parent_id": "short_3",
-      "subquestion_key": "ii"
-    },
     {
       "id": "long_answer_1",
       "type": "long_answer",
@@ -359,32 +149,6 @@
         "2": "शांति, स्वतंत्रता और लोकतंत्र मानव जाति के लिए आवश्यक हैं। क्या आप सहमत हैं?",
         "3": "वृद्ध महिला के गुणों का वर्णन करें।"
       }
-    },
-    {
-      "id": "short_answer_1__sub_2",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.44,
-      "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
-      "question": "What does the narrator do on Saturday and Sunday?",
-      "prashna": "कथावाचक शनिवार और रविवार को क्या करता है?",
-      "parent_id": "short_answer_1",
-      "subquestion_key": "2"
-    },
-    {
-      "id": "short_answer_2__sub_1",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.3,
-      "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
-      "question": "What are the birds scared of? Explain.",
-      "prashna": "पक्षी किससे डरे हुए हैं? व्याख्या करें।",
-      "parent_id": "short_answer_2",
-      "subquestion_key": "1"
     }
   ],
   "2018": [
@@ -409,45 +173,6 @@
         "2": "चाँदनी की ठंडक में जुलाहे क्या बुनते हैं?",
         "3": "मनुष्य के जीवन का प्रथम चरण कौन सा है?"
       }
-    },
-    {
-      "id": "short_1__sub_i",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.44,
-      "raw_choice": "Grammar - 20. Paragraph and Essay Writing (पैराग्राफ और निबंध लेखन)",
-      "question": "Do you have any pet animal? How does it show concern for you?",
-      "prashna": "क्या आपके पास कोई पालतू जानवर है? यह आपके लिए चिंता कैसे दिखाता है?",
-      "parent_id": "short_1",
-      "subquestion_key": "i"
-    },
-    {
-      "id": "short_1__sub_iv",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.48,
-      "raw_choice": "Grammar - 18. Translation (अनुवाद)",
-      "question": "What are the village people like?",
-      "prashna": "गाँव के लोग कैसे होते हैं?",
-      "parent_id": "short_1",
-      "subquestion_key": "iv"
-    },
-    {
-      "id": "short_1__sub_vi",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.2,
-      "raw_choice": "Panorama - 13. The Empty Heart (रिक्त हृदय)",
-      "question": "Why was the tree called unkind.",
-      "prashna": "पेड़ को निर्दयी क्यों कहा गया?",
-      "parent_id": "short_1",
-      "subquestion_key": "vi"
     },
     {
       "id": "poem_1",
@@ -595,19 +320,6 @@
         "2": "यह कविता किसके बारे में है?",
         "3": "कवि कभी-कभी कैसा महसूस करता है?"
       }
-    },
-    {
-      "id": "short_1__sub_b",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.49,
-      "raw_choice": "Grammar - 18. Translation (अनुवाद)",
-      "question": "What is a squirrel's life span?",
-      "prashna": "गिलहरी का जीवनकाल कितना होता है?",
-      "parent_id": "short_1",
-      "subquestion_key": "b"
     },
     {
       "id": "long_answer_1",

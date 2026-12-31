@@ -57,6 +57,19 @@
       "prashna": "एलर्जी से बचने के कुछ संभावित उपाय सुझाएं।",
       "parent_id": "short_3",
       "subquestion_key": "2"
+    },
+    {
+      "id": "short_answer_3__sub_2",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "2",
+      "chapter_name": "Allergy",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Allergy",
+      "question": "Name some particular diseases which are caused due to changed weather.",
+      "prashna": "बदलते मौसम के कारण होने वाली कुछ विशेष बीमारियों के नाम बताएं।",
+      "parent_id": "short_answer_3",
+      "subquestion_key": "2"
     }
   ],
   "2016": [
@@ -75,6 +88,19 @@
     }
   ],
   "2017": [
+    {
+      "id": "short_3__sub_ii",
+      "type": "short_answer",
+      "section": "Panorama_Reader",
+      "chapter": "2",
+      "chapter_name": "Allergy",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Allergy",
+      "question": "Name some particular diseases which are caused due to change of weather?",
+      "prashna": "मौसम परिवर्तन के कारण होने वाली कुछ विशेष बीमारियों के नाम बताइए।",
+      "parent_id": "short_3",
+      "subquestion_key": "ii"
+    },
     {
       "id": "short_answer_3__sub_2",
       "type": "short_answer",

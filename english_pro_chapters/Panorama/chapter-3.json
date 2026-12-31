@@ -155,6 +155,19 @@
       }
     },
     {
+      "id": "short_1__sub_i",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "3",
+      "chapter_name": "Gillu",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Gillu",
+      "question": "Do you have any pet animal? How does it show concern for you?",
+      "prashna": "क्या आपके पास कोई पालतू जानवर है? यह आपके लिए चिंता कैसे दिखाता है?",
+      "parent_id": "short_1",
+      "subquestion_key": "i"
+    },
+    {
       "id": "obj_5",
       "type": "objective",
       "section": "Panorama",
@@ -375,6 +388,19 @@
         "C": "नीला",
         "D": "काला"
       }
+    },
+    {
+      "id": "short_1__sub_b",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "3",
+      "chapter_name": "Gillu",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Gillu",
+      "question": "What is a squirrel's life span?",
+      "prashna": "गिलहरी का जीवनकाल कितना होता है?",
+      "parent_id": "short_1",
+      "subquestion_key": "b"
     },
     {
       "id": "obj_9",

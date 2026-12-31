@@ -197,11 +197,11 @@
         "prashna": "नीचे दिए गए किन्हीं चार प्रश्नों के उत्तर दें: (i) आपको स्वास्थ्य और गुण कहाँ मिलते हैं? (ii) कवि मृत्यु के बाद क्या चाहता है? (iii) सुखी मनुष्य कौन है? (iv) वह अपनी महत्वाकांक्षा को पूरा करने के लिए क्या करता है? (v) हृदय में हज़ारों यादें क्या बनाती हैं? (vi) 'रात का ढक्कन' (lid of night) से क्या तात्पर्य है?",
         "sub_question_classifications": {
             "iii": {
-                "section": "UNCLASSIFIED",
-                "chapter": "UNCLASSIFIED",
-                "chapter_name": "UNCLASSIFIED",
-                "confidence": 0.47,
-                "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)"
+                "section": "Panorama",
+                "chapter": "10",
+                "chapter_name": "Ode on Solitude",
+                "confidence": 1.0,
+                "raw_choice": "manual_review::Ode on Solitude"
             },
             "ii": {
                 "section": "Panorama",
@@ -225,18 +225,18 @@
                 "raw_choice": "Panorama - 9. God Made the Country (ईश्वर ने देहात बनाया)"
             },
             "iv": {
-                "section": "UNCLASSIFIED",
-                "chapter": "UNCLASSIFIED",
-                "chapter_name": "UNCLASSIFIED",
-                "confidence": 0.39,
-                "raw_choice": "Grammar - 18. Translation (अनुवाद)"
+                "section": "Panorama",
+                "chapter": "13",
+                "chapter_name": "The Empty Heart",
+                "confidence": 1.0,
+                "raw_choice": "manual_review::The Empty Heart"
             },
             "vi": {
-                "section": "UNCLASSIFIED",
-                "chapter": "UNCLASSIFIED",
-                "chapter_name": "UNCLASSIFIED",
-                "confidence": 0.39,
-                "raw_choice": "Grammar - 15. Idioms and Phrases (मुहावरे और वाक्यांश)"
+                "section": "Panorama",
+                "chapter": "15",
+                "chapter_name": "The Sleeping Porter",
+                "confidence": 1.0,
+                "raw_choice": "manual_review::The Sleeping Porter"
             }
         }
     },

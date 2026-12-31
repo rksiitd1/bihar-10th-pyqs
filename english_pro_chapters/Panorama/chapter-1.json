@@ -85,6 +85,19 @@
       "subquestion_key": "i"
     },
     {
+      "id": "short_1__sub_ii",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "1",
+      "chapter_name": "Pace for Living",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Pace for Living",
+      "question": "What does the narrator do on Saturday and Sunday?",
+      "prashna": "लेखक शनिवार और रविवार को क्या करता है?",
+      "parent_id": "short_1",
+      "subquestion_key": "ii"
+    },
+    {
       "id": "short_answer_1__sub_1",
       "type": "short_answer",
       "section": "Panorama",
@@ -96,6 +109,19 @@
       "prashna": "सिनेमा में लेखक खुद को किस स्थिति में पाता है?",
       "parent_id": "short_answer_1",
       "subquestion_key": "1"
+    },
+    {
+      "id": "short_answer_1__sub_2",
+      "type": "short_answer",
+      "section": "Panorama",
+      "chapter": "1",
+      "chapter_name": "Pace for Living",
+      "confidence": 1.0,
+      "raw_choice": "manual_review::Pace for Living",
+      "question": "What does the narrator do on Saturday and Sunday?",
+      "prashna": "कथावाचक शनिवार और रविवार को क्या करता है?",
+      "parent_id": "short_answer_1",
+      "subquestion_key": "2"
     }
   ],
   "2018": [
