@@ -67,6 +67,18 @@
       "prashna": "16. (क) ‘व्याघ्रपथिक कथा’ से क्या शिक्षा मिलती है?"
     },
     {
+      "id": "short_36",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "11",
+      "chapter_name": "Vyaghra-pathika-katha",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "instructions": "अधोलिखित प्रश्नों के उत्तर संस्कृत में लिखें-",
+      "question": "22. (घ) कस्य पुत्राः दाराश्च मृताः?",
+      "prashna": "22. (घ) कस्य पुत्राः दाराश्च मृताः?"
+    },
+    {
       "id": "short_1",
       "type": "short_answer",
       "section": "Piyusham",
@@ -89,6 +101,18 @@
       "question": "'व्याघ्र पथिक कथा' के आधार पर बताएँ कि दान किसको देना चाहिए?",
       "prashna": "'व्याघ्र पथिक कथा' के आधार पर बताएँ कि दान किसको देना चाहिए?",
       "instructions": "लघुउत्तरीय प्रश्ना: (16 अङ्का:) निम्नलिखित में किन्हीं आठ प्रश्नों के उत्तर दें-"
+    },
+    {
+      "id": "short_9",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "11",
+      "chapter_name": "Vyaghra-pathika-katha",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "instructions": "लघुउत्तरीय प्रश्ना (16 अङ्काः) निम्नलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें-",
+      "question": "(झ) सात्विक दान क्या है? पठित पाठ के आधार पर उत्तर दें।",
+      "prashna": "(झ) सात्विक दान क्या है? पठित पाठ के आधार पर उत्तर दें।"
     }
   ],
   "2019": [
@@ -107,6 +131,18 @@
   ],
   "2020": [
     {
+      "id": "short_11",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "11",
+      "chapter_name": "Vyaghra-pathika-katha",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "question": "धन और दवा किसे देना उचित है ?",
+      "prashna": "धन और दवा किसे देना उचित है ?",
+      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
+    },
+    {
       "id": "short_14",
       "type": "short_answer",
       "section": "Piyusham",
@@ -117,6 +153,46 @@
       "question": "सोने के कंगन को देखकर पथिक ने क्या सोचा ?",
       "prashna": "सोने के कंगन को देखकर पथिक ने क्या सोचा ?",
       "instructions": "निम्नलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
+    }
+  ],
+  "2022": [
+    {
+      "id": "short_15",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "11",
+      "chapter_name": "Vyaghra-pathika-katha",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "question": "अनिष्ट से इष्ट की प्राप्ति का परिणाम कैसे बुरा होता है ?",
+      "prashna": "अनिष्ट से इष्ट की प्राप्ति का परिणाम कैसे बुरा होता है ?",
+      "instructions": "हिन्दी में उत्तर दें"
+    },
+    {
+      "id": "short_15",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "11",
+      "chapter_name": "Vyaghra-pathika-katha",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "question": "सात्त्विक दान क्या है ?",
+      "prashna": "सात्त्विक दान क्या है ?",
+      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
+    }
+  ],
+  "2023": [
+    {
+      "id": "short_11",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "11",
+      "chapter_name": "Vyaghra-pathika-katha",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "question": "अनिष्ट से इष्ट की प्राप्ति का परिणाम क्या होता है ?",
+      "prashna": "अनिष्ट से इष्ट की प्राप्ति का परिणाम क्या होता है ?",
+      "instructions": "लघु उत्तरीय प्रश्न (16 अंक)। निम्नलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
     }
   ],
   "2024": [
@@ -140,6 +216,20 @@
       "chapter_name": "Vyaghra-pathika-katha",
       "question": "बूढे बाघ ने पथिक को कैसे मारा ?",
       "prashna": "बूढे बाघ ने पथिक को कैसे मारा ?",
+      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
+    }
+  ],
+  "2025": [
+    {
+      "id": "short_10",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "11",
+      "chapter_name": "Vyaghra-pathika-katha",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "question": "अनिष्ट से इष्टप्राप्ति का परिणाम कैसे बुरा होता है ?",
+      "prashna": "(ञ) अनिष्ट से इष्टप्राप्ति का परिणाम कैसे बुरा होता है ?",
       "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
     }
   ],

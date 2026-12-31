@@ -465,6 +465,29 @@
   ],
   "2025": [
     {
+      "id": "obj_23",
+      "type": "objective",
+      "section": "History",
+      "chapter": "5",
+      "chapter_name": "Economy and Livelihood",
+      "confidence": 0.54,
+      "raw_choice": "History - 5. Economy and Livelihood (अर्थव्यवस्था और आजीविका)",
+      "question": "When was 'All India Trade Union Congress' established ?",
+      "prashna": "'अखिल भारतीय ट्रेड यूनियन कांग्रेस' की स्थापना कब हुई ?",
+      "options": {
+        "A": "1848",
+        "B": "1881",
+        "C": "1885",
+        "D": "1920"
+      },
+      "vikalpa": {
+        "A": "1848",
+        "B": "1881",
+        "C": "1885",
+        "D": "1920"
+      }
+    },
+    {
       "id": "obj_71",
       "type": "objective",
       "section": "History",
@@ -485,52 +508,6 @@
         "B": "बम्बई",
         "C": "कलकत्ता",
         "D": "अहमदाबाद"
-      }
-    },
-    {
-      "id": "obj_7",
-      "type": "objective",
-      "section": "History",
-      "chapter": "5",
-      "chapter_name": "Economy and Livelihood",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Where was the first modern cotton mill established in India?",
-      "prashna": "भारत में सर्वप्रथम आधुनिक सूती कपड़े की मिल कहाँ स्थापित की गई थी?",
-      "options": {
-        "A": "Surat",
-        "B": "Bombay",
-        "C": "Calcutta",
-        "D": "Ahmedabad"
-      },
-      "vikalpa": {
-        "A": "सूरत",
-        "B": "बम्बई",
-        "C": "कलकत्ता",
-        "D": "अहमदाबाद"
-      }
-    },
-    {
-      "id": "obj_63",
-      "type": "objective",
-      "section": "History",
-      "chapter": "5",
-      "chapter_name": "Economy and Livelihood",
-      "confidence": 0.55,
-      "raw_choice": "History - 5. Economy and Livelihood (अर्थव्यवस्था और आजीविका)",
-      "question": "When was 'All India Trade Union Congress' established?",
-      "prashna": "'अखिल भारतीय ट्रेड यूनियन कांग्रेस' की स्थापना कब हुई?",
-      "options": {
-        "A": "1848",
-        "B": "1881",
-        "C": "1885",
-        "D": "1920"
-      },
-      "vikalpa": {
-        "A": "1848",
-        "B": "1881",
-        "C": "1885",
-        "D": "1920"
       }
     }
   ],

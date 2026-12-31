@@ -184,6 +184,29 @@
   ],
   "2021": [
     {
+      "id": "obj_14",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "1",
+      "chapter_name": "Power Sharing in Democracy",
+      "confidence": 0.54,
+      "raw_choice": "Civics - 1. Power Sharing in Democracy (लोकतंत्र में सत्ता की साझेदारी)",
+      "question": "\"Democracy is government of the people, by the people and for the people.\" Whose statement is this?",
+      "prashna": "\"लोकतंत्र जनता का, जनता के द्वारा तथा जनता के लिए शासन है।\" यह कथन किसका है ?",
+      "options": {
+        "A": "Aristotle",
+        "B": "Abraham Lincoln",
+        "C": "Rousseau",
+        "D": "Martin Luther"
+      },
+      "vikalpa": {
+        "A": "अरस्तू",
+        "B": "अब्राहम लिंकन",
+        "C": "रूसो",
+        "D": "मार्टिन लूथर"
+      }
+    },
+    {
       "id": "obj_59",
       "type": "objective",
       "section": "Civics",
@@ -230,6 +253,29 @@
     }
   ],
   "2022": [
+    {
+      "id": "obj_18",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "1",
+      "chapter_name": "Power Sharing in Democracy",
+      "confidence": 0.53,
+      "raw_choice": "Civics - 1. Power Sharing in Democracy (लोकतंत्र में सत्ता की साझेदारी)",
+      "question": "When Sri Lanka became independent?",
+      "prashna": "श्रीलंका कब आजाद हुआ?",
+      "options": {
+        "A": "1947",
+        "B": "1948",
+        "C": "1949",
+        "D": "1950"
+      },
+      "vikalpa": {
+        "A": "1947",
+        "B": "1948",
+        "C": "1949",
+        "D": "1950"
+      }
+    },
     {
       "id": "obj_68",
       "type": "objective",
@@ -358,17 +404,6 @@
       "raw_choice": "",
       "question": "What is meant by horizontal distribution of power ?",
       "prashna": "सत्ता के क्षैतिज वितरण से क्या अभिप्राय है ?"
-    },
-    {
-      "id": "short_10",
-      "type": "short_answer",
-      "section": "Civics",
-      "chapter": "1",
-      "chapter_name": "Power Sharing in Democracy",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is meant by horizontal distribution of power?",
-      "prashna": "सत्ता के क्षैतिज वितरण से क्या अभिप्राय है?"
     }
   ],
   "2026": [

@@ -185,7 +185,7 @@
         "question": "When positively charged particle (alpha-particle) is projected towards west and deflected towards north by a magnetic field, the direction of magnetic field will be",
         "prashna": "जब पश्चिम की ओर प्रक्षेपित कोई धनावेशित कण (अल्फा-कण) किसी चुंबकीय क्षेत्र द्वारा उत्तर की ओर विक्षेपित हो जाता है तो चुंबकीय क्षेत्र की दिशा होगी",
         "options": {
-            "A": "towards south",
+            "A": "toward south",
             "B": "towards east",
             "C": "downward",
             "D": "upward"
@@ -207,16 +207,16 @@
         "question": "The domestic supply of electric current is",
         "prashna": "हमारे घरों में जो विद्युत् आपूर्ति की जाती है, वह",
         "options": {
-            "A": "direct current at $220\text{ V}$",
-            "B": "direct current at $12\text{ V}$",
-            "C": "alternating current at $220\text{ V}$",
-            "D": "alternating current at $12\text{ V}$"
+            "A": "direct current at $220\\text{ V}$",
+            "B": "direct current at $12\\text{ V}$",
+            "C": "alternating current at $220\\text{ V}$",
+            "D": "alternating current at $12\\text{ V}$"
         },
         "vikalpa": {
-            "A": "$220\text{ V}$ पर दिष्ट धारा होती है",
-            "B": "$12\text{ V}$ पर दिष्ट धारा होती है",
-            "C": "$220\text{ V}$ पर प्रत्यावर्ती धारा होती है",
-            "D": "$12\text{ V}$ पर प्रत्यावर्ती धारा होती है"
+            "A": "$220\\text{ V}$ पर दिष्ट धारा होती है",
+            "B": "$12\\text{ V}$ पर दिष्ट धारा होती है",
+            "C": "$220\\text{ V}$ पर प्रत्यावर्ती धारा होती है",
+            "D": "$12\\text{ V}$ पर प्रत्यावर्ती धारा होती है"
         }
     },
     {
@@ -620,7 +620,7 @@
         "type": "objective",
         "chapter": "3",
         "chapter_name": "Metals and Non-metals",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "manual_review::Metals and Non-metals",
         "question": "Which of the following gases turns lime water milky?",
         "prashna": "निम्नलिखित में से कौन गैस चूने के पानी को दूधिया कर देता है ?",
@@ -708,7 +708,7 @@
         "type": "objective",
         "chapter": "6",
         "chapter_name": "Life Processes",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "manual_review::Life Processes",
         "question": "Which disease is caused by the deficiency of iodine?",
         "prashna": "आयोडीन की कमी से कौन-सा रोग होता है ?",
@@ -1062,8 +1062,8 @@
         "chapter_name": "Light – Reflection and Refraction",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Light enters from air to glass having refractive index 1.50. What is the speed of light in the glass? The speed of light in vacuum is $3 \times 10^8\text{ m/s}$.",
-        "prashna": "प्रकाश वायु से 1.50 अपवर्तनांक की काँच की प्लेट में प्रवेश करता है। काँच में प्रकाश की चाल कितनी है ? निर्वात में प्रकाश की चाल $3 \times 10^8\text{ m/s}$ है।"
+        "question": "Light enters from air to glass having refractive index 1.50. What is the speed of light in the glass? The speed of light in vacuum is $3 \\times 10^8\\text{ m/s}$.",
+        "prashna": "प्रकाश वायु से 1.50 अपवर्तनांक की काँच की प्लेट में प्रवेश करता है। काँच में प्रकाश की चाल कितनी है ? निर्वात में प्रकाश की चाल $3 \\times 10^8\\text{ m/s}$ है।"
     },
     {
         "id": "short_2",

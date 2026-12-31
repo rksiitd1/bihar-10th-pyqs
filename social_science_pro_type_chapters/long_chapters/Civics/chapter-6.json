@@ -1,4 +1,17 @@
 {
+  "2012": [
+    {
+      "id": "long_2_1",
+      "type": "long_answer",
+      "section": "Civics",
+      "chapter": "6",
+      "chapter_name": "Political Parties",
+      "confidence": 0.57,
+      "raw_choice": "Civics - 6. Political Parties (राजनीतिक दल)",
+      "question": "How do political parties share power?",
+      "prashna": "राजनीतिक दल किस तरह सत्ता में साझेदारी करते हैं?"
+    }
+  ],
   "2014": [
     {
       "id": "long_3_1",
@@ -39,6 +52,17 @@
     }
   ],
   "2016": [
+    {
+      "id": "long_3_1",
+      "type": "long_answer",
+      "section": "Civics",
+      "chapter": "6",
+      "chapter_name": "Political Parties",
+      "confidence": 0.59,
+      "raw_choice": "Civics - 6. Political Parties (राजनीतिक दल)",
+      "question": "How do familycracy and casteism affect the democracy in Bihar ?",
+      "prashna": "परिवारवाद और जातिवाद बिहार में किस तरह लोकतंत्र को प्रभावित करते हैं ?"
+    },
     {
       "id": "long_3_2",
       "type": "long_answer",
@@ -147,6 +171,20 @@
       "raw_choice": "",
       "question": "How does coalition politics affect democracy?",
       "prashna": "गठबंधन की राजनीति किस प्रकार लोकतंत्र को प्रभावित करती है ?"
+    }
+  ],
+  "2025": [
+    {
+      "id": "long_4",
+      "type": "long_answer",
+      "section": "Civics",
+      "chapter": "6",
+      "chapter_name": "Political Parties",
+      "confidence": 0.98,
+      "raw_choice": "Civics - 6. Political Parties (राजनीतिक दल)",
+      "question": "Give important suggestions to make political parties effective.",
+      "prashna": "राजनीतिक दलों को प्रभावशाली बनाने के लिए महत्वपूर्ण सुझाव दीजिए।",
+      "instructions": "Question Nos. 13 and 14 are Long Answer Type. Answer any one of them. Each question carries 4 marks."
     }
   ]
 }

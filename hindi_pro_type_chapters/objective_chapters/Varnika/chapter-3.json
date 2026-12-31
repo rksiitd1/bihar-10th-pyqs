@@ -314,6 +314,29 @@
       }
     },
     {
+      "id": "obj_48",
+      "type": "objective",
+      "section": "Varnika",
+      "chapter": "3",
+      "chapter_name": "Maa",
+      "confidence": 0.57,
+      "raw_choice": "Varnika - 3. Maa (माँ)",
+      "question": "माँ को कितनी पुत्रियाँ थीं ?",
+      "prashna": "माँ को कितनी पुत्रियाँ थीं ?",
+      "options": {
+        "A": "तीन",
+        "B": "चार",
+        "C": "दो",
+        "D": "पाँच"
+      },
+      "vikalpa": {
+        "A": "तीन",
+        "B": "चार",
+        "C": "दो",
+        "D": "पाँच"
+      }
+    },
+    {
       "id": "obj_78",
       "type": "objective",
       "section": "Varnika",
@@ -357,6 +380,29 @@
         "B": "अस्पताल को",
         "C": "विद्यालय को",
         "D": "मंदिर को"
+      }
+    },
+    {
+      "id": "obj_80",
+      "type": "objective",
+      "section": "Varnika",
+      "chapter": "3",
+      "chapter_name": "Maa",
+      "confidence": 0.55,
+      "raw_choice": "Varnika - 3. Maa (माँ)",
+      "question": "कौन महीना माँ जी का आशा-भरा महीना था ?",
+      "prashna": "कौन महीना माँ जी का आशा-भरा महीना था ?",
+      "options": {
+        "A": "पूस",
+        "B": "माघ",
+        "C": "अगहन",
+        "D": "कार्तिक"
+      },
+      "vikalpa": {
+        "A": "पूस",
+        "B": "माघ",
+        "C": "अगहन",
+        "D": "कार्तिक"
       }
     }
   ],

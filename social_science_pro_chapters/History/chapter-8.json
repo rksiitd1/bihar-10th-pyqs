@@ -826,27 +826,52 @@
       }
     },
     {
-      "id": "obj_62",
+      "id": "obj_22",
       "type": "objective",
       "section": "History",
       "chapter": "8",
       "chapter_name": "Press, Culture and Nationalism",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Amrit Bazar Patrika was the newspaper of which language?",
-      "prashna": "अमृत बाजार पत्रिका किस भाषा का समाचार पत्र था?",
+      "confidence": 0.88,
+      "raw_choice": "History - 8. Press, Culture and Nationalism (प्रेस संस्कृति एवं राष्ट्रवाद)",
+      "question": "Who started Miraat-ul-Akhbar ?",
+      "prashna": "मिरात-उल-अखबार किसने शुरू किया ?",
       "options": {
-        "A": "Hindi",
-        "B": "Bengali",
-        "C": "Marathi",
-        "D": "Gujarati"
+        "A": "Badruddin Tyabji",
+        "B": "Pheroze Mehta",
+        "C": "Dadabhai Naoroji",
+        "D": "Raja Rammohan Roy"
       },
       "vikalpa": {
-        "A": "हिन्दी",
-        "B": "बंगला",
-        "C": "मराठी",
-        "D": "गुजराती"
-      }
+        "A": "बदरुद्दीन तैयबजी",
+        "B": "फिरोज मेहता",
+        "C": "दादाभाई नौरोजी",
+        "D": "राजा राममोहन राय"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_25",
+      "type": "objective",
+      "section": "History",
+      "chapter": "8",
+      "chapter_name": "Press, Culture and Nationalism",
+      "confidence": 0.99,
+      "raw_choice": "History - 8. Press, Culture and Nationalism (प्रेस संस्कृति एवं राष्ट्रवाद)",
+      "question": "Who said, \"Printing is the greatest gift given by God\" ?",
+      "prashna": "\"मुद्रण ईश्वर की दी हुई महानतम देन है।\" यह कथन किसका है ?",
+      "options": {
+        "A": "Martin Luther",
+        "B": "Gutenberg",
+        "C": "Mahatma Gandhi",
+        "D": "Karl Marx"
+      },
+      "vikalpa": {
+        "A": "मार्टिन लूथर",
+        "B": "गुटेनबर्ग",
+        "C": "महात्मा गाँधी",
+        "D": "कार्ल मार्क्स"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     }
   ],
   "2026": [

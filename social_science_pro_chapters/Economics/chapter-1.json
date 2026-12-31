@@ -1017,6 +1017,29 @@
       }
     },
     {
+      "id": "obj_60",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "1",
+      "chapter_name": "History of Economy and its Development",
+      "confidence": 0.59,
+      "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
+      "question": "Which sector contributes the highest to India's GDP?",
+      "prashna": "भारत के सकल घरेलू उत्पाद में किस क्षेत्र का योगदान सर्वाधिक है?",
+      "options": {
+        "A": "Agricultural sector",
+        "B": "Industrial sector",
+        "C": "Service sector",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "कृषि क्षेत्र",
+        "B": "औद्योगिक क्षेत्र",
+        "C": "सेवा क्षेत्र",
+        "D": "इनमें से कोई नहीं"
+      }
+    },
+    {
       "id": "short_11",
       "type": "short_answer",
       "section": "Economics",
@@ -1371,6 +1394,17 @@
       "raw_choice": "",
       "question": "Explain the difference between economic development and economic growth.",
       "prashna": "आर्थिक विकास और आर्थिक वृद्धि में अंतर स्पष्ट करें।"
+    },
+    {
+      "id": "long_7",
+      "type": "long_answer",
+      "section": "Economics",
+      "chapter": "1",
+      "chapter_name": "History of Economy and its Development",
+      "confidence": 0.53,
+      "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
+      "question": "Explain the concept of sustainable development.",
+      "prashna": "सतत विकास की अवधारणा की व्याख्या कीजिए।"
     }
   ],
   "2024": [
@@ -1767,6 +1801,29 @@
       }
     },
     {
+      "id": "obj_57",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "1",
+      "chapter_name": "History of Economy and its Development",
+      "confidence": 0.53,
+      "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
+      "question": "Which sector contributes the most to Gross Domestic Product ?",
+      "prashna": "सकल घरेलू उत्पाद में किस क्षेत्र का योगदान सर्वाधिक है ?",
+      "options": {
+        "A": "Primary sector",
+        "B": "Secondary sector",
+        "C": "Tertiary sector",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "प्राथमिक क्षेत्र",
+        "B": "द्वितीयक क्षेत्र",
+        "C": "तृतीयक क्षेत्र",
+        "D": "इनमें से कोई नहीं"
+      }
+    },
+    {
       "id": "obj_64",
       "type": "objective",
       "section": "Economics",
@@ -1823,50 +1880,52 @@
       "prashna": "देश के आर्थिक विकास में आधारिक संरचना की भूमिका की विवेचना करें।"
     },
     {
-      "id": "obj_42",
+      "id": "obj_51",
       "type": "objective",
       "section": "Economics",
       "chapter": "1",
       "chapter_name": "History of Economy and its Development",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is not an economic activity?",
-      "prashna": "निम्न में से क्या आर्थिक गतिविधि नहीं है?",
+      "confidence": 0.98,
+      "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
+      "question": "On the basis of which component is the Human Development Report prepared ?",
+      "prashna": "मानव विकास रिपोर्ट किस घटक के आधार पर तैयार की जाती है ?",
       "options": {
-        "A": "Agriculture",
-        "B": "Communication",
-        "C": "Poverty",
-        "D": "Transportation"
+        "A": "Education level",
+        "B": "Health status",
+        "C": "Per capita income",
+        "D": "All of these"
       },
       "vikalpa": {
-        "A": "कृषि",
-        "B": "संचार",
-        "C": "गरीबी",
-        "D": "परिवहन"
-      }
+        "A": "शैक्षिक स्तर",
+        "B": "स्वास्थ्य स्थिति",
+        "C": "प्रति व्यक्ति आय",
+        "D": "इनमें से सभी"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "obj_45",
+      "id": "obj_52",
       "type": "objective",
       "section": "Economics",
       "chapter": "1",
       "chapter_name": "History of Economy and its Development",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is a part of non-economic infrastructure?",
-      "prashna": "निम्न में से क्या गैर-आर्थिक आधारभूत संरचना का अंग है?",
+      "confidence": 0.61,
+      "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
+      "question": "Who gave the concept of the vicious circle of poverty ?",
+      "prashna": "गरीबी के कुचक्र की अवधारणा किसने दी ?",
       "options": {
-        "A": "Finance",
-        "B": "Education",
-        "C": "Energy",
-        "D": "Communication"
+        "A": "Prof. Keynes",
+        "B": "Prof. Marshall",
+        "C": "Ragnar Nurkse",
+        "D": "Adam Smith"
       },
       "vikalpa": {
-        "A": "वित्त",
-        "B": "शिक्षा",
-        "C": "ऊर्जा",
-        "D": "संचार"
-      }
+        "A": "प्रो० केन्स",
+        "B": "प्रो० मार्शल",
+        "C": "रेगनर नर्क्स",
+        "D": "एडम स्मिथ"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
       "id": "obj_56",
@@ -1874,55 +1933,167 @@
       "section": "Economics",
       "chapter": "1",
       "chapter_name": "History of Economy and its Development",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following was formed with the aim of ensuring participation of states in economic planning?",
-      "prashna": "निम्न में से किसका गठन आर्थिक नियोजन में राज्यों की भागीदारी सुनिश्चित करने के लक्ष्य से हुआ था?",
+      "confidence": 0.98,
+      "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
+      "question": "Which of the following countries has a better HDI rank than India ?",
+      "prashna": "निम्न में से किस देश का HDI रैंक भारत से अच्छा है ?",
       "options": {
-        "A": "Planning Commission",
-        "B": "National Development Council",
-        "C": "NABARD",
-        "D": "Money Market"
+        "A": "Nepal",
+        "B": "Sri Lanka",
+        "C": "Pakistan",
+        "D": "Myanmar"
       },
       "vikalpa": {
-        "A": "योजना आयोग",
-        "B": "राष्ट्रीय विकास परिषद्",
-        "C": "नाबार्ड",
-        "D": "मुद्रा बाजार"
-      }
+        "A": "नेपाल",
+        "B": "श्रीलंका",
+        "C": "पाकिस्तान",
+        "D": "म्यांमार"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "short_11",
+      "id": "obj_57",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "1",
+      "chapter_name": "History of Economy and its Development",
+      "confidence": 0.72,
+      "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
+      "question": "Which of the following is an example of a capital good ?",
+      "prashna": "निम्न में से क्या पूँजीगत वस्तु का उदाहरण है ?",
+      "options": {
+        "A": "Tractor",
+        "B": "Tools",
+        "C": "Machine",
+        "D": "All of these"
+      },
+      "vikalpa": {
+        "A": "ट्रैक्टर",
+        "B": "उपकरण",
+        "C": "मशीन",
+        "D": "इनमें से सभी"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_58",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "1",
+      "chapter_name": "History of Economy and its Development",
+      "confidence": 0.79,
+      "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
+      "question": "In which sector is the major part of the working population employed ?",
+      "prashna": "कार्यशील जनसंख्या का बड़ा हिस्सा किस क्षेत्र में कार्यरत है ?",
+      "options": {
+        "A": "Primary sector",
+        "B": "Secondary sector",
+        "C": "Tertiary sector",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "प्राथमिक क्षेत्र",
+        "B": "द्वितीयक क्षेत्र",
+        "C": "तृतीयक क्षेत्र",
+        "D": "इनमें से कोई नहीं"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_59",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "1",
+      "chapter_name": "History of Economy and its Development",
+      "confidence": 0.65,
+      "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
+      "question": "\"India's development is not possible without the development of Bihar.\" Whose statement is this ?",
+      "prashna": "''बिहार के विकास के बिना भारत का विकास संभव नहीं है।'' यह कथन किसका है ?",
+      "options": {
+        "A": "Sardar Vallabhbhai Patel",
+        "B": "A. P. J. Abdul Kalam",
+        "C": "Indira Gandhi",
+        "D": "Karpuri Thakur"
+      },
+      "vikalpa": {
+        "A": "सरदार वल्लभभाई पटेल",
+        "B": "ए. पी. जे. अब्दुल कलाम",
+        "C": "इंदिरा गाँधी",
+        "D": "कर्पूरी ठाकुर"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_60",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "1",
+      "chapter_name": "History of Economy and its Development",
+      "confidence": 0.71,
+      "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
+      "question": "Which of the following is a part of economic infrastructure ?",
+      "prashna": "निम्न में कौन आर्थिक आधारभूत संरचना का अंग है ?",
+      "options": {
+        "A": "Communication",
+        "B": "Education",
+        "C": "Health facilities",
+        "D": "Efficient administration"
+      },
+      "vikalpa": {
+        "A": "संचार",
+        "B": "शिक्षा",
+        "C": "स्वास्थ्य सुविधाएँ",
+        "D": "कुशल प्रशासन"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "short_2",
       "type": "short_answer",
       "section": "Economics",
       "chapter": "1",
       "chapter_name": "History of Economy and its Development",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is meant by Human Development Index?",
-      "prashna": "मानव विकास सूचकांक से क्या अभिप्राय है?"
+      "confidence": 0.51,
+      "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
+      "question": "What is Laissez-faire ?",
+      "prashna": "लैसेज फेयर क्या है ?",
+      "instructions": "Question Nos. 1 to 6 are Short Answer Type. Answer any 3 questions. Each question carries 2 marks."
     },
     {
-      "id": "short_12",
+      "id": "short_13",
       "type": "short_answer",
       "section": "Economics",
       "chapter": "1",
       "chapter_name": "History of Economy and its Development",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is economic activity?",
-      "prashna": "आर्थिक क्रिया क्या होती है?"
+      "confidence": 0.78,
+      "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
+      "question": "What do you understand by inclusive development ?",
+      "prashna": "समावेशी विकास से आप क्या समझते हैं ?",
+      "instructions": "Question Nos. 15 to 18 are Short Answer Type. Answer any 2 questions. Each question carries 2 marks."
     },
     {
-      "id": "long_5",
+      "id": "short_14",
+      "type": "short_answer",
+      "section": "Economics",
+      "chapter": "1",
+      "chapter_name": "History of Economy and its Development",
+      "confidence": 0.99,
+      "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
+      "question": "Distinguish between capitalist and socialist economies.",
+      "prashna": "पूँजीवादी और समाजवादी अर्थव्यवस्था में अन्तर स्पष्ट करें।",
+      "instructions": "Question Nos. 15 to 18 are Short Answer Type. Answer any 2 questions. Each question carries 2 marks."
+    },
+    {
+      "id": "long_6",
       "type": "long_answer",
       "section": "Economics",
       "chapter": "1",
       "chapter_name": "History of Economy and its Development",
-      "confidence": 0.59,
+      "confidence": 0.58,
       "raw_choice": "Economics - 1. History of Economy and its Development (अर्थव्यवस्था एवं इसके विकास का इतिहास)",
-      "question": "Discuss the role of infrastructure in the economic development of the country.",
-      "prashna": "देश के आर्थिक विकास में आधारिक संरचना की भूमिका की विवेचना करें।"
+      "question": "What are the future possibilities of development in Bihar ? Discuss in detail.",
+      "prashna": "बिहार में विकास की भावी संभावनाएँ क्या हैं ? विस्तारपूर्वक चर्चा करें।",
+      "instructions": "Question Nos. 19 and 20 are Long Answer Type. Answer any one of them. Each question carries 4 marks."
     }
   ],
   "2026": [

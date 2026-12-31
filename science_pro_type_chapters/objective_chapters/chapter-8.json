@@ -139,91 +139,25 @@
   ],
   "2014": [
     {
-      "id": "obj_28",
+      "id": "obj_17",
       "type": "objective",
       "chapter": "8",
       "chapter_name": "How do Organisms Reproduce?",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Pollen grains are formed inside which of the following?",
-      "prashna": "परागकण निम्न में से किसके अंदर बनते हैं",
+      "confidence": 1.0,
+      "raw_choice": "8. How do Organisms Reproduce? (जीव जनन कैसे करते हैं?)",
+      "question": "Reproduction by budding occurs in?",
+      "prashna": "मुकुलन द्वारा प्रजनन किसमें होता है ?",
       "options": {
-        "A": "Anther",
-        "B": "Ovary",
-        "C": "Stigma",
-        "D": "Leaves"
+        "A": "Amoeba",
+        "B": "Yeast",
+        "C": "Malaria parasite",
+        "D": "Paramecium"
       },
       "vikalpa": {
-        "A": "पराग-कोष",
-        "B": "अंडाशय",
-        "C": "वर्तिका",
-        "D": "पत्तियाँ"
-      }
-    },
-    {
-      "id": "obj_32",
-      "type": "objective",
-      "chapter": "8",
-      "chapter_name": "How do Organisms Reproduce?",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Ovum is fertilized in",
-      "prashna": "अंडाणु निषेचित होता है",
-      "options": {
-        "A": "In Vagina",
-        "B": "In Uterus",
-        "C": "In Ovary",
-        "D": "In Fallopian tube"
-      },
-      "vikalpa": {
-        "A": "योनि में",
-        "B": "गर्भाशय में",
-        "C": "अंडाशय में",
-        "D": "फैलोपियन नलिका में"
-      }
-    },
-    {
-      "id": "obj_34",
-      "type": "objective",
-      "chapter": "8",
-      "chapter_name": "How do Organisms Reproduce?",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Male reproductive organ in a flower is",
-      "prashna": "फूल में नर-प्रजनन अंग है।",
-      "options": {
-        "A": "Stamen",
-        "B": "Ovary",
-        "C": "Stigma",
-        "D": "Style"
-      },
-      "vikalpa": {
-        "A": "पुंकेसर",
-        "B": "अंडाशय",
-        "C": "वर्तिकाग्र",
-        "D": "वर्तिका"
-      }
-    },
-    {
-      "id": "obj_35",
-      "type": "objective",
-      "chapter": "8",
-      "chapter_name": "How do Organisms Reproduce?",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Binary fission does not occur in which of the following?",
-      "prashna": "निम्नलिखित में किसमें द्विखंडन नहीं होता",
-      "options": {
-        "A": "In Amoeba",
-        "B": "In Yeast",
-        "C": "In Paramecium",
-        "D": "In Euglena"
-      },
-      "vikalpa": {
-        "A": "अमीबा में",
-        "B": "यीस्ट में",
-        "C": "पैरामीशियम में",
-        "D": "युगलीना में"
+        "A": "अमीबा",
+        "B": "यीस्ट",
+        "C": "मलेरिया परजीवी",
+        "D": "पैरामीशियम"
       }
     },
     {
@@ -231,10 +165,32 @@
       "type": "objective",
       "chapter": "8",
       "chapter_name": "How do Organisms Reproduce?",
-      "confidence": 0.95,
-      "raw_choice": "",
+      "confidence": 1.0,
+      "raw_choice": "8. How do Organisms Reproduce? (जीव जनन कैसे करते हैं?)",
+      "question": "Sexual reproduction in flowering plants takes place through?",
+      "prashna": "पुष्पी पौधे में लैंगिक जनन किसके द्वारा होता है ?",
+      "options": {
+        "A": "By leaves",
+        "B": "By stems",
+        "C": "By flowers",
+        "D": "By seeds"
+      },
+      "vikalpa": {
+        "A": "पत्तियों द्वारा",
+        "B": "तने द्वारा",
+        "C": "फूलों द्वारा",
+        "D": "बीज द्वारा"
+      }
+    },
+    {
+      "id": "obj_19",
+      "type": "objective",
+      "chapter": "8",
+      "chapter_name": "How do Organisms Reproduce?",
+      "confidence": 0.99,
+      "raw_choice": "8. How do Organisms Reproduce? (जीव जनन कैसे करते हैं?)",
       "question": "Which of the following is a hermaphrodite animal?",
-      "prashna": "निम्नलिखित में से कौन एक उभयलिंगी जंतु है?",
+      "prashna": "निम्नलिखित में से कौन एक उभयलिंगी जन्तु है?",
       "options": {
         "A": "Earthworm",
         "B": "Fish",
@@ -242,7 +198,7 @@
         "D": "Goat"
       },
       "vikalpa": {
-        "A": "केचुआ",
+        "A": "केंचुआ",
         "B": "मछली",
         "C": "शेर",
         "D": "बकरी"
@@ -609,7 +565,7 @@
       "type": "objective",
       "chapter": "8",
       "chapter_name": "How do Organisms Reproduce?",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::How do Organisms Reproduce?",
       "question": "The slide is first focussed under Compound Microscope at -",
       "prashna": "स्लाइड को सर्वप्रथम कम्पाउंड माइक्रोस्कोप से देखा जाता है -",
@@ -620,10 +576,10 @@
         "D": "45x"
       },
       "vikalpa": {
-        "A": "$5\text{x}$ पर",
-        "B": "$10\text{x}$ पर",
-        "C": "$25\text{x}$ पर",
-        "D": "$45\text{x}$ पर"
+        "A": "$5\\text{x}$ पर",
+        "B": "$10\\text{x}$ पर",
+        "C": "$25\\text{x}$ पर",
+        "D": "$45\\text{x}$ पर"
       }
     }
   ],

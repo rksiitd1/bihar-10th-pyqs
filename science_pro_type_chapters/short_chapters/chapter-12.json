@@ -13,24 +13,44 @@
   ],
   "2014": [
     {
-      "id": "short_4",
+      "id": "short_3",
       "type": "short_answer",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "If the resistance of the filament of an electric bulb is $1200\\Omega$, how much current will the bulb draw from a $220\text{ V}$ source?",
-      "prashna": "यदि किसी विद्युत बल्ब के तंतु का प्रतिरोध $1200\\Omega$ है तो बल्ब $220\text{ V}$ स्रोत से कितनी विद्युत धारा लेगा?"
+      "confidence": 0.94,
+      "raw_choice": "12. Electricity (विद्युत)",
+      "question": "Of which element is the wire coil in an electric heater made?",
+      "prashna": "विद्युत हीटर में तार की कुंडली किस तत्व की बनी होती है ?"
     },
     {
       "id": "short_7",
       "type": "short_answer",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Give the definition of the strength of electric current.",
+      "confidence": 1.0,
+      "raw_choice": "12. Electricity (विद्युत)",
+      "question": "Define the strength of electric current.",
       "prashna": "विद्युत धारा की प्रबलता की परिभाषा दें।"
+    },
+    {
+      "id": "short_10",
+      "type": "short_answer",
+      "chapter": "12",
+      "chapter_name": "Electricity",
+      "confidence": 1.0,
+      "raw_choice": "12. Electricity (विद्युत)",
+      "question": "$100$ Joules of heat are produced per second from a $4 \\Omega$ resistor. Find the potential difference across the ends of the resistor.",
+      "prashna": "$4 \\Omega$ प्रतिरोध से प्रति सेकेण्ड $100$ जूल ऊष्मा उत्पन्न होती है। प्रतिरोध के सिरों के बीच विभवान्तर ज्ञात करें।"
+    },
+    {
+      "id": "short_5",
+      "type": "short_answer",
+      "chapter": "12",
+      "chapter_name": "Electricity",
+      "confidence": 1.0,
+      "raw_choice": "12. Electricity (विद्युत)",
+      "question": "Is an ammeter connected in parallel or series in an electric circuit?",
+      "prashna": "एमीटर को विद्युत परिपथ के समान्तर क्रम में जोड़ा जाता है या श्रेणी क्रम में?"
     }
   ],
   "2015": [
@@ -175,8 +195,8 @@
       "chapter_name": "Electricity",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Draw a schematic diagram of a circuit consisting of a battery of three cells of $2\text{V}$ each, a $5\\Omega$ resistor, an $8\\Omega$ resistor, a $12\\Omega$ resistor and a plug key, all connected in series.",
-      "prashna": "किसी विद्युत परिपथ का व्यवस्था आरेख खींचें जिसमें $2\text{V}$ के तीन सेलों की बैटरी, एक $5\\Omega$ प्रतिरोधक, एक $8\\Omega$ प्रतिरोधक तथा एक $12\\Omega$ प्रतिरोधक तथा एक प्लग कुंजी सभी श्रेणीक्रम में संयोजित हों।"
+      "question": "Draw a schematic diagram of a circuit consisting of a battery of three cells of $2\\text{V}$ each, a $5\\Omega$ resistor, an $8\\Omega$ resistor, a $12\\Omega$ resistor and a plug key, all connected in series.",
+      "prashna": "किसी विद्युत परिपथ का व्यवस्था आरेख खींचें जिसमें $2\\text{V}$ के तीन सेलों की बैटरी, एक $5\\Omega$ प्रतिरोधक, एक $8\\Omega$ प्रतिरोधक तथा एक $12\\Omega$ प्रतिरोधक तथा एक प्लग कुंजी सभी श्रेणीक्रम में संयोजित हों।"
     },
     {
       "id": "short_4",
@@ -341,7 +361,7 @@
       "type": "short_answer",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Electricity",
       "question": "Why are inert gases filled in electric bulbs?",
       "prashna": "विद्मतु फल्ि भें ननजष्क्रम गैस क्मों बयी जाती ह?ै"
@@ -405,7 +425,7 @@
       "type": "short_answer",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Electricity",
       "question": "Why is inert gas filled in electric bulb?",
       "prashna": "विद्युत बल्ब में निष्क्रिय गैस क्यों भरी जाती है ?"

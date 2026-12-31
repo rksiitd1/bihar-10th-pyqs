@@ -1,4 +1,18 @@
 {
+  "2016": [
+    {
+      "id": "short_answer_28",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "1",
+      "chapter_name": "Mangalam",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "instructions": "निम्नलिखित प्रश्नों के उत्तर संस्कृत में लिखें :",
+      "question": "देवयानः पन्थाः केन विततः अस्ति ?",
+      "prashna": "देवयानः पन्थाः केन विततः अस्ति ?"
+    }
+  ],
   "2017": [
     {
       "id": "short_24",
@@ -197,6 +211,18 @@
   ],
   "2019": [
     {
+      "id": "short_14",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "1",
+      "chapter_name": "Mangalam",
+      "confidence": 1.0,
+      "raw_choice": "Piyusham - 1. Mangalam (मङ्गलम्)",
+      "question": "'मंगलम्' पाठ के आधार पर सत्य का स्वरूप बतायें।",
+      "prashna": "'मंगलम्' पाठ के आधार पर सत्य का स्वरूप बतायें।",
+      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें—"
+    },
+    {
       "id": "obj_1",
       "type": "objective",
       "section": "Piyusham",
@@ -307,6 +333,18 @@
       }
     },
     {
+      "id": "short_1",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "1",
+      "chapter_name": "Mangalam",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "question": "नदी और विद्वान् में क्या समानता है ?",
+      "prashna": "नदी और विद्वान् में क्या समानता है ?",
+      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
+    },
+    {
       "id": "obj_21",
       "type": "objective",
       "section": "Piyusham",
@@ -393,6 +431,42 @@
       }
     },
     {
+      "id": "obj_94",
+      "type": "objective",
+      "section": "Piyusham",
+      "chapter": "1",
+      "chapter_name": "Mangalam",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "question": "नदियाँ समुद्र में कैसे मिलती हैं ?",
+      "prashna": "नदियाँ समुद्र में कैसे मिलती हैं ?",
+      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
+      "options": {
+        "A": "नाम को छोड़कर",
+        "B": "रूप को छोड़कर",
+        "C": "नाम और रूप के साथ",
+        "D": "नाम और रूप को छोड़कर"
+      },
+      "vikalpa": {
+        "A": "नाम को छोड़कर",
+        "B": "रूप को छोड़कर",
+        "C": "नाम और रूप के साथ",
+        "D": "नाम और रूप को छोड़कर"
+      }
+    },
+    {
+      "id": "short_2",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "1",
+      "chapter_name": "Mangalam",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "question": "विद्वान् परमात्मा के पास क्या छोड़कर जाते हैं?",
+      "prashna": "विद्वान् परमात्मा के पास क्या छोड़कर जाते हैं?",
+      "instructions": "निम्नलिखित में किन्हीं आठ प्रश्नों के उत्तर दें-"
+    },
+    {
       "id": "obj_93",
       "type": "objective",
       "section": "Piyusham",
@@ -402,7 +476,7 @@
       "raw_choice": "",
       "question": "छोटे से भी छोटा और बड़े से भी बड़ा क्या है ?",
       "prashna": "छोटे से भी छोटा और बड़े से भी बड़ा क्या है ?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
+      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR शीट पर चिह्नित करें।",
       "options": {
         "A": "ईश्वर",
         "B": "शरीर",
@@ -415,6 +489,42 @@
         "C": "आत्मा",
         "D": "मन"
       }
+    },
+    {
+      "id": "obj_94",
+      "type": "objective",
+      "section": "Piyusham",
+      "chapter": "1",
+      "chapter_name": "Mangalam",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "question": "नदियाँ समुद्र में कैसे मिलती हैं?",
+      "prashna": "नदियाँ समुद्र में कैसे मिलती हैं?",
+      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR शीट पर चिह्नित करें।",
+      "options": {
+        "A": "नाम को छोड़कर",
+        "B": "रूप को छोड़कर",
+        "C": "नाम और रूप के साथ",
+        "D": "नाम और रूप को छोड़कर"
+      },
+      "vikalpa": {
+        "A": "नाम को छोड़कर",
+        "B": "रूप को छोड़कर",
+        "C": "नाम और रूप के साथ",
+        "D": "नाम और रूप को छोड़कर"
+      }
+    },
+    {
+      "id": "short_2",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "1",
+      "chapter_name": "Mangalam",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "question": "(ख) विद्वान् परमात्मा के पास क्या छोड़कर जाते हैं?",
+      "prashna": "(ख) विद्वान् परमात्मा के पास क्या छोड़कर जाते हैं?",
+      "instructions": "लघुउत्तरीय प्रश्ना (16 अङ्का). निम्नलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें-"
     }
   ],
   "2022": [
@@ -585,7 +695,7 @@
       "chapter_name": "Mangalam",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "'Satyameva Jayate Nanritam' - यह पद्यांश किस उपनिषद् का है ?",
+      "question": "'सत्यमेव जयते नानृतं' - यह पद्यांश किस उपनिषद् का है ?",
       "prashna": "'सत्यमेव जयते नानृतं' - यह पद्यांश किस उपनिषद् का है ?",
       "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
       "options": {
@@ -720,6 +830,29 @@
       }
     },
     {
+      "id": "obj_43",
+      "type": "objective",
+      "section": "Piyusham",
+      "chapter": "1",
+      "chapter_name": "Mangalam",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "question": "'अपावृणु' पद का क्या अर्थ है ?",
+      "prashna": "'अपावृणु' पद का क्या अर्थ है ?",
+      "options": {
+        "A": "ढका हुआ",
+        "B": "छोड़ दें",
+        "C": "हटा दें",
+        "D": "विस्तार होता है"
+      },
+      "vikalpa": {
+        "A": "ढका हुआ",
+        "B": "छोड़ दें",
+        "C": "हटा दें",
+        "D": "विस्तार होता है"
+      }
+    },
+    {
       "id": "short_1",
       "type": "short_answer",
       "section": "Piyusham",
@@ -732,62 +865,40 @@
       "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
     },
     {
-      "id": "obj_91",
-      "type": "objective",
-      "section": "Piyusham",
-      "chapter": "1",
-      "chapter_name": "Mangalam",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "‘सत्य’ से किसका मार्ग प्रशस्त होता है ?",
-      "prashna": "‘सत्य’ से किसका मार्ग प्रशस्त होता है ?",
-      "options": {
-        "A": "घर का",
-        "B": "स्वर्गलोक का",
-        "C": "यमलोक का",
-        "D": "देवलोक का"
-      },
-      "vikalpa": {
-        "A": "घर का",
-        "B": "स्वर्गलोक का",
-        "C": "यमलोक का",
-        "D": "देवलोक का"
-      }
-    },
-    {
-      "id": "obj_92",
-      "type": "objective",
-      "section": "Piyusham",
-      "chapter": "1",
-      "chapter_name": "Mangalam",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "हिरण्मयेन पात्रेण ............ दृष्टये || मंत्र किस उपनिषद् से संकलित है ?",
-      "prashna": "हिरण्मयेन पात्रेण ............ दृष्टये || मंत्र किस उपनिषद् से संकलित है ?",
-      "options": {
-        "A": "मुण्डकोपनिषद्",
-        "B": "कठोपनिषद्",
-        "C": "ईशावास्योपनिषद्",
-        "D": "श्वेताश्वतरोपनिषद्"
-      },
-      "vikalpa": {
-        "A": "मुण्डकोपनिषद्",
-        "B": "कठोपनिषद्",
-        "C": "ईशावास्योपनिषद्",
-        "D": "श्वेताश्वतरोपनिषद्"
-      }
-    },
-    {
-      "id": "short_1",
+      "id": "short_2",
       "type": "short_answer",
       "section": "Piyusham",
       "chapter": "1",
       "chapter_name": "Mangalam",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "आत्मा के स्वरूप का वर्णन करें |",
-      "prashna": "आत्मा के स्वरूप का वर्णन करें |",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "question": "महान लोग संसाररूपी सागर को कैसे पार करते हैं ?",
+      "prashna": "(ख) महान लोग संसाररूपी सागर को कैसे पार करते हैं ?",
       "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
+    },
+    {
+      "id": "obj_64",
+      "type": "objective",
+      "section": "Piyusham",
+      "chapter": "1",
+      "chapter_name": "Mangalam",
+      "confidence": 0.99,
+      "raw_choice": "Piyusham - 1. Mangalam (मङ्गलम्)",
+      "question": "छोटे से छोटा और बड़े से भी बड़ा क्या है ?",
+      "prashna": "छोटे से छोटा और बड़े से भी बड़ा क्या है ?",
+      "options": {
+        "A": "ईश्वर",
+        "B": "मन",
+        "C": "आत्मा",
+        "D": "शरीर"
+      },
+      "vikalpa": {
+        "A": "ईश्वर",
+        "B": "मन",
+        "C": "आत्मा",
+        "D": "शरीर"
+      },
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।"
     }
   ],
   "2026": [

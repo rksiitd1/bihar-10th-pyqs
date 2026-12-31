@@ -383,16 +383,16 @@
         "question": "Which of the following equations is not balanced?",
         "prashna": "निम्नलिखित में से कौन समीकरण संतुलित नहीं है?",
         "options": {
-            "A": "$2H_2 + O_2 \rightarrow 2H_2O$",
-            "B": "$2KClO_3 \rightarrow 2KCl + 3O_2$",
-            "C": "$H_2 + Cl_2 \rightarrow 2HCl$",
-            "D": "$Pb(NO_3)_2 \rightarrow PbO + NO_2 + O_2$"
+            "A": "$2H_2 + O_2 \\rightarrow 2H_2O$",
+            "B": "$2KClO_3 \\rightarrow 2KCl + 3O_2$",
+            "C": "$H_2 + Cl_2 \\rightarrow 2HCl$",
+            "D": "$Pb(NO_3)_2 \\rightarrow PbO + NO_2 + O_2$"
         },
         "vikalpa": {
-            "A": "$2H_2 + O_2 \rightarrow 2H_2O$",
-            "B": "$2KClO_3 \rightarrow 2KCl + 3O_2$",
-            "C": "$H_2 + Cl_2 \rightarrow 2HCl$",
-            "D": "$Pb(NO_3)_2 \rightarrow PbO + NO_2 + O_2$"
+            "A": "$2H_2 + O_2 \\rightarrow 2H_2O$",
+            "B": "$2KClO_3 \\rightarrow 2KCl + 3O_2$",
+            "C": "$H_2 + Cl_2 \\rightarrow 2HCl$",
+            "D": "$Pb(NO_3)_2 \\rightarrow PbO + NO_2 + O_2$"
         }
     },
     {
@@ -1104,7 +1104,7 @@
         "type": "objective",
         "chapter": "3",
         "chapter_name": "Metals and Non-metals",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "manual_review::Metals and Non-metals",
         "question": "How many bonds are there between two atoms of one molecule of oxygen gas ?",
         "prashna": "ऑक्सीजन गैस के एक अणु के दो परमाणुओं के बीच कितने आबंध पाए जाते हैं?",
@@ -1288,13 +1288,13 @@
             "A": "$\\frac{\\sin i}{\\sin r}$",
             "B": "$\\frac{\\sin r}{\\sin i}$",
             "C": "$\\sin i + \\sin r$",
-            "D": "$\\sin i \times \\sin r$"
+            "D": "$\\sin i \\times \\sin r$"
         },
         "vikalpa": {
             "A": "$\\frac{\\sin i}{\\sin r}$",
             "B": "$\\frac{\\sin r}{\\sin i}$",
             "C": "$\\sin i + \\sin r$",
-            "D": "$\\sin i \times \\sin r$"
+            "D": "$\\sin i \\times \\sin r$"
         }
     },
     {
@@ -1546,8 +1546,8 @@
         "chapter_name": "Chemical Reactions and Equations",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$Fe_2O_3 + 2Al \rightarrow Al_2O_3 + 2Fe$ is which of the following types reaction?",
-        "prashna": "$Fe_2O_3 + 2Al \rightarrow Al_2O_3 + 2Fe$ निम्नलिखित में से किस प्रकार की अभिक्रिया है।",
+        "question": "$Fe_2O_3 + 2Al \\rightarrow Al_2O_3 + 2Fe$ is which of the following types reaction?",
+        "prashna": "$Fe_2O_3 + 2Al \\rightarrow Al_2O_3 + 2Fe$ निम्नलिखित में से किस प्रकार की अभिक्रिया है।",
         "options": {
             "A": "Combination",
             "B": "Decomposition",

@@ -7,8 +7,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In isosceles $\triangle ABC, \\angle C = 90^\\circ$, then prove that $AB^2 = 2AC^2$.",
-      "prashna": "एक समद्विबाहु $\triangle ABC$ में $\\angle C = 90^\\circ$, तो सिद्ध करें कि $AB^2 = 2AC^2$।",
+      "question": "In isosceles $\\triangle ABC, \\angle C = 90^\\circ$, then prove that $AB^2 = 2AC^2$.",
+      "prashna": "एक समद्विबाहु $\\triangle ABC$ में $\\angle C = 90^\\circ$, तो सिद्ध करें कि $AB^2 = 2AC^2$।",
       "marks": 2
     },
     {
@@ -18,8 +18,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Each side of an equilateral triangle $ABC$ is $a$ units. Prove that the altitude of the triangle will be $\\frac{\\sqrt{3}}, {2}a$.",
-      "prashna": "समबाहु $\triangle ABC$ की प्रत्येक भुजा $a$ इकाई है तो सिद्ध करें कि त्रिभुज का शीर्षलम्ब $\\frac{\\sqrt{3}}, {2}a$ होगा।",
+      "question": "Each side of an equilateral triangle $ABC$ is $a$ units. Prove that the altitude of the triangle will be $\\frac{\\sqrt{3}}{2}a$.",
+      "prashna": "समबाहु $\\triangle ABC$ की प्रत्येक भुजा $a$ इकाई है तो सिद्ध करें कि त्रिभुज का शीर्षलम्ब $\\frac{\\sqrt{3}}{2}a$ होगा।",
       "marks": 3
     },
     {
@@ -126,8 +126,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Each side of an equilateral triangle ABC is $a$ units. Prove that the altitude of the triangle will be $\\frac{\\sqrt{3}}, {2}a$.",
-      "prashna": "समबाहु $\\Delta ABC$ की प्रत्येक भुजा $a$ इकाई है तो सिद्ध करें कि त्रिभुज का शीर्ष लम्ब $\\frac{\\sqrt{3}}, {2}a$ होगा ।"
+      "question": "Each side of an equilateral triangle ABC is $a$ units. Prove that the altitude of the triangle will be $\\frac{\\sqrt{3}}{2}a$.",
+      "prashna": "समबाहु $\\Delta ABC$ की प्रत्येक भुजा $a$ इकाई है तो सिद्ध करें कि त्रिभुज का शीर्ष लम्ब $\\frac{\\sqrt{3}}{2}a$ होगा ।"
     },
     {
       "id": "long_4_1",
@@ -154,8 +154,8 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Triangles",
-      "question": "In $\triangle ABC$, $AD$ is the angle bisector of $\\angle BAC$. If $AB = 6$ cm, $BD = 3$ cm and $CD = 4$ cm, then the value of $AC$ will be-",
-      "prashna": "$\triangle ABC$ में $AD$, $\\angle BAC$ की समद्विभाजक रेखा है। यदि $AB = 6$ cm, $BD = 3$ cm तथा $CD = 4$ cm है, तो $AC$ का मान होगा-",
+      "question": "In $\\triangle ABC$, $AD$ is the angle bisector of $\\angle BAC$. If $AB = 6$ cm, $BD = 3$ cm and $CD = 4$ cm, then the value of $AC$ will be-",
+      "prashna": "$\\triangle ABC$ में $AD$, $\\angle BAC$ की समद्विभाजक रेखा है। यदि $AB = 6$ cm, $BD = 3$ cm तथा $CD = 4$ cm है, तो $AC$ का मान होगा-",
       "options": {
         "A": "6 cm",
         "B": "4 cm",
@@ -174,8 +174,8 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Triangles",
-      "question": "If $\triangle ABC \\sim \triangle DEF$ and $ar(\triangle ABC) : ar(\triangle DEF) = 16:81$, then the value of $BC : EF$ will be-",
-      "prashna": "यदि $\triangle ABC \\sim \triangle DEF$ और $ar(\triangle ABC) : ar(\triangle DEF) = 16:81$ हो, तो $BC : EF$ का मान होगा-",
+      "question": "If $\\triangle ABC \\sim \\triangle DEF$ and $ar(\\triangle ABC) : ar(\\triangle DEF) = 16:81$, then the value of $BC : EF$ will be-",
+      "prashna": "यदि $\\triangle ABC \\sim \\triangle DEF$ और $ar(\\triangle ABC) : ar(\\triangle DEF) = 16:81$ हो, तो $BC : EF$ का मान होगा-",
       "options": {
         "A": "2:3",
         "B": "4:9",
@@ -202,8 +202,8 @@
       "type": "short_answer",
       "chapter": "6",
       "chapter_name": "Triangles",
-      "question": "$AD$ and $PM$ are medians of triangles $ABC$ and $PQR$ respectively, where $\triangle ABC \\sim \triangle PQR$. Prove that $\\frac{AB}{PQ} = \\frac{AD}{PM}$.",
-      "prashna": "$AD$ और $PM$ त्रिभुजों $ABC$ और $PQR$ की क्रमशः माध्यिकाएँ हैं, जबकि $\triangle ABC \\sim \triangle PQR$ है। साबित करें कि $\\frac{AB}{PQ} = \\frac{AD}{PM}$ है।"
+      "question": "$AD$ and $PM$ are medians of triangles $ABC$ and $PQR$ respectively, where $\\triangle ABC \\sim \\triangle PQR$. Prove that $\\frac{AB}, {PQ} = \\frac{AD}, {PM}$.",
+      "prashna": "$AD$ और $PM$ त्रिभुजों $ABC$ और $PQR$ की क्रमशः माध्यिकाएँ हैं, जबकि $\\triangle ABC \\sim \\triangle PQR$ है। साबित करें कि $\\frac{AB}, {PQ} = \\frac{AD}, {PM}$ है।"
     },
     {
       "id": "long_9",
@@ -222,7 +222,7 @@
       "chapter_name": "Triangles",
       "confidence": 0.66,
       "raw_choice": "6. Triangles (त्रिभुज)",
-      "question": "A tree of $6\text{m}$ height casts a $4\text{m}$ long shadow. At the same time a flag post casts a shadow $50\text{m}$ long. The height of the post (in m.) is -",
+      "question": "A tree of $6\\text{m}$ height casts a $4\\text{m}$ long shadow. At the same time a flag post casts a shadow $50\\text{m}$ long. The height of the post (in m.) is -",
       "prashna": "एक $6$ मीटर ऊँचे वृक्ष की छाया $4$ मीटर लम्बी है। उसी समय एक खम्भे की छाया $50$ मीटर है, तो खम्भे की ऊँचाई (मीटर में) है -",
       "options": {
         "A": "40",
@@ -248,15 +248,15 @@
       "prashna": "चित्र में यदि $BD = CD, CE = AE, \\angle BAD = \\angle CAD, \\angle EBC = \\angle EBA$ तो निम्नलिखित में कौन सत्य है?",
       "options": {
         "A": "$AB = BC = AC$",
-        "B": "$AB \neq BC$",
-        "C": "$AB \neq AC$",
-        "D": "$BC \neq AC$"
+        "B": "$AB \\neq BC$",
+        "C": "$AB \\neq AC$",
+        "D": "$BC \\neq AC$"
       },
       "vikalpa": {
         "A": "$AB = BC = AC$",
-        "B": "$AB \neq BC$",
-        "C": "$AB \neq AC$",
-        "D": "$BC \neq AC$"
+        "B": "$AB \\neq BC$",
+        "C": "$AB \\neq AC$",
+        "D": "$BC \\neq AC$"
       }
     },
     {
@@ -266,8 +266,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In the figure $PQ \\parallel BC$, $AP = 2\text{cm}$, $PB = 6\text{cm}$, $PQ = 3\text{cm}$ then $BC$ (in cm) =",
-      "prashna": "दिये गए चित्र में $PQ \\parallel BC, AP = 2 \text{ सेमी} PB = 6 \text{ सेमी} PQ = 3 \text{ सेमी}$ तो $BC$ (सेमी में) =",
+      "question": "In the figure $PQ \\parallel BC$, $AP = 2\\text{cm}$, $PB = 6\\text{cm}$, $PQ = 3\\text{cm}$ then $BC$ (in cm) =",
+      "prashna": "दिये गए चित्र में $PQ \\parallel BC, AP = 2 \\text{ सेमी, } PB = 6 \\text{ सेमी, } PQ = 3 \\text{ सेमी}$ तो $BC$ (सेमी में) =",
       "options": {
         "A": "8",
         "B": "9",
@@ -288,8 +288,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$\triangle ABC \\sim \triangle DEF$, Area of $\triangle ABC$ and $\triangle DEF$ are 9 and 16 sq. cm respectively. If $EF = 4.2\text{cm}$ then $BC$ (in cm) =",
-      "prashna": "$\triangle ABC$ तथा $\triangle DEF$ समरूप है, दोनों का क्षेत्रफल क्रमशः $9$ तथा $16$ वर्ग सेमी है यदि $EF = 4.2$ सेमी तो $BC$ (सेमी में) =",
+      "question": "$\\triangle ABC \\sim \\triangle DEF$, Area of $\\triangle ABC$ and $\\triangle DEF$ are 9 and 16 sq. cm respectively. If $EF = 4.2\\text{cm}$ then $BC$ (in cm) =",
+      "prashna": "$\\triangle ABC$ तथा $\\triangle DEF$ समरूप है, दोनों का क्षेत्रफल क्रमशः $9$ तथा $16$ वर्ग सेमी है यदि $EF = 4.2$ सेमी तो $BC$ (सेमी में) =",
       "options": {
         "A": "4.2",
         "B": "3.15",
@@ -310,8 +310,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In the figure, $DE \\parallel BC$, $AD = 2\text{cm}$, $DB = 3\text{cm}$ and $AE = 1.6\text{cm}$ then $EC$ (in cm) =",
-      "prashna": "दिये गये चित्र में $DE \\parallel BC, AD = 2 \text{ सेमी} DB = 3 \text{ सेमी}$ और $AE = 1.6 \text{ सेमी}$ तब $EC$ (सेमी में) =",
+      "question": "In the figure, $DE \\parallel BC$, $AD = 2\\text{cm}$, $DB = 3\\text{cm}$ and $AE = 1.6\\text{cm}$ then $EC$ (in cm) =",
+      "prashna": "दिये गये चित्र में $DE \\parallel BC, AD = 2 \\text{ सेमी, } DB = 3 \\text{ सेमी}$ और $AE = 1.6 \\text{ सेमी, }$ तब $EC$ (सेमी में) =",
       "options": {
         "A": "1.2",
         "B": "2.4",
@@ -364,8 +364,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "If $\triangle ABC$ and $\triangle DEF$ are similar, such that $AB = 1.2\text{cm}$ and $DE = 1.4\text{cm}$, find the ratio of areas of $\triangle ABC$ and $\triangle DEF$.",
-      "prashna": "यदि $\triangle ABC$ तथा $\triangle DEF$ समरूप है, जहाँ $AB = 1.2$ सेमी. और $DE = 1.4$ सेमी, तो $\triangle ABC$ और $\triangle DEF$ के क्षेत्रफल का अनुपात ज्ञात करें।"
+      "question": "If $\\triangle ABC$ and $\\triangle DEF$ are similar, such that $AB = 1.2\\text{cm}$ and $DE = 1.4\\text{cm}$, find the ratio of areas of $\\triangle ABC$ and $\\triangle DEF$.",
+      "prashna": "यदि $\\triangle ABC$ तथा $\\triangle DEF$ समरूप है, जहाँ $AB = 1.2$ सेमी. और $DE = 1.4$ सेमी, तो $\\triangle ABC$ और $\\triangle DEF$ के क्षेत्रफल का अनुपात ज्ञात करें।"
     },
     {
       "id": "long_2_1",
@@ -374,8 +374,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In the given figure: $DE \\parallel BC$ and $\\frac{BD}{DA} = \\frac{5}{3}$ then, find $\\frac{ar(\triangle ADE)}{ar(\\Delta ABFC)}$",
-      "prashna": "दिये गये चित्र में $DE \\parallel BC$ तथा $\\frac{BD}{DA} = \\frac{5}{3}$ तो $\\frac{ar(\triangle ADE)}{ar(\\Delta ABFC)}$ ज्ञात करें।"
+      "question": "In the given figure: $DE \\parallel BC$ and $\\frac{BD}{DA} = \\frac{5}{3}$ then, find $\\frac{ar(\\triangle ADE)}{ar(\\Delta ABFC)}$",
+      "prashna": "दिये गये चित्र में $DE \\parallel BC$ तथा $\\frac{BD}{DA} = \\frac{5}{3}$ तो $\\frac{ar(\\triangle ADE)}{ar(\\Delta ABFC)}$ ज्ञात करें।"
     },
     {
       "id": "obj_24",
@@ -384,7 +384,7 @@
       "chapter_name": "Triangles",
       "confidence": 0.71,
       "raw_choice": "6. Triangles (त्रिभुज)",
-      "question": "A tree of $6\text{m}$ height casts a $4\text{m}$ long shadow. At the same time a flag post casts a shadow $50\text{m}$ long. The height of the post (in m.) is -",
+      "question": "A tree of $6\\text{m}$ height casts a $4\\text{m}$ long shadow. At the same time a flag post casts a shadow $50\\text{m}$ long. The height of the post (in m.) is -",
       "prashna": "एक $6$ मीटर ऊँचे वृक्ष की छाया $4$ मीटर लम्बी है। उसी समय एक खम्भे की छाया $50$ मीटर है, तो खम्भे की ऊँचाई (मीटर में) है -",
       "options": {
         "A": "40",
@@ -410,15 +410,15 @@
       "prashna": "चित्र में यदि $BD = CD$, $CE = AE$, $\\angle BAD = \\angle CAD$; $\\angle EBC = \\angle EBA$ तो निम्नलिखित में कौन सत्य है?",
       "options": {
         "A": "$AB = BC = AC$",
-        "B": "$AB \neq BC$",
-        "C": "$AB \neq AC$",
-        "D": "$BC \neq AC$"
+        "B": "$AB \\neq BC$",
+        "C": "$AB \\neq AC$",
+        "D": "$BC \\neq AC$"
       },
       "vikalpa": {
         "A": "$AB = BC = AC$",
-        "B": "$AB \neq BC$",
-        "C": "$AB \neq AC$",
-        "D": "$BC \neq AC$"
+        "B": "$AB \\neq BC$",
+        "C": "$AB \\neq AC$",
+        "D": "$BC \\neq AC$"
       }
     },
     {
@@ -428,7 +428,7 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In the figure $PQ \\parallel BC$, $AP = 2\text{cm}$, $PB = 6\text{cm}$, $PQ = 3\text{cm}$ then $BC$ (in cm) =",
+      "question": "In the figure $PQ \\parallel BC$, $AP = 2\\text{cm}$, $PB = 6\\text{cm}$, $PQ = 3\\text{cm}$ then $BC$ (in cm) =",
       "prashna": "दिये गए चित्र में $PQ \\parallel BC$, $AP = 2$ सेमी, $PB = 6$ सेमी $PQ = 3$ सेमी तो $BC$ (सेमी में) =",
       "options": {
         "A": "8",
@@ -450,8 +450,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$\triangle ABC \\sim \triangle DEF$, Area of $\triangle ABC$ and $\triangle DEF$ are $9$ and $16 \text{ sq. cm}$ respectively. If $EF = 4.2\text{cm}$ then $BC$ (in cm) =",
-      "prashna": "$\triangle ABC$ तथा $\triangle DEF$ समरूप हैं, दोनों का क्षेत्रफल क्रमशः $9$ तथा $16$ वर्ग सेमी है यदि $EF = 4.2$ सेमी तो $BC$ (सेमी में) =",
+      "question": "$\\triangle ABC \\sim \\triangle DEF$, Area of $\\triangle ABC$ and $\\triangle DEF$ are $9$ and $16 \\text{ sq. cm}$ respectively. If $EF = 4.2\\text{cm}$ then $BC$ (in cm) =",
+      "prashna": "$\\triangle ABC$ तथा $\\triangle DEF$ समरूप हैं, दोनों का क्षेत्रफल क्रमशः $9$ तथा $16$ वर्ग सेमी है यदि $EF = 4.2$ सेमी तो $BC$ (सेमी में) =",
       "options": {
         "A": "4.2",
         "B": "3.15",
@@ -472,7 +472,7 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In the figure, $DE \\parallel BC$, $AD = 2\text{ cm}$, $DB = 3\text{ cm}$ and $AE = 1.6\text{ cm}$ then $EC$ (in cm) =",
+      "question": "In the figure, $DE \\parallel BC$, $AD = 2\\text{ cm}$, $DB = 3\\text{ cm}$ and $AE = 1.6\\text{ cm}$ then $EC$ (in cm) =",
       "prashna": "दिये गये चित्र में $DE \\parallel BC$, $AD = 2$ सेमी $DB = 3$ सेमी और $AE = 1.6$ सेमी, तब $EC$ (सेमी में) =",
       "options": {
         "A": "1.2",
@@ -526,8 +526,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "If $\triangle ABC$ and $\triangle DEF$ are similar, such that $AB = 1.2 \text{ cm}$ and $DE = 1.4 \text{ cm}$, find the ratio of areas of $\triangle ABC$ and $\triangle DEF$.",
-      "prashna": "यदि $\triangle ABC$ तथा $\triangle DEF$ समरूप हैं, जहाँ $AB = 1.2$ सेमी. और $DE = 1.4$ सेमी, तो $\triangle ABC$ और $\triangle DEF$ के क्षेत्रफल का अनुपात ज्ञात करें।"
+      "question": "If $\\triangle ABC$ and $\\triangle DEF$ are similar, such that $AB = 1.2 \\text{ cm}$ and $DE = 1.4 \\text{ cm}$, find the ratio of areas of $\\triangle ABC$ and $\\triangle DEF$.",
+      "prashna": "यदि $\\triangle ABC$ तथा $\\triangle DEF$ समरूप हैं, जहाँ $AB = 1.2$ सेमी. और $DE = 1.4$ सेमी, तो $\\triangle ABC$ और $\\triangle DEF$ के क्षेत्रफल का अनुपात ज्ञात करें।"
     },
     {
       "id": "long_2_1",
@@ -536,8 +536,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In the given figure: $DE \\parallel BC$ and $\\frac{BD}{DA} = \\frac{5}{3}$ then, find $\\frac{\text{ar}(\triangle DEF)}, {\text{ar}(\triangle BFC)}$.",
-      "prashna": "दिये गये चित्र में $DE \\parallel BC$ तथा $\\frac{BD}{DA} = \\frac{5}{3}$ तो $\\frac{\text{ar}(\triangle DEF)}, {\text{ar}(\triangle BFC)}$ ज्ञात करें।"
+      "question": "In the given figure: $DE \\parallel BC$ and $\\frac{BD}{DA} = \\frac{5}{3}$ then, find $\\frac{\\text{ar}(\\triangle DEF)}{\\text{ar}(\\triangle BFC)}$.",
+      "prashna": "दिये गये चित्र में $DE \\parallel BC$ तथा $\\frac{BD}{DA} = \\frac{5}{3}$ तो $\\frac{\\text{ar}(\\triangle DEF)}{\\text{ar}(\\triangle BFC)}$ ज्ञात करें।"
     }
   ],
   "2019": [
@@ -576,13 +576,13 @@
         "A": "3a",
         "B": "$\\sqrt{3} a$",
         "C": "$\\sqrt{3} a^2$",
-        "D": "$\\frac{\\sqrt{3}}, {2} a$"
+        "D": "$\\frac{\\sqrt{3}}{2} a$"
       },
       "vikalpa": {
         "A": "3a",
         "B": "$\\sqrt{3} a$",
         "C": "$\\sqrt{3} a^2$",
-        "D": "$\\frac{\\sqrt{3}}, {2} a$"
+        "D": "$\\frac{\\sqrt{3}}{2} a$"
       }
     },
     {
@@ -681,16 +681,16 @@
       "question": "If in two triangles ABC and PQR, $\\angle A = \\angle P, \\angle B = \\angle Q, \\angle C = \\angle R$, then -",
       "prashna": "यदि दो त्रिभुजों ABC तथा PQR में $\\angle A = \\angle P, \\angle B = \\angle Q, \\angle C = \\angle R$, तो -",
       "options": {
-        "A": "$\triangle PQR \\sim \triangle CAB$",
-        "B": "$\triangle PQR \\sim \triangle BCA$",
-        "C": "$\triangle CBA \\sim \triangle PQR$",
-        "D": "$\triangle ABC \\sim \triangle PQR$"
+        "A": "$\\triangle PQR \\sim \\triangle CAB$",
+        "B": "$\\triangle PQR \\sim \\triangle BCA$",
+        "C": "$\\triangle CBA \\sim \\triangle PQR$",
+        "D": "$\\triangle ABC \\sim \\triangle PQR$"
       },
       "vikalpa": {
-        "A": "$\triangle PQR \\sim \triangle CAB$",
-        "B": "$\triangle PQR \\sim \triangle BCA$",
-        "C": "$\triangle CBA \\sim \triangle PQR$",
-        "D": "$\triangle ABC \\sim \triangle PQR$"
+        "A": "$\\triangle PQR \\sim \\triangle CAB$",
+        "B": "$\\triangle PQR \\sim \\triangle BCA$",
+        "C": "$\\triangle CBA \\sim \\triangle PQR$",
+        "D": "$\\triangle ABC \\sim \\triangle PQR$"
       }
     },
     {
@@ -744,7 +744,7 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In a $\triangle ABC$ whose $\\angle C$ is right angled, two points $D$ and $E$ are on sides $CA$ and $CB$ respectively. Prove that - $AE^2 + BD^2 = AB^2 + DE^2$",
+      "question": "In a $\\triangle ABC$ whose $\\angle C$ is right angled, two points $D$ and $E$ are on sides $CA$ and $CB$ respectively. Prove that - $AE^2 + BD^2 = AB^2 + DE^2$",
       "prashna": "एक त्रिभुज $ABC$ जिसका कोण $C$ समकोण है, की भुजाओं $CA$ और $CB$ पर क्रमशः बिन्दु $D$ और $E$ स्थित हैं। सिद्ध करें कि - $AE^2 + BD^2 = AB^2 + DE^2$"
     },
     {
@@ -754,7 +754,7 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In $\triangle ABC$, $D$ and $E$ are points on the sides $AB$ and $AC$ respectively such that $DE \\parallel BC$. If $AD = x, DB = x - 2, AE = x + 2$ and $EC = x - 1$, then find the value of $x$.",
+      "question": "In $\\triangle ABC$, $D$ and $E$ are points on the sides $AB$ and $AC$ respectively such that $DE \\parallel BC$. If $AD = x, DB = x - 2, AE = x + 2$ and $EC = x - 1$, then find the value of $x$.",
       "prashna": "त्रिभुज $ABC$ में भुजाओं $AB$ तथा $AC$ पर दो बिन्दु $D$ और $E$ क्रमशः इस प्रकार हैं कि $DE \\parallel BC$. यदि $AD = x, DB = x - 2, AE = x + 2$ तथा $EC = x - 1$, तो $x$ का मान निकालें।"
     }
   ],
@@ -766,8 +766,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In $\triangle DEF$ and $\triangle PQR$, it is given that $\\angle D = \\angle Q$ and $\\angle R = \\angle E$; then which of the following is true?",
-      "prashna": "त्रिभुज $\triangle DEF$ तथा $\triangle PQR$ में दिया है कि $\\angle D = \\angle Q$ तथा $\\angle R = \\angle E$ तो निम्नलिखित में से कौन-सा सही है?",
+      "question": "In $\\triangle DEF$ and $\\triangle PQR$, it is given that $\\angle D = \\angle Q$ and $\\angle R = \\angle E$; then which of the following is true?",
+      "prashna": "त्रिभुज $\\triangle DEF$ तथा $\\triangle PQR$ में दिया है कि $\\angle D = \\angle Q$ तथा $\\angle R = \\angle E$ तो निम्नलिखित में से कौन-सा सही है?",
       "options": {
         "A": "$\\angle F = \\angle P$",
         "B": "$\\angle F = \\angle Q$",
@@ -832,8 +832,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In a $\triangle ABC$, $AD$ is perpendicular to $BC$. Prove that $(AB^2 + CD^2) = (AC^2 + BD^2)$.",
-      "prashna": "एक $\triangle ABC$ में $AD, BC$ पर लंब है। सिद्ध करें कि $(AB^2 + CD^2) = (AC^2 + BD^2)$।"
+      "question": "In a $\\triangle ABC$, $AD$ is perpendicular to $BC$. Prove that $(AB^2 + CD^2) = (AC^2 + BD^2)$.",
+      "prashna": "एक $\\triangle ABC$ में $AD, BC$ पर लंब है। सिद्ध करें कि $(AB^2 + CD^2) = (AC^2 + BD^2)$।"
     },
     {
       "id": "short_22",
@@ -842,8 +842,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In $\triangle ABC$, $D$ and $E$ are two points on the sides $AB$ and $AC$ respectively such that $DE \\parallel BC$. If $AD = (4x - 3)$ cm, $AE = (8x - 7)$ cm, $BD = (3x - 1)$ cm and $CE = (5x - 3)$ cm, then find the value of $x$.",
-      "prashna": "$\triangle ABC$ में भुजाओं $AB$ तथा $AC$ पर दो बिन्दु $D$ और $E$ क्रमशः इस प्रकार हैं कि $DE \\parallel BC$, यदि $AD = (4x - 3)$ cm, $AE = (8x - 7)$ cm, $BD = (3x - 1)$ cm तथा $CE = (5x - 3)$ cm, तो $x$ का मान निकालें।"
+      "question": "In $\\triangle ABC$, $D$ and $E$ are two points on the sides $AB$ and $AC$ respectively such that $DE \\parallel BC$. If $AD = (4x - 3)$ cm, $AE = (8x - 7)$ cm, $BD = (3x - 1)$ cm and $CE = (5x - 3)$ cm, then find the value of $x$.",
+      "prashna": "$\\triangle ABC$ में भुजाओं $AB$ तथा $AC$ पर दो बिन्दु $D$ और $E$ क्रमशः इस प्रकार हैं कि $DE \\parallel BC$, यदि $AD = (4x - 3)$ cm, $AE = (8x - 7)$ cm, $BD = (3x - 1)$ cm तथा $CE = (5x - 3)$ cm, तो $x$ का मान निकालें।"
     },
     {
       "id": "obj_5",
@@ -877,16 +877,16 @@
       "question": "If an isosceles triangle has base $b$ and equal sides $a$, then its area will be",
       "prashna": "यदि किसी समद्विबाहु त्रिभुज का आधार $b$ और बराबर भुजा $a$ हो, तो उसका क्षेत्रफल होगा",
       "options": {
-        "A": "$\\frac{\\sqrt{3}}, {4} a^2$",
+        "A": "$\\frac{\\sqrt{3}}{4} a^2$",
         "B": "$\\frac{a+b+c}{2}$",
         "C": "$\\frac{1}{2} \\sqrt{4a^2 - b^2}$",
-        "D": "$\\frac{b \\sqrt{4a^2 - b^2}}, {4}$"
+        "D": "$\\frac{b \\sqrt{4a^2 - b^2}}{4}$"
       },
       "vikalpa": {
-        "A": "$\\frac{\\sqrt{3}}, {4} a^2$",
+        "A": "$\\frac{\\sqrt{3}}{4} a^2$",
         "B": "$\\frac{a+b+c}{2}$",
         "C": "$\\frac{1}{2} \\sqrt{4a^2 - b^2}$",
-        "D": "$\\frac{b \\sqrt{4a^2 - b^2}}, {4}$"
+        "D": "$\\frac{b \\sqrt{4a^2 - b^2}}{4}$"
       }
     },
     {
@@ -918,8 +918,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In $\triangle ABC$ and $\triangle DEF$, both of these triangles will be similar if $\\frac{AB}{DE} = \\frac{BC}{DF} = $",
-      "prashna": "$\triangle ABC$ तथा $\triangle DEF$ में $\\frac{AB}{DE} = \\frac{BC}{DF}$, ये दोनों त्रिभुज समरूप होंगे, यदि",
+      "question": "In $\\triangle ABC$ and $\\triangle DEF$, both of these triangles will be similar if $\\frac{AB}{DE} = \\frac{BC}{DF} = $",
+      "prashna": "$\\triangle ABC$ तथा $\\triangle DEF$ में $\\frac{AB}{DE} = \\frac{BC}{DF}$, ये दोनों त्रिभुज समरूप होंगे, यदि",
       "options": {
         "A": "$\\angle B = \\angle E$",
         "B": "$\\angle A = \\angle D$",
@@ -940,7 +940,7 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$\triangle ABC$ is an isosceles triangle whose angle $C$ is a right angle. Prove that $AB^2 = 2AC^2$.",
+      "question": "$\\triangle ABC$ is an isosceles triangle whose angle $C$ is a right angle. Prove that $AB^2 = 2AC^2$.",
       "prashna": "त्रिभुज $ABC$ एक समद्विबाहु त्रिभुज है, जिसका कोण $C$ समकोण है। सिद्ध करें कि $AB^2 = 2AC^2$।"
     },
     {
@@ -950,7 +950,7 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In $\triangle ABC, D$ and $E$ are points on the sides $AB$ and $AC$ respectively such that $DE \\parallel BC$. If $AD = (7x - 4), DB = (3x + 4), AE = (5x - 2)$ and $EC = 3x$, then find the value of $x$.",
+      "question": "In $\\triangle ABC, D$ and $E$ are points on the sides $AB$ and $AC$ respectively such that $DE \\parallel BC$. If $AD = (7x - 4), DB = (3x + 4), AE = (5x - 2)$ and $EC = 3x$, then find the value of $x$.",
       "prashna": "त्रिभुज $ABC$ में भुजाओं $AB$ तथा $AC$ पर दो बिन्दु $D$ और $E$ क्रमशः इस प्रकार हैं कि $DE \\parallel BC$। यदि $AD = (7x - 4), DB = (3x + 4), AE = (5x - 2)$ तथा $EC = 3x$, तो $x$ का मान निकालें।"
     }
   ],
@@ -1082,8 +1082,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In $\\Delta ABC$, $D$ is a point on the side $BC$ such that $\\angle ADC = \\angle BAC$. Prove that $CA^2 = CB \times CD$.",
-      "prashna": "त्रिभुज ABC की भुजा BC पर $D$ एक बिन्दु इस प्रकार से है कि $\\angle ADC = \\angle BAC$. सिद्ध करें कि $CA^2 = CB \times CD$."
+      "question": "In $\\Delta ABC$, $D$ is a point on the side $BC$ such that $\\angle ADC = \\angle BAC$. Prove that $CA^2 = CB \\times CD$.",
+      "prashna": "त्रिभुज ABC की भुजा BC पर $D$ एक बिन्दु इस प्रकार से है कि $\\angle ADC = \\angle BAC$. सिद्ध करें कि $CA^2 = CB \\times CD$."
     },
     {
       "id": "long_3",
@@ -1124,8 +1124,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In the given $\triangle EFG$, if $LM \\parallel FG$ then $LE =$",
-      "prashna": "दिए गए $\triangle EFG$ में $LM \\parallel FG$ तो $LE =$",
+      "question": "In the given $\\triangle EFG$, if $LM \\parallel FG$ then $LE =$",
+      "prashna": "दिए गए $\\triangle EFG$ में $LM \\parallel FG$ तो $LE =$",
       "options": {
         "A": "$1.8$ cm",
         "B": "$2.4$ cm",
@@ -1190,7 +1190,7 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In $\triangle ABC$, $AB^2 = BC^2 + CA^2$, then $\\angle C =$",
+      "question": "In $\\triangle ABC$, $AB^2 = BC^2 + CA^2$, then $\\angle C =$",
       "prashna": "त्रिभुज $ABC$ में, $AB^2 = BC^2 + CA^2$ तो $\\angle C =$",
       "options": {
         "A": "$30^\\circ$",
@@ -1212,8 +1212,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In $\triangle ABC$, points $D$ and $E$ are on sides $AB$ and $AC$ respectively such that $DE \\parallel BC$. If $\\frac{AD}{DB} = \\frac{1}{2}$ and $AC = 27$ cm, then $EC =$",
-      "prashna": "$\triangle ABC$ में बिन्दु $D$ और $E$ क्रमशः भुजाओं $AB$ और $AC$ पर इस प्रकार है कि $DE \\parallel BC$ यदि $\\frac{AD}{DB} = \\frac{1}{2}$ और $AC = 27$ cm तो $EC =$",
+      "question": "In $\\triangle ABC$, points $D$ and $E$ are on sides $AB$ and $AC$ respectively such that $DE \\parallel BC$. If $\\frac{AD}{DB} = \\frac{1}{2}$ and $AC = 27$ cm, then $EC =$",
+      "prashna": "$\\triangle ABC$ में बिन्दु $D$ और $E$ क्रमशः भुजाओं $AB$ और $AC$ पर इस प्रकार है कि $DE \\parallel BC$ यदि $\\frac{AD}{DB} = \\frac{1}{2}$ और $AC = 27$ cm तो $EC =$",
       "options": {
         "A": "$9$ cm",
         "B": "$18$ cm",
@@ -1310,8 +1310,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In the given figure, $\triangle AOD \\sim \triangle COB$. Prove that $AD \\parallel BC$.",
-      "prashna": "दी गई आकृति में $\triangle AOD \\sim \triangle COB$ तो सिद्ध करें कि $AD \\parallel BC$।"
+      "question": "In the given figure, $\\triangle AOD \\sim \\triangle COB$. Prove that $AD \\parallel BC$.",
+      "prashna": "दी गई आकृति में $\\triangle AOD \\sim \\triangle COB$ तो सिद्ध करें कि $AD \\parallel BC$।"
     },
     {
       "id": "long_1",
@@ -1364,19 +1364,19 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Areas of two similar triangles $ABC$ and $PQR$ are $81 \text{ cm}^2$ and $49 \text{ cm}^2$ respectively. If the height of $\\Delta ABC$ is $4.5 \text{ cm}$ then what is the height of $\\Delta PQR$?",
-      "prashna": "दो समरूप त्रिभुजों $ABC$ एवं $PQR$ के क्षेत्रफल क्रमशः $81 \text{ सेमी}^2$ और $49 \text{ सेमी}^2$ हैं। यदि $\\Delta ABC$ की ऊँचाई $4.5 \text{ सेमी}$ हो तो $\\Delta PQR$ की ऊँचाई क्या होगी?",
+      "question": "Areas of two similar triangles $ABC$ and $PQR$ are $81 \\text{ cm}^2$ and $49 \\text{ cm}^2$ respectively. If the height of $\\Delta ABC$ is $4.5 \\text{ cm}$ then what is the height of $\\Delta PQR$?",
+      "prashna": "दो समरूप त्रिभुजों $ABC$ एवं $PQR$ के क्षेत्रफल क्रमशः $81 \\text{ सेमी}^2$ और $49 \\text{ सेमी}^2$ हैं। यदि $\\Delta ABC$ की ऊँचाई $4.5 \\text{ सेमी}$ हो तो $\\Delta PQR$ की ऊँचाई क्या होगी?",
       "options": {
-        "A": "$4 \text{ cm}$",
-        "B": "$3.5 \text{ cm}$",
-        "C": "$2.5 \text{ cm}$",
-        "D": "$1.5 \text{ cm}$"
+        "A": "$4 \\text{ cm}$",
+        "B": "$3.5 \\text{ cm}$",
+        "C": "$2.5 \\text{ cm}$",
+        "D": "$1.5 \\text{ cm}$"
       },
       "vikalpa": {
-        "A": "$4 \text{ सेमी}$",
-        "B": "$3.5 \text{ सेमी}$",
-        "C": "$2.5 \text{ सेमी}$",
-        "D": "$1.5 \text{ सेमी}$"
+        "A": "$4 \\text{ सेमी}$",
+        "B": "$3.5 \\text{ सेमी}$",
+        "C": "$2.5 \\text{ सेमी}$",
+        "D": "$1.5 \\text{ सेमी}$"
       }
     },
     {
@@ -1386,19 +1386,19 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The diagonals of a rhombus are $6 \text{ cm}$ and $8 \text{ cm}$. Its each side is equal to which of the following?",
-      "prashna": "एक समचतुर्भुज के विकर्ण $6 \text{ सेमी}$ और $8 \text{ सेमी}$ हैं। इसकी प्रत्येक भुजा निम्नलिखित में किसके बराबर है?",
+      "question": "The diagonals of a rhombus are $6 \\text{ cm}$ and $8 \\text{ cm}$. Its each side is equal to which of the following?",
+      "prashna": "एक समचतुर्भुज के विकर्ण $6 \\text{ सेमी}$ और $8 \\text{ सेमी}$ हैं। इसकी प्रत्येक भुजा निम्नलिखित में किसके बराबर है?",
       "options": {
-        "A": "$3 \text{ cm}$",
-        "B": "$4 \text{ cm}$",
-        "C": "$5 \text{ cm}$",
-        "D": "$7 \text{ cm}$"
+        "A": "$3 \\text{ cm}$",
+        "B": "$4 \\text{ cm}$",
+        "C": "$5 \\text{ cm}$",
+        "D": "$7 \\text{ cm}$"
       },
       "vikalpa": {
-        "A": "$3 \text{ सेमी}$",
-        "B": "$4 \text{ सेमी}$",
-        "C": "$5 \text{ सेमी}$",
-        "D": "$7 \text{ सेमी}$"
+        "A": "$3 \\text{ सेमी}$",
+        "B": "$4 \\text{ सेमी}$",
+        "C": "$5 \\text{ सेमी}$",
+        "D": "$7 \\text{ सेमी}$"
       }
     },
     {
@@ -1408,19 +1408,19 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The perimeter of two similar triangles $ABC$ and $PQR$ are $36 \text{ cm}$ and $24 \text{ cm}$ respectively. If $PQ = 10 \text{ cm}$ then $AB$ is equal to",
-      "prashna": "दो समरूप त्रिभुज $ABC$ और $PQR$ के परिमाप क्रमशः $36 \text{ सेमी}$ और $24 \text{ सेमी}$ हैं। यदि $PQ = 10 \text{ सेमी}$ तो $AB$ बराबर है",
+      "question": "The perimeter of two similar triangles $ABC$ and $PQR$ are $36 \\text{ cm}$ and $24 \\text{ cm}$ respectively. If $PQ = 10 \\text{ cm}$ then $AB$ is equal to",
+      "prashna": "दो समरूप त्रिभुज $ABC$ और $PQR$ के परिमाप क्रमशः $36 \\text{ सेमी}$ और $24 \\text{ सेमी}$ हैं। यदि $PQ = 10 \\text{ सेमी}$ तो $AB$ बराबर है",
       "options": {
-        "A": "$16 \text{ cm}$",
-        "B": "$15 \text{ cm}$",
-        "C": "$20 \text{ cm}$",
-        "D": "$25 \text{ cm}$"
+        "A": "$16 \\text{ cm}$",
+        "B": "$15 \\text{ cm}$",
+        "C": "$20 \\text{ cm}$",
+        "D": "$25 \\text{ cm}$"
       },
       "vikalpa": {
-        "A": "$16 \text{ सेमी}$",
-        "B": "$15 \text{ सेमी}$",
-        "C": "$20 \text{ सेमी}$",
-        "D": "$25 \text{ सेमी}$"
+        "A": "$16 \\text{ सेमी}$",
+        "B": "$15 \\text{ सेमी}$",
+        "C": "$20 \\text{ सेमी}$",
+        "D": "$25 \\text{ सेमी}$"
       }
     },
     {
@@ -1430,19 +1430,19 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The area of an equilateral triangle is $4\\sqrt{3} \text{ cm}^2$. What is its perimeter?",
-      "prashna": "एक समबाहु त्रिभुज का क्षेत्रफल $4\\sqrt{3} \text{ सेमी}^2$ है तो इसकी परिमिति क्या होगी?",
+      "question": "The area of an equilateral triangle is $4\\sqrt{3} \\text{ cm}^2$. What is its perimeter?",
+      "prashna": "एक समबाहु त्रिभुज का क्षेत्रफल $4\\sqrt{3} \\text{ सेमी}^2$ है तो इसकी परिमिति क्या होगी?",
       "options": {
-        "A": "$9 \text{ cm}$",
-        "B": "$12 \text{ cm}$",
-        "C": "$12\\sqrt{3} \text{ cm}$",
-        "D": "$6\\sqrt{3} \text{ cm}$"
+        "A": "$9 \\text{ cm}$",
+        "B": "$12 \\text{ cm}$",
+        "C": "$12\\sqrt{3} \\text{ cm}$",
+        "D": "$6\\sqrt{3} \\text{ cm}$"
       },
       "vikalpa": {
-        "A": "$9 \text{ सेमी}$",
-        "B": "$12 \text{ सेमी}$",
-        "C": "$12\\sqrt{3} \text{ सेमी}$",
-        "D": "$6\\sqrt{3} \text{ सेमी}$"
+        "A": "$9 \\text{ सेमी}$",
+        "B": "$12 \\text{ सेमी}$",
+        "C": "$12\\sqrt{3} \\text{ सेमी}$",
+        "D": "$6\\sqrt{3} \\text{ सेमी}$"
       }
     },
     {
@@ -1452,8 +1452,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Prove that in an equilateral triangle of side $a$, area of triangle is $\\frac{\\sqrt{3}}, {4}a^2$.",
-      "prashna": "भुजा $a$ वाले समबाहु त्रिभुज में सिद्ध करें कि त्रिभुज का क्षेत्रफल $\\frac{\\sqrt{3}}, {4}a^2$ है।"
+      "question": "Prove that in an equilateral triangle of side $a$, area of triangle is $\\frac{\\sqrt{3}}{4}a^2$.",
+      "prashna": "भुजा $a$ वाले समबाहु त्रिभुज में सिद्ध करें कि त्रिभुज का क्षेत्रफल $\\frac{\\sqrt{3}}{4}a^2$ है।"
     },
     {
       "id": "short_16",
@@ -1472,7 +1472,7 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The perpendicular of a right angled triangle is $7 \text{ cm}$ less than its base and its hypotenuse is $13 \text{ cm}$. Find the base of the triangle.",
+      "question": "The perpendicular of a right angled triangle is $7 \\text{ cm}$ less than its base and its hypotenuse is $13 \\text{ cm}$. Find the base of the triangle.",
       "prashna": "एक समकोण त्रिभुज का लम्ब उसके आधार से $7$ सेमी कम है तथा कर्ण $13$ सेमी है। त्रिभुज का आधार ज्ञात करें।"
     }
   ],
@@ -1550,8 +1550,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The area of an equilateral triangle is $36\\sqrt{3} \text{ cm}^2$. Then its side is",
-      "prashna": "एक समबाहु त्रिभुज का क्षेत्रफल $36\\sqrt{3} \text{ cm}^2$ है, तो इसकी भुजा है",
+      "question": "The area of an equilateral triangle is $36\\sqrt{3} \\text{ cm}^2$. Then its side is",
+      "prashna": "एक समबाहु त्रिभुज का क्षेत्रफल $36\\sqrt{3} \\text{ cm}^2$ है, तो इसकी भुजा है",
       "options": {
         "A": "6 cm",
         "B": "$3\\sqrt{3}$ cm",
@@ -1594,19 +1594,19 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "If $\\Delta ABC$ and $\\Delta DEF$ are similar and $BC = 4\text{ cm}, EF = 5\text{ cm}$ and the area of $\\Delta ABC$ is $80\text{ cm}^2$, then the area of $\\Delta DEF$ is",
-      "prashna": "यदि $\\Delta ABC$ और $\\Delta DEF$ समरूप हैं तथा $BC = 4\text{ सेमी}, EF = 5\text{ सेमी}$ तथा $\\Delta ABC$ का क्षेत्रफल $80\text{ सेमी}^2$ है, तब $\\Delta DEF$ का क्षेत्रफल है",
+      "question": "If $\\Delta ABC$ and $\\Delta DEF$ are similar and $BC = 4\\text{ cm}, EF = 5\\text{ cm}$ and the area of $\\Delta ABC$ is $80\\text{ cm}^2$, then the area of $\\Delta DEF$ is",
+      "prashna": "यदि $\\Delta ABC$ और $\\Delta DEF$ समरूप हैं तथा $BC = 4\\text{ सेमी}, EF = 5\\text{ सेमी}$ तथा $\\Delta ABC$ का क्षेत्रफल $80\\text{ सेमी}^2$ है, तब $\\Delta DEF$ का क्षेत्रफल है",
       "options": {
-        "A": "$100\text{ cm}^2$",
-        "B": "$125\text{ cm}^2$",
-        "C": "$150\text{ cm}^2$",
-        "D": "$200\text{ cm}^2$"
+        "A": "$100\\text{ cm}^2$",
+        "B": "$125\\text{ cm}^2$",
+        "C": "$150\\text{ cm}^2$",
+        "D": "$200\\text{ cm}^2$"
       },
       "vikalpa": {
-        "A": "$100\text{ सेमी}^2$",
-        "B": "$125\text{ सेमी}^2$",
-        "C": "$150\text{ सेमी}^2$",
-        "D": "$200\text{ सेमी}^2$"
+        "A": "$100\\text{ सेमी}^2$",
+        "B": "$125\\text{ सेमी}^2$",
+        "C": "$150\\text{ सेमी}^2$",
+        "D": "$200\\text{ सेमी}^2$"
       }
     },
     {
@@ -1621,14 +1621,14 @@
       "options": {
         "A": "$\\frac{\\sqrt{3}}, {4} a$",
         "B": "$\\frac{\\sqrt{3}}, {4} a^2$",
-        "C": "$\\frac{4}{\\sqrt{3}} a^2$",
-        "D": "$\\frac{1}{\\sqrt{3}} a^2$"
+        "C": "$\\frac{4}, {\\sqrt{3}} a^2$",
+        "D": "$\\frac{1}, {\\sqrt{3}} a^2$"
       },
       "vikalpa": {
         "A": "$\\frac{\\sqrt{3}}, {4} a$",
         "B": "$\\frac{\\sqrt{3}}, {4} a^2$",
-        "C": "$\\frac{4}{\\sqrt{3}} a^2$",
-        "D": "$\\frac{1}{\\sqrt{3}} a^2$"
+        "C": "$\\frac{4}, {\\sqrt{3}} a^2$",
+        "D": "$\\frac{1}, {\\sqrt{3}} a^2$"
       }
     },
     {
@@ -1638,19 +1638,19 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$ABC$ is an isosceles triangle in which $\\angle C = 90^\\circ$. If $AC = 6\text{ cm}$, then $AB =$",
-      "prashna": "$ABC$ एक समद्विबाहु त्रिभुज है जिसमें $\\angle C = 90^\\circ$ है। यदि $AC = 6\text{ सेमी}$ है, तो $AB =$",
+      "question": "$ABC$ is an isosceles triangle in which $\\angle C = 90^\\circ$. If $AC = 6\\text{ cm}$, then $AB =$",
+      "prashna": "$ABC$ एक समद्विबाहु त्रिभुज है जिसमें $\\angle C = 90^\\circ$ है। यदि $AC = 6\\text{ सेमी}$ है, तो $AB =$",
       "options": {
-        "A": "$6\text{ cm}$",
-        "B": "$6\\sqrt{2}\text{ cm}$",
-        "C": "$2\\sqrt{6}\text{ cm}$",
-        "D": "$4\\sqrt{2}\text{ cm}$"
+        "A": "$6\\text{ cm}$",
+        "B": "$6\\sqrt{2}\\text{ cm}$",
+        "C": "$2\\sqrt{6}\\text{ cm}$",
+        "D": "$4\\sqrt{2}\\text{ cm}$"
       },
       "vikalpa": {
-        "A": "$6\text{ सेमी}$",
-        "B": "$6\\sqrt{2}\text{ सेमी}$",
-        "C": "$2\\sqrt{6}\text{ सेमी}$",
-        "D": "$4\\sqrt{2}\text{ सेमी}$"
+        "A": "$6\\text{ सेमी}$",
+        "B": "$6\\sqrt{2}\\text{ सेमी}$",
+        "C": "$2\\sqrt{6}\\text{ सेमी}$",
+        "D": "$4\\sqrt{2}\\text{ सेमी}$"
       }
     },
     {
@@ -1670,8 +1670,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$\\Delta ABC$ and $\\Delta DEF$ are similar and their areas are respectively $64\text{ cm}^2$ and $121\text{ cm}^2$. If $EF = 15.4\text{ cm}$, then find the length of $BC$.",
-      "prashna": "$\\Delta ABC$ और $\\Delta DEF$ समरूप हैं तथा इनके क्षेत्रफल क्रमशः $64\text{ सेमी}^2$ तथा $121\text{ सेमी}^2$ हैं। यदि $EF = 15.4\text{ सेमी}$ है तो $BC$ की लम्बाई ज्ञात करें।"
+      "question": "$\\Delta ABC$ and $\\Delta DEF$ are similar and their areas are respectively $64\\text{ cm}^2$ and $121\\text{ cm}^2$. If $EF = 15.4\\text{ cm}$, then find the length of $BC$.",
+      "prashna": "$\\Delta ABC$ और $\\Delta DEF$ समरूप हैं तथा इनके क्षेत्रफल क्रमशः $64\\text{ सेमी}^2$ तथा $121\\text{ सेमी}^2$ हैं। यदि $EF = 15.4\\text{ सेमी}$ है तो $BC$ की लम्बाई ज्ञात करें।"
     }
   ],
   "2024": [
@@ -1682,7 +1682,7 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "If in $\triangle ABC$, $AD$ is the bisector of $\\angle BAC$ and $AB = 10$ cm, $AC = 14$ cm, $BC = 6$ cm then the value of $DC$ is",
+      "question": "If in $\\triangle ABC$, $AD$ is the bisector of $\\angle BAC$ and $AB = 10$ cm, $AC = 14$ cm, $BC = 6$ cm then the value of $DC$ is",
       "prashna": "यदि त्रिभुज $ABC$ में $AD, \\angle BAC$ का अर्द्धक है तथा $AB = 10$ सेमी, $AC = 14$ सेमी, $BC = 6$ सेमी तो $DC$ का मान है",
       "options": {
         "A": "2.5 cm",
@@ -1704,7 +1704,7 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In $\triangle ABC$, $DE \\parallel BC$ such that $\\frac{AD}{DB} = \\frac{3}{5}$. If $AC = 5.6$ cm then $AE = ?$",
+      "question": "In $\\triangle ABC$, $DE \\parallel BC$ such that $\\frac{AD}{DB} = \\frac{3}{5}$. If $AC = 5.6$ cm then $AE = ?$",
       "prashna": "त्रिभुज $ABC$ में $DE \\parallel BC$ इस प्रकार है कि $\\frac{AD}{DB} = \\frac{3}{5}$। यदि $AC = 5.6$ सेमी तो $AE = ?$",
       "options": {
         "A": "4.2 cm",
@@ -1748,8 +1748,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In $\triangle ABC$, $AB = 6\\sqrt{3}$ cm, $AC = 12$ cm and $BC = 6$ cm then $\\angle B$ is",
-      "prashna": "$\triangle ABC$ में $AB = 6\\sqrt{3}$ सेमी, $AC = 12$ सेमी तथा $BC = 6$ सेमी तो $\\angle B$ होगा",
+      "question": "In $\\triangle ABC$, $AB = 6\\sqrt{3}$ cm, $AC = 12$ cm and $BC = 6$ cm then $\\angle B$ is",
+      "prashna": "$\\triangle ABC$ में $AB = 6\\sqrt{3}$ सेमी, $AC = 12$ सेमी तथा $BC = 6$ सेमी तो $\\angle B$ होगा",
       "options": {
         "A": "45°",
         "B": "60°",
@@ -1770,8 +1770,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "If one side of an equilateral triangle $ABC$ is 12 cm and one side of equilateral triangle $DEF$ is 6 cm then $\\frac{\text{area }(\triangle ABC)}, {\text{area }(\triangle DEF)} = $",
-      "prashna": "यदि समबाहु त्रिभुज $ABC$ की एक भुजा 12 सेमी तथा समबाहु त्रिभुज $DEF$ की एक भुजा 6 सेमी हों तो $\\frac{\text{क्षेत्रफल }(\triangle ABC)}, {\text{क्षेत्रफल }(\triangle DEF)} = $",
+      "question": "If one side of an equilateral triangle $ABC$ is 12 cm and one side of equilateral triangle $DEF$ is 6 cm then $\\frac{\\text{area }(\\triangle ABC)}{\\text{area }(\\triangle DEF)} = $",
+      "prashna": "यदि समबाहु त्रिभुज $ABC$ की एक भुजा 12 सेमी तथा समबाहु त्रिभुज $DEF$ की एक भुजा 6 सेमी हों तो $\\frac{\\text{क्षेत्रफल }(\\triangle ABC)}{\\text{क्षेत्रफल }(\\triangle DEF)} = $",
       "options": {
         "A": "2 : 1",
         "B": "1 : 2",
@@ -1792,8 +1792,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$\triangle ABC$ and $\triangle PQR$ are similar triangles in which $AD$ is perpendicular from vertex $A$ to $BC$ and $PT$ is perpendicular from vertex $P$ to $QR$. If $AD = 9$ cm and $PT = 7$ cm, then ratio of areas of triangle $ABC$ and triangle $PQR$ is",
-      "prashna": "$\triangle ABC$ एवं $\triangle PQR$ समरूप त्रिभुज हैं जिसमें $AD$, शीर्ष $A$ से $BC$ पर लम्ब है तथा $PT$ शीर्ष $P$ से $QR$ पर लम्ब है। यदि $AD = 9$ सेमी एवं $PT = 7$ सेमी हो तो त्रिभुज $ABC$ तथा त्रिभुज $PQR$ के क्षेत्रफलों का अनुपात होगा",
+      "question": "$\\triangle ABC$ and $\\triangle PQR$ are similar triangles in which $AD$ is perpendicular from vertex $A$ to $BC$ and $PT$ is perpendicular from vertex $P$ to $QR$. If $AD = 9$ cm and $PT = 7$ cm, then ratio of areas of triangle $ABC$ and triangle $PQR$ is",
+      "prashna": "$\\triangle ABC$ एवं $\\triangle PQR$ समरूप त्रिभुज हैं जिसमें $AD$, शीर्ष $A$ से $BC$ पर लम्ब है तथा $PT$ शीर्ष $P$ से $QR$ पर लम्ब है। यदि $AD = 9$ सेमी एवं $PT = 7$ सेमी हो तो त्रिभुज $ABC$ तथा त्रिभुज $PQR$ के क्षेत्रफलों का अनुपात होगा",
       "options": {
         "A": "9 : 7",
         "B": "7 : 9",
@@ -1956,8 +1956,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$\\Delta ABC$ and $\\Delta PQR$ are similar triangles. If AD and PS are bisectors of $\\angle A$ and $\\angle P$ respectively and AD = 6.5 cm, PS = 5.2 cm then $\\frac{\text{area }(\\Delta ABC)}, {\text{area }(\\Delta PQR)} =$",
-      "prashna": "$\\Delta ABC$ एवं $\\Delta PQR$ समरूप त्रिभुज हैं। यदि AD और PS क्रमशः $\\angle A$ एवं $\\angle P$ के अर्द्धक हैं तथा AD = 6.5 सेमी एवं PS = 5.2 सेमी तो $\\frac{\text{क्षेत्रफल }(\\Delta ABC)}, {\text{क्षेत्रफल }(\\Delta PQR)} =$",
+      "question": "$\\Delta ABC$ and $\\Delta PQR$ are similar triangles. If AD and PS are bisectors of $\\angle A$ and $\\angle P$ respectively and AD = 6.5 cm, PS = 5.2 cm then $\\frac{\\text{area }(\\Delta ABC)}{\\text{area }(\\Delta PQR)} =$",
+      "prashna": "$\\Delta ABC$ एवं $\\Delta PQR$ समरूप त्रिभुज हैं। यदि AD और PS क्रमशः $\\angle A$ एवं $\\angle P$ के अर्द्धक हैं तथा AD = 6.5 सेमी एवं PS = 5.2 सेमी तो $\\frac{\\text{क्षेत्रफल }(\\Delta ABC)}{\\text{क्षेत्रफल }(\\Delta PQR)} =$",
       "options": {
         "A": "49 : 16",
         "B": "25 : 16",
@@ -2066,8 +2066,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$\triangle ABC \\sim \triangle DEF$ and $BC = 3$ cm, $EF = 4$ cm. If the area of $\triangle ABC$ is $54$ $cm^2$, then the area of $\triangle DEF$ is",
-      "prashna": "$\triangle ABC \\sim \triangle DEF$ तथा $BC = 3$ सेमी, $EF = 4$ सेमी है। यदि $\triangle ABC$ का क्षेत्रफल $54$ $सेमी^2$ हो, तो $\triangle DEF$ का क्षेत्रफल है",
+      "question": "$\\triangle ABC \\sim \\triangle DEF$ and $BC = 3$ cm, $EF = 4$ cm. If the area of $\\triangle ABC$ is $54$ $cm^2$, then the area of $\\triangle DEF$ is",
+      "prashna": "$\\triangle ABC \\sim \\triangle DEF$ तथा $BC = 3$ सेमी, $EF = 4$ सेमी है। यदि $\\triangle ABC$ का क्षेत्रफल $54$ $सेमी^2$ हो, तो $\\triangle DEF$ का क्षेत्रफल है",
       "options": {
         "A": "56 $cm^2$",
         "B": "96 $cm^2$",
@@ -2088,7 +2088,7 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In any $\triangle ABC$, $\\angle A = 90^\\circ, BC = 13$ cm, $AB = 12$ cm; then the value of $AC$ is",
+      "question": "In any $\\triangle ABC$, $\\angle A = 90^\\circ, BC = 13$ cm, $AB = 12$ cm; then the value of $AC$ is",
       "prashna": "किसी त्रिभुज $ABC$ में $\\angle A = 90^\\circ, BC = 13$ सेमी, $AB = 12$ सेमी तो $AC$ का मान है",
       "options": {
         "A": "3 cm",
@@ -2110,8 +2110,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In $\triangle DEF$ and $\triangle PQR$ it is given that $\\angle D = \\angle Q$ and $\\angle R = \\angle E$, then which of the following is correct?",
-      "prashna": "$\triangle DEF$ तथा $\triangle PQR$ में दिया है कि $\\angle D = \\angle Q$ तथा $\\angle R = \\angle E$, तो निम्नलिखित में कौन-सा सही है?",
+      "question": "In $\\triangle DEF$ and $\\triangle PQR$ it is given that $\\angle D = \\angle Q$ and $\\angle R = \\angle E$, then which of the following is correct?",
+      "prashna": "$\\triangle DEF$ तथा $\\triangle PQR$ में दिया है कि $\\angle D = \\angle Q$ तथा $\\angle R = \\angle E$, तो निम्नलिखित में कौन-सा सही है?",
       "options": {
         "A": "$\\angle F = \\angle P$",
         "B": "$\\angle F = \\angle Q$",
@@ -2132,8 +2132,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$\triangle ABC$ and $\triangle DEF$ are such that $\\frac{AB}{DE} = \\frac{BC}{EF} = \\frac{CA}{DF}$ and $\\angle A = 40^\\circ, \\angle B = 80^\\circ$; then the measure of $\\angle F$ is",
-      "prashna": "$\triangle ABC$ एवं $\triangle DEF$ इस प्रकार हैं कि $\\frac{AB}{DE} = \\frac{BC}{EF} = \\frac{CA}{DF}$ एवं $\\angle A = 40^\\circ, \\angle B = 80^\\circ$ तो $\\angle F$ की माप है",
+      "question": "$\\triangle ABC$ and $\\triangle DEF$ are such that $\\frac{AB}{DE} = \\frac{BC}{EF} = \\frac{CA}{DF}$ and $\\angle A = 40^\\circ, \\angle B = 80^\\circ$; then the measure of $\\angle F$ is",
+      "prashna": "$\\triangle ABC$ एवं $\\triangle DEF$ इस प्रकार हैं कि $\\frac{AB}{DE} = \\frac{BC}{EF} = \\frac{CA}{DF}$ एवं $\\angle A = 40^\\circ, \\angle B = 80^\\circ$ तो $\\angle F$ की माप है",
       "options": {
         "A": "$30^\\circ$",
         "B": "$45^\\circ$",
@@ -2154,8 +2154,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$E$ is a point on the extended part of the side $AD$ of a parallelogram $ABCD$ and $BE$ intersects $CD$ at $F$; then prove that $\triangle ABE \\sim \triangle CFB$.",
-      "prashna": "एक समांतर चतुर्भुज $ABCD$ की भुजा $AD$ के बढ़े भाग पर $E$ एक बिन्दु है एवं $BE, CD$ को $F$ पर प्रतिच्छेद करता है तो सिद्ध करें कि $\triangle ABE \\sim \triangle CFB$।"
+      "question": "$E$ is a point on the extended part of the side $AD$ of a parallelogram $ABCD$ and $BE$ intersects $CD$ at $F$; then prove that $\\triangle ABE \\sim \\triangle CFB$.",
+      "prashna": "एक समांतर चतुर्भुज $ABCD$ की भुजा $AD$ के बढ़े भाग पर $E$ एक बिन्दु है एवं $BE, CD$ को $F$ पर प्रतिच्छेद करता है तो सिद्ध करें कि $\\triangle ABE \\sim \\triangle CFB$।"
     },
     {
       "id": "short_9",
@@ -2174,8 +2174,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$E$ is a point on side $CB$ produced of an isosceles $\triangle ABC$ with $AB = AC$. If $AD \\perp BC$ and $EF \\perp AC$, prove that $\triangle ABD \\sim \triangle ECF$.",
-      "prashna": "$AB = AC$ वाले एक समद्विबाहु $\triangle ABC$ की बढ़ाई गई भुजा $CB$ पर स्थित $E$ एक बिन्दु है। यदि $AD \\perp BC$ और $EF \\perp AC$ है, तो सिद्ध करें कि $\triangle ABD \\sim \triangle ECF$।"
+      "question": "$E$ is a point on side $CB$ produced of an isosceles $\\triangle ABC$ with $AB = AC$. If $AD \\perp BC$ and $EF \\perp AC$, prove that $\\triangle ABD \\sim \\triangle ECF$.",
+      "prashna": "$AB = AC$ वाले एक समद्विबाहु $\\triangle ABC$ की बढ़ाई गई भुजा $CB$ पर स्थित $E$ एक बिन्दु है। यदि $AD \\perp BC$ और $EF \\perp AC$ है, तो सिद्ध करें कि $\\triangle ABD \\sim \\triangle ECF$।"
     },
     {
       "id": "short_11",
@@ -2184,8 +2184,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Sides $AB$ and $BC$ and median $AD$ of a $\triangle ABC$ are respectively proportional to sides $PQ$ and $QR$ and medium $PM$ of another $\triangle PQR$. Then prove that $\triangle ABC \\sim \triangle PQR$.",
-      "prashna": "एक $\triangle ABC$ की भुजाएँ $AB$ और $BC$ तथा माध्यिका $AD$ एक अन्य $\triangle PQR$ की भुजाओं $PQ$ और $QR$ तथा माध्यिका $PM$ क्रमशः समानुपाती हैं तो सिद्ध करें कि $\triangle ABC \\sim \triangle PQR$।"
+      "question": "Sides $AB$ and $BC$ and median $AD$ of a $\\triangle ABC$ are respectively proportional to sides $PQ$ and $QR$ and medium $PM$ of another $\\triangle PQR$. Then prove that $\\triangle ABC \\sim \\triangle PQR$.",
+      "prashna": "एक $\\triangle ABC$ की भुजाएँ $AB$ और $BC$ तथा माध्यिका $AD$ एक अन्य $\\triangle PQR$ की भुजाओं $PQ$ और $QR$ तथा माध्यिका $PM$ क्रमशः समानुपाती हैं तो सिद्ध करें कि $\\triangle ABC \\sim \\triangle PQR$।"
     },
     {
       "id": "short_12",
@@ -2194,8 +2194,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$\triangle ABC$ and $\triangle DEF$ are similar and their areas are 9 $cm^2$ and 64 $cm^2$ respectively. If $DE = 5.1$ cm then find $AB$.",
-      "prashna": "$\triangle ABC$ तथा $\triangle DEF$ समरूप हैं तथा इनके क्षेत्रफल क्रमशः 9 $सेमी^2$ तथा 64 $सेमी^2$ हैं। यदि $DE = 5.1$ सेमी हो तो $AB$ ज्ञात करें।"
+      "question": "$\\triangle ABC$ and $\\triangle DEF$ are similar and their areas are 9 $cm^2$ and 64 $cm^2$ respectively. If $DE = 5.1$ cm then find $AB$.",
+      "prashna": "$\\triangle ABC$ तथा $\\triangle DEF$ समरूप हैं तथा इनके क्षेत्रफल क्रमशः 9 $सेमी^2$ तथा 64 $सेमी^2$ हैं। यदि $DE = 5.1$ सेमी हो तो $AB$ ज्ञात करें।"
     },
     {
       "id": "short_27",
@@ -2204,8 +2204,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In a triangle $PQR$, two points $S$ and $T$ are on the sides $PQ$ and $PR$ respectively such that $\\frac{PS}{SQ} = \\frac{PT}{TR}$ and $\\angle PST = \\angle PRQ$, then prove that $\triangle PQR$ is an isosceles triangle.",
-      "prashna": "किसी त्रिभुज $PQR$ में दो बिन्दु $S$ और $T$ भुजाओं $PQ$ तथा $PR$ पर क्रमशः इस प्रकार हैं कि $\\frac{PS}{SQ} = \\frac{PT}{TR}$ तथा $\\angle PST = \\angle PRQ$, तो सिद्ध करें कि $\triangle PQR$ एक समद्विबाहु त्रिभुज है।"
+      "question": "In a triangle $PQR$, two points $S$ and $T$ are on the sides $PQ$ and $PR$ respectively such that $\\frac{PS}{SQ} = \\frac{PT}{TR}$ and $\\angle PST = \\angle PRQ$, then prove that $\\triangle PQR$ is an isosceles triangle.",
+      "prashna": "किसी त्रिभुज $PQR$ में दो बिन्दु $S$ और $T$ भुजाओं $PQ$ तथा $PR$ पर क्रमशः इस प्रकार हैं कि $\\frac{PS}{SQ} = \\frac{PT}{TR}$ तथा $\\angle PST = \\angle PRQ$, तो सिद्ध करें कि $\\triangle PQR$ एक समद्विबाहु त्रिभुज है।"
     },
     {
       "id": "long_2",
@@ -2282,19 +2282,19 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Triangles",
-      "question": "If $\triangle ABC \\sim \triangle DEF$, $AB = 3\\, DE$ and the area of $\triangle ABC$ is $54\text{ cm}^2$, then the area of $\triangle DEF$ will be",
-      "prashna": "यदि $\triangle ABC \\sim \triangle DEF$, $AB = 3\\, DE$ एवं $\triangle ABC$ का क्षेत्रफल $54\text{ सेमी}^2$ हो, तो $\triangle DEF$ का क्षेत्रफल होगा",
+      "question": "If $\\triangle ABC \\sim \\triangle DEF$, $AB = 3\\, DE$ and the area of $\\triangle ABC$ is $54\\text{ cm}^2$, then the area of $\\triangle DEF$ will be",
+      "prashna": "यदि $\\triangle ABC \\sim \\triangle DEF$, $AB = 3\\, DE$ एवं $\\triangle ABC$ का क्षेत्रफल $54\\text{ सेमी}^2$ हो, तो $\\triangle DEF$ का क्षेत्रफल होगा",
       "options": {
-        "A": "$15\text{ cm}^2$",
-        "B": "$10\text{ cm}^2$",
-        "C": "$6\text{ cm}^2$",
-        "D": "$18\text{ cm}^2$"
+        "A": "$15\\text{ cm}^2$",
+        "B": "$10\\text{ cm}^2$",
+        "C": "$6\\text{ cm}^2$",
+        "D": "$18\\text{ cm}^2$"
       },
       "vikalpa": {
-        "A": "$15\text{ सेमी}^2$",
-        "B": "$10\text{ सेमी}^2$",
-        "C": "$6\text{ सेमी}^2$",
-        "D": "$18\text{ सेमी}^2$"
+        "A": "$15\\text{ सेमी}^2$",
+        "B": "$10\\text{ सेमी}^2$",
+        "C": "$6\\text{ सेमी}^2$",
+        "D": "$18\\text{ सेमी}^2$"
       }
     },
     {
@@ -2302,8 +2302,8 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Triangles",
-      "question": "If in $\triangle ABC$, $AC^2 = AB^2 + BC^2$ then the value of $\\angle B$ is",
-      "prashna": "यदि $\triangle ABC$ में $AC^2 = AB^2 + BC^2$ तो $\\angle B$ का मान है",
+      "question": "If in $\\triangle ABC$, $AC^2 = AB^2 + BC^2$ then the value of $\\angle B$ is",
+      "prashna": "यदि $\\triangle ABC$ में $AC^2 = AB^2 + BC^2$ तो $\\angle B$ का मान है",
       "options": {
         "A": "$60^\\circ$",
         "B": "$75^\\circ$",
@@ -2322,8 +2322,8 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Triangles",
-      "question": "$\triangle ABC \\sim \triangle DEF$; then which of the following is true ?",
-      "prashna": "$\triangle ABC \\sim \triangle DEF$ हो तो निम्नलिखित में कौन सत्य है ?",
+      "question": "$\\triangle ABC \\sim \\triangle DEF$; then which of the following is true ?",
+      "prashna": "$\\triangle ABC \\sim \\triangle DEF$ हो तो निम्नलिखित में कौन सत्य है ?",
       "options": {
         "A": "$\\frac{AB}{DE} = \\frac{AC}{EF}$",
         "B": "$\\frac{AB}{EF} = \\frac{BC}{DE}$",
@@ -2342,8 +2342,8 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Triangles",
-      "question": "$\triangle PQR$ and $\triangle XYZ$ are such that $\\frac{PQ}{XY} = \\frac{QR}{YZ} = \\frac{RP}{ZX}$ and $\\angle P = 60^\\circ$, $\\angle Q = 80^\\circ$, then the measure of $\\angle Z$ is",
-      "prashna": "$\triangle PQR$ एवं $\triangle XYZ$ इस प्रकार हैं कि $\\frac{PQ}{XY} = \\frac{QR}{YZ} = \\frac{RP}{ZX}$ एवं $\\angle P = 60^\\circ$, $\\angle Q = 80^\\circ$, तो $\\angle Z$ की माप है",
+      "question": "$\\triangle PQR$ and $\\triangle XYZ$ are such that $\\frac{PQ}{XY} = \\frac{QR}{YZ} = \\frac{RP}{ZX}$ and $\\angle P = 60^\\circ$, $\\angle Q = 80^\\circ$, then the measure of $\\angle Z$ is",
+      "prashna": "$\\triangle PQR$ एवं $\\triangle XYZ$ इस प्रकार हैं कि $\\frac{PQ}{XY} = \\frac{QR}{YZ} = \\frac{RP}{ZX}$ एवं $\\angle P = 60^\\circ$, $\\angle Q = 80^\\circ$, तो $\\angle Z$ की माप है",
       "options": {
         "A": "$20^\\circ$",
         "B": "$30^\\circ$",

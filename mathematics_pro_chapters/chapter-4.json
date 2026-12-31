@@ -332,13 +332,13 @@
         "A": "$2x^3 - 3x = (x + 1)^2$",
         "B": "$x^2 - 2\\sqrt{x} + 3 = 0$",
         "C": "$3x^2 + 2 = (3 - x)^2 + 4$",
-        "D": "$x^2 - \\frac{1}{x^2} = 4$"
+        "D": "$x^2 - \\frac{1}, {x^2} = 4$"
       },
       "vikalpa": {
         "A": "$2x^3 - 3x = (x + 1)^2$",
         "B": "$x^2 - 2\\sqrt{x} + 3 = 0$",
         "C": "$3x^2 + 2 = (3 - x)^2 + 4$",
-        "D": "$x^2 - \\frac{1}{x^2} = 4$"
+        "D": "$x^2 - \\frac{1}, {x^2} = 4$"
       }
     },
     {
@@ -374,14 +374,14 @@
       "prashna": "निम्नलिखित में $x^2 - \\sqrt{2}x - 12$ के शून्यक कौन-से हैं?",
       "options": {
         "A": "$-3\\sqrt{2}, \\sqrt{2}$",
-        "B": "$-3\\sqrt{2}, \\frac{1}{\\sqrt{2}}$",
-        "C": "$-\\frac{3}{\\sqrt{2}}, \\frac{1}{2\\sqrt{2}}$",
+        "B": "$-3\\sqrt{2}, \\frac{1}, {\\sqrt{2}}$",
+        "C": "$-\\frac{3}, {\\sqrt{2}}, \\frac{1}, {2\\sqrt{2}}$",
         "D": "none of these"
       },
       "vikalpa": {
         "A": "$-3\\sqrt{2}, \\sqrt{2}$",
-        "B": "$-3\\sqrt{2}, \\frac{1}{\\sqrt{2}}$",
-        "C": "$-\\frac{3}{\\sqrt{2}}, \\frac{1}{2\\sqrt{2}}$",
+        "B": "$-3\\sqrt{2}, \\frac{1}, {\\sqrt{2}}$",
+        "C": "$-\\frac{3}, {\\sqrt{2}}, \\frac{1}, {2\\sqrt{2}}$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -730,19 +730,19 @@
       "chapter_name": "Quadratic Equations",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "If $ax^2 - bx + c = 0$ ($a \neq 0$), then $x =$",
-      "prashna": "यदि $ax^2 - bx + c = 0$ ($a \neq 0$) तो $x =$",
+      "question": "If $ax^2 - bx + c = 0$ ($a \\neq 0$), then $x =$",
+      "prashna": "यदि $ax^2 - bx + c = 0$ ($a \\neq 0$) तो $x =$",
       "options": {
-        "A": "$\\frac{-b \\pm \\sqrt{4ac - b^2}}, {2a}$",
+        "A": "$\\frac{-b \\pm \\sqrt{4ac - b^2}}{2a}$",
         "B": "$b \\pm 4ac$",
-        "C": "$\\frac{-b \\pm \\sqrt{b^2 + 4ac}}, {2a}$",
-        "D": "$\\frac{-b \\pm \\sqrt{b^2 - 4ac}}, {2a}$"
+        "C": "$\\frac{-b \\pm \\sqrt{b^2 + 4ac}}{2a}$",
+        "D": "$\\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$"
       },
       "vikalpa": {
-        "A": "$\\frac{-b \\pm \\sqrt{4ac - b^2}}, {2a}$",
+        "A": "$\\frac{-b \\pm \\sqrt{4ac - b^2}}{2a}$",
         "B": "$b \\pm 4ac$",
-        "C": "$\\frac{-b \\pm \\sqrt{b^2 + 4ac}}, {2a}$",
-        "D": "$\\frac{-b \\pm \\sqrt{b^2 - 4ac}}, {2a}$"
+        "C": "$\\frac{-b \\pm \\sqrt{b^2 + 4ac}}{2a}$",
+        "D": "$\\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$"
       }
     },
     {
@@ -1224,8 +1224,8 @@
       "chapter_name": "Quadratic Equations",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Divide 50 into two parts so that the sum of their reciprocals is $\\frac{1}{12}$.",
-      "prashna": "50 को दो भागों में इस प्रकार बाँटें कि उनके व्युत्क्रमों का योग $\\frac{1}{12}$ हो।"
+      "question": "Divide 50 into two parts so that the sum of their reciprocals is $\\frac{1}, {12}$.",
+      "prashna": "50 को दो भागों में इस प्रकार बाँटें कि उनके व्युत्क्रमों का योग $\\frac{1}, {12}$ हो।"
     }
   ],
   "2024": [
@@ -1346,19 +1346,19 @@
       "chapter_name": "Quadratic Equations",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The roots of the quadratic equation $px^2 - qx + r = 0, p \neq 0$ are",
-      "prashna": "द्विघात समीकरण $px^2 - qx + r = 0, p \neq 0$ के मूल हैं",
+      "question": "The roots of the quadratic equation $px^2 - qx + r = 0, p \\neq 0$ are",
+      "prashna": "द्विघात समीकरण $px^2 - qx + r = 0, p \\neq 0$ के मूल हैं",
       "options": {
-        "A": "\\frac{q \\pm \\sqrt{q^2 - 4pr}}, {2p}",
-        "B": "\\frac{q \\pm \\sqrt{q^2 + 4pr}}, {2p}",
-        "C": "\\frac{-q \\pm \\sqrt{q^2 - 4pr}}, {2p}",
-        "D": "\\frac{-q \\pm \\sqrt{q^2 + 4pr}}, {2p}"
+        "A": "\\frac{q \\pm \\sqrt{q^2 - 4pr}}{2p}",
+        "B": "\\frac{q \\pm \\sqrt{q^2 + 4pr}}{2p}",
+        "C": "\\frac{-q \\pm \\sqrt{q^2 - 4pr}}{2p}",
+        "D": "\\frac{-q \\pm \\sqrt{q^2 + 4pr}}{2p}"
       },
       "vikalpa": {
-        "A": "\\frac{q \\pm \\sqrt{q^2 - 4pr}}, {2p}",
-        "B": "\\frac{q \\pm \\sqrt{q^2 + 4pr}}, {2p}",
-        "C": "\\frac{-q \\pm \\sqrt{q^2 - 4pr}}, {2p}",
-        "D": "\\frac{-q \\pm \\sqrt{q^2 + 4pr}}, {2p}"
+        "A": "\\frac{q \\pm \\sqrt{q^2 - 4pr}}{2p}",
+        "B": "\\frac{q \\pm \\sqrt{q^2 + 4pr}}{2p}",
+        "C": "\\frac{-q \\pm \\sqrt{q^2 - 4pr}}{2p}",
+        "D": "\\frac{-q \\pm \\sqrt{q^2 + 4pr}}{2p}"
       }
     },
     {
@@ -1510,19 +1510,19 @@
       "chapter_name": "Quadratic Equations",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The roots of the quadratic equation $ax^2 - bx - c = 0, a \neq 0$ are",
-      "prashna": "द्विघात समीकरण $ax^2 - bx - c = 0, a \neq 0$ के मूल हैं",
+      "question": "The roots of the quadratic equation $ax^2 - bx - c = 0, a \\neq 0$ are",
+      "prashna": "द्विघात समीकरण $ax^2 - bx - c = 0, a \\neq 0$ के मूल हैं",
       "options": {
-        "A": "\\frac{-b \\pm \\sqrt{b^2 - 4ac}}, {2a}",
-        "B": "\\frac{b \\pm \\sqrt{b^2 + 4ac}}, {2a}",
-        "C": "\\frac{-b \\pm \\sqrt{b^2 + 4ac}}, {2a}",
-        "D": "\\frac{b \\pm \\sqrt{b^2 - 4ac}}, {2a}"
+        "A": "\\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+        "B": "\\frac{b \\pm \\sqrt{b^2 + 4ac}}{2a}",
+        "C": "\\frac{-b \\pm \\sqrt{b^2 + 4ac}}{2a}",
+        "D": "\\frac{b \\pm \\sqrt{b^2 - 4ac}}{2a}"
       },
       "vikalpa": {
-        "A": "\\frac{-b \\pm \\sqrt{b^2 - 4ac}}, {2a}",
-        "B": "\\frac{b \\pm \\sqrt{b^2 + 4ac}}, {2a}",
-        "C": "\\frac{-b \\pm \\sqrt{b^2 + 4ac}}, {2a}",
-        "D": "\\frac{b \\pm \\sqrt{b^2 - 4ac}}, {2a}"
+        "A": "\\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+        "B": "\\frac{b \\pm \\sqrt{b^2 + 4ac}}{2a}",
+        "C": "\\frac{-b \\pm \\sqrt{b^2 + 4ac}}{2a}",
+        "D": "\\frac{b \\pm \\sqrt{b^2 - 4ac}}{2a}"
       }
     },
     {
@@ -1554,8 +1554,8 @@
       "chapter_name": "Quadratic Equations",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Find the roots of the equation $\\frac{1}{x} - \\frac{1}{x-2} = 3, x \neq 0, 2$.",
-      "prashna": "समीकरण $\\frac{1}{x} - \\frac{1}{x-2} = 3, x \neq 0, 2$ के मूलों को ज्ञात करें।"
+      "question": "Find the roots of the equation $\\frac{1}{x} - \\frac{1}{x-2} = 3, x \\neq 0, 2$.",
+      "prashna": "समीकरण $\\frac{1}{x} - \\frac{1}{x-2} = 3, x \\neq 0, 2$ के मूलों को ज्ञात करें।"
     },
     {
       "id": "short_13",
@@ -1778,7 +1778,7 @@
       "type": "long_answer",
       "chapter": "4",
       "chapter_name": "Quadratic Equations",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Quadratic Equations",
       "question": "A two digit number is four times of the sum of its digits and twice the product of its digits. Find the number.",
       "prashna": "दो अंकों की एक संख्या अपने अंकों के जोड़ की चार गुनी है एवं अपने अंकों के गुणनफल की दुगुनी है तो संख्या ज्ञात करें।"

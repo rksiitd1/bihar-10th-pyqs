@@ -143,11 +143,11 @@
       "section": "Vyakaran",
       "chapter": "12",
       "chapter_name": "Letter Writing",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "You are Rakesh, Secretary of the Literary Club of your school. Your teacher Co-ordinator has asked you to inform students about a debate going to be organized in your school. Write a notice in about 50-60 words informing students about the same.",
-      "prashna": "You are Rakesh, Secretary of the Literary Club of your school. Your teacher Co-ordinator has asked you to inform students about a debate going to be organized in your school. Write a notice in about 50-60 words informing students about the same.",
-      "instructions": "Direction (6 - 11): Answer any three from Q. No. 6 to 11. [3x5=15]"
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification (verified against corrected raw question)",
+      "question": "अपने परिवार के साथ की गयी यात्रा का वर्णन करते हुए मित्र को संस्कृत में पत्र लिखें।",
+      "prashna": "अपने परिवार के साथ की गयी यात्रा का वर्णन करते हुए मित्र को संस्कृत में पत्र लिखें।",
+      "instructions": "अधोलिखित में से किन्हीं दो प्रश्नों का उत्तर दें—"
     },
     {
       "id": "patra_2",
@@ -155,11 +155,11 @@
       "section": "Vyakaran",
       "chapter": "12",
       "chapter_name": "Letter Writing",
-      "confidence": 1.0,
-      "raw_choice": "Vyakaran - 12. Letter Writing (पत्र-लेखनम्)",
-      "question": "You have recently visited Agra. Write a report in about 60-70 words about your visit.",
-      "prashna": "You have recently visited Agra. Write a report in about 60-70 words about your visit.",
-      "instructions": "Direction (6 - 11): Answer any three from Q. No. 6 to 11. [3x5=15]"
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification (verified against corrected raw question)",
+      "question": "बड़े भाई की शादी में जाने हेतु अवकाश की स्वीकृति के लिए प्रधानाध्यापक को संस्कृत में पत्र लिखें।",
+      "prashna": "बड़े भाई की शादी में जाने हेतु अवकाश की स्वीकृति के लिए प्रधानाध्यापक को संस्कृत में पत्र लिखें।",
+      "instructions": "अधोलिखित में से किन्हीं दो प्रश्नों का उत्तर दें—"
     },
     {
       "id": "patra_3",
@@ -167,11 +167,11 @@
       "section": "Vyakaran",
       "chapter": "12",
       "chapter_name": "Letter Writing",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "You are Ronny of Zila School, Munger. Write an application to the Principal requesting him to arrange a cricket match between your school and U.T. Academy, Munger.",
-      "prashna": "You are Ronny of Zila School, Munger. Write an application to the Principal requesting him to arrange a cricket match between your school and U.T. Academy, Munger.",
-      "instructions": "Direction (6 - 11): Answer any three from Q. No. 6 to 11. [3x5=15]"
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification (verified against corrected raw question)",
+      "question": "विद्यालय में खेल-प्रबंधन में सुधार हेतु प्रधानाध्यापक को संस्कृत में आवेदन पत्र लिखें।",
+      "prashna": "विद्यालय में खेल-प्रबंधन में सुधार हेतु प्रधानाध्यापक को संस्कृत में आवेदन पत्र लिखें।",
+      "instructions": "अधोलिखित में से किन्हीं दो प्रश्नों का उत्तर दें—"
     },
     {
       "id": "patra_4",
@@ -179,35 +179,11 @@
       "section": "Vyakaran",
       "chapter": "12",
       "chapter_name": "Letter Writing",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "You are Vicky studying at Patna. Write a letter in about 80 words to your father, seeking his permission to visit Nalanda and Rajgir with some of your friends.",
-      "prashna": "You are Vicky studying at Patna. Write a letter in about 80 words to your father, seeking his permission to visit Nalanda and Rajgir with some of your friends.",
-      "instructions": "Direction (6 - 11): Answer any three from Q. No. 6 to 11. [3x5=15]"
-    },
-    {
-      "id": "patra_5",
-      "type": "letter_writing",
-      "section": "Vyakaran",
-      "chapter": "12",
-      "chapter_name": "Letter Writing",
-      "confidence": 0.52,
-      "raw_choice": "Vyakaran - 12. Letter Writing (पत्र-लेखनम्)",
-      "question": "You are Navyu, write a speech in about 60-70 words to be delivered on the occasion of 'Teacher's Day'.",
-      "prashna": "You are Navyu, write a speech in about 60-70 words to be delivered on the occasion of 'Teacher's Day'.",
-      "instructions": "Direction (6 - 11): Answer any three from Q. No. 6 to 11. [3x5=15]"
-    },
-    {
-      "id": "patra_6",
-      "type": "letter_writing",
-      "section": "Vyakaran",
-      "chapter": "12",
-      "chapter_name": "Letter Writing",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "You are Sweety, write a message in about 30 - 40 words to your friend Preety asking her to get ready as you want to go to market with her.",
-      "prashna": "You are Sweety, write a message in about 30 - 40 words to your friend Preety asking her to get ready as you want to go to market with her.",
-      "instructions": "Direction (6 - 11): Answer any three from Q. No. 6 to 11. [3x5=15]"
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification (verified against corrected raw question)",
+      "question": "अपने उत्तम परीक्षा-फल का विवरण देते हुए पिता को संस्कृत में पत्र लिखें।",
+      "prashna": "अपने उत्तम परीक्षा-फल का विवरण देते हुए पिता को संस्कृत में पत्र लिखें।",
+      "instructions": "अधोलिखित में से किन्हीं दो प्रश्नों का उत्तर दें—"
     },
     {
       "id": "patra_1",
@@ -413,9 +389,9 @@
       "chapter_name": "Letter Writing",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "विद्यालय द्वारा आयोजित शैक्षणिक यात्रा पर जाने की अनुमति देने के लिए पिता को एक पत्र संस्कृत में लिखें।",
-      "prashna": "विद्यालय द्वारा आयोजित शैक्षणिक यात्रा पर जाने की अनुमति देने के लिए पिता को एक पत्र संस्कृत में लिखें।",
-      "instructions": "अधोलिखित में से किन्हीं दो प्रश्नों का उत्तर दें।"
+      "question": "(i) विद्यालय द्वारा आयोजित शैक्षणिक यात्रा पर जाने की अनुमति देने के लिए पिता को एक पत्र संस्कृत में लिखें।",
+      "prashna": "(i) विद्यालय द्वारा आयोजित शैक्षणिक यात्रा पर जाने की अनुमति देने के लिए पिता को एक पत्र संस्कृत में लिखें।",
+      "instructions": "संस्कृते पत्रलेखनम् (08 अङ्का:). अधोलिखित में से किन्हीं दो प्रश्नों का उत्तर दें।"
     },
     {
       "id": "patra_2",
@@ -425,9 +401,9 @@
       "chapter_name": "Letter Writing",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "पाँच दिनों का रुग्णावकाश प्रदान करने के लिए प्रधानाध्यापक को एक आवेदन पत्र संस्कृत में लिखें।",
-      "prashna": "पाँच दिनों का रुग्णावकाश प्रदान करने के लिए प्रधानाध्यापक को एक आवेदन पत्र संस्कृत में लिखें।",
-      "instructions": "अधोलिखित में से किन्हीं दो प्रश्नों का उत्तर दें।"
+      "question": "(ii) पाँच दिनों का रुग्णावकाश प्रदान करने के लिए प्रधानाध्यापक को एक आवेदन पत्र संस्कृत में लिखें।",
+      "prashna": "(ii) पाँच दिनों का रुग्णावकाश प्रदान करने के लिए प्रधानाध्यापक को एक आवेदन पत्र संस्कृत में लिखें।",
+      "instructions": "संस्कृते पत्रलेखनम् (08 अङ्का:). अधोलिखित में से किन्हीं दो प्रश्नों का उत्तर दें।"
     },
     {
       "id": "patra_3",
@@ -437,9 +413,9 @@
       "chapter_name": "Letter Writing",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "विद्यालय में खेल प्रतियोगिता आयोजित करने हेतु प्रधानाचार्य को संस्कृत में एक पत्र लिखें।",
-      "prashna": "विद्यालय में खेल प्रतियोगिता आयोजित करने हेतु प्रधानाचार्य को संस्कृत में एक पत्र लिखें।",
-      "instructions": "अधोलिखित में से किन्हीं दो प्रश्नों का उत्तर दें।"
+      "question": "(iii) विद्यालय में खेल प्रतियोगिता आयोजित करने हेतु प्रधानाचार्य को संस्कृत में एक पत्र लिखें।",
+      "prashna": "(iii) विद्यालय में खेल प्रतियोगिता आयोजित करने हेतु प्रधानाचार्य को संस्कृत में एक पत्र लिखें।",
+      "instructions": "संस्कृते पत्रलेखनम् (08 अङ्का:). अधोलिखित में से किन्हीं दो प्रश्नों का उत्तर दें।"
     },
     {
       "id": "patra_4",
@@ -449,9 +425,9 @@
       "chapter_name": "Letter Writing",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "अपने जन्म दिन समारोह में सम्मिलित होने के लिए मित्रों को एक निमंत्रण पत्र संस्कृत में लिखें।",
-      "prashna": "अपने जन्म दिन समारोह में सम्मिलित होने के लिए मित्रों को एक निमंत्रण पत्र संस्कृत में लिखें।",
-      "instructions": "अधोलिखित में से किन्हीं दो प्रश्नों का उत्तर दें।"
+      "question": "(iv) अपने जन्म दिन समारोह में सम्मिलित होने के लिए मित्रों को एक निमंत्रण पत्र संस्कृत में लिखें।",
+      "prashna": "(iv) अपने जन्म दिन समारोह में सम्मिलित होने के लिए मित्रों को एक निमंत्रण पत्र संस्कृत में लिखें।",
+      "instructions": "संस्कृते पत्रलेखनम् (08 अङ्का:). अधोलिखित में से किन्हीं दो प्रश्नों का उत्तर दें।"
     }
   ],
   "2022": [
@@ -727,11 +703,11 @@
       "section": "Vyakaran",
       "chapter": "12",
       "chapter_name": "Letter Writing",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "अपने उत्तम परीक्षाफल का विवरण देते हुए पिताजी को संस्कृत में पत्र लिखें |",
-      "prashna": "अपने उत्तम परीक्षाफल का विवरण देते हुए पिताजी को संस्कृत में पत्र लिखें |",
-      "instructions": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर लिखें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 12. Letter Writing (पत्र-लेखनम्)",
+      "question": "ज्वरपीडित होने के कारण तीन दिनों के अवकाश हेतु प्रधानाध्यापक को एक आवेदन पत्र संस्कृत में लिखें।",
+      "prashna": "ज्वरपीडित होने के कारण तीन दिनों के अवकाश हेतु प्रधानाध्यापक को एक आवेदन पत्र संस्कृत में लिखें।",
+      "instructions": "संस्कृते पत्रलेखनम् (08 अंक), निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर लिखें :"
     },
     {
       "id": "patra_2",
@@ -739,11 +715,11 @@
       "section": "Vyakaran",
       "chapter": "12",
       "chapter_name": "Letter Writing",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "विद्यालय में वृक्षारोपण कार्यक्रम आयोजन हेतु प्रधानाध्यापक को संस्कृत में आवेदन पत्र लिखें |",
-      "prashna": "विद्यालय में वृक्षारोपण कार्यक्रम आयोजन हेतु प्रधानाध्यापक को संस्कृत में आवेदन पत्र लिखें |",
-      "instructions": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर लिखें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 12. Letter Writing (पत्र-लेखनम्)",
+      "question": "जीवन में अनुशासन के महत्त्व पर प्रकाश डालते हुए अपनी पुत्री को संस्कृत में पत्र लिखें।",
+      "prashna": "जीवन में अनुशासन के महत्त्व पर प्रकाश डालते हुए अपनी पुत्री को संस्कृत में पत्र लिखें।",
+      "instructions": "संस्कृते पत्रलेखनम् (08 अंक), निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर लिखें :"
     },
     {
       "id": "patra_3",
@@ -751,11 +727,11 @@
       "section": "Vyakaran",
       "chapter": "12",
       "chapter_name": "Letter Writing",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "जन्मदिवस की बधाई देते हुए अपने अनुज को संस्कृत में पत्र लिखें |",
-      "prashna": "जन्मदिवस की बधाई देते हुए अपने अनुज को संस्कृत में पत्र लिखें |",
-      "instructions": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर लिखें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 12. Letter Writing (पत्र-लेखनम्)",
+      "question": "ग्रीष्मावकाश में शैक्षणिक भ्रमण हेतु यात्रा व्यय के लिए 1,500 रुपये भेजने के लिए पिताजी को संस्कृत में पत्र लिखें।",
+      "prashna": "ग्रीष्मावकाश में शैक्षणिक भ्रमण हेतु यात्रा व्यय के लिए 1,500 रुपये भेजने के लिए पिताजी को संस्कृत में पत्र लिखें।",
+      "instructions": "संस्कृते पत्रलेखनम् (08 अंक), निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर लिखें :"
     },
     {
       "id": "patra_4",
@@ -763,11 +739,11 @@
       "section": "Vyakaran",
       "chapter": "12",
       "chapter_name": "Letter Writing",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "विद्यालय परित्याग प्रमाण पत्र निर्गत करने के लिए प्रधानाध्यापक को एक आवेदन पत्र संस्कृत में लिखें |",
-      "prashna": "विद्यालय परित्याग प्रमाण पत्र निर्गत करने के लिए प्रधानाध्यापक को एक आवेदन पत्र संस्कृत में लिखें |",
-      "instructions": "निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर लिखें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 12. Letter Writing (पत्र-लेखनम्)",
+      "question": "विद्यालय परित्याग प्रमाण पत्र निर्गत करने हेतु प्रधानाध्यापक को आवेदन पत्र संस्कृत में लिखें।",
+      "prashna": "विद्यालय परित्याग प्रमाण पत्र निर्गत करने हेतु प्रधानाध्यापक को आवेदन पत्र संस्कृत में लिखें।",
+      "instructions": "संस्कृते पत्रलेखनम् (08 अंक), निम्नलिखित में से किन्हीं दो प्रश्नों के उत्तर लिखें :"
     }
   ],
   "2026": [

@@ -67,96 +67,6 @@
       }
     }
   ],
-  "2014": [
-    {
-      "id": "obj_12",
-      "type": "objective",
-      "chapter": "7",
-      "chapter_name": "Control and Coordination",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "It maintains the balance of the body.",
-      "prashna": "शरीर का संतुलन बनाए रखता है।",
-      "options": {
-        "A": "Cerebellum",
-        "B": "Cranium",
-        "C": "Brain Stem",
-        "D": "Cerebrum"
-      },
-      "vikalpa": {
-        "A": "सेरीबेलम",
-        "B": "क्रेनियम",
-        "C": "मस्तिष्क स्टेम",
-        "D": "सेरीब्रभ"
-      }
-    },
-    {
-      "id": "obj_13",
-      "type": "objective",
-      "chapter": "7",
-      "chapter_name": "Control and Coordination",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The reason for physical changes occurring in adolescence is",
-      "prashna": "किशोरावस्था में होने वाले शारीरिक परिवर्तन का कारण है",
-      "options": {
-        "A": "Testosterone",
-        "B": "Estrogen",
-        "C": "Thyroxine",
-        "D": "Both (A) and (B)"
-      },
-      "vikalpa": {
-        "A": "टेस्टोस्टेरोन",
-        "B": "एस्ट्रोजेन",
-        "C": "थारॉक्सिन",
-        "D": "(A) और (B) दोनों"
-      }
-    },
-    {
-      "id": "obj_31",
-      "type": "objective",
-      "chapter": "7",
-      "chapter_name": "Control and Coordination",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The longest cell of the human body is",
-      "prashna": "मानव शरीर की सबसे लम्बी कोशिका है।",
-      "options": {
-        "A": "Bone cell",
-        "B": "Muscle cell",
-        "C": "Neuron",
-        "D": "Master cell"
-      },
-      "vikalpa": {
-        "A": "अस्थि कोशिका",
-        "B": "पेशी कोशिका",
-        "C": "न्यूरॉन",
-        "D": "मास्टर सेल"
-      }
-    },
-    {
-      "id": "obj_33",
-      "type": "objective",
-      "chapter": "7",
-      "chapter_name": "Control and Coordination",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is not a plant hormone?",
-      "prashna": "निम्नांकित में कौन पादप हॉर्मोन नहीं है?",
-      "options": {
-        "A": "Ethylene",
-        "B": "Cytokinin",
-        "C": "Auxin",
-        "D": "Oxytocin"
-      },
-      "vikalpa": {
-        "A": "एथिलिन",
-        "B": "साइटोकाइनीन",
-        "C": "आक्सिन",
-        "D": "आक्सीटोसीन"
-      }
-    }
-  ],
   "2015": [
     {
       "id": "obj_19",
@@ -1022,15 +932,15 @@
       "question": "The average weight of the human brain is",
       "prashna": "मानव मस्तिष्क का औसत भार है",
       "options": {
-        "A": "$1\text{ kg}$",
-        "B": "$2\text{ kg}$",
-        "C": "$1.4\text{ kg}$",
+        "A": "$1\\text{ kg}$",
+        "B": "$2\\text{ kg}$",
+        "C": "$1.4\\text{ kg}$",
         "D": "None of these"
       },
       "vikalpa": {
-        "A": "$1\text{ kg}$",
-        "B": "$2\text{ kg}$",
-        "C": "$1.4\text{ kg}$",
+        "A": "$1\\text{ kg}$",
+        "B": "$2\\text{ kg}$",
+        "C": "$1.4\\text{ kg}$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -1687,7 +1597,7 @@
       "type": "objective",
       "chapter": "7",
       "chapter_name": "Control and Coordination",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Control and Coordination",
       "question": "We can get iodine in adequate quantity from which of the following ?",
       "prashna": "हमें किससे उचित मात्रा में आयोडीन प्राप्त हो सकता है ?",

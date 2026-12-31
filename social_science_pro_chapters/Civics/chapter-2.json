@@ -375,7 +375,7 @@
       "confidence": 0.95,
       "raw_choice": "",
       "question": "Who is the head of the village kutchery?",
-      "prashna": "ग्राम कचहरी का प्रधान होता है?",
+      "prashna": "ग्राम कचहरी का प्रधान कौन होता है?",
       "options": {
         "A": "Panch",
         "B": "Sarpanch",
@@ -888,6 +888,29 @@
       }
     },
     {
+      "id": "obj_24",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "2",
+      "chapter_name": "Federalism (Working of Power Sharing)",
+      "confidence": 0.72,
+      "raw_choice": "Civics - 2. Federalism (Working of Power Sharing) (सत्ता में साझेदारी की कार्यप्रणाली (संघवाद))",
+      "question": "Cases settled in Gram Kachahari are",
+      "prashna": "ग्राम कचहरी में मुकदमे सुलझाए जाते हैं",
+      "options": {
+        "A": "Civil cases",
+        "B": "Criminal cases",
+        "C": "(A) and (B) both",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "दीवानी मामले",
+        "B": "फौजदारी मामले",
+        "C": "(A) और (B) दोनों",
+        "D": "इनमें से कोई नहीं"
+      }
+    },
+    {
       "id": "short_10",
       "type": "short_answer",
       "section": "Civics",
@@ -1196,6 +1219,29 @@
         "B": "नगर-निगम के आय स्रोत",
         "C": "राज्य के नीति निदेशक तत्व",
         "D": "मौलिक अधिकार"
+      }
+    },
+    {
+      "id": "obj_53",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "2",
+      "chapter_name": "Federalism (Working of Power Sharing)",
+      "confidence": 0.55,
+      "raw_choice": "Civics - 2. Federalism (Working of Power Sharing) (सत्ता में साझेदारी की कार्यप्रणाली (संघवाद))",
+      "question": "When was the West Indies Federation established?",
+      "prashna": "वेस्ट इंडिज संघ की स्थापना कब हुई ?",
+      "options": {
+        "A": "1950",
+        "B": "1958",
+        "C": "1973",
+        "D": "1999"
+      },
+      "vikalpa": {
+        "A": "$1950$",
+        "B": "$1958$",
+        "C": "$1973$",
+        "D": "$1999$"
       }
     },
     {
@@ -1755,22 +1801,23 @@
       "section": "Civics",
       "chapter": "2",
       "chapter_name": "Federalism (Working of Power Sharing)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "73rd Constitutional Amendment is related to which of following?",
-      "prashna": "73 वां संवैधानिक संशोधन निम्न में से किससे संबंधित है?",
+      "confidence": 0.94,
+      "raw_choice": "Civics - 2. Federalism (Working of Power Sharing) (सत्ता में साझेदारी की कार्यप्रणाली (संघवाद))",
+      "question": "Which of the following is not a characteristic of the Indian Federal system ?",
+      "prashna": "निम्न में से क्या भारतीय संघीय व्यवस्था की विशेषता नहीं है ?",
       "options": {
-        "A": "Panchayati Raj",
-        "B": "Municipality",
-        "C": "Supreme Court",
-        "D": "Election of President"
+        "A": "Dual government",
+        "B": "Independent judiciary",
+        "C": "Written constitution",
+        "D": "Dual citizenship"
       },
       "vikalpa": {
-        "A": "पंचायती राज",
-        "B": "नगरपालिका",
-        "C": "सर्वोच्च न्यायालय",
-        "D": "राष्ट्रपति चुनाव"
-      }
+        "A": "दोहरी सरकार",
+        "B": "स्वतंत्र न्यायपालिका",
+        "C": "लिखित संविधान",
+        "D": "दोहरी नागरिकता"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
       "id": "obj_67",
@@ -1778,22 +1825,23 @@
       "section": "Civics",
       "chapter": "2",
       "chapter_name": "Federalism (Working of Power Sharing)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Under whose Chairmanship was the State Reorganization Commission formed in 1953?",
-      "prashna": "राज्य पुनर्गठन आयोग, 1953 का गठन किसकी अध्यक्षता में हुआ?",
+      "confidence": 0.73,
+      "raw_choice": "Civics - 2. Federalism (Working of Power Sharing) (सत्ता में साझेदारी की कार्यप्रणाली (संघवाद))",
+      "question": "In which article of the Directive Principles of State Policy has local self-government been given a place ?",
+      "prashna": "स्थानीय स्वशासन को राज्य के नीति निदेशक सिद्धांतों के किस अनुच्छेद में स्थान दिया गया है ?",
       "options": {
-        "A": "Fazal Ali",
-        "B": "Sardar Vallabhbhai Patel",
-        "C": "Morarji Desai",
-        "D": "Lal Bahadur Shastri"
+        "A": "Article 31",
+        "B": "Article 35",
+        "C": "Article 40",
+        "D": "Article 51"
       },
       "vikalpa": {
-        "A": "फ़जल अली",
-        "B": "सरदार वल्लभभाई पटेल",
-        "C": "मोरारजी देसाई",
-        "D": "लाल बहादुर शास्त्री"
-      }
+        "A": "अनुच्छेद 31",
+        "B": "अनुच्छेद 35",
+        "C": "अनुच्छेद 40",
+        "D": "अनुच्छेद 51"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
       "id": "obj_68",
@@ -1802,21 +1850,22 @@
       "chapter": "2",
       "chapter_name": "Federalism (Working of Power Sharing)",
       "confidence": 0.95,
-      "raw_choice": "",
-      "question": "In which of the following cities has municipal corporation been already established?",
-      "prashna": "निम्न में से किस शहर में नगर-निगम की स्थापना हो चुकी है?",
+      "raw_choice": "Civics - 2. Federalism (Working of Power Sharing) (सत्ता में साझेदारी की कार्यप्रणाली (संघवाद))",
+      "question": "How much majority is required to pass a no-confidence motion against Mukhiya ?",
+      "prashna": "मुखिया के विरुद्ध अविश्वास प्रस्ताव पारित करने के लिए कितने बहुमत की आवश्यकता होती है ?",
       "options": {
-        "A": "Bhagalpur",
-        "B": "Gopalganj",
-        "C": "Sitamarhi",
-        "D": "Rohtas"
+        "A": "One-fourth",
+        "B": "One-third",
+        "C": "Two-third",
+        "D": "None of these"
       },
       "vikalpa": {
-        "A": "भागलपुर",
-        "B": "गोपालगंज",
-        "C": "सीतामढ़ी",
-        "D": "रोहतास"
-      }
+        "A": "एक-चौथाई",
+        "B": "एक-तिहाई",
+        "C": "दो-तिहाई",
+        "D": "इनमें से कोई नहीं"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
       "id": "obj_69",
@@ -1824,91 +1873,47 @@
       "section": "Civics",
       "chapter": "2",
       "chapter_name": "Federalism (Working of Power Sharing)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following does not have a federal system of government?",
-      "prashna": "निम्नलिखित में से कहाँ संघीय सरकार प्रणाली नहीं है?",
+      "confidence": 0.97,
+      "raw_choice": "Civics - 2. Federalism (Working of Power Sharing) (सत्ता में साझेदारी की कार्यप्रणाली (संघवाद))",
+      "question": "How many maximum wards may a municipal corporation have in Bihar ?",
+      "prashna": "बिहार में एक नगर निगम में अधिकतम कितने वार्ड हो सकते हैं ?",
       "options": {
-        "A": "India",
-        "B": "China",
-        "C": "Spain",
-        "D": "United States of America"
+        "A": "37",
+        "B": "51",
+        "C": "72",
+        "D": "75"
       },
       "vikalpa": {
-        "A": "भारत",
-        "B": "चीन",
-        "C": "स्पेन",
-        "D": "संयुक्त राज्य अमेरिका"
-      }
+        "A": "37",
+        "B": "51",
+        "C": "72",
+        "D": "75"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "obj_70",
+      "id": "obj_71",
       "type": "objective",
       "section": "Civics",
       "chapter": "2",
       "chapter_name": "Federalism (Working of Power Sharing)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following subjects has been placed in the State List?",
-      "prashna": "निम्न में से किस विषय को राज्य सूची में रखा गया है?",
+      "confidence": 0.99,
+      "raw_choice": "Civics - 2. Federalism (Working of Power Sharing) (सत्ता में साझेदारी की कार्यप्रणाली (संघवाद))",
+      "question": "Which is the Committee related to Panchayati Raj system ?",
+      "prashna": "पंचायती राज व्यवस्था से संबंधित समिति कौन है ?",
       "options": {
-        "A": "Agriculture",
-        "B": "Police",
-        "C": "Irrigation",
-        "D": "All of these"
+        "A": "Ashok Mehta Committee",
+        "B": "Balwant Rai Mehta Committee",
+        "C": "Both (A) and (B)",
+        "D": "Tendulkar Committee"
       },
       "vikalpa": {
-        "A": "कृषि",
-        "B": "पुलिस",
-        "C": "सिंचाई",
-        "D": "इनमें से सभी"
-      }
-    },
-    {
-      "id": "obj_73",
-      "type": "objective",
-      "section": "Civics",
-      "chapter": "2",
-      "chapter_name": "Federalism (Working of Power Sharing)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Who appoints the Governor?",
-      "prashna": "राज्यपाल की नियुक्ति कौन करता है?",
-      "options": {
-        "A": "Prime Minister",
-        "B": "President",
-        "C": "Chief Minister",
-        "D": "Chief Justice"
+        "A": "अशोक मेहता समिति",
+        "B": "बलवंत राय मेहता समिति",
+        "C": "(A) और (B) दोनों",
+        "D": "तेंदुलकर समिति"
       },
-      "vikalpa": {
-        "A": "प्रधानमंत्री",
-        "B": "राष्ट्रपति",
-        "C": "मुख्यमंत्री",
-        "D": "मुख्य न्यायाधीश"
-      }
-    },
-    {
-      "id": "obj_75",
-      "type": "objective",
-      "section": "Civics",
-      "chapter": "2",
-      "chapter_name": "Federalism (Working of Power Sharing)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "In case of dissolution of Panchayati Raj institutions, at what time interval is it mandatory to hold elections?",
-      "prashna": "पंचायती राज संस्थाओं के विघटन की स्थिति में कितने समय अंतराल में चुनाव करवाना अनिवार्य है?",
-      "options": {
-        "A": "2 months",
-        "B": "6 months",
-        "C": "1 year",
-        "D": "1 month"
-      },
-      "vikalpa": {
-        "A": "2 माह",
-        "B": "6 माह",
-        "C": "1 वर्ष",
-        "D": "1 माह"
-      }
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
       "id": "obj_76",
@@ -1916,79 +1921,59 @@
       "section": "Civics",
       "chapter": "2",
       "chapter_name": "Federalism (Working of Power Sharing)",
-      "confidence": 0.68,
+      "confidence": 0.99,
       "raw_choice": "Civics - 2. Federalism (Working of Power Sharing) (सत्ता में साझेदारी की कार्यप्रणाली (संघवाद))",
-      "question": "Meghalaya was formed from which state?",
-      "prashna": "किस राज्य को काटकर मेघालय राज्य का गठन किया गया?",
+      "question": "Who among the following is considered the first citizen of the city ?",
+      "prashna": "निम्न में किसे नगर का प्रथम नागरिक माना जाता है ?",
       "options": {
-        "A": "Tripura",
-        "B": "Assam",
-        "C": "Nagaland",
-        "D": "Arunachal Pradesh"
+        "A": "Mukhiya",
+        "B": "Sarpanch",
+        "C": "Mayor",
+        "D": "Panchayat Secretary"
       },
       "vikalpa": {
-        "A": "त्रिपुरा",
-        "B": "असम",
-        "C": "नागालैण्ड",
-        "D": "अरुणाचल प्रदेश"
-      }
+        "A": "मुखिया",
+        "B": "सरपंच",
+        "C": "महापौर",
+        "D": "पंचायत सचिव"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "obj_77",
+      "id": "obj_80",
       "type": "objective",
       "section": "Civics",
       "chapter": "2",
       "chapter_name": "Federalism (Working of Power Sharing)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Who is the head of the village court?",
-      "prashna": "ग्राम कचहरी का प्रधान कौन होता है?",
-      "options": {
-        "A": "Sarpanch",
-        "B": "District Magistrate",
-        "C": "Nyaya Mitra",
-        "D": "Mukhiya"
-      },
-      "vikalpa": {
-        "A": "सरपंच",
-        "B": "जिला मजिस्ट्रेट",
-        "C": "न्याय मित्र",
-        "D": "मुखिया"
-      }
-    },
-    {
-      "id": "obj_78",
-      "type": "objective",
-      "section": "Civics",
-      "chapter": "2",
-      "chapter_name": "Federalism (Working of Power Sharing)",
-      "confidence": 0.61,
+      "confidence": 0.99,
       "raw_choice": "Civics - 2. Federalism (Working of Power Sharing) (सत्ता में साझेदारी की कार्यप्रणाली (संघवाद))",
-      "question": "Which of the following countries has a Unitary Government system?",
-      "prashna": "निम्न में से किस देश में एकात्मक शासन व्यवस्था है?",
+      "question": "Which of the following is related to the 11th Schedule of the Constitution ?",
+      "prashna": "संविधान की ग्यारहवीं (11 वीं) अनुसूची का संबंध किससे है ?",
       "options": {
-        "A": "Great Britain",
-        "B": "France",
-        "C": "China",
-        "D": "All of these"
+        "A": "Municipality",
+        "B": "Gram Panchayat",
+        "C": "Emergency",
+        "D": "Fundamental Right"
       },
       "vikalpa": {
-        "A": "ग्रेट ब्रिटेन",
-        "B": "फ्रांस",
-        "C": "चीन",
-        "D": "इनमें से सभी"
-      }
+        "A": "नगरपालिका",
+        "B": "ग्राम पंचायत",
+        "C": "आपातकाल",
+        "D": "मौलिक अधिकार"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "short_7",
+      "id": "short_10",
       "type": "short_answer",
       "section": "Civics",
       "chapter": "2",
       "chapter_name": "Federalism (Working of Power Sharing)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is the main function of State Finance Commission?",
-      "prashna": "राज्य वित्त आयोग का प्रमुख कार्य क्या है?"
+      "confidence": 0.74,
+      "raw_choice": "Civics - 2. Federalism (Working of Power Sharing) (सत्ता में साझेदारी की कार्यप्रणाली (संघवाद))",
+      "question": "What type of governance system is found in India ?",
+      "prashna": "भारत में किस प्रकार की शासन प्रणाली पाई जाती है ?",
+      "instructions": "Question Nos. 9 to 12 are Short Answer Type. Answer any 2 questions. Each question carries 2 marks."
     },
     {
       "id": "long_3",
@@ -1996,13 +1981,38 @@
       "section": "Civics",
       "chapter": "2",
       "chapter_name": "Federalism (Working of Power Sharing)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Explain the main organs of Municipal Corporation.",
-      "prashna": "नगर-निगम के प्रमुख अंगों का वर्णन करें।"
+      "confidence": 0.93,
+      "raw_choice": "Civics - 2. Federalism (Working of Power Sharing) (सत्ता में साझेदारी की कार्यप्रणाली (संघवाद))",
+      "question": "Discuss on the role of women in Bihar Panchayati Raj system.",
+      "prashna": "बिहार पंचायती राज व्यवस्था में महिलाओं की भूमिका पर चर्चा करें।",
+      "instructions": "Question Nos. 13 and 14 are Long Answer Type. Answer any one of them. Each question carries 4 marks."
     }
   ],
   "2026": [
+    {
+      "id": "obj_34",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "2",
+      "chapter_name": "Federalism (Working of Power Sharing)",
+      "confidence": 0.58,
+      "raw_choice": "Civics - 2. Federalism (Working of Power Sharing) (सत्ता में साझेदारी की कार्यप्रणाली (संघवाद))",
+      "question": "In which Schedule of the Constitution of India have 22 scheduled languages been given place ?",
+      "prashna": "भारतीय संविधान की किस अनुसूची में 22 अनुसूचित भाषाओं को स्थान दिया गया है ?",
+      "options": {
+        "A": "Seventh Schedule",
+        "B": "Eighth Schedule",
+        "C": "Eleventh Schedule",
+        "D": "Twelfth Schedule"
+      },
+      "vikalpa": {
+        "A": "सातवीं अनुसूची",
+        "B": "आठवीं अनुसूची",
+        "C": "ग्यारहवीं अनुसूची",
+        "D": "बारहवीं अनुसूची"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
     {
       "id": "obj_35",
       "type": "objective",

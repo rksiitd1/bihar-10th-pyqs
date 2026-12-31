@@ -628,6 +628,29 @@
       }
     },
     {
+      "id": "obj_37",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "4",
+      "chapter_name": "Our Financial Institutions",
+      "confidence": 0.75,
+      "raw_choice": "Economics - 4. Our Financial Institutions (हमारी वित्तीय संस्थाएँ)",
+      "question": "Which of the following institution is authorized to issue currency in India?",
+      "prashna": "निम्नलिखित में से कौन-सा संस्थान भारत में मुद्रा जारी करने के लिए अधिकृत है?",
+      "options": {
+        "A": "Reserve Bank of India",
+        "B": "State Bank of India",
+        "C": "Parliament",
+        "D": "President"
+      },
+      "vikalpa": {
+        "A": "रिजर्व बैंक ऑफ इण्डिया",
+        "B": "स्टेट बैंक ऑफ इण्डिया",
+        "C": "संसद",
+        "D": "राष्ट्रपति"
+      }
+    },
+    {
       "id": "obj_46",
       "type": "objective",
       "section": "Economics",
@@ -676,6 +699,29 @@
   ],
   "2022": [
     {
+      "id": "obj_2",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "4",
+      "chapter_name": "Our Financial Institutions",
+      "confidence": 0.61,
+      "raw_choice": "Economics - 4. Our Financial Institutions (हमारी वित्तीय संस्थाएँ)",
+      "question": "Who issues one rupee note in India?",
+      "prashna": "भारत में एक रुपया का नोट कौन जारी करता है?",
+      "options": {
+        "A": "Reserve Bank of India",
+        "B": "Central Bank of India",
+        "C": "Finance Department",
+        "D": "State Bank of India"
+      },
+      "vikalpa": {
+        "A": "भारतीय रिजर्व बैंक",
+        "B": "सेन्ट्रल बैंक ऑफ इण्डिया",
+        "C": "वित्त विभाग",
+        "D": "स्टेट बैंक ऑफ इण्डिया"
+      }
+    },
+    {
       "id": "short_13",
       "type": "short_answer",
       "section": "Economics",
@@ -718,6 +764,29 @@
         "B": "अमर्त्य सेन",
         "C": "बिमल जलान",
         "D": "सी. रंगराजन"
+      }
+    },
+    {
+      "id": "obj_25",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "4",
+      "chapter_name": "Our Financial Institutions",
+      "confidence": 0.62,
+      "raw_choice": "Economics - 4. Our Financial Institutions (हमारी वित्तीय संस्थाएँ)",
+      "question": "When was the Cooperative Credit Societies Act passed?",
+      "prashna": "सहकारिता साख समिति कानून कब पारित हुआ ?",
+      "options": {
+        "A": "1902",
+        "B": "1904",
+        "C": "1910",
+        "D": "1919"
+      },
+      "vikalpa": {
+        "A": "1902",
+        "B": "1904",
+        "C": "1910",
+        "D": "1919"
       }
     },
     {
@@ -1081,27 +1150,100 @@
       }
     },
     {
-      "id": "obj_44",
+      "id": "obj_26",
       "type": "objective",
       "section": "Economics",
       "chapter": "4",
       "chapter_name": "Our Financial Institutions",
-      "confidence": 0.61,
+      "confidence": 0.9,
       "raw_choice": "Economics - 4. Our Financial Institutions (हमारी वित्तीय संस्थाएँ)",
-      "question": "Which of the following provides long term loans?",
-      "prashna": "निम्न में कौन दीर्घकालीन ऋण प्रदान करता है?",
+      "question": "Which of the following is the oldest bank ?",
+      "prashna": "निम्न में से सबसे पुराना बैंक कौन-सा है ?",
       "options": {
-        "A": "Primary Agricultural Credit Society",
-        "B": "Land Development Bank",
-        "C": "Commercial Bank",
+        "A": "Indian Bank",
+        "B": "Punjab National Bank",
+        "C": "Bank of India",
+        "D": "State Bank of India"
+      },
+      "vikalpa": {
+        "A": "इंडियन बैंक",
+        "B": "पंजाब नेशनल बैंक",
+        "C": "बैंक ऑफ इण्डिया",
+        "D": "स्टेट बैंक ऑफ इण्डिया"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_48",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "4",
+      "chapter_name": "Our Financial Institutions",
+      "confidence": 0.97,
+      "raw_choice": "Economics - 4. Our Financial Institutions (हमारी वित्तीय संस्थाएँ)",
+      "question": "When was Regional Rural Bank established ?",
+      "prashna": "क्षेत्रीय ग्रामीण बैंक की स्थापना कब हुई थी ?",
+      "options": {
+        "A": "August 1952",
+        "B": "July 1982",
+        "C": "October 1975",
+        "D": "April 1980"
+      },
+      "vikalpa": {
+        "A": "अगस्त 1952",
+        "B": "जुलाई 1982",
+        "C": "अक्टूबर 1975",
+        "D": "अप्रैल 1980"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_64",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "4",
+      "chapter_name": "Our Financial Institutions",
+      "confidence": 0.93,
+      "raw_choice": "Economics - 4. Our Financial Institutions (हमारी वित्तीय संस्थाएँ)",
+      "question": "What is the number of public sector commercial banks operating in India ?",
+      "prashna": "भारत में कार्यरत सार्वजनिक क्षेत्र के वाणिज्यिक बैंकों की संख्या क्या है ?",
+      "options": {
+        "A": "19",
+        "B": "12",
+        "C": "15",
+        "D": "20"
+      },
+      "vikalpa": {
+        "A": "19",
+        "B": "12",
+        "C": "15",
+        "D": "20"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_65",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "4",
+      "chapter_name": "Our Financial Institutions",
+      "confidence": 0.63,
+      "raw_choice": "Economics - 4. Our Financial Institutions (हमारी वित्तीय संस्थाएँ)",
+      "question": "Dalal street is related to which of the following ?",
+      "prashna": "दलाल स्ट्रीट निम्न में से किससे संबंधित है ?",
+      "options": {
+        "A": "Oil refinery",
+        "B": "Milk production",
+        "C": "Capital market",
         "D": "None of these"
       },
       "vikalpa": {
-        "A": "प्राथमिक कृषि साख समिति",
-        "B": "भूमि विकास बैंक",
-        "C": "वाणिज्यिक बैंक",
+        "A": "तेल परिशोधन",
+        "B": "दुग्ध उत्पादन",
+        "C": "पूँजी बाजार",
         "D": "इनमें से कोई नहीं"
-      }
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     }
   ],
   "2026": [

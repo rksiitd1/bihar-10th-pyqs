@@ -93,47 +93,35 @@
   ],
   "2014": [
     {
-      "id": "obj_2",
-      "type": "objective",
+      "id": "short_4",
+      "type": "short_answer",
       "chapter": "14",
       "chapter_name": "Sources of Energy",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Diesel is used in",
-      "prashna": "डीजल का उपयोग होता है।",
-      "options": {
-        "A": "In heavy vehicles",
-        "B": "In railway engines",
-        "C": "In power generation",
-        "D": "In all of these"
-      },
-      "vikalpa": {
-        "A": "भारी वाहनों में",
-        "B": "रेल के इंजनों में",
-        "C": "विद्युत उत्पादन में",
-        "D": "इन सभी में"
-      }
+      "confidence": 1.0,
+      "raw_choice": "14. Sources of Energy (ऊर्जा के स्रोत)",
+      "question": "What is the main component of biogas?",
+      "prashna": "बायोगैस का मुख्य घटक क्या है ?"
     },
     {
-      "id": "obj_3",
+      "id": "obj_5",
       "type": "objective",
       "chapter": "14",
       "chapter_name": "Sources of Energy",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Solar cells convert solar energy into",
-      "prashna": "सौर सेल सौर ऊर्जा को रूपान्तरित करते है",
+      "confidence": 1.0,
+      "raw_choice": "14. Sources of Energy (ऊर्जा के स्रोत)",
+      "question": "The real source of energy of fossil fuel is-",
+      "prashna": "जीवाश्म ईंधन की ऊर्जा का वास्तविक स्रोत है-",
       "options": {
-        "A": "Light energy",
-        "B": "Kinetic energy",
-        "C": "Heat energy",
-        "D": "Electrical energy"
+        "A": "Nuclear fusion",
+        "B": "Moon",
+        "C": "Sun",
+        "D": "None of these"
       },
       "vikalpa": {
-        "A": "प्रकाश ऊर्जा में",
-        "B": "गतिज ऊर्जा में",
-        "C": "ताप ऊर्जा में",
-        "D": "विद्युत ऊर्जा में"
+        "A": "नाभिकीय संलयन",
+        "B": "चन्द्रमा",
+        "C": "सूर्य",
+        "D": "इनमें से कोई नहीं"
       }
     },
     {
@@ -141,8 +129,18 @@
       "type": "short_answer",
       "chapter": "14",
       "chapter_name": "Sources of Energy",
-      "confidence": 0.95,
-      "raw_choice": "",
+      "confidence": 0.57,
+      "raw_choice": "14. Sources of Energy (ऊर्जा के स्रोत)",
+      "question": "By which process is energy produced from fuel?",
+      "prashna": "ईंधन से ऊर्जा को किस प्रक्रिया द्वारा उत्पन्न किया जाता है?"
+    },
+    {
+      "id": "short_9",
+      "type": "short_answer",
+      "chapter": "14",
+      "chapter_name": "Sources of Energy",
+      "confidence": 0.99,
+      "raw_choice": "14. Sources of Energy (ऊर्जा के स्रोत)",
       "question": "What are fossil fuels? Write with examples.",
       "prashna": "जीवाश्म ईंधन क्या हैं? उदाहरण सहित लिखें।"
     },
@@ -151,9 +149,9 @@
       "type": "objective",
       "chapter": "14",
       "chapter_name": "Sources of Energy",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is not an example of a biomass energy source?",
+      "confidence": 1.0,
+      "raw_choice": "14. Sources of Energy (ऊर्जा के स्रोत)",
+      "question": "Which of the following is not an example of biomass energy source?",
       "prashna": "जीव द्रव्यमान ऊर्जा स्रोत का उदाहरण निम्नलिखित में कौन नहीं है?",
       "options": {
         "A": "Petroleum",
@@ -173,10 +171,10 @@
       "type": "objective",
       "chapter": "14",
       "chapter_name": "Sources of Energy",
-      "confidence": 0.95,
-      "raw_choice": "",
+      "confidence": 1.0,
+      "raw_choice": "14. Sources of Energy (ऊर्जा के स्रोत)",
       "question": "What should be the minimum speed of wind in a wind electric generator?",
-      "prashna": "पवन विद्युत जनित्र में पवन की चाल कम-से-कम कितनी होनी चाहिए?",
+      "prashna": "पवन विद्युत जनित्र में पवन की चाल कम से कम कितनी होनी चाहिए?",
       "options": {
         "A": "15 km/h",
         "B": "150 km/h",
@@ -195,10 +193,10 @@
       "type": "objective",
       "chapter": "14",
       "chapter_name": "Sources of Energy",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The main source of energy on Earth in nature is",
-      "prashna": "प्रकृति में पृथ्वी पर ऊर्जा का मुख्य स्रोत है",
+      "confidence": 0.82,
+      "raw_choice": "14. Sources of Energy (ऊर्जा के स्रोत)",
+      "question": "In nature, the main source of energy on earth is-",
+      "prashna": "प्रकृति में पृथ्वी पर ऊर्जा का मुख्य स्रोत है-",
       "options": {
         "A": "Coal",
         "B": "Sun",
@@ -555,7 +553,7 @@
       "type": "objective",
       "chapter": "14",
       "chapter_name": "Sources of Energy",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Sources of Energy",
       "question": "Ultimate source of energy for all living organisms is",
       "prashna": "सभी जीव-जन्तुओं के लिए ऊर्जा का अंतिम स्रोत है",
@@ -1242,16 +1240,16 @@
       "question": "What should be the minimum speed of wind in a wind electric generator?",
       "prashna": "पवन विद्युत जनित्र में पवन की चाल कम-से-कम कितनी होनी चाहिए ?",
       "options": {
-        "A": "$1500\text{ km/h}$",
-        "B": "$150\text{ km/h}$",
-        "C": "$15\text{ km/h}$",
-        "D": "$1.5\text{ km/h}$"
+        "A": "$1500\\text{ km/h}$",
+        "B": "$150\\text{ km/h}$",
+        "C": "$15\\text{ km/h}$",
+        "D": "$1.5\\text{ km/h}$"
       },
       "vikalpa": {
-        "A": "$1500\text{ किमी/घंटा}$",
-        "B": "$150\text{ किमी/घंटा}$",
-        "C": "$15\text{ किमी/घंटा}$",
-        "D": "$1.5\text{ किमी/घंटा}$"
+        "A": "$1500\\text{ किमी/घंटा}$",
+        "B": "$150\\text{ किमी/घंटा}$",
+        "C": "$15\\text{ किमी/घंटा}$",
+        "D": "$1.5\\text{ किमी/घंटा}$"
       }
     },
     {

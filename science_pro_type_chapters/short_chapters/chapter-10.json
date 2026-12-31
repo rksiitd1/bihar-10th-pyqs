@@ -41,40 +41,70 @@
       "type": "short_answer",
       "chapter": "10",
       "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Where should an object be placed in a convex lens to get a virtual and magnified image? Explain with a diagram.",
-      "prashna": "उत्तर लेंस में वस्तु का आभासी एवं आवर्धित प्रतिबिंब हेतु वस्तु की स्थिति कहाँ होनी चाहिए? सचित्र बताएँ।"
+      "confidence": 0.99,
+      "raw_choice": "10. Light – Reflection and Refraction (प्रकाश – परावर्तन तथा अपवर्तन)",
+      "question": "In which lens are both real and virtual images formed?",
+      "prashna": "कौन-से लेंस में वास्तविक और आभासी दोनों प्रकार का प्रतिबिम्ब बनता है ?"
     },
     {
-      "id": "short_2",
+      "id": "short_5",
       "type": "short_answer",
       "chapter": "10",
       "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Why does a coin kept in water appear raised?",
-      "prashna": "पानी में रखा सिक्का उठा हुआ दिखता है। क्यों?"
+      "confidence": 0.93,
+      "raw_choice": "10. Light – Reflection and Refraction (प्रकाश – परावर्तन तथा अपवर्तन)",
+      "question": "The power of a lens is $+5D$. What type of lens is this?",
+      "prashna": "एक लेंस की क्षमता $+5D$ है। यह किस प्रकार का लेंस है ?"
+    },
+    {
+      "id": "short_6",
+      "type": "short_answer",
+      "chapter": "10",
+      "chapter_name": "Light – Reflection and Refraction",
+      "confidence": 0.99,
+      "raw_choice": "10. Light – Reflection and Refraction (प्रकाश – परावर्तन तथा अपवर्तन)",
+      "question": "Where should the object be placed for a convex lens to form a virtual and magnified image?",
+      "prashna": "किसी उत्तल लेंस द्वारा वस्तु का आभासी एवं आवर्धित प्रतिबिम्ब बनाने हेतु वस्तु की स्थिति कहाँ होना चाहिये ?"
     },
     {
       "id": "short_1",
       "type": "short_answer",
       "chapter": "10",
       "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What do you understand by lateral displacement?",
-      "prashna": "पाश्विक विस्थापन से आप क्या समझते हैं ?"
+      "confidence": 1.0,
+      "raw_choice": "10. Light – Reflection and Refraction (प्रकाश – परावर्तन तथा अपवर्तन)",
+      "question": "At what position should an object be placed in front of a concave mirror so that the image is of the same size?",
+      "prashna": "अवतल दर्पण के सामने वस्तु को कहाँ रखने पर प्रतिबिम्ब समान साइज़ का बनेगा?"
     },
     {
       "id": "short_3",
       "type": "short_answer",
       "chapter": "10",
       "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "How will you identify a convex lens, a concave lens, and a circular glass slab by touching their surfaces?",
-      "prashna": "दिए गए उत्तल लेंस, अवतल लेंस एवं काँच की एक वृत्ताकार पट्टिका के सतहों को छुए बिना उनकी पहचान कैसे करेंगे ?"
+      "confidence": 0.98,
+      "raw_choice": "10. Light – Reflection and Refraction (प्रकाश – परावर्तन तथा अपवर्तन)",
+      "question": "Which lens is also known as a convergent lens?",
+      "prashna": "किस लेंस को अभिसारी लेंस भी कहते हैं?"
+    },
+    {
+      "id": "short_6",
+      "type": "short_answer",
+      "chapter": "10",
+      "chapter_name": "Light – Reflection and Refraction",
+      "confidence": 0.91,
+      "raw_choice": "10. Light – Reflection and Refraction (प्रकाश – परावर्तन तथा अपवर्तन)",
+      "question": "What do you understand by lateral displacement?",
+      "prashna": "पाश्विक विस्थापन से आप क्या समझते हैं?"
+    },
+    {
+      "id": "short_8",
+      "type": "short_answer",
+      "chapter": "10",
+      "chapter_name": "Light – Reflection and Refraction",
+      "confidence": 0.98,
+      "raw_choice": "10. Light – Reflection and Refraction (प्रकाश – परावर्तन तथा अपवर्तन)",
+      "question": "How will you identify a given convex lens, concave lens and a circular glass plate without touching their surfaces?",
+      "prashna": "दिए गये उत्तल लेंस, अवतल लेंस एवं काँच की एक वृत्ताकार पट्टिका के सतहों को छुए बिना उनकी पहचान कैसे करेंगे?"
     }
   ],
   "2015": [
@@ -299,8 +329,8 @@
       "chapter_name": "Light – Reflection and Refraction",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "An object $5.0\text{ cm}$ in length is placed at a distance of $20\text{ cm}$ in front of a convex mirror of radius of curvature $30\text{ cm}$. Find the position of the image, its nature and size.",
-      "prashna": "$5.0\text{ cm}$ लंबाई का कोई बिंब $30\text{ cm}$ वक्रता त्रिज्या के किसी उत्तल दर्पण के सामने $20\text{ cm}$ दूरी पर रखा गया है। प्रतिबिंब की स्थिति, प्रकृति और साइज ज्ञात कीजिए।"
+      "question": "An object $5.0\\text{ cm}$ in length is placed at a distance of $20\\text{ cm}$ in front of a convex mirror of radius of curvature $30\\text{ cm}$. Find the position of the image, its nature and size.",
+      "prashna": "$5.0\\text{ cm}$ लंबाई का कोई बिंब $30\\text{ cm}$ वक्रता त्रिज्या के किसी उत्तल दर्पण के सामने $20\\text{ cm}$ दूरी पर रखा गया है। प्रतिबिंब की स्थिति, प्रकृति और साइज ज्ञात कीजिए।"
     }
   ],
   "2020": [
@@ -311,8 +341,8 @@
       "chapter_name": "Light – Reflection and Refraction",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Light enters from air to glass having refractive index 1.50. What is the speed of light in the glass? The speed of light in vacuum is $3 \times 10^8\text{ m/s}$.",
-      "prashna": "प्रकाश वायु से 1.50 अपवर्तनांक की काँच की प्लेट में प्रवेश करता है। काँच में प्रकाश की चाल कितनी है ? निर्वात में प्रकाश की चाल $3 \times 10^8\text{ m/s}$ है।"
+      "question": "Light enters from air to glass having refractive index 1.50. What is the speed of light in the glass? The speed of light in vacuum is $3 \\times 10^8\\text{ m/s}$.",
+      "prashna": "प्रकाश वायु से 1.50 अपवर्तनांक की काँच की प्लेट में प्रवेश करता है। काँच में प्रकाश की चाल कितनी है ? निर्वात में प्रकाश की चाल $3 \\times 10^8\\text{ m/s}$ है।"
     },
     {
       "id": "short_2",
@@ -373,8 +403,8 @@
       "chapter_name": "Light – Reflection and Refraction",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Find the power of a concave lens having a focal length of $2\text{m}$.",
-      "prashna": "$2\text{m}$ फोकस दूरी वाले किस अवतल लेंस की क्षमता ज्ञात करें।"
+      "question": "Find the power of a concave lens having a focal length of $2\\text{m}$.",
+      "prashna": "$2\\text{m}$ फोकस दूरी वाले किस अवतल लेंस की क्षमता ज्ञात करें।"
     }
   ],
   "2022": [

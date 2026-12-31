@@ -10,13 +10,13 @@
         "prashna": "$\\cot(90^{\\circ} - A) = $",
         "options": {
             "A": "$\\cot A$",
-            "B": "$\tan A$",
+            "B": "$\\tan A$",
             "C": "$\\sin A$",
             "D": "none of these"
         },
         "vikalpa": {
             "A": "$\\cot A$",
-            "B": "$\tan A$",
+            "B": "$\\tan A$",
             "C": "$\\sin A$",
             "D": "इनमें से कोई नहीं"
         }
@@ -50,17 +50,17 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\text{cosec } \theta = \\sqrt{10}$, then $\\sec \theta$ is equal to",
-        "prashna": "यदि $\text{cosec } \theta = \\sqrt{10}$ हो, तो $\\sec \theta = ?$",
+        "question": "If $\\text{cosec } \\theta = \\sqrt{10}$, then $\\sec \\theta$ is equal to",
+        "prashna": "यदि $\\text{cosec } \\theta = \\sqrt{10}$ हो, तो $\\sec \\theta = ?$",
         "options": {
             "A": "$\\frac{3}{\\sqrt{10}}$",
-            "B": "$\\frac{\\sqrt{10}}, {3}$",
+            "B": "$\\frac{\\sqrt{10}}{3}$",
             "C": "$\\frac{1}{\\sqrt{10}}$",
             "D": "$\\frac{2}{\\sqrt{10}}$"
         },
         "vikalpa": {
             "A": "$\\frac{3}{\\sqrt{10}}$",
-            "B": "$\\frac{\\sqrt{10}}, {3}$",
+            "B": "$\\frac{\\sqrt{10}}{3}$",
             "C": "$\\frac{1}{\\sqrt{10}}$",
             "D": "$\\frac{2}{\\sqrt{10}}$"
         }
@@ -116,8 +116,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\frac{\tan 49^{\\circ}}, {\\cot 41^{\\circ}} = $",
-        "prashna": "$\\frac{\tan 49^{\\circ}}, {\\cot 41^{\\circ}} = $",
+        "question": "$\\frac{\\tan 49^{\\circ}}{\\cot 41^{\\circ}} = $",
+        "prashna": "$\\frac{\\tan 49^{\\circ}}{\\cot 41^{\\circ}} = $",
         "options": {
             "A": "3",
             "B": "2",
@@ -339,16 +339,16 @@
         "question": "If an isosceles triangle has base $b$ and equal sides $a$, then its area will be",
         "prashna": "यदि किसी समद्विबाहु त्रिभुज का आधार $b$ और बराबर भुजा $a$ हो, तो उसका क्षेत्रफल होगा",
         "options": {
-            "A": "$\\frac{\\sqrt{3}}, {4} a^2$",
+            "A": "$\\frac{\\sqrt{3}}{4} a^2$",
             "B": "$\\frac{a+b+c}{2}$",
             "C": "$\\frac{1}{2} \\sqrt{4a^2 - b^2}$",
-            "D": "$\\frac{b \\sqrt{4a^2 - b^2}}, {4}$"
+            "D": "$\\frac{b \\sqrt{4a^2 - b^2}}{4}$"
         },
         "vikalpa": {
-            "A": "$\\frac{\\sqrt{3}}, {4} a^2$",
+            "A": "$\\frac{\\sqrt{3}}{4} a^2$",
             "B": "$\\frac{a+b+c}{2}$",
             "C": "$\\frac{1}{2} \\sqrt{4a^2 - b^2}$",
-            "D": "$\\frac{b \\sqrt{4a^2 - b^2}}, {4}$"
+            "D": "$\\frac{b \\sqrt{4a^2 - b^2}}{4}$"
         }
     },
     {
@@ -362,15 +362,15 @@
         "prashna": "यदि समीकरण $x - 2y = 3$ तथा $3x + ky = 1$ का एक अद्वितीय हल हो, तो",
         "options": {
             "A": "$k = -6$",
-            "B": "$k \neq -6$",
+            "B": "$k \\neq -6$",
             "C": "$k = 0$",
-            "D": "$k \neq 0$"
+            "D": "$k \\neq 0$"
         },
         "vikalpa": {
             "A": "$k = -6$",
-            "B": "$k \neq -6$",
+            "B": "$k \\neq -6$",
             "C": "$k = 0$",
-            "D": "$k \neq 0$"
+            "D": "$k \\neq 0$"
         }
     },
     {
@@ -380,19 +380,19 @@
         "chapter_name": "Some Applications of Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The height of a tower is $10 \text{ m}$. When the angle of elevation of the sun is $45^{\\circ}$, what will be the length of the tower's shadow on the ground?",
-        "prashna": "किसी मीनार की ऊँचाई $10 \text{ m}$ है। जब सूर्य का उन्नयन कोण $45^{\\circ}$ हो, तो मीनार की छाया की लम्बाई जमीन पर क्या होगी ?",
+        "question": "The height of a tower is $10 \\text{ m}$. When the angle of elevation of the sun is $45^{\\circ}$, what will be the length of the tower's shadow on the ground?",
+        "prashna": "किसी मीनार की ऊँचाई $10 \\text{ m}$ है। जब सूर्य का उन्नयन कोण $45^{\\circ}$ हो, तो मीनार की छाया की लम्बाई जमीन पर क्या होगी ?",
         "options": {
-            "A": "$5 \text{ m}$",
-            "B": "$8 \text{ m}$",
-            "C": "$7 \text{ m}$",
-            "D": "$10 \text{ m}$"
+            "A": "$5 \\text{ m}$",
+            "B": "$8 \\text{ m}$",
+            "C": "$7 \\text{ m}$",
+            "D": "$10 \\text{ m}$"
         },
         "vikalpa": {
-            "A": "$5 \text{ m}$",
-            "B": "$8 \text{ m}$",
-            "C": "$7 \text{ m}$",
-            "D": "$10 \text{ m}$"
+            "A": "$5 \\text{ m}$",
+            "B": "$8 \\text{ m}$",
+            "C": "$7 \\text{ m}$",
+            "D": "$10 \\text{ m}$"
         }
     },
     {
@@ -402,19 +402,19 @@
         "chapter_name": "Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The length of a tangent to a circle from a point $A$ at a distance $5 \text{ cm}$ from the centre of the circle is $4 \text{ cm}$, then the radius of the circle is",
-        "prashna": "किसी वृत्त के केन्द्र से $5 \text{ cm}$ दूर स्थित बिन्दु $A$ से वृत्त पर खींची गई स्पर्श रेखा की लंबाई $4 \text{ cm}$ है, तो वृत्त की त्रिज्या है",
+        "question": "The length of a tangent to a circle from a point $A$ at a distance $5 \\text{ cm}$ from the centre of the circle is $4 \\text{ cm}$, then the radius of the circle is",
+        "prashna": "किसी वृत्त के केन्द्र से $5 \\text{ cm}$ दूर स्थित बिन्दु $A$ से वृत्त पर खींची गई स्पर्श रेखा की लंबाई $4 \\text{ cm}$ है, तो वृत्त की त्रिज्या है",
         "options": {
-            "A": "$7 \text{ cm}$",
-            "B": "$6 \text{ cm}$",
-            "C": "$3 \text{ cm}$",
-            "D": "$4 \text{ cm}$"
+            "A": "$7 \\text{ cm}$",
+            "B": "$6 \\text{ cm}$",
+            "C": "$3 \\text{ cm}$",
+            "D": "$4 \\text{ cm}$"
         },
         "vikalpa": {
-            "A": "$7 \text{ cm}$",
-            "B": "$6 \text{ cm}$",
-            "C": "$3 \text{ cm}$",
-            "D": "$4 \text{ cm}$"
+            "A": "$7 \\text{ cm}$",
+            "B": "$6 \\text{ cm}$",
+            "C": "$3 \\text{ cm}$",
+            "D": "$4 \\text{ cm}$"
         }
     },
     {
@@ -446,19 +446,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\sec \theta = ?$",
-        "prashna": "$\\sec \theta = ?$",
+        "question": "$\\sec \\theta = ?$",
+        "prashna": "$\\sec \\theta = ?$",
         "options": {
-            "A": "$\\frac{\\cos \theta}{\\sin \theta}$",
-            "B": "$\\frac{1}{\\cos \theta}$",
-            "C": "$\\frac{1}{\\sin \theta}$",
-            "D": "$\\frac{\\sin \theta}{\\cos \theta}$"
+            "A": "$\\frac{\\cos \\theta}{\\sin \\theta}$",
+            "B": "$\\frac{1}{\\cos \\theta}$",
+            "C": "$\\frac{1}{\\sin \\theta}$",
+            "D": "$\\frac{\\sin \\theta}{\\cos \\theta}$"
         },
         "vikalpa": {
-            "A": "$\\frac{\\cos \theta}{\\sin \theta}$",
-            "B": "$\\frac{1}{\\cos \theta}$",
-            "C": "$\\frac{1}{\\sin \theta}$",
-            "D": "$\\frac{\\sin \theta}{\\cos \theta}$"
+            "A": "$\\frac{\\cos \\theta}{\\sin \\theta}$",
+            "B": "$\\frac{1}{\\cos \\theta}$",
+            "C": "$\\frac{1}{\\sin \\theta}$",
+            "D": "$\\frac{\\sin \\theta}{\\cos \\theta}$"
         }
     },
     {
@@ -468,8 +468,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $3\\cos \theta = 2$, then the value of $(2\\sec^2 \theta + 2\tan^2 \theta - 7)$ will be",
-        "prashna": "यदि $3\\cos \theta = 2$ हो, तो $(2\\sec^2 \theta + 2\tan^2 \theta - 7)$ का मान होगा",
+        "question": "If $3\\cos \\theta = 2$, then the value of $(2\\sec^2 \\theta + 2\\tan^2 \\theta - 7)$ will be",
+        "prashna": "यदि $3\\cos \\theta = 2$ हो, तो $(2\\sec^2 \\theta + 2\\tan^2 \\theta - 7)$ का मान होगा",
         "options": {
             "A": "0",
             "B": "1",
@@ -908,19 +908,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\frac{1 + \tan^2 A}{1 + \\cot^2 A} = ?$",
-        "prashna": "$\\frac{1 + \tan^2 A}{1 + \\cot^2 A} = ?$",
+        "question": "$\\frac{1 + \\tan^2 A}{1 + \\cot^2 A} = ?$",
+        "prashna": "$\\frac{1 + \\tan^2 A}{1 + \\cot^2 A} = ?$",
         "options": {
             "A": "-1",
             "B": "$\\sec^2 A$",
             "C": "$\\cot^2 A$",
-            "D": "$\tan^2 A$"
+            "D": "$\\tan^2 A$"
         },
         "vikalpa": {
             "A": "-1",
             "B": "$\\sec^2 A$",
             "C": "$\\cot^2 A$",
-            "D": "$\tan^2 A$"
+            "D": "$\\tan^2 A$"
         }
     },
     {
@@ -930,19 +930,19 @@
         "chapter_name": "Areas Related to Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The minute needle of a watch is $21 \text{ cm}$ long. The area covered by it in $10$ minutes is",
-        "prashna": "एक घड़ी की मिनट की सुई $21 \text{ cm}$ लंबी है। इसके द्वारा $10$ मिनट में रचित क्षेत्रफल है",
+        "question": "The minute needle of a watch is $21 \\text{ cm}$ long. The area covered by it in $10$ minutes is",
+        "prashna": "एक घड़ी की मिनट की सुई $21 \\text{ cm}$ लंबी है। इसके द्वारा $10$ मिनट में रचित क्षेत्रफल है",
         "options": {
-            "A": "$126 \text{ cm}^2$",
-            "B": "$210 \text{ cm}^2$",
-            "C": "$231 \text{ cm}^2$",
-            "D": "$252 \text{ cm}^2$"
+            "A": "$126 \\text{ cm}^2$",
+            "B": "$210 \\text{ cm}^2$",
+            "C": "$231 \\text{ cm}^2$",
+            "D": "$252 \\text{ cm}^2$"
         },
         "vikalpa": {
-            "A": "$126 \text{ cm}^2$",
-            "B": "$210 \text{ cm}^2$",
-            "C": "$231 \text{ cm}^2$",
-            "D": "$252 \text{ cm}^2$"
+            "A": "$126 \\text{ cm}^2$",
+            "B": "$210 \\text{ cm}^2$",
+            "C": "$231 \\text{ cm}^2$",
+            "D": "$252 \\text{ cm}^2$"
         }
     },
     {
@@ -996,8 +996,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\tan 30^{\\circ} \\cdot \\sin 30^{\\circ} \\cdot \\cot 60^{\\circ} \\cdot \text{cosec } 30^{\\circ} = $",
-        "prashna": "$\tan 30^{\\circ} \\cdot \\sin 30^{\\circ} \\cdot \\cot 60^{\\circ} \\cdot \text{cosec } 30^{\\circ} = $",
+        "question": "$\\tan 30^{\\circ} \\cdot \\sin 30^{\\circ} \\cdot \\cot 60^{\\circ} \\cdot \\text{cosec } 30^{\\circ} = $",
+        "prashna": "$\\tan 30^{\\circ} \\cdot \\sin 30^{\\circ} \\cdot \\cot 60^{\\circ} \\cdot \\text{cosec } 30^{\\circ} = $",
         "options": {
             "A": "$\\frac{1}{2}$",
             "B": "$\\frac{1}{3}$",
@@ -1018,19 +1018,19 @@
         "chapter_name": "Surface Areas and Volumes",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If the total surface area of a cube is $216 \text{ cm}^2$, its volume is",
-        "prashna": "एक घन का संपूर्ण पृष्ठीय क्षेत्रफल $216 \text{ cm}^2$ है तो इसका आयतन है",
+        "question": "If the total surface area of a cube is $216 \\text{ cm}^2$, its volume is",
+        "prashna": "एक घन का संपूर्ण पृष्ठीय क्षेत्रफल $216 \\text{ cm}^2$ है तो इसका आयतन है",
         "options": {
-            "A": "$144 \text{ cm}^3$",
-            "B": "$196 \text{ cm}^3$",
-            "C": "$212 \text{ cm}^3$",
-            "D": "$216 \text{ cm}^3$"
+            "A": "$144 \\text{ cm}^3$",
+            "B": "$196 \\text{ cm}^3$",
+            "C": "$212 \\text{ cm}^3$",
+            "D": "$216 \\text{ cm}^3$"
         },
         "vikalpa": {
-            "A": "$144 \text{ cm}^3$",
-            "B": "$196 \text{ cm}^3$",
-            "C": "$212 \text{ cm}^3$",
-            "D": "$216 \text{ cm}^3$"
+            "A": "$144 \\text{ cm}^3$",
+            "B": "$196 \\text{ cm}^3$",
+            "C": "$212 \\text{ cm}^3$",
+            "D": "$216 \\text{ cm}^3$"
         }
     },
     {
@@ -1131,16 +1131,16 @@
         "question": "What will be the prime factor of 96 ?",
         "prashna": "96 का अभाज्य गुणनखंड क्या होगा ?",
         "options": {
-            "A": "$2^4 \times 3^2$",
-            "B": "$2^3 \times 3^3$",
-            "C": "$2^5 \times 3$",
-            "D": "$2 \times 3^5$"
+            "A": "$2^4 \\times 3^2$",
+            "B": "$2^3 \\times 3^3$",
+            "C": "$2^5 \\times 3$",
+            "D": "$2 \\times 3^5$"
         },
         "vikalpa": {
-            "A": "$2^4 \times 3^2$",
-            "B": "$2^3 \times 3^3$",
-            "C": "$2^5 \times 3$",
-            "D": "$2 \times 3^5$"
+            "A": "$2^4 \\times 3^2$",
+            "B": "$2^3 \\times 3^3$",
+            "C": "$2^5 \\times 3$",
+            "D": "$2 \\times 3^5$"
         }
     },
     {
@@ -1172,8 +1172,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$(1 - \\cos^2 \theta)(1 + \\cot^2 \theta) = $",
-        "prashna": "$(1 - \\cos^2 \theta)(1 + \\cot^2 \theta) = $",
+        "question": "$(1 - \\cos^2 \\theta)(1 + \\cot^2 \\theta) = $",
+        "prashna": "$(1 - \\cos^2 \\theta)(1 + \\cot^2 \\theta) = $",
         "options": {
             "A": "0",
             "B": "-1",
@@ -1216,19 +1216,19 @@
         "chapter_name": "Areas Related to Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The area of the inner square of a circle of radius $8 \text{ cm}$ is",
-        "prashna": "$8 \text{ cm}$ त्रिज्या वाले वृत्त के अंत:वर्ग का क्षेत्रफल है",
+        "question": "The area of the inner square of a circle of radius $8 \\text{ cm}$ is",
+        "prashna": "$8 \\text{ cm}$ त्रिज्या वाले वृत्त के अंत:वर्ग का क्षेत्रफल है",
         "options": {
-            "A": "$64 \text{ cm}^2$",
-            "B": "$100 \text{ cm}^2$",
-            "C": "$125 \text{ cm}^2$",
-            "D": "$128 \text{ cm}^2$"
+            "A": "$64 \\text{ cm}^2$",
+            "B": "$100 \\text{ cm}^2$",
+            "C": "$125 \\text{ cm}^2$",
+            "D": "$128 \\text{ cm}^2$"
         },
         "vikalpa": {
-            "A": "$64 \text{ cm}^2$",
-            "B": "$100 \text{ cm}^2$",
-            "C": "$125 \text{ cm}^2$",
-            "D": "$128 \text{ cm}^2$"
+            "A": "$64 \\text{ cm}^2$",
+            "B": "$100 \\text{ cm}^2$",
+            "C": "$125 \\text{ cm}^2$",
+            "D": "$128 \\text{ cm}^2$"
         }
     },
     {
@@ -1238,8 +1238,8 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "In $\triangle ABC$ and $\triangle DEF$, both of these triangles will be similar if $\\frac{AB}{DE} = \\frac{BC}{DF} = $",
-        "prashna": "$\triangle ABC$ तथा $\triangle DEF$ में $\\frac{AB}{DE} = \\frac{BC}{DF}$, ये दोनों त्रिभुज समरूप होंगे, यदि",
+        "question": "In $\\triangle ABC$ and $\\triangle DEF$, both of these triangles will be similar if $\\frac{AB}{DE} = \\frac{BC}{DF} = $",
+        "prashna": "$\\triangle ABC$ तथा $\\triangle DEF$ में $\\frac{AB}{DE} = \\frac{BC}{DF}$, ये दोनों त्रिभुज समरूप होंगे, यदि",
         "options": {
             "A": "$\\angle B = \\angle E$",
             "B": "$\\angle A = \\angle D$",
@@ -1376,8 +1376,8 @@
         "chapter_name": "Surface Areas and Volumes",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If the circumference of the base of a cylinder is $132 \text{ cm}$ and its height is $25 \text{ cm}$, find the volume of the cylinder.",
-        "prashna": "एक बेलन के आधार की परिधि $132 \text{ cm}$ और उसकी ऊँचाई $25 \text{ cm}$ है, तो बेलन का आयतन ज्ञात करें।"
+        "question": "If the circumference of the base of a cylinder is $132 \\text{ cm}$ and its height is $25 \\text{ cm}$, find the volume of the cylinder.",
+        "prashna": "एक बेलन के आधार की परिधि $132 \\text{ cm}$ और उसकी ऊँचाई $25 \\text{ cm}$ है, तो बेलन का आयतन ज्ञात करें।"
     },
     {
         "id": "short_7",
@@ -1386,7 +1386,7 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\triangle ABC$ is an isosceles triangle whose angle $C$ is a right angle. Prove that $AB^2 = 2AC^2$.",
+        "question": "$\\triangle ABC$ is an isosceles triangle whose angle $C$ is a right angle. Prove that $AB^2 = 2AC^2$.",
         "prashna": "त्रिभुज $ABC$ एक समद्विबाहु त्रिभुज है, जिसका कोण $C$ समकोण है। सिद्ध करें कि $AB^2 = 2AC^2$।"
     },
     {
@@ -1396,8 +1396,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan \theta = \\frac{a}{b}$, then find the value of $\\frac{a\\sin \theta - b\\cos \theta}{a\\sin \theta + b\\cos \theta}$.",
-        "prashna": "यदि $\tan \theta = \\frac{a}{b}$ हो, तो $\\frac{a\\sin \theta - b\\cos \theta}{a\\sin \theta + b\\cos \theta}$ का मान ज्ञात करें।"
+        "question": "If $\\tan \\theta = \\frac{a}{b}$, then find the value of $\\frac{a\\sin \\theta - b\\cos \\theta}{a\\sin \\theta + b\\cos \\theta}$.",
+        "prashna": "यदि $\\tan \\theta = \\frac{a}{b}$ हो, तो $\\frac{a\\sin \\theta - b\\cos \\theta}{a\\sin \\theta + b\\cos \\theta}$ का मान ज्ञात करें।"
     },
     {
         "id": "short_9",
@@ -1482,8 +1482,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Show that $\tan 48^{\\circ} \tan 23^{\\circ} \tan 42^{\\circ} \tan 67^{\\circ} = 1$.",
-        "prashna": "सिद्ध करें कि $\tan 48^{\\circ} \tan 23^{\\circ} \tan 42^{\\circ} \tan 67^{\\circ} = 1$।"
+        "question": "Show that $\\tan 48^{\\circ} \\tan 23^{\\circ} \\tan 42^{\\circ} \\tan 67^{\\circ} = 1$.",
+        "prashna": "सिद्ध करें कि $\\tan 48^{\\circ} \\tan 23^{\\circ} \\tan 42^{\\circ} \\tan 67^{\\circ} = 1$।"
     },
     {
         "id": "short_12",
@@ -1502,8 +1502,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that $\\frac{1 - \\sin \theta}{1 + \\sin \theta} = (\\sec \theta - \tan \theta)^2$.",
-        "prashna": "सिद्ध करें कि $\\frac{1 - \\sin \theta}{1 + \\sin \theta} = (\\sec \theta - \tan \theta)^2$।"
+        "question": "Prove that $\\frac{1 - \\sin \\theta}{1 + \\sin \\theta} = (\\sec \\theta - \\tan \\theta)^2$.",
+        "prashna": "सिद्ध करें कि $\\frac{1 - \\sin \\theta}{1 + \\sin \\theta} = (\\sec \\theta - \\tan \\theta)^2$।"
     },
     {
         "id": "short_14",
@@ -1512,7 +1512,7 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "In $\triangle ABC, D$ and $E$ are points on the sides $AB$ and $AC$ respectively such that $DE \\parallel BC$. If $AD = (7x - 4), DB = (3x + 4), AE = (5x - 2)$ and $EC = 3x$, then find the value of $x$.",
+        "question": "In $\\triangle ABC, D$ and $E$ are points on the sides $AB$ and $AC$ respectively such that $DE \\parallel BC$. If $AD = (7x - 4), DB = (3x + 4), AE = (5x - 2)$ and $EC = 3x$, then find the value of $x$.",
         "prashna": "त्रिभुज $ABC$ में भुजाओं $AB$ तथा $AC$ पर दो बिन्दु $D$ और $E$ क्रमशः इस प्रकार हैं कि $DE \\parallel BC$। यदि $AD = (7x - 4), DB = (3x + 4), AE = (5x - 2)$ तथा $EC = 3x$, तो $x$ का मान निकालें।"
     },
     {
@@ -1572,8 +1572,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Evaluate the following: $\\frac{5\\cos^2 60^{\\circ} + 4\\sec^2 30^{\\circ} - 3\tan^2 45^{\\circ}}, {\\sin^2 30^{\\circ} + \\cos^2 30^{\\circ}}$",
-        "prashna": "निम्न का मान ज्ञात करें : $\\frac{5\\cos^2 60^{\\circ} + 4\\sec^2 30^{\\circ} - 3\tan^2 45^{\\circ}}, {\\sin^2 30^{\\circ} + \\cos^2 30^{\\circ}}$"
+        "question": "Evaluate the following: $\\frac{5\\cos^2 60^{\\circ} + 4\\sec^2 30^{\\circ} - 3\\tan^2 45^{\\circ}}{\\sin^2 30^{\\circ} + \\cos^2 30^{\\circ}}$",
+        "prashna": "निम्न का मान ज्ञात करें : $\\frac{5\\cos^2 60^{\\circ} + 4\\sec^2 30^{\\circ} - 3\\tan^2 45^{\\circ}}{\\sin^2 30^{\\circ} + \\cos^2 30^{\\circ}}$"
     },
     {
         "id": "short_21",
@@ -1592,8 +1592,8 @@
         "chapter_name": "Areas Related to Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Find the area of a semi-circular park if its perimeter is $360 \text{ m}$.",
-        "prashna": "एक अर्धवृत्ताकार पार्क का क्षेत्रफल ज्ञात करें, जिसका परिमाप $360 \text{ m}$ है।"
+        "question": "Find the area of a semi-circular park if its perimeter is $360 \\text{ m}$.",
+        "prashna": "एक अर्धवृत्ताकार पार्क का क्षेत्रफल ज्ञात करें, जिसका परिमाप $360 \\text{ m}$ है।"
     },
     {
         "id": "short_23",
@@ -1686,8 +1686,8 @@
         "chapter_name": "Surface Areas and Volumes",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Find the curved surface area of a cone whose radius of base is $5 \text{ cm}$ and height is $12 \text{ cm}$.",
-        "prashna": "एक शंकु के आधार की त्रिज्या $5 \text{ cm}$ तथा ऊँचाई $12 \text{ cm}$ है। इसका वक्र पृष्ठ क्षेत्रफल निकालें।"
+        "question": "Find the curved surface area of a cone whose radius of base is $5 \\text{ cm}$ and height is $12 \\text{ cm}$.",
+        "prashna": "एक शंकु के आधार की त्रिज्या $5 \\text{ cm}$ तथा ऊँचाई $12 \\text{ cm}$ है। इसका वक्र पृष्ठ क्षेत्रफल निकालें।"
     },
     {
         "id": "short_26",
@@ -1706,7 +1706,7 @@
         "chapter_name": "Coordinate Geometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Find the centroid of $\triangle ABC$ whose vertices are $(-1, 0), (5, -2)$ and $(8, 2)$.",
+        "question": "Find the centroid of $\\triangle ABC$ whose vertices are $(-1, 0), (5, -2)$ and $(8, 2)$.",
         "prashna": "उस त्रिभुज $ABC$ का केन्द्रक बिन्दु ज्ञात कीजिए जिसके शीर्ष बिन्दु $(-1, 0), (5, -2)$ और $(8, 2)$ हैं।"
     },
     {
@@ -1726,8 +1726,8 @@
         "chapter_name": "Some Applications of Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "When viewed from the top of a multi-storied building, the angles of depressions of the top and bottom of an $8 \text{ m}$ high building are $30^{\\circ}$ and $45^{\\circ}$ respectively. Find the height of the multi-storied building and the distance between the two buildings.",
-        "prashna": "एक बहुमंजिला भवन के शिखर से देखने पर एक $8 \text{ m}$ ऊँचे भवन के शिखर और तल के अवनमन कोण क्रमशः $30^{\\circ}$ और $45^{\\circ}$ हैं। बहुमंजिला भवन की ऊँचाई और दोनों भवनों के बीच की दूरी ज्ञात करें।"
+        "question": "When viewed from the top of a multi-storied building, the angles of depressions of the top and bottom of an $8 \\text{ m}$ high building are $30^{\\circ}$ and $45^{\\circ}$ respectively. Find the height of the multi-storied building and the distance between the two buildings.",
+        "prashna": "एक बहुमंजिला भवन के शिखर से देखने पर एक $8 \\text{ m}$ ऊँचे भवन के शिखर और तल के अवनमन कोण क्रमशः $30^{\\circ}$ और $45^{\\circ}$ हैं। बहुमंजिला भवन की ऊँचाई और दोनों भवनों के बीच की दूरी ज्ञात करें।"
     },
     {
         "id": "long_3",
@@ -1756,8 +1756,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that $(\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\tan A + \\cot A}$",
-        "prashna": "सिद्ध करें कि $(\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\tan A + \\cot A}$"
+        "question": "Prove that $(\\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\\tan A + \\cot A}$",
+        "prashna": "सिद्ध करें कि $(\\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\\tan A + \\cot A}$"
     },
     {
         "id": "long_6",
@@ -1766,8 +1766,8 @@
         "chapter_name": "Constructions",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Draw a triangle $ABC$ in which $AB = 5\text{cm}, BC = 6\text{cm}$ and $\\angle ABC = 60^{\\circ}$. Then construct a triangle whose sides are $\\frac{3}{4}$ times the corresponding sides of $\triangle ABC$.",
-        "prashna": "एक त्रिभुज $ABC$ की रचना करें जिसमें $AB = 5\text{cm}, BC = 6\text{cm}$ तथा $\\angle ABC = 60^{\\circ}$ है। फिर, एक त्रिभुज की रचना करें जिसकी भुजाएँ $\triangle ABC$ की संगत भुजाओं की $\\frac{3}{4}$ गुनी हों।"
+        "question": "Draw a triangle $ABC$ in which $AB = 5\\text{cm}, BC = 6\\text{cm}$ and $\\angle ABC = 60^{\\circ}$. Then construct a triangle whose sides are $\\frac{3}{4}$ times the corresponding sides of $\\triangle ABC$.",
+        "prashna": "एक त्रिभुज $ABC$ की रचना करें जिसमें $AB = 5\\text{cm}, BC = 6\\text{cm}$ तथा $\\angle ABC = 60^{\\circ}$ है। फिर, एक त्रिभुज की रचना करें जिसकी भुजाएँ $\\triangle ABC$ की संगत भुजाओं की $\\frac{3}{4}$ गुनी हों।"
     },
     {
         "id": "long_7",
@@ -1776,8 +1776,8 @@
         "chapter_name": "Pair of Linear Equations in Two Variables",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "A motor boat covers $30 \text{ km}$ upstream and $28 \text{ km}$ downstream in $7$ hours. Also, it covers $21 \text{ km}$ upstream and come back in $5$ hours. Find the speed of the motor boat in still water and that of the stream.",
-        "prashna": "एक मोटर बोट को धारा के प्रतिकूल $30 \text{ km}$ और धारा के अनुकूल $28 \text{ km}$ जाने में $7$ घंटे का समय लगता है। वह धारा के प्रतिकूल $21 \text{ km}$ जाकर $5$ घंटे में वापस आ सकती है। शांत जल में मोटर बोट की चाल और धारा की चाल ज्ञात करें।"
+        "question": "A motor boat covers $30 \\text{ km}$ upstream and $28 \\text{ km}$ downstream in $7$ hours. Also, it covers $21 \\text{ km}$ upstream and come back in $5$ hours. Find the speed of the motor boat in still water and that of the stream.",
+        "prashna": "एक मोटर बोट को धारा के प्रतिकूल $30 \\text{ km}$ और धारा के अनुकूल $28 \\text{ km}$ जाने में $7$ घंटे का समय लगता है। वह धारा के प्रतिकूल $21 \\text{ km}$ जाकर $5$ घंटे में वापस आ सकती है। शांत जल में मोटर बोट की चाल और धारा की चाल ज्ञात करें।"
     },
     {
         "id": "long_8",
@@ -1786,7 +1786,7 @@
         "chapter_name": "Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "A triangle $ABC$ is drawn to circumscribe a circle of radius $4 \text{ cm}$ such that the segments $BD$ and $DC$ into which $BC$ is divided by the point of contact $D$ are of lengths $6 \text{ cm}$ and $8 \text{ cm}$ respectively. Find the lengths of the sides $AB$ and $AC$.",
-        "prashna": "एक त्रिभुज $ABC$ के अंत:वृत्त की त्रिज्या $4 \text{ cm}$ है तथा उन दो रेखाखंडों $BD$ तथा $DC$ की लंबाईयाँ, जिनमें भुजा $BC$ स्पर्शबिन्दु $D$ द्वारा विभाजित होती है, $6 \text{ cm}$ तथा $8 \text{ cm}$ हैं। भुजाओं $AB$ तथा $AC$ की लंबाईयाँ ज्ञात करें।"
+        "question": "A triangle $ABC$ is drawn to circumscribe a circle of radius $4 \\text{ cm}$ such that the segments $BD$ and $DC$ into which $BC$ is divided by the point of contact $D$ are of lengths $6 \\text{ cm}$ and $8 \\text{ cm}$ respectively. Find the lengths of the sides $AB$ and $AC$.",
+        "prashna": "एक त्रिभुज $ABC$ के अंत:वृत्त की त्रिज्या $4 \\text{ cm}$ है तथा उन दो रेखाखंडों $BD$ तथा $DC$ की लंबाईयाँ, जिनमें भुजा $BC$ स्पर्शबिन्दु $D$ द्वारा विभाजित होती है, $6 \\text{ cm}$ तथा $8 \\text{ cm}$ हैं। भुजाओं $AB$ तथा $AC$ की लंबाईयाँ ज्ञात करें।"
     }
 ]

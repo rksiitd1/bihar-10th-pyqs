@@ -1,60 +1,59 @@
 {
-  "2017": [
+  "2014": [
     {
-      "id": "long_2_1",
+      "id": "long_1",
       "type": "long_answer",
+      "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.4,
-      "raw_choice": "5. Periodic Classification of Elements (तत्वों का आवर्त वर्गीकरण)",
-      "question": "Match Column I and Column II-",
-      "prashna": "स्तंभ I तथा स्तंभ II का मिलान करें-",
-      "sub_questions": {
-        "i": "Baking Soda",
-        "ii": "Washing Soda",
-        "iii": "Glauber's salt",
-        "iv": "Blue Vitriol",
-        "v": "Gypsum",
-        "a": "$CaSO_4 \\cdot 2H_2O$",
-        "b": "$CuSO_4 \\cdot 5H_2O$",
-        "c": "$NaHCO_3$",
-        "d": "$Na_2CO_3 \\cdot 10H_2O$",
-        "e": "$Na_2SO_4 \\cdot 10H_2O$"
-      },
-      "anuprashna": {
-        "i": "बेकिंग सोडा",
-        "ii": "धोने का सोडा",
-        "iii": "ग्लौबर लवण",
-        "iv": "नीला थोथा",
-        "v": "जिप्सम",
-        "a": "$CaSO_4 \\cdot 2H_2O$",
-        "b": "$CuSO_4 \\cdot 5H_2O$",
-        "c": "$NaHCO_3$",
-        "d": "$Na_2CO_3 \\cdot 10H_2O$",
-        "e": "$Na_2SO_4 \\cdot 10H_2O$"
-      }
-    }
-  ],
-  "2020": [
+      "confidence": 0,
+      "raw_choice": "",
+      "question": "Draw a labeled diagram of the longitudinal section of a complete flower.",
+      "prashna": "किसी पूर्ण पुष्प के अनुदैर्ध्य काट का नामांकित चित्र बनाइए।"
+    },
+    {
+      "id": "long_2",
+      "type": "long_answer",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0,
+      "raw_choice": "",
+      "question": "Explain the process of nutrition in Amoeba with a diagram.",
+      "prashna": "अमीबा में पोषण की प्रक्रिया को चित्र के साथ समझाइए।"
+    },
+    {
+      "id": "long_3",
+      "type": "long_answer",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0,
+      "raw_choice": "",
+      "question": "Write five differences between sexual and asexual reproduction.",
+      "prashna": "लैंगिक तथा अलैंगिक जनन में पाँच अन्तर लिखें।"
+    },
+    {
+      "id": "long_1_1",
+      "type": "long_answer",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0,
+      "raw_choice": "",
+      "question": "Explain the process of digestion in humans with a labeled diagram of the digestive system.",
+      "prashna": "मनुष्यों में पाचन क्रिया को पाचन तंत्र के नामांकित चित्र के साथ समझाइए।"
+    },
     {
       "id": "long_1_2",
       "type": "long_answer",
+      "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.44,
-      "raw_choice": "1. Chemical Reactions and Equations (रासायनिक अभिक्रियाएं एवं समीकरण)",
-      "question": "Explain the reasons of the following :",
-      "prashna": "निम्न का कारण बतायें :",
-      "sub_questions": {
-        "A": "Why is concave mirror used as shaving mirror ?",
-        "B": "Why is convex mirror used as side mirror ?",
-        "C": "Why is concave mirror used in solar cooker ?"
-      },
-      "anuprashna": {
-        "A": "अवतल दर्पण का उपयोग हजामती दर्पण के रूप में क्यों किया जाता है ?",
-        "B": "उत्तल दर्पण का उपयोग साइड मिरर के रूप में क्यों किया जाता है ?",
-        "C": "अवतल दर्पण का उपयोग सोलर कुकर में क्यों किया जाता है ?"
-      }
+      "confidence": 0,
+      "raw_choice": "",
+      "question": "Plants need sunlight for photosynthesis. Explain through an experiment.",
+      "prashna": "प्रकाश संश्लेषण के लिए पौधों को सूर्य की रोशनी की आवश्यकता होती है। प्रयोग द्वारा समझाइए।"
     }
   ]
 }

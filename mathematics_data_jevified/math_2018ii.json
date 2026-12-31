@@ -94,8 +94,8 @@
         "chapter_name": "Real Numbers",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$23.\\overline{43}$ can be expressed in the form of $\\frac{p}{q}$ ($p, q$ are integers, $q \neq 0$) -",
-        "prashna": "संख्या $23.\\overline{43}$ को $\\frac{p}{q}$ के रूप में (जहाँ $p, q$ पूर्णांक है, $q \neq 0$) प्रकट किया जा सकता है -",
+        "question": "$23.\\overline{43}$ can be expressed in the form of $\\frac{p}{q}$ ($p, q$ are integers, $q \\neq 0$) -",
+        "prashna": "संख्या $23.\\overline{43}$ को $\\frac{p}{q}$ के रूप में (जहाँ $p, q$ पूर्णांक है, $q \\neq 0$) प्रकट किया जा सकता है -",
         "options": {
             "A": "$\\frac{2320}{99}$",
             "B": "$\\frac{2343}{100}$",
@@ -314,8 +314,8 @@
         "chapter_name": "Real Numbers",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\sqrt{10} \times \\sqrt{15}$ is equal to -",
-        "prashna": "$\\sqrt{10} \times \\sqrt{15}$ बराबर है -",
+        "question": "$\\sqrt{10} \\times \\sqrt{15}$ is equal to -",
+        "prashna": "$\\sqrt{10} \\times \\sqrt{15}$ बराबर है -",
         "options": {
             "A": "$5\\sqrt{6}$",
             "B": "$6\\sqrt{5}$",
@@ -336,8 +336,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sqrt{3}\tan\theta = 3\\sin\theta$, then $\\sin^2\theta - \\cos^2\theta$ is equal to -",
-        "prashna": "यदि $\\sqrt{3}\tan\theta = 3\\sin\theta$ तब $\\sin^2\theta - \\cos^2\theta$ बराबर है -",
+        "question": "If $\\sqrt{3}\\tan\\theta = 3\\sin\\theta$, then $\\sin^2\\theta - \\cos^2\\theta$ is equal to -",
+        "prashna": "यदि $\\sqrt{3}\\tan\\theta = 3\\sin\\theta$ तब $\\sin^2\\theta - \\cos^2\\theta$ बराबर है -",
         "options": {
             "A": "$\\sqrt{3}$",
             "B": "$\\frac{2}{3}$",
@@ -358,19 +358,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $7\\sin^2\theta + 3\\cos^2\theta = 4$, then $\\sec\theta + \\csc\theta$ is equal to -",
-        "prashna": "यदि $7\\sin^2\theta + 3\\cos^2\theta = 4$ तब $\\sec\theta + \\csc\theta$ बराबर है -",
+        "question": "If $7\\sin^2\\theta + 3\\cos^2\\theta = 4$, then $\\sec\\theta + \\csc\\theta$ is equal to -",
+        "prashna": "यदि $7\\sin^2\\theta + 3\\cos^2\\theta = 4$ तब $\\sec\\theta + \\csc\\theta$ बराबर है -",
         "options": {
             "A": "$\\frac{2}{\\sqrt{3}} - 2$",
             "B": "$\\frac{2}{\\sqrt{3}} + 2$",
             "C": "$\\frac{2}{\\sqrt{3}}$",
-            "D": "$\\frac{\\sqrt{3}}, {2}$"
+            "D": "$\\frac{\\sqrt{3}}{2}$"
         },
         "vikalpa": {
             "A": "$\\frac{2}{\\sqrt{3}} - 2$",
             "B": "$\\frac{2}{\\sqrt{3}} + 2$",
             "C": "$\\frac{2}{\\sqrt{3}}$",
-            "D": "$\\frac{\\sqrt{3}}, {2}$"
+            "D": "$\\frac{\\sqrt{3}}{2}$"
         }
     },
     {
@@ -380,8 +380,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $5\\cot\theta = 3$, then $\\frac{5\\sin\theta - 3\\cos\theta}{4\\sin\theta + 3\\cos\theta}$ is equal to -",
-        "prashna": "यदि $5\\cot\theta = 3$ तब $\\frac{5\\sin\theta - 3\\cos\theta}{4\\sin\theta + 3\\cos\theta}$ बराबर है -",
+        "question": "If $5\\cot\\theta = 3$, then $\\frac{5\\sin\\theta - 3\\cos\\theta}{4\\sin\\theta + 3\\cos\\theta}$ is equal to -",
+        "prashna": "यदि $5\\cot\\theta = 3$ तब $\\frac{5\\sin\\theta - 3\\cos\\theta}{4\\sin\\theta + 3\\cos\\theta}$ बराबर है -",
         "options": {
             "A": "$\\frac{11}{18}$",
             "B": "$\\frac{16}{29}$",
@@ -424,8 +424,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The value of $\tan 15^\\circ \\cdot \tan 20^\\circ \\cdot \tan 70^\\circ \\cdot \tan 75^\\circ$ -",
-        "prashna": "$\tan 15^\\circ \\cdot \tan 20^\\circ \\cdot \tan 70^\\circ \\cdot \tan 75^\\circ$ का मान होगा-",
+        "question": "The value of $\\tan 15^\\circ \\cdot \\tan 20^\\circ \\cdot \\tan 70^\\circ \\cdot \\tan 75^\\circ$ -",
+        "prashna": "$\\tan 15^\\circ \\cdot \\tan 20^\\circ \\cdot \\tan 70^\\circ \\cdot \\tan 75^\\circ$ का मान होगा-",
         "options": {
             "A": "-1",
             "B": "2",
@@ -446,7 +446,7 @@
         "chapter_name": "Some Applications of Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If the inclination of Sun's ray increase from $45^\\circ$ to $60^\\circ$, the length of shadow of a tower decrease by $50\text{ m}$. Height of the tower (in m) is -",
+        "question": "If the inclination of Sun's ray increase from $45^\\circ$ to $60^\\circ$, the length of shadow of a tower decrease by $50\\text{ m}$. Height of the tower (in m) is -",
         "prashna": "यदि सूरज की किरण का झुकाव $45^\\circ$ से बढ़कर $60^\\circ$ होता है, तो एक मीनार की छाया $50$ मीटर घट जाती है। मीनार की ऊँचाई (मीटर में) है -",
         "options": {
             "A": "$75(3 - \\sqrt{3})$",
@@ -490,7 +490,7 @@
         "chapter_name": "Some Applications of Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "A $6\text{m}$ height pole's shadow on the earth is $2\\sqrt{3}\text{m}$ long, then the Sun's elevation is -",
+        "question": "A $6\\text{m}$ height pole's shadow on the earth is $2\\sqrt{3}\\text{m}$ long, then the Sun's elevation is -",
         "prashna": "एक $6$ मीटर ऊँचे खम्भे की पृथ्वी पर छाया $2\\sqrt{3}$ मीटर लम्बी है, तो सूर्य का उन्नयन कोण है-",
         "options": {
             "A": "$60^\\circ$",
@@ -512,7 +512,7 @@
         "chapter_name": "Triangles",
         "confidence": 0.71,
         "raw_choice": "6. Triangles (त्रिभुज)",
-        "question": "A tree of $6\text{m}$ height casts a $4\text{m}$ long shadow. At the same time a flag post casts a shadow $50\text{m}$ long. The height of the post (in m.) is -",
+        "question": "A tree of $6\\text{m}$ height casts a $4\\text{m}$ long shadow. At the same time a flag post casts a shadow $50\\text{m}$ long. The height of the post (in m.) is -",
         "prashna": "एक $6$ मीटर ऊँचे वृक्ष की छाया $4$ मीटर लम्बी है। उसी समय एक खम्भे की छाया $50$ मीटर है, तो खम्भे की ऊँचाई (मीटर में) है -",
         "options": {
             "A": "40",
@@ -535,7 +535,7 @@
         "confidence": 0.95,
         "raw_choice": "",
         "question": "If two towers of height $h_1$ and $h_2$ subtend angle $60^\\circ$ and $30^\\circ$ at the midpoint of line joining their bases of towers, then $h_1/h_2$ is -",
-        "prashna": "यदि दो मीनार ऊँचाई $h_1$ तथा $h_2$ के पादों को मिलानेवाली रेखा के मध्य-बिन्दु पर मीनारों द्वारा बनाये जाने वाले कोण का मान क्रमशः $60^\\circ$ तथा $30^\\circ$ है तो $h_1/h_2$ बराबर होगा -",
+        "prashna": "यदि दो मीनार ऊँचाई $h_1$ तथा $h_2$ के पादों को मिलानेवाली रेखा के मध्य-बिन्दु पर मीनारों द्वारा बनाये जाने वाले कोण का मान क्रमश: $60^\\circ$ तथा $30^\\circ$ है तो $h_1/h_2$ बराबर होगा -",
         "options": {
             "A": "3:1",
             "B": "1:2",
@@ -647,16 +647,16 @@
         "question": "The area of the triangle formed by line $5x - 3y + 10 = 0$ with co-ordinate axis will be-",
         "prashna": "सरल रेखा $5x - 3y + 10 = 0$ तथा अक्षों के बीच बने त्रिभुज का क्षेत्रफल -",
         "options": {
-            "A": "$\\frac{15}{2} \text{ cm}^2$",
-            "B": "$5 \text{ cm}^2$",
-            "C": "$8 \text{ cm}^2$",
-            "D": "$15 \text{ cm}^2$"
+            "A": "$\\frac{15}{2} \\text{ cm}^2$",
+            "B": "$5 \\text{ cm}^2$",
+            "C": "$8 \\text{ cm}^2$",
+            "D": "$15 \\text{ cm}^2$"
         },
         "vikalpa": {
-            "A": "$\\frac{15}{2} \text{ सेमी}^2$",
-            "B": "$5 \text{ सेमी}^2$",
-            "C": "$8 \text{ सेमी}^2$",
-            "D": "$15 \text{ सेमी}^2$"
+            "A": "$\\frac{15}{2} \\text{ सेमी}^2$",
+            "B": "$5 \\text{ सेमी}^2$",
+            "C": "$8 \\text{ सेमी}^2$",
+            "D": "$15 \\text{ सेमी}^2$"
         }
     },
     {
@@ -670,15 +670,15 @@
         "prashna": "चित्र में यदि $BD = CD$, $CE = AE$, $\\angle BAD = \\angle CAD$; $\\angle EBC = \\angle EBA$ तो निम्नलिखित में कौन सत्य है?",
         "options": {
             "A": "$AB = BC = AC$",
-            "B": "$AB \neq BC$",
-            "C": "$AB \neq AC$",
-            "D": "$BC \neq AC$"
+            "B": "$AB \\neq BC$",
+            "C": "$AB \\neq AC$",
+            "D": "$BC \\neq AC$"
         },
         "vikalpa": {
             "A": "$AB = BC = AC$",
-            "B": "$AB \neq BC$",
-            "C": "$AB \neq AC$",
-            "D": "$BC \neq AC$"
+            "B": "$AB \\neq BC$",
+            "C": "$AB \\neq AC$",
+            "D": "$BC \\neq AC$"
         }
     },
     {
@@ -688,7 +688,7 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "In the figure $PQ \\parallel BC$, $AP = 2\text{cm}$, $PB = 6\text{cm}$, $PQ = 3\text{cm}$ then $BC$ (in cm) =",
+        "question": "In the figure $PQ \\parallel BC$, $AP = 2\\text{cm}$, $PB = 6\\text{cm}$, $PQ = 3\\text{cm}$ then $BC$ (in cm) =",
         "prashna": "दिये गए चित्र में $PQ \\parallel BC$, $AP = 2$ सेमी, $PB = 6$ सेमी $PQ = 3$ सेमी तो $BC$ (सेमी में) =",
         "options": {
             "A": "8",
@@ -710,8 +710,8 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\triangle ABC \\sim \triangle DEF$, Area of $\triangle ABC$ and $\triangle DEF$ are $9$ and $16 \text{ sq. cm}$ respectively. If $EF = 4.2\text{cm}$ then $BC$ (in cm) =",
-        "prashna": "$\triangle ABC$ तथा $\triangle DEF$ समरूप हैं, दोनों का क्षेत्रफल क्रमशः $9$ तथा $16$ वर्ग सेमी है यदि $EF = 4.2$ सेमी तो $BC$ (सेमी में) =",
+        "question": "$\\triangle ABC \\sim \\triangle DEF$, Area of $\\triangle ABC$ and $\\triangle DEF$ are $9$ and $16 \\text{ sq. cm}$ respectively. If $EF = 4.2\\text{cm}$ then $BC$ (in cm) =",
+        "prashna": "$\\triangle ABC$ तथा $\\triangle DEF$ समरूप हैं, दोनों का क्षेत्रफल क्रमशः $9$ तथा $16$ वर्ग सेमी है यदि $EF = 4.2$ सेमी तो $BC$ (सेमी में) =",
         "options": {
             "A": "4.2",
             "B": "3.15",
@@ -754,7 +754,7 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "In the figure, $DE \\parallel BC$, $AD = 2\text{ cm}$, $DB = 3\text{ cm}$ and $AE = 1.6\text{ cm}$ then $EC$ (in cm) =",
+        "question": "In the figure, $DE \\parallel BC$, $AD = 2\\text{ cm}$, $DB = 3\\text{ cm}$ and $AE = 1.6\\text{ cm}$ then $EC$ (in cm) =",
         "prashna": "दिये गये चित्र में $DE \\parallel BC$, $AD = 2$ सेमी $DB = 3$ सेमी और $AE = 1.6$ सेमी, तब $EC$ (सेमी में) =",
         "options": {
             "A": "1.2",
@@ -886,7 +886,7 @@
         "chapter_name": "Surface Areas and Volumes",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The ratio of the total surface area to the lateral surface area of a cylinder with base radius $80\text{ cm}$ and height $20\text{ cm}$ is -",
+        "question": "The ratio of the total surface area to the lateral surface area of a cylinder with base radius $80\\text{ cm}$ and height $20\\text{ cm}$ is -",
         "prashna": "80 से.मी. त्रिज्या के आधार वृत्त एवं 20 से.मी. ऊँचाई वाले बेलन के कुल पृष्ठ क्षेत्रफल तथा सतह पृष्ठ क्षेत्रफल का अनुपात है -",
         "options": {
             "A": "1:2",
@@ -930,7 +930,7 @@
         "chapter_name": "Surface Areas and Volumes",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The volume of a cube is $2744\text{ cm}^3$. Its surface area (in $\text{cm}^2$) is -",
+        "question": "The volume of a cube is $2744\\text{ cm}^3$. Its surface area (in $\\text{cm}^2$) is -",
         "prashna": "एक घन का आयतन $2744$ सेमी$^3$ है। इसका पृष्ठ क्षेत्रफल (सेमी$^2$) में होगा-",
         "options": {
             "A": "196",
@@ -952,7 +952,7 @@
         "chapter_name": "Surface Areas and Volumes",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "How many balls, each of radius $1\text{cm}$ can be made from a solid sphere of lead of radius $8\text{ cm}$?",
+        "question": "How many balls, each of radius $1\\text{cm}$ can be made from a solid sphere of lead of radius $8\\text{ cm}$?",
         "prashna": "एक 8 सेमी त्रिज्या के शीशे के ठोस गोले से 1 सेमी त्रिज्या के कितने ठोस गोले बनाये जा सकते हैं-",
         "options": {
             "A": "256",
@@ -974,7 +974,7 @@
         "chapter_name": "Surface Areas and Volumes",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "A hollow sphere of external and internal diameters $8\text{ cm}$ and $4\text{ cm}$ respectively is melted into a cone of base diameter $8\text{ cm}$. The height of cone (in cm) is -",
+        "question": "A hollow sphere of external and internal diameters $8\\text{ cm}$ and $4\\text{ cm}$ respectively is melted into a cone of base diameter $8\\text{ cm}$. The height of cone (in cm) is -",
         "prashna": "एक खोखले गोले का आन्तरिक तथा बाह्य व्यास क्रमशः 4 सेमी तथा 8 सेमी है। इसे गलाकर एक 8 सेमी व्यास वाले आधारवृत्त का शंकु बनाया जाता है। शंकु की ऊँचाई (सेमी में) है -",
         "options": {
             "A": "12",
@@ -1196,8 +1196,8 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\triangle ABC$ and $\triangle DEF$ are similar, such that $AB = 1.2 \text{ cm}$ and $DE = 1.4 \text{ cm}$, find the ratio of areas of $\triangle ABC$ and $\triangle DEF$.",
-        "prashna": "यदि $\triangle ABC$ तथा $\triangle DEF$ समरूप हैं, जहाँ $AB = 1.2$ सेमी. और $DE = 1.4$ सेमी, तो $\triangle ABC$ और $\triangle DEF$ के क्षेत्रफल का अनुपात ज्ञात करें।"
+        "question": "If $\\triangle ABC$ and $\\triangle DEF$ are similar, such that $AB = 1.2 \\text{ cm}$ and $DE = 1.4 \\text{ cm}$, find the ratio of areas of $\\triangle ABC$ and $\\triangle DEF$.",
+        "prashna": "यदि $\\triangle ABC$ तथा $\\triangle DEF$ समरूप हैं, जहाँ $AB = 1.2$ सेमी. और $DE = 1.4$ सेमी, तो $\\triangle ABC$ और $\\triangle DEF$ के क्षेत्रफल का अनुपात ज्ञात करें।"
     },
     {
         "id": "short_11",
@@ -1206,7 +1206,7 @@
         "chapter_name": "Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The radius of a circle is $13 \text{ cm}$ and length of one of its chords is $10 \text{ cm}$. Find the distance of chord from the center.",
+        "question": "The radius of a circle is $13 \\text{ cm}$ and length of one of its chords is $10 \\text{ cm}$. Find the distance of chord from the center.",
         "prashna": "एक वृत्त की त्रिज्या 13 सेमी है और उसके चापकर्ण (जीवा) की लम्बाई 10 सेमी है। जीवा की दूरी वृत्त के केन्द्र से ज्ञात करें।"
     },
     {
@@ -1226,8 +1226,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan A = \\frac{3}{4}$, find $\\sin A \\cdot \\cos A$.",
-        "prashna": "यदि $\tan A = \\frac{3}{4}$, तो $\\sin A \\cdot \\cos A$ ज्ञात करें।"
+        "question": "If $\\tan A = \\frac{3}{4}$, find $\\sin A \\cdot \\cos A$.",
+        "prashna": "यदि $\\tan A = \\frac{3}{4}$, तो $\\sin A \\cdot \\cos A$ ज्ञात करें।"
     },
     {
         "id": "short_14",
@@ -1236,8 +1236,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sin\theta + \\cos\theta = p$ and $\\sec\theta + \\csc\theta = q$, then prove that $p^2 - 1 = \\frac{2p}{q}$.",
-        "prashna": "यदि $\\sin\theta + \\cos\theta = p$ और $\\sec\theta + \\csc\theta = q$ तो सिद्ध करें $p^2 - 1 = \\frac{2p}{q}$."
+        "question": "If $\\sin\\theta + \\cos\\theta = p$ and $\\sec\\theta + \\csc\\theta = q$, then prove that $p^2 - 1 = \\frac{2p}{q}$.",
+        "prashna": "यदि $\\sin\\theta + \\cos\\theta = p$ और $\\sec\\theta + \\csc\\theta = q$ तो सिद्ध करें $p^2 - 1 = \\frac{2p}{q}$."
     },
     {
         "id": "short_15",
@@ -1326,7 +1326,7 @@
         "chapter_name": "Pair of Linear Equations in Two Variables",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "A train covered a certain distance at a uniform speed. If the train would have been $10\text{km/hr}$ faster, it would have taken 2 hours less than the scheduled time, but if the train were slower by $10\text{km/hr}$, it would have taken 3 hours more than scheduled time. Find the distance covered by the train.",
+        "question": "A train covered a certain distance at a uniform speed. If the train would have been $10\\text{km/hr}$ faster, it would have taken 2 hours less than the scheduled time, but if the train were slower by $10\\text{km/hr}$, it would have taken 3 hours more than scheduled time. Find the distance covered by the train.",
         "prashna": "एक ट्रेन एक नियत दूरी को एक समान गति से तय करती है। यदि ट्रेन की गति 10 कि.मी./घण्टा अधिक होती तो यह दूरी नियत समय से 2 घंटा पहले पूरी हो जाती, परन्तु यदि ट्रेन की गति 10 कि.मी./घण्टा कम होती तो यह दूरी नियत समय से 3 घंटा अधिक में पूरी होती। ट्रेन द्वारा तय की गयी दूरी की गणना करें।"
     },
     {
@@ -1354,8 +1354,8 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "In the given figure: $DE \\parallel BC$ and $\\frac{BD}{DA} = \\frac{5}{3}$ then, find $\\frac{\text{ar}(\triangle DEF)}, {\text{ar}(\triangle BFC)}$.",
-        "prashna": "दिये गये चित्र में $DE \\parallel BC$ तथा $\\frac{BD}{DA} = \\frac{5}{3}$ तो $\\frac{\text{ar}(\triangle DEF)}, {\text{ar}(\triangle BFC)}$ ज्ञात करें।"
+        "question": "In the given figure: $DE \\parallel BC$ and $\\frac{BD}{DA} = \\frac{5}{3}$ then, find $\\frac{\\text{ar}(\\triangle DEF)}{\\text{ar}(\\triangle BFC)}$.",
+        "prashna": "दिये गये चित्र में $DE \\parallel BC$ तथा $\\frac{BD}{DA} = \\frac{5}{3}$ तो $\\frac{\\text{ar}(\\triangle DEF)}{\\text{ar}(\\triangle BFC)}$ ज्ञात करें।"
     },
     {
         "id": "long_2_2",
@@ -1364,8 +1364,8 @@
         "chapter_name": "Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The in-circle of a triangle ABC touches the sides BC, CA and AB at D, E and F respectively. Prove that: $AF + BD + CE = AE + CD + BF = \\frac{1}{2}(\text{Perimeter of } \triangle ABC)$.",
-        "prashna": "$\triangle ABC$ का अन्तः वृत्त भुजाओं BC, CA तथा AB को क्रमशः D, E तथा F पर स्पर्श करता है। सिद्ध कीजिए कि - $AF + BD + CE = AE + CD + BF = \\frac{1}{2}(\triangle ABC \text{ का परिमाप})$."
+        "question": "The in-circle of a triangle ABC touches the sides BC, CA and AB at D, E and F respectively. Prove that: $AF + BD + CE = AE + CD + BF = \\frac{1}{2}(\\text{Perimeter of } \\triangle ABC)$.",
+        "prashna": "$\\triangle ABC$ का अन्तः वृत्त भुजाओं BC, CA तथा AB को क्रमशः D, E तथा F पर स्पर्श करता है। सिद्ध कीजिए कि - $AF + BD + CE = AE + CD + BF = \\frac{1}{2}(\\triangle ABC \\text{ का परिमाप})$."
     },
     {
         "id": "long_3_1",
@@ -1374,15 +1374,15 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that - (i) $\\sin A (1 + \tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$, (ii) $\\frac{\\sin\theta - \\cos\theta + 1}{\\sin\theta + \\cos\theta - 1} = \\frac{1}{\\sec\theta - \tan\theta}$.",
-        "prashna": "सिद्ध करें - (i) $\\sin A (1 + \tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$, (ii) $\\frac{\\sin\theta - \\cos\theta + 1}{\\sin\theta + \\cos\theta - 1} = \\frac{1}{\\sec\theta - \tan\theta}$.",
+        "question": "Prove that - (i) $\\sin A (1 + \\tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$, (ii) $\\frac{\\sin\\theta - \\cos\\theta + 1}{\\sin\\theta + \\cos\\theta - 1} = \\frac{1}{\\sec\\theta - \\tan\\theta}$.",
+        "prashna": "सिद्ध करें - (i) $\\sin A (1 + \\tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$, (ii) $\\frac{\\sin\\theta - \\cos\\theta + 1}{\\sin\\theta + \\cos\\theta - 1} = \\frac{1}{\\sec\\theta - \\tan\\theta}$.",
         "sub_questions": {
-            "A": "$\\sin A (1 + \tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
-            "B": "$\frac{\\sin\theta - \\cos\theta + 1}, {\\sin\theta + \\cos\theta - 1} = \frac{1}, {\\sec\theta - \tan\theta}$"
+            "A": "$\\sin A (1 + \\tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
+            "B": "$\\frac{\\sin\\theta - \\cos\\theta + 1}{\\sin\\theta + \\cos\\theta - 1} = \\frac{1}{\\sec\\theta - \\tan\\theta}$"
         },
         "anuprashna": {
-            "A": "$\\sin A (1 + \tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
-            "B": "$\frac{\\sin\theta - \\cos\theta + 1}, {\\sin\theta + \\cos\theta - 1} = \frac{1}, {\\sec\theta - \tan\theta}$"
+            "A": "$\\sin A (1 + \\tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
+            "B": "$\\frac{\\sin\\theta - \\cos\\theta + 1}{\\sin\\theta + \\cos\\theta - 1} = \\frac{1}{\\sec\\theta - \\tan\\theta}$"
         }
     },
     {
@@ -1402,7 +1402,7 @@
         "chapter_name": "Surface Areas and Volumes",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The canvass of a circus has height $11 \text{ dm (decimetre)}$ in cylindrical section and above it, there is a conical shape. The maximum height of canvass is $16 \text{ decimetre}$ and the diameter of canvass is $24 \text{ decimetre}$. Evaluate the total area of the canvass.",
+        "question": "The canvass of a circus has height $11 \\text{ dm (decimetre)}$ in cylindrical section and above it, there is a conical shape. The maximum height of canvass is $16 \\text{ decimetre}$ and the diameter of canvass is $24 \\text{ decimetre}$. Evaluate the total area of the canvass.",
         "prashna": "सरकस का एक तंबू 11 डेसीमीटर की ऊँचाई तक तो बेलनाकार है और फिर इसके ऊपर शंकुकार है। यदि उसका व्यास 24 डेसीमीटर है तथा शंकु के शीर्ष की ऊँचाई जमीन से 16 डेसीमीटर है, तो उस कैनवास के कुल क्षेत्रफल की गणना करें।"
     },
     {
@@ -1412,7 +1412,7 @@
         "chapter_name": "Surface Areas and Volumes",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The radius and height of a cone are in the ratio 4:3. The area of base is $154 \text{ cm}^2$. Find the area of curved surface.",
+        "question": "The radius and height of a cone are in the ratio 4:3. The area of base is $154 \\text{ cm}^2$. Find the area of curved surface.",
         "prashna": "एक शंकु (कोन) की त्रिज्या व ऊँचाई का अनुपात 4:3 है। वृत्ताकार आधार का क्षेत्रफल 154 सेमी$^2$ है। वक्र क्षेत्र का क्षेत्रफल ज्ञात करें।"
     }
 ]

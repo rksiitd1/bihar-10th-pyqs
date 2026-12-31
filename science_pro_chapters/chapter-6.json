@@ -35,7 +35,7 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Life Processes",
       "question": "How is the balance of oxygen maintained in nature?",
       "prashna": "प्रकृति में ऑक्सीजन का संतुलन कैसे बना रहता है?",
@@ -62,15 +62,15 @@
       "question": "How much energy is released from the breakdown of ADP during respiration in plants?",
       "prashna": "पौधों में श्वसन क्रिया के अन्तर्गत $ADP$ के टूटने से कितनी ऊर्जा मुक्त होती है",
       "options": {
-        "A": "$30.5\text{ kJ/mol}$",
-        "B": "$305\text{ kJ/mol}$",
-        "C": "$3.5\text{ kJ/mol}$",
+        "A": "$30.5\\text{ kJ/mol}$",
+        "B": "$305\\text{ kJ/mol}$",
+        "C": "$3.5\\text{ kJ/mol}$",
         "D": "None of these"
       },
       "vikalpa": {
-        "A": "$30.5\text{ kJ/mol}$",
-        "B": "$305\text{ kJ/mol}$",
-        "C": "$3.5\text{ kJ/mol}$",
+        "A": "$30.5\\text{ kJ/mol}$",
+        "B": "$305\\text{ kJ/mol}$",
+        "C": "$3.5\\text{ kJ/mol}$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -106,15 +106,15 @@
       "question": "The average systolic pressure of the human heart is approximately",
       "prashna": "मानव हृदय का औसत प्रकुंचन दाब है लगभग",
       "options": {
-        "A": "$120\text{ mm Hg}$",
-        "B": "$150\text{ mm Hg}$",
-        "C": "$90\text{ mm Hg}$",
+        "A": "$120\\text{ mm Hg}$",
+        "B": "$150\\text{ mm Hg}$",
+        "C": "$90\\text{ mm Hg}$",
         "D": "None of these"
       },
       "vikalpa": {
-        "A": "$120\text{ mm Hg}$",
-        "B": "$150\text{ mm Hg}$",
-        "C": "$90\text{ mm Hg}$",
+        "A": "$120\\text{ mm Hg}$",
+        "B": "$150\\text{ mm Hg}$",
+        "C": "$90\\text{ mm Hg}$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -317,418 +317,190 @@
   ],
   "2014": [
     {
-      "id": "obj_9",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is vascular tissue?",
-      "prashna": "निम्नलिखित में कौन-सा संवहन ऊतक",
-      "options": {
-        "A": "Epidermis",
-        "B": "Phloem",
-        "C": "Xylem",
-        "D": "Both (B) and (C)"
-      },
-      "vikalpa": {
-        "A": "एपिडर्मिस",
-        "B": "फलोएम",
-        "C": "जाइलम",
-        "D": "(B) एवं (C) दोनों"
-      }
-    },
-    {
-      "id": "obj_10",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "How does protozoa excrete waste products?",
-      "prashna": "प्रोटोजोआ उत्सर्जी पदार्थों का निष्कासन कैसे करता है",
-      "options": {
-        "A": "By Osmosis",
-        "B": "By Diffusion",
-        "C": "By Absorption",
-        "D": "By Excretion"
-      },
-      "vikalpa": {
-        "A": "परासरण द्वारा",
-        "B": "विसरण द्वारा",
-        "C": "अवशोषण द्वारा",
-        "D": "निष्कासन द्वारा"
-      }
-    },
-    {
-      "id": "obj_11",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The largest gland of the human body is",
-      "prashna": "मनुष्य के शरीर की सबसे बड़ी ग्रन्थि है",
-      "options": {
-        "A": "Pancreas",
-        "B": "Ovary",
-        "C": "Adrenal",
-        "D": "Liver"
-      },
-      "vikalpa": {
-        "A": "अग्न्याशय",
-        "B": "अण्डाशय",
-        "C": "एड्रीनर",
-        "D": "यकृत"
-      }
-    },
-    {
-      "id": "obj_14",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "How many chambers are there in the human heart?",
-      "prashna": "मानव हृदय में कितने कोष्ठ होते हैं",
-      "options": {
-        "A": "Three",
-        "B": "Four",
-        "C": "Eight",
-        "D": "Two"
-      },
-      "vikalpa": {
-        "A": "तीन",
-        "B": "चार",
-        "C": "आठ",
-        "D": "दो"
-      }
-    },
-    {
-      "id": "obj_15",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is blood?",
-      "prashna": "रक्त क्या है",
-      "options": {
-        "A": "Tissue",
-        "B": "Cell",
-        "C": "Substance",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "ऊतक",
-        "B": "कोशिका",
-        "C": "पदार्थ",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_25",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "End products of respiration are",
-      "prashna": "श्वसन के अंतिम उत्पाद हैं",
-      "options": {
-        "A": "$\text{CO}_2$ and $\text{H}_2\text{O}$",
-        "B": "$\text{CO}_2$ and Energy",
-        "C": "$\text{H}_2\text{O}$ and Energy",
-        "D": "$\text{CO}_2$, $\text{H}_2\text{O}$ and Energy"
-      },
-      "vikalpa": {
-        "A": "$\text{CO}_2$ और $\text{H}_2\text{O}$",
-        "B": "$\text{CO}_2$ और ऊर्जा",
-        "C": "$\text{H}_2\text{O}$ और ऊर्जा",
-        "D": "$\text{CO}_2$, $\text{H}_2\text{O}$ और ऊर्जा"
-      }
-    },
-    {
-      "id": "obj_26",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The uppermost layer of a tooth is",
-      "prashna": "दाँत की सबसे ऊपरी परत है",
-      "options": {
-        "A": "Dentine",
-        "B": "Enamel",
-        "C": "Bone",
-        "D": "Crown"
-      },
-      "vikalpa": {
-        "A": "डेटाइन",
-        "B": "इनामेल",
-        "C": "अस्थि",
-        "D": "क्राउन"
-      }
-    },
-    {
-      "id": "obj_27",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The longest part of the human alimentary canal is",
-      "prashna": "मानव आहार नाल का सबसे लम्बा भाग है",
-      "options": {
-        "A": "Stomach",
-        "B": "Small Intestine",
-        "C": "Oesophagus",
-        "D": "Large Intestine"
-      },
-      "vikalpa": {
-        "A": "आमाशय",
-        "B": "छोटा आँत",
-        "C": "ग्रासनली",
-        "D": "बड़ी आँत"
-      }
-    },
-    {
-      "id": "obj_29",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Sieve tubes are found in",
-      "prashna": "चालनी नलिकाएँ पायी जाती हैं",
-      "options": {
-        "A": "In animals",
-        "B": "In Xylem",
-        "C": "In Phloem",
-        "D": "In unicellular plants"
-      },
-      "vikalpa": {
-        "A": "जंतुओं में",
-        "B": "जाइलम में",
-        "C": "फलोएम में",
-        "D": "एककोशिकीय पौधों में"
-      }
-    },
-    {
-      "id": "obj_30",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Life-span of R.B.C. is",
-      "prashna": "R.B.C. की जीवन-अवधि होती है",
-      "options": {
-        "A": "120 days",
-        "B": "180 days",
-        "C": "80 days",
-        "D": "220 days"
-      },
-      "vikalpa": {
-        "A": "120 दिन",
-        "B": "180 दिन",
-        "C": "80 दिन",
-        "D": "220 दिन"
-      }
-    },
-    {
-      "id": "obj_55",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Essential for autotrophic nutrition is",
-      "prashna": "स्वपोषी पोषण के लिए आवश्यक है",
-      "options": {
-        "A": "Chlorophyll",
-        "B": "Carbon dioxide and water",
-        "C": "Sunlight",
-        "D": "All of these"
-      },
-      "vikalpa": {
-        "A": "क्लोरोफिल",
-        "B": "कार्बन डाइऑक्साइड तथा जल",
-        "C": "सूर्य का प्रकाश",
-        "D": "इनमें से सभी"
-      }
-    },
-    {
-      "id": "obj_56",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Magnesium is found in",
-      "prashna": "मैग्नीशियम पाया जाता है",
-      "options": {
-        "A": "Chlorophyll",
-        "B": "Red blood cells",
-        "C": "Chromoplast",
-        "D": "White blood cells"
-      },
-      "vikalpa": {
-        "A": "क्लोरोफिल में",
-        "B": "लाल रक्त कण में",
-        "C": "वर्णी लवक में",
-        "D": "श्वेत रक्त कण में"
-      }
-    },
-    {
-      "id": "short_17",
-      "type": "short_answer",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is bile? What is its importance in human digestion?",
-      "prashna": "पित्त क्या है? मनुष्य के पाचन में इसका क्या महत्व है?"
-    },
-    {
-      "id": "short_18",
-      "type": "short_answer",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is lymph? Describe its functions.",
-      "prashna": "लसीका क्या है? इसके कार्यों का वर्णन करें।"
-    },
-    {
-      "id": "short_19",
-      "type": "short_answer",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Write four main characteristics of living beings.",
-      "prashna": "सजीवों के मुख्य चार लक्षण लिखें।"
-    },
-    {
-      "id": "short_20",
-      "type": "short_answer",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "How many types of teeth are there in humans? Write their names and functions.",
-      "prashna": "मनुष्य में कितने प्रकार के दाँत होते हैं? उनके नाम तथा कार्य लिखें।"
-    },
-    {
       "id": "short_21",
       "type": "short_answer",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Write the difference between transpiration and translocation.",
-      "prashna": "वाष्पोत्सर्जन एवं स्थानांतरण में अंतर लिखें।"
+      "confidence": 0.79,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "What are parasites?",
+      "prashna": "परजीवी किसे कहते हैं ?"
     },
     {
-      "id": "short_24",
+      "id": "short_25",
       "type": "short_answer",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is the role of acid in our stomach?",
-      "prashna": "हमारे आमाशय में अम्ल की भूमिका क्या है?"
+      "confidence": 0.97,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "What type of tissue is 'blood'?",
+      "prashna": "'रक्त' किस तरह का ऊतक है ?"
     },
     {
-      "id": "long_5",
-      "type": "long_answer",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Describe the process of photosynthesis in plants with diagram and labeling.",
-      "prashna": "पौधों में प्रकाश संश्लेषण की प्रक्रिया का सचित्र वर्णन नामांकन के साथ करें।"
-    },
-    {
-      "id": "long_6",
-      "type": "long_answer",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "How are oxygen and carbon dioxide transported in humans?",
-      "prashna": "मनुष्य में ऑक्सीजन तथा कार्बन डाइऑक्साइड का परिवहन कैसे होता है?"
-    },
-    {
-      "id": "short_11",
+      "id": "short_26",
       "type": "short_answer",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
+      "confidence": 1.0,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "Write the names of the main respiratory organs of fish, mosquito, earthworm, and human.",
+      "prashna": "मछली, मच्छर, केंचुआ और मनुष्य के मुख्य श्वसन अंगों के नाम लिखें।"
+    },
+    {
+      "id": "short_27",
+      "type": "short_answer",
+      "chapter": "6",
+      "chapter_name": "Life Processes",
+      "confidence": 0.98,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "Write two differences between respiration and combustion.",
+      "prashna": "श्वसन और दहन में दो अन्तर लिखें।"
+    },
+    {
+      "id": "long_2",
+      "type": "long_answer",
+      "chapter": "6",
+      "chapter_name": "Life Processes",
+      "confidence": 1.0,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "Explain the process of nutrition in Amoeba with a diagram.",
+      "prashna": "अमीबा में पोषण की प्रक्रिया को चित्र के साथ समझाइए।"
+    },
+    {
+      "id": "obj_16",
+      "type": "objective",
+      "chapter": "6",
+      "chapter_name": "Life Processes",
+      "confidence": 0.96,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "Which is the mode of nutrition in fungi?",
+      "prashna": "कवक में पोषण की कौन-सी विधि है ?",
+      "options": {
+        "A": "Autotrophic",
+        "B": "Saprotrophic",
+        "C": "Holozoic",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "स्वपोषी",
+        "B": "मृतजीवी",
+        "C": "समभोजी",
+        "D": "इनमें से कोई नहीं"
+      }
+    },
+    {
+      "id": "obj_18",
+      "type": "objective",
+      "chapter": "6",
+      "chapter_name": "Life Processes",
+      "confidence": 1.0,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "In humans, the dialysis bag is-",
+      "prashna": "मानव में डायलिसिस थैली है-",
+      "options": {
+        "A": "Nephron",
+        "B": "Neuron",
+        "C": "Mitochondria",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "नेफ्रॉन",
+        "B": "न्यूरॉन",
+        "C": "माइटोकॉन्ड्रिया",
+        "D": "इनमें से कोई नहीं"
+      }
+    },
+    {
+      "id": "short_22",
+      "type": "short_answer",
+      "chapter": "6",
+      "chapter_name": "Life Processes",
+      "confidence": 1.0,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
       "question": "The kidney is a part of which system?",
       "prashna": "वृक्क किस तंत्र का एक भाग है?"
     },
     {
-      "id": "short_14",
+      "id": "short_25",
       "type": "short_answer",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
+      "confidence": 1.0,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
       "question": "What type of respiration is fermentation?",
       "prashna": "किण्वन किस प्रकार का श्वसन है?"
     },
     {
-      "id": "short_16",
+      "id": "short_27",
       "type": "short_answer",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Write two differences in the transport of substances in xylem and phloem.",
-      "prashna": "जाइलम तथा फ्लोएम में पदार्थों के संवहन में दो अंतर लिखें।"
+      "confidence": 1.0,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "Write two differences between the transport of materials in xylem and phloem.",
+      "prashna": "जाइलम तथा फ्लोएम में पदार्थों के संवहन में दो अन्तर लिखें।"
     },
     {
-      "id": "short_17",
+      "id": "short_28",
       "type": "short_answer",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is blood? Describe its composition along with its functions.",
-      "prashna": "रक्त क्या है? इसके संघटन का वर्णन कार्य के साथ करें।"
+      "confidence": 1.0,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "What is blood? Describe its components along with their functions.",
+      "prashna": "रक्त क्या है? इसके संघटक का वर्णन कार्य के साथ करें।"
     },
     {
-      "id": "short_18",
+      "id": "short_29",
       "type": "short_answer",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
+      "confidence": 1.0,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
       "question": "Write three differences between artery and vein.",
       "prashna": "धमनी और शिरा में तीन अंतर लिखें।"
     },
     {
-      "id": "long_2_1",
+      "id": "long_1_1",
       "type": "long_answer",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Explain the digestion process in humans with a labeled diagram of the digestive system.",
-      "prashna": "मनुष्यों में पाचन क्रिया को पाचन तंत्र के नामांकित चित्र के साथ समझाएँ।"
+      "confidence": 1.0,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "Explain the process of digestion in humans with a labeled diagram of the digestive system.",
+      "prashna": "मनुष्यों में पाचन क्रिया को पाचन तंत्र के नामांकित चित्र के साथ समझाइए।"
     },
     {
-      "id": "long_2_2",
+      "id": "long_1_2",
       "type": "long_answer",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Plants require sunlight for photosynthesis. Explain with an experiment.",
+      "confidence": 1.0,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "Plants need sunlight for photosynthesis. Explain through an experiment.",
       "prashna": "प्रकाश संश्लेषण के लिए पौधों को सूर्य की रोशनी की आवश्यकता होती है। प्रयोग द्वारा समझाइए।"
+    },
+    {
+      "id": "obj_18",
+      "type": "objective",
+      "chapter": "6",
+      "chapter_name": "Life Processes",
+      "confidence": 0.5,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "What type of reaction is the digestion of food?",
+      "prashna": "भोजन का पचना किस प्रकार की अभिक्रिया है?",
+      "options": {
+        "A": "Oxidation",
+        "B": "Combination",
+        "C": "Reduction",
+        "D": "Displacement"
+      },
+      "vikalpa": {
+        "A": "उपचयन",
+        "B": "संयोजन",
+        "C": "अपचयन",
+        "D": "विस्थापन"
+      }
     }
   ],
   "2015": [
@@ -767,7 +539,7 @@
       "type": "short_answer",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Life Processes",
       "question": "Tanin is stored in which part of the plant?",
       "prashna": "पौधों में टैनिन नामक पदार्थ कहाँ संचित रहता है ?"
@@ -1749,7 +1521,7 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Life Processes",
       "question": "Which disease is caused by the deficiency of iodine?",
       "prashna": "आयोडीन की कमी से कौन-सा रोग होता है ?",
@@ -2591,7 +2363,7 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Life Processes",
       "question": "The word 'nucleus' was given by whom?",
       "prashna": "'न्यूक्लियस' शब्द किनके द्वारा दी गई है ?",
@@ -3463,7 +3235,7 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Life Processes",
       "question": "Latex is generally found in",
       "prashna": "रैटेक्स साभानमत् कहाॉ ऩामा जाता है ?",
@@ -4160,16 +3932,16 @@
       "question": "Systolic blood pressure of a healthy person is",
       "prashna": "स्वस्थ व्यक्ति का सिस्टोलिक रक्तचाप होता है",
       "options": {
-        "A": "$140\text{ mm Hg}$",
-        "B": "$120\text{ mm Hg}$",
-        "C": "$100\text{ mm Hg}$",
-        "D": "$80\text{ mm Hg}$"
+        "A": "$140\\text{ mm Hg}$",
+        "B": "$120\\text{ mm Hg}$",
+        "C": "$100\\text{ mm Hg}$",
+        "D": "$80\\text{ mm Hg}$"
       },
       "vikalpa": {
-        "A": "$140\text{ mm Hg}$",
-        "B": "$120\text{ mm Hg}$",
-        "C": "$100\text{ mm Hg}$",
-        "D": "$80\text{ mm Hg}$"
+        "A": "$140\\text{ mm Hg}$",
+        "B": "$120\\text{ mm Hg}$",
+        "C": "$100\\text{ mm Hg}$",
+        "D": "$80\\text{ mm Hg}$"
       }
     },
     {

@@ -128,15 +128,15 @@
       "prashna": "निम्नलिखित में कौन द्विघात बहुपद है?",
       "options": {
         "A": "$x^2 + 2\\sqrt{x} + 1$",
-        "B": "$x - \\frac{1}{x}$",
+        "B": "$x - \\frac{1}, {x}$",
         "C": "$x^2 - \\sqrt{2}x + 1$",
-        "D": "$x^2 + \\frac{1}{\\sqrt{2}x} + 1$"
+        "D": "$x^2 + \\frac{1}, {\\sqrt{2}x} + 1$"
       },
       "vikalpa": {
         "A": "$x^2 + 2\\sqrt{x} + 1$",
-        "B": "$x - \\frac{1}{x}$",
+        "B": "$x - \\frac{1}, {x}$",
         "C": "$x^2 - \\sqrt{2}x + 1$",
-        "D": "$x^2 + \\frac{1}{\\sqrt{2}x} + 1$"
+        "D": "$x^2 + \\frac{1}, {\\sqrt{2}x} + 1$"
       }
     },
     {
@@ -144,8 +144,8 @@
       "type": "objective",
       "chapter": "2",
       "chapter_name": "Polynomials",
-      "question": "If $\\alpha$ and $\\beta$ are zeros of polynomial $x^2 + x + 1$, then the value of $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ is-",
-      "prashna": "यदि $\\alpha$ और $\\beta$ बहुपद $x^2 + x + 1$ के शून्यक हो, तो $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ का मान है-",
+      "question": "If $\\alpha$ and $\\beta$ are zeros of polynomial $x^2 + x + 1$, then the value of $\\frac{1}, {\\alpha} + \\frac{1}, {\\beta}$ is-",
+      "prashna": "यदि $\\alpha$ और $\\beta$ बहुपद $x^2 + x + 1$ के शून्यक हो, तो $\\frac{1}, {\\alpha} + \\frac{1}, {\\beta}$ का मान है-",
       "options": {
         "A": "1",
         "B": "-1",
@@ -507,16 +507,16 @@
       "question": "The sum of the zeros of the quadratic polynomial $x(2x - 5) - 3$ is",
       "prashna": "द्विघात बहुपद $x(2x - 5) - 3$ के शून्यकों का योग है",
       "options": {
-        "A": "$\\frac{2}{5}$",
-        "B": "$-\\frac{5}{2}$",
-        "C": "$-\\frac{3}{2}$",
-        "D": "$\\frac{5}{2}$"
+        "A": "$\\frac{2}, {5}$",
+        "B": "$-\\frac{5}, {2}$",
+        "C": "$-\\frac{3}, {2}$",
+        "D": "$\\frac{5}, {2}$"
       },
       "vikalpa": {
-        "A": "$\\frac{2}{5}$",
-        "B": "$-\\frac{5}{2}$",
-        "C": "$-\\frac{3}{2}$",
-        "D": "$\\frac{5}{2}$"
+        "A": "$\\frac{2}, {5}$",
+        "B": "$-\\frac{5}, {2}$",
+        "C": "$-\\frac{3}, {2}$",
+        "D": "$\\frac{5}, {2}$"
       }
     },
     {
@@ -530,14 +530,14 @@
       "prashna": "निम्नलिखित में से कौन बहुपद है?",
       "options": {
         "A": "$x^2 - 5x + 4\\sqrt{x} + 3$",
-        "B": "$x^{\\frac{3}{2}} - x + x^{\\frac{1}{2}} + 1$",
-        "C": "$\\sqrt{x} + \\frac{1}{\\sqrt{x}}$",
+        "B": "$x^{\\frac{3}, {2}} - x + x^{\\frac{1}, {2}} + 1$",
+        "C": "$\\sqrt{x} + \\frac{1}, {\\sqrt{x}}$",
         "D": "$\\sqrt{2}x^2 - 3\\sqrt{3}x + \\sqrt{6}$"
       },
       "vikalpa": {
         "A": "$x^2 - 5x + 4\\sqrt{x} + 3$",
-        "B": "$x^{\\frac{3}{2}} - x + x^{\\frac{1}{2}} + 1$",
-        "C": "$\\sqrt{x} + \\frac{1}{\\sqrt{x}}$",
+        "B": "$x^{\\frac{3}, {2}} - x + x^{\\frac{1}, {2}} + 1$",
+        "C": "$\\sqrt{x} + \\frac{1}, {\\sqrt{x}}$",
         "D": "$\\sqrt{2}x^2 - 3\\sqrt{3}x + \\sqrt{6}$"
       }
     },
@@ -548,18 +548,18 @@
       "chapter_name": "Polynomials",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The zeroes of the polynomial $x^2 + \\frac{1}{6}x - 2$ are",
-      "prashna": "द्विघात बहुपद $x^2 + \\frac{1}{6}x - 2$ के शून्यक हैं",
+      "question": "The zeroes of the polynomial $x^2 + \\frac{1}, {6}x - 2$ are",
+      "prashna": "द्विघात बहुपद $x^2 + \\frac{1}, {6}x - 2$ के शून्यक हैं",
       "options": {
         "A": "$-3, 4$",
-        "B": "$-\\frac{3}{2}, \\frac{4}{3}$",
-        "C": "$-\\frac{4}{3}, \\frac{3}{2}$",
+        "B": "$-\\frac{3}, {2}, \\frac{4}, {3}$",
+        "C": "$-\\frac{4}, {3}, \\frac{3}, {2}$",
         "D": "none of these"
       },
       "vikalpa": {
         "A": "$-3, 4$",
-        "B": "$-\\frac{3}{2}, \\frac{4}{3}$",
-        "C": "$-\\frac{4}{3}, \\frac{3}{2}$",
+        "B": "$-\\frac{3}, {2}, \\frac{4}, {3}$",
+        "C": "$-\\frac{4}, {3}, \\frac{3}, {2}$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -760,14 +760,14 @@
       "prashna": "बहुपद $4x^2 + 5\\sqrt{2}x - 3$ के शून्यक कौन-से हैं ?",
       "options": {
         "A": "$-3\\sqrt{2}, \\sqrt{2}$",
-        "B": "$-3\\sqrt{2}, \\frac{\\sqrt{2}}, {2}$",
-        "C": "$\\frac{-3\\sqrt{2}}, {2}, \\frac{\\sqrt{2}}, {4}$",
+        "B": "$-3\\sqrt{2}, \\frac{\\sqrt{2}}{2}$",
+        "C": "$\\frac{-3\\sqrt{2}}{2}, \\frac{\\sqrt{2}}{4}$",
         "D": "None of these"
       },
       "vikalpa": {
         "A": "$-3\\sqrt{2}, \\sqrt{2}$",
-        "B": "$-3\\sqrt{2}, \\frac{\\sqrt{2}}, {2}$",
-        "C": "$\\frac{-3\\sqrt{2}}, {2}, \\frac{\\sqrt{2}}, {4}$",
+        "B": "$-3\\sqrt{2}, \\frac{\\sqrt{2}}{2}$",
+        "C": "$\\frac{-3\\sqrt{2}}{2}, \\frac{\\sqrt{2}}{4}$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -1040,8 +1040,8 @@
       "chapter_name": "Polynomials",
       "confidence": 0.74,
       "raw_choice": "2. Polynomials (बहुपद)",
-      "question": "$y^2 \\left( \\frac{1}{y} + 3 \right) =$",
-      "prashna": "$y^2 \\left( \\frac{1}{y} + 3 \right) =$",
+      "question": "$y^2 \\left( \\frac{1}{y} + 3 \\right) =$",
+      "prashna": "$y^2 \\left( \\frac{1}{y} + 3 \\right) =$",
       "options": {
         "A": "$y$",
         "B": "$y + 3y^3$",
@@ -1158,7 +1158,7 @@
       "type": "objective",
       "chapter": "2",
       "chapter_name": "Polynomials",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Polynomials",
       "question": "The graph of polynomial $ax^2 + bx + c, a \neq 0$ is",
       "prashna": "बहुपद $ax^2 + bx + c, a \neq 0$ का आलेख होता है",
@@ -1510,7 +1510,7 @@
       "type": "objective",
       "chapter": "2",
       "chapter_name": "Polynomials",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Polynomials",
       "question": "If $x^2 + \\frac{1}{x^2} = 14$, then the value of $x + \\frac{1}{x}$ is",
       "prashna": "यदि $x^2 + \\frac{1}{x^2} = 14$ हो तो $x + \\frac{1}{x}$ का मान होगा",
@@ -1821,16 +1821,16 @@
       "question": "The zero of the polynomial $10x - 25$ is",
       "prashna": "बहुपद $10x - 25$ का शून्यक है",
       "options": {
-        "A": "$\\frac{5}{2}$",
-        "B": "$-\\frac{5}{2}$",
-        "C": "$\\frac{1}{2}$",
-        "D": "$\\frac{5}{4}$"
+        "A": "$\\frac{5}, {2}$",
+        "B": "$-\\frac{5}, {2}$",
+        "C": "$\\frac{1}, {2}$",
+        "D": "$\\frac{5}, {4}$"
       },
       "vikalpa": {
-        "A": "$\\frac{5}{2}$",
-        "B": "$-\\frac{5}{2}$",
-        "C": "$\\frac{1}{2}$",
-        "D": "$\\frac{5}{4}$"
+        "A": "$\\frac{5}, {2}$",
+        "B": "$-\\frac{5}, {2}$",
+        "C": "$\\frac{1}, {2}$",
+        "D": "$\\frac{5}, {4}$"
       }
     },
     {
@@ -1887,16 +1887,16 @@
       "question": "If $\\alpha, \\beta$ are the zeroes of any quadratic polynomial $p(x) = 6x^2 - 7x - 3$, then $\\alpha + \\beta =$",
       "prashna": "यदि किसी द्विघात बहुपद $p(x) = 6x^2 - 7x - 3$ के शून्यक $\\alpha, \\beta$ हों, तो $\\alpha + \\beta =$",
       "options": {
-        "A": "$\\frac{7}{6}$",
-        "B": "$-\\frac{7}{6}$",
-        "C": "$\\frac{7}{3}$",
-        "D": "$\\frac{1}{2}$"
+        "A": "$\\frac{7}, {6}$",
+        "B": "$-\\frac{7}, {6}$",
+        "C": "$\\frac{7}, {3}$",
+        "D": "$\\frac{1}, {2}$"
       },
       "vikalpa": {
-        "A": "$\\frac{7}{6}$",
-        "B": "$-\\frac{7}{6}$",
-        "C": "$\\frac{7}{3}$",
-        "D": "$\\frac{1}{2}$"
+        "A": "$\\frac{7}, {6}$",
+        "B": "$-\\frac{7}, {6}$",
+        "C": "$\\frac{7}, {3}$",
+        "D": "$\\frac{1}, {2}$"
       }
     },
     {
@@ -1997,15 +1997,15 @@
       "question": "The most general form of the cubic polynomial in the following is",
       "prashna": "निम्नलिखित में से त्रिघात बहुपद का सबसे व्यापक रूप है",
       "options": {
-        "A": "$ax^2 + bx + c, a \neq 0$",
-        "B": "$ax^4 + bx^3 + c, a \neq 0$",
-        "C": "$ax^3 + bx^2 + cx + d, a \neq 0$",
+        "A": "$ax^2 + bx + c, a \\neq 0$",
+        "B": "$ax^4 + bx^3 + c, a \\neq 0$",
+        "C": "$ax^3 + bx^2 + cx + d, a \\neq 0$",
         "D": "none of these"
       },
       "vikalpa": {
-        "A": "$ax^2 + bx + c, a \neq 0$",
-        "B": "$ax^4 + bx^3 + c, a \neq 0$",
-        "C": "$ax^3 + bx^2 + cx + d, a \neq 0$",
+        "A": "$ax^2 + bx + c, a \\neq 0$",
+        "B": "$ax^4 + bx^3 + c, a \\neq 0$",
+        "C": "$ax^3 + bx^2 + cx + d, a \\neq 0$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -3133,8 +3133,8 @@
       "chapter_name": "Polynomials",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "If \\alpha and \\beta are the zeroes of the polynomial 2x^2 + 3x - 4 then the value of 5(\\alpha . \\beta) is",
-      "prashna": "यदि बहुपद 2x^2 + 3x - 4 के शून्यक \\alpha और \\beta हों, तो 5(\\alpha . \\beta) का मान है",
+      "question": "If \\alpha and \beta are the zeroes of the polynomial 2x^2 + 3x - 4 then the value of 5(\\alpha . \beta) is",
+      "prashna": "यदि बहुपद 2x^2 + 3x - 4 के शून्यक \\alpha और \beta हों, तो 5(\\alpha . \beta) का मान है",
       "options": {
         "A": "10",
         "B": "- 10",
@@ -3159,14 +3159,14 @@
       "prashna": "बहुपद 4x^2 + 5\\sqrt{2}x - 3 के शून्यक कौन-से हैं ?",
       "options": {
         "A": "-3\\sqrt{2}, \\sqrt{2}",
-        "B": "\\frac{-3\\sqrt{2}}, {2}, \\frac{\\sqrt{2}}, {4}",
-        "C": "-3\\sqrt{2}, \\frac{\\sqrt{2}}, {2}",
+        "B": "\frac{-3\\sqrt{2}}, {2}, \frac{\\sqrt{2}}, {4}",
+        "C": "-3\\sqrt{2}, \frac{\\sqrt{2}}, {2}",
         "D": "3\\sqrt{2}, \\sqrt{2}"
       },
       "vikalpa": {
         "A": "-3\\sqrt{2}, \\sqrt{2}",
-        "B": "\\frac{-3\\sqrt{2}}, {2}, \\frac{\\sqrt{2}}, {4}",
-        "C": "-3\\sqrt{2}, \\frac{\\sqrt{2}}, {2}",
+        "B": "\frac{-3\\sqrt{2}}, {2}, \frac{\\sqrt{2}}, {4}",
+        "C": "-3\\sqrt{2}, \frac{\\sqrt{2}}, {2}",
         "D": "3\\sqrt{2}, \\sqrt{2}"
       }
     },
@@ -3203,13 +3203,13 @@
       "prashna": "निम्नलिखित में कौन बहुपद नहीं है ?",
       "options": {
         "A": "2x^2 + \\sqrt{x} + 7",
-        "B": "\\frac{1}{x+1}",
+        "B": "\frac{1}, {x+1}",
         "C": "3x^2 - 7\\sqrt{x} + 8",
         "D": "x^2 - 2"
       },
       "vikalpa": {
         "A": "2x^2 + \\sqrt{x} + 7",
-        "B": "\\frac{1}{x+1}",
+        "B": "\frac{1}, {x+1}",
         "C": "3x^2 - 7\\sqrt{x} + 8",
         "D": "x^2 - 2"
       }
@@ -3243,8 +3243,8 @@
       "chapter_name": "Polynomials",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "If \\alpha and \\beta are zeroes of the polynomial 4x^2 + 4x + 1 then the value of \\alpha^{-1} + \\beta^{-1} is",
-      "prashna": "यदि बहुपद 4x^2 + 4x + 1 के शून्यक \\alpha और \\beta हों तो \\alpha^{-1} + \\beta^{-1} का मान है",
+      "question": "If \\alpha and \beta are zeroes of the polynomial 4x^2 + 4x + 1 then the value of \\alpha^{-1} + \beta^{-1} is",
+      "prashna": "यदि बहुपद 4x^2 + 4x + 1 के शून्यक \\alpha और \beta हों तो \\alpha^{-1} + \beta^{-1} का मान है",
       "options": {
         "A": "4",
         "B": "- 4",
@@ -3287,8 +3287,8 @@
       "chapter_name": "Polynomials",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "If \\alpha and \\beta are zeroes of the polynomial x^2 + \\frac{x}{4} + \\frac{1}{4} then the value of 4(\\alpha + \\beta) is",
-      "prashna": "यदि बहुपद x^2 + \\frac{x}{4} + \\frac{1}{4} के शून्यक \\alpha एवं \\beta हों तो 4(\\alpha + \\beta) का मान है",
+      "question": "If \\alpha and \beta are zeroes of the polynomial x^2 + \frac{x}, {4} + \frac{1}, {4} then the value of 4(\\alpha + \beta) is",
+      "prashna": "यदि बहुपद x^2 + \frac{x}, {4} + \frac{1}, {4} के शून्यक \\alpha एवं \beta हों तो 4(\\alpha + \beta) का मान है",
       "options": {
         "A": "1/4",
         "B": "- 1/4",

@@ -82,6 +82,19 @@
       "prashna": "अखिल भारतीय राष्ट्रीय काँग्रेस की स्थापना कब हुई? इसके दो मुख्य उद्देश्यों का उल्लेख करें।"
     }
   ],
+  "2013": [
+    {
+      "id": "short_1",
+      "type": "short_answer",
+      "section": "History",
+      "chapter": "4",
+      "chapter_name": "Nationalism in India",
+      "confidence": 0.52,
+      "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+      "question": "Write a note on the Farmers' Movement in Bihar.",
+      "prashna": "बिहार के किसान आंदोलन पर एक टिप्पणी लिखें।"
+    }
+  ],
   "2014": [
     {
       "id": "obj_2",
@@ -116,6 +129,29 @@
       "raw_choice": "",
       "question": "Describe the causes and effects of the Non-Cooperation Movement.",
       "prashna": "असहयोग आन्दोलन के कारणों एवं प्रभावों का वर्णन करें।"
+    },
+    {
+      "id": "obj_6",
+      "type": "objective",
+      "section": "History",
+      "chapter": "4",
+      "chapter_name": "Nationalism in India",
+      "confidence": 0.59,
+      "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+      "question": "Who among the following led the 'Sampurna Kranti' (Total Revolution) in Bihar?",
+      "prashna": "बिहार में संपूर्ण क्रांति का नेतृत्व निम्नलिखित में से किसने किया?",
+      "options": {
+        "A": "Morarji Desai",
+        "B": "Nitish Kumar",
+        "C": "Indira Gandhi",
+        "D": "Jayaprakash Narayan"
+      },
+      "vikalpa": {
+        "A": "मोरारजी देसाई",
+        "B": "नीतीश कुमार",
+        "C": "इन्दिरा गाँधी",
+        "D": "जयप्रकाश नारायण"
+      }
     },
     {
       "id": "short_8",
@@ -575,6 +611,29 @@
   ],
   "2020": [
     {
+      "id": "obj_27",
+      "type": "objective",
+      "section": "History",
+      "chapter": "4",
+      "chapter_name": "Nationalism in India",
+      "confidence": 0.55,
+      "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+      "question": "Who among the following led the Sampurna Kranti (Complete Revolution) in Bihar ?",
+      "prashna": "बिहार में संपूर्ण क्रांति का नेतृत्व निम्नलिखित में से किसने किया ?",
+      "options": {
+        "A": "Morarji Desai",
+        "B": "Nitish Kumar",
+        "C": "Indira Gandhi",
+        "D": "Jay Prakash Narayan"
+      },
+      "vikalpa": {
+        "A": "मोरारजी देसाई",
+        "B": "नीतीश कुमार",
+        "C": "इंदिरा गाँधी",
+        "D": "जयप्रकाश नारायण"
+      }
+    },
+    {
       "id": "obj_46",
       "type": "objective",
       "section": "History",
@@ -916,6 +975,29 @@
         "B": "सविनय अवज्ञा आंदोलन",
         "C": "असहयोग आंदोलन",
         "D": "भारत छोड़ो आंदोलन"
+      }
+    },
+    {
+      "id": "obj_41",
+      "type": "objective",
+      "section": "History",
+      "chapter": "4",
+      "chapter_name": "Nationalism in India",
+      "confidence": 0.54,
+      "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+      "question": "Who led the 'Sampoorna Kranti' (Total Revolution)?",
+      "prashna": "'सम्पूर्ण क्रांति' का नेतृत्व किसने किया?'",
+      "options": {
+        "A": "Indira Gandhi",
+        "B": "Mahatma Gandhi",
+        "C": "Jawaharlal Nehru",
+        "D": "Jai Prakash Narayan"
+      },
+      "vikalpa": {
+        "A": "इंदिरा गाँधी",
+        "B": "महात्मा गाँधी",
+        "C": "जवाहरलाल नेहरू",
+        "D": "जय प्रकाश नारायण"
       }
     },
     {
@@ -2176,22 +2258,23 @@
       "section": "History",
       "chapter": "4",
       "chapter_name": "Nationalism in India",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "When was the partition of Bengal annulled?",
-      "prashna": "बंगाल विभाजन को कब रद्द किया गया था?",
+      "confidence": 0.98,
+      "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+      "question": "How many delegates attended the first session of the Indian National Congress ?",
+      "prashna": "भारतीय राष्ट्रीय कांग्रेस के प्रथम सत्र में कितने प्रतिनिधियों ने भाग लिया ?",
       "options": {
-        "A": "1904",
-        "B": "1905",
-        "C": "1907",
-        "D": "1911"
+        "A": "65",
+        "B": "72",
+        "C": "75",
+        "D": "78"
       },
       "vikalpa": {
-        "A": "1904",
-        "B": "1905",
-        "C": "1907",
-        "D": "1911"
-      }
+        "A": "65",
+        "B": "72",
+        "C": "75",
+        "D": "78"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
       "id": "obj_28",
@@ -2199,22 +2282,23 @@
       "section": "History",
       "chapter": "4",
       "chapter_name": "Nationalism in India",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following was founded by Lala Hardayal?",
-      "prashna": "लाला हरदयाल ने निम्न में से किसकी स्थापना की?",
+      "confidence": 0.97,
+      "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+      "question": "Who among the following was not a moderate leader of the Indian National Congress ?",
+      "prashna": "निम्नलिखित में से कौन भारतीय राष्ट्रीय कांग्रेस का उदारवादी नेता नहीं है ?",
       "options": {
-        "A": "Home Rule League",
-        "B": "Ghadar Party",
-        "C": "Communist Party of India",
-        "D": "Brahmo Samaj"
+        "A": "Gopal Krishna Gokhale",
+        "B": "M. G. Ranade",
+        "C": "Bal Gangadhar Tilak",
+        "D": "Surendra Nath Banerjee"
       },
       "vikalpa": {
-        "A": "होम रूल लीग",
-        "B": "ग़दर पार्टी",
-        "C": "भारतीय कम्युनिस्ट पार्टी",
-        "D": "ब्रह्म समाज"
-      }
+        "A": "गोपाल कृष्ण गोखले",
+        "B": "एम. जी. रानाडे",
+        "C": "बाल गंगाधर तिलक",
+        "D": "सुरेन्द्र नाथ बनर्जी"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
       "id": "obj_29",
@@ -2222,22 +2306,23 @@
       "section": "History",
       "chapter": "4",
       "chapter_name": "Nationalism in India",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is the another name for Government of India Act, 1919?",
-      "prashna": "भारत सरकार अधिनियम, 1919 को किस अन्य नाम से भी जाना जाता है?",
+      "confidence": 0.98,
+      "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+      "question": "Who withdrew the partition of Bengal ?",
+      "prashna": "बंगाल विभाजन किसने वापस लिया ?",
       "options": {
-        "A": "Montague-Chelmsford Reforms",
-        "B": "Ilbert Bill",
-        "C": "Indian Statutory Commission",
-        "D": "Nehru Report"
+        "A": "Lord Curzon",
+        "B": "Lord Hardinge",
+        "C": "Lord Irwin",
+        "D": "Lord Minto"
       },
       "vikalpa": {
-        "A": "मांटेग्यू-चेम्सफोर्ड सुधार",
-        "B": "इलवर्ट बिल",
-        "C": "इंडियन स्टेट्च्यूटरी कमीशन",
-        "D": "नेहरू रिपोर्ट"
-      }
+        "A": "लॉर्ड कर्जन",
+        "B": "लॉर्ड हार्डिंग",
+        "C": "लॉर्ड इरवीन",
+        "D": "लॉर्ड मिन्टो"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
       "id": "obj_30",
@@ -2245,68 +2330,95 @@
       "section": "History",
       "chapter": "4",
       "chapter_name": "Nationalism in India",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Who founded the All India Muslim League?",
-      "prashna": "अखिल भारतीय मुस्लिम लीग की स्थापना किसने की?",
+      "confidence": 0.99,
+      "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+      "question": "Where did the Moplah rebellion take place ?",
+      "prashna": "मोपला विद्रोह कहाँ हुआ ?",
       "options": {
-        "A": "Mohammad Ali Jinnah",
-        "B": "Zakir Hussain",
-        "C": "Nawab Salimullah Khan",
-        "D": "Muhammad Ismail"
+        "A": "Maharashtra",
+        "B": "Madhya Pradesh",
+        "C": "Bihar",
+        "D": "Kerala"
       },
       "vikalpa": {
-        "A": "मोहम्मद अली जिन्ना",
-        "B": "जाकिर हुसैन",
-        "C": "नवाब सलीमउल्लाह खान",
-        "D": "मोहम्मद इस्माइल"
-      }
+        "A": "महाराष्ट्र",
+        "B": "मध्य प्रदेश",
+        "C": "बिहार",
+        "D": "केरल"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "obj_60",
+      "id": "obj_31",
       "type": "objective",
       "section": "History",
       "chapter": "4",
       "chapter_name": "Nationalism in India",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Who among the following was given the title of Kaiser-i-Hind?",
-      "prashna": "निम्न में से किन्हें कैसर-ए-हिंद की उपाधि दी गई थी?",
+      "confidence": 1.0,
+      "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+      "question": "Against which incident did Rabindranath Tagore give up his knighthood ?",
+      "prashna": "किस घटना के विरोध स्वरूप रवीन्द्रनाथ टैगोर ने नाइट की उपाधि त्याग दी थी ?",
       "options": {
-        "A": "Rabindra Nath Tagore",
-        "B": "Mahatma Gandhi",
-        "C": "Shankaran Nair",
-        "D": "Surendra Nath Banerjee"
+        "A": "Khilafat Movement",
+        "B": "Chauri-Chaura incident",
+        "C": "Jallianwala Bagh Massacre",
+        "D": "Simon Commission"
       },
       "vikalpa": {
-        "A": "रवीन्द्रनाथ टैगोर",
-        "B": "महात्मा गाँधी",
-        "C": "शंकरन नायर",
-        "D": "सुरेन्द्रनाथ बनर्जी"
-      }
+        "A": "खिलाफत आन्दोलन",
+        "B": "चौरी-चौरा कांड",
+        "C": "जलियाँवाला हत्याकाण्ड",
+        "D": "साइमन कमिशन"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "obj_61",
+      "id": "obj_32",
       "type": "objective",
       "section": "History",
       "chapter": "4",
       "chapter_name": "Nationalism in India",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following movements started with 'Dandi March'?",
-      "prashna": "निम्न में से किस आंदोलन की शुरुआत 'दांडी मार्च' से हुई थी?",
+      "confidence": 0.98,
+      "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+      "question": "Whose nickname was Master Da ?",
+      "prashna": "मास्टर दा किनका उपनाम था ?",
       "options": {
-        "A": "Civil Disobedience Movement",
-        "B": "Non-Cooperation Movement",
-        "C": "Quit India Movement",
-        "D": "Khilafat Movement"
+        "A": "Subhash Chandra Bose",
+        "B": "Surya Sen",
+        "C": "Chittaranjan Das",
+        "D": "Bipin Chandra Pal"
       },
       "vikalpa": {
-        "A": "सविनय अवज्ञा आन्दोलन",
-        "B": "असहयोग आन्दोलन",
-        "C": "भारत छोड़ो आन्दोलन",
-        "D": "खिलाफत आन्दोलन"
-      }
+        "A": "सुभाषचन्द्र बोस",
+        "B": "सूर्य सेन",
+        "C": "चित्तरंजन दास",
+        "D": "विपिन चंद्र पाल"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_33",
+      "type": "objective",
+      "section": "History",
+      "chapter": "4",
+      "chapter_name": "Nationalism in India",
+      "confidence": 0.92,
+      "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+      "question": "When was Ilbert Bill passed ?",
+      "prashna": "इलबर्ट बिल कब पारित हुआ ?",
+      "options": {
+        "A": "1818",
+        "B": "1843",
+        "C": "1884",
+        "D": "1918"
+      },
+      "vikalpa": {
+        "A": "1818",
+        "B": "1843",
+        "C": "1884",
+        "D": "1918"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
       "id": "short_3",
@@ -2314,10 +2426,11 @@
       "section": "History",
       "chapter": "4",
       "chapter_name": "Nationalism in India",
-      "confidence": 0.58,
+      "confidence": 1.0,
       "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
-      "question": "What impact did British economic policies have on Indian agriculture?",
-      "prashna": "ब्रिटिश आर्थिक नीतियों का भारतीय कृषि पर क्या प्रभाव पड़ा?"
+      "question": "How did people react to Rowlatt Act ?",
+      "prashna": "रॉलेट एक्ट पर लोगों की क्या प्रतिक्रिया थी ?",
+      "instructions": "Question Nos. 1 to 6 are Short Answer Type. Answer any 3 questions. Each question carries 2 marks."
     },
     {
       "id": "short_4",
@@ -2325,21 +2438,23 @@
       "section": "History",
       "chapter": "4",
       "chapter_name": "Nationalism in India",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Under what circumstances was the Indian National Congress established?",
-      "prashna": "भारतीय राष्ट्रीय कांग्रेस की स्थापना किन परिस्थितियों में हुई?"
+      "confidence": 1.0,
+      "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+      "question": "Why was Martial law imposed in Amritsar ?",
+      "prashna": "अमृतसर में मार्शल लॉ क्यों लगाया गया ?",
+      "instructions": "Question Nos. 1 to 6 are Short Answer Type. Answer any 3 questions. Each question carries 2 marks."
     },
     {
-      "id": "short_9",
+      "id": "short_5",
       "type": "short_answer",
       "section": "History",
       "chapter": "4",
       "chapter_name": "Nationalism in India",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What do you understand by dual governance system?",
-      "prashna": "दोहरी शासन व्यवस्था से आप क्या समझते हैं?"
+      "confidence": 0.8,
+      "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+      "question": "What was the impact of the First World War on the British industries ?",
+      "prashna": "प्रथम विश्व युद्ध का ब्रिटिश उद्योगों पर क्या प्रभाव पड़ा ?",
+      "instructions": "Question Nos. 1 to 6 are Short Answer Type. Answer any 3 questions. Each question carries 2 marks."
     },
     {
       "id": "long_2",
@@ -2347,10 +2462,11 @@
       "section": "History",
       "chapter": "4",
       "chapter_name": "Nationalism in India",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Explain the role of Gandhiji in the Indian National movement.",
-      "prashna": "भारतीय राष्ट्रीय आंदोलन में गाँधीजी की भूमिका बताइए।"
+      "confidence": 1.0,
+      "raw_choice": "History - 4. Nationalism in India (भारत में राष्ट्रवाद)",
+      "question": "Describe the causes and consequences of Non-cooperation movement.",
+      "prashna": "असहयोग आंदोलन के कारण एवं परिणाम का वर्णन करें।",
+      "instructions": "Question Nos. 7 and 8 are Long Answer Type. Answer any one of them. Each question carries 4 marks."
     }
   ],
   "2026": [

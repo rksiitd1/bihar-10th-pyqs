@@ -323,14 +323,14 @@
       "prashna": "यदि समीकरण $3x - y = 5$ तथा $6x - 2y = k$ के कोई हल न हो, तो",
       "options": {
         "A": "$k = 0$",
-        "B": "$k \neq 0$",
-        "C": "$k \neq 10$",
+        "B": "$k \\neq 0$",
+        "C": "$k \\neq 10$",
         "D": "$k = -10$"
       },
       "vikalpa": {
         "A": "$k = 0$",
-        "B": "$k \neq 0$",
-        "C": "$k \neq 10$",
+        "B": "$k \\neq 0$",
+        "C": "$k \\neq 10$",
         "D": "$k = -10$"
       }
     },
@@ -367,15 +367,15 @@
       "prashna": "यदि समीकरण $x - 2y = 3$ तथा $3x + ky = 1$ का एक अद्वितीय हल हो, तो",
       "options": {
         "A": "$k = -6$",
-        "B": "$k \neq -6$",
+        "B": "$k \\neq -6$",
         "C": "$k = 0$",
-        "D": "$k \neq 0$"
+        "D": "$k \\neq 0$"
       },
       "vikalpa": {
         "A": "$k = -6$",
-        "B": "$k \neq -6$",
+        "B": "$k \\neq -6$",
         "C": "$k = 0$",
-        "D": "$k \neq 0$"
+        "D": "$k \\neq 0$"
       }
     },
     {
@@ -457,14 +457,14 @@
       "prashna": "यदि समीकरण निकायों $4x + ky + 8 = 0$ एवं $2x + 2y + 2 = 0$ का एक अद्वितीय हल हो, तो",
       "options": {
         "A": "$k = 4$",
-        "B": "$k \neq 4$",
-        "C": "$k \neq -4$",
+        "B": "$k \\neq 4$",
+        "C": "$k \\neq -4$",
         "D": "None of these"
       },
       "vikalpa": {
         "A": "$k = 4$",
-        "B": "$k \neq 4$",
-        "C": "$k \neq -4$",
+        "B": "$k \\neq 4$",
+        "C": "$k \\neq -4$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -679,14 +679,14 @@
       "prashna": "$k$ के किस मान के लिए समीकरण $kx + 2y = 5$ तथा $3x + y = 1$ का एक अद्वितीय हल होगा?",
       "options": {
         "A": "$k = 6$",
-        "B": "$k \neq 6$",
-        "C": "$k \neq 12$",
+        "B": "$k \\neq 6$",
+        "C": "$k \\neq 12$",
         "D": "none of these"
       },
       "vikalpa": {
         "A": "$k = 6$",
-        "B": "$k \neq 6$",
-        "C": "$k \neq 12$",
+        "B": "$k \\neq 6$",
+        "C": "$k \\neq 12$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -744,15 +744,15 @@
       "question": "The system of a pair of linear equations $a_1x + b_1y = c_1, a_2x + b_2y = c_2$ has infinitely many solutions if",
       "prashna": "युगपत रैखिक समीकरणों के निकाय $a_1x + b_1y = c_1, a_2x + b_2y = c_2$ के अनगिनत हल प्राप्त होते हैं यदि",
       "options": {
-        "A": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \neq \\frac{c_1}{c_2}$",
-        "B": "$\\frac{a_1}{a_2} \neq \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$",
-        "C": "$\\frac{a_1}{a_2} \neq \\frac{b_1}{b_2} \neq \\frac{c_1}{c_2}$",
+        "A": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$",
+        "B": "$\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$",
+        "C": "$\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$",
         "D": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$"
       },
       "vikalpa": {
-        "A": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \neq \\frac{c_1}{c_2}$",
-        "B": "$\\frac{a_1}{a_2} \neq \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$",
-        "C": "$\\frac{a_1}{a_2} \neq \\frac{b_1}{b_2} \neq \\frac{c_1}{c_2}$",
+        "A": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$",
+        "B": "$\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$",
+        "C": "$\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$",
         "D": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$"
       }
     }

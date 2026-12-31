@@ -735,84 +735,100 @@
       "prashna": "रोपण कृषि को एक उदाहरण सहित परिभाषित करें।"
     },
     {
-      "id": "obj_11",
+      "id": "obj_4",
       "type": "objective",
       "section": "Geography",
       "chapter": "2",
       "chapter_name": "Agriculture",
-      "confidence": 0.56,
+      "confidence": 1.0,
       "raw_choice": "Geography - 2. Agriculture (कृषि)",
-      "question": "Where is contour ploughing done?",
-      "prashna": "समोच्च जुताई कहाँ की जाती है?",
+      "question": "By what other name is burn and slash agriculture known ?",
+      "prashna": "कर्तन एवं दहन कृषि को अन्य किस नाम से जाना जाता है ?",
       "options": {
-        "A": "Plain area",
-        "B": "Coastal area",
-        "C": "Mountainous area",
-        "D": "All of these"
+        "A": "Intensive farming",
+        "B": "Plantation agriculture",
+        "C": "Organic farming",
+        "D": "Jhum agriculture"
       },
       "vikalpa": {
-        "A": "मैदानी क्षेत्र",
-        "B": "तटीय क्षेत्र",
-        "C": "पहाड़ी क्षेत्र",
-        "D": "इनमें से सभी"
-      }
+        "A": "गहन कृषि",
+        "B": "रोपण कृषि",
+        "C": "जैविक कृषि",
+        "D": "झूम कृषि"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "obj_13",
+      "id": "obj_5",
       "type": "objective",
       "section": "Geography",
       "chapter": "2",
       "chapter_name": "Agriculture",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What type of crop is peanut?",
-      "prashna": "मूँगफली किस प्रकार की फसल है?",
+      "confidence": 0.98,
+      "raw_choice": "Geography - 2. Agriculture (कृषि)",
+      "question": "Which crop is cultivated on the largest area in India ?",
+      "prashna": "भारत में सर्वाधिक क्षेत्रफल पर किस फसल की कृषि होती है ?",
       "options": {
-        "A": "Rabi",
+        "A": "Wheat",
+        "B": "Rice",
+        "C": "Pulses",
+        "D": "Cotton"
+      },
+      "vikalpa": {
+        "A": "गेहूँ",
+        "B": "चावल",
+        "C": "दलहन",
+        "D": "कपास"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_15",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "2",
+      "chapter_name": "Agriculture",
+      "confidence": 0.91,
+      "raw_choice": "Geography - 2. Agriculture (कृषि)",
+      "question": "What type of crop is potato ?",
+      "prashna": "आलू किस प्रकार की फसल है ?",
+      "options": {
+        "A": "Zaid",
         "B": "Kharif",
-        "C": "Zaid",
+        "C": "Rabi",
         "D": "None of these"
       },
       "vikalpa": {
-        "A": "रबी",
+        "A": "जायद",
         "B": "खरीफ",
-        "C": "जायद",
+        "C": "रबी",
         "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_39",
-      "type": "objective",
-      "section": "Geography",
-      "chapter": "2",
-      "chapter_name": "Agriculture",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is a plantation crop?",
-      "prashna": "निम्नलिखित में से कौन रोपण फसल है?",
-      "options": {
-        "A": "Tea",
-        "B": "Rubber",
-        "C": "Sugarcane",
-        "D": "All of these"
       },
-      "vikalpa": {
-        "A": "चाय",
-        "B": "रबड़",
-        "C": "गन्ना",
-        "D": "इनमें से सभी"
-      }
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "short_16",
+      "id": "short_18",
       "type": "short_answer",
       "section": "Geography",
       "chapter": "2",
       "chapter_name": "Agriculture",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Define plantation agriculture with an example.",
-      "prashna": "रोपण कृषि को एक उदाहरण सहित परिभाषित करें।"
+      "confidence": 0.52,
+      "raw_choice": "Geography - 2. Agriculture (कृषि)",
+      "question": "Why is buffer stock created ?",
+      "prashna": "बफर स्टॉक क्यों बनाया जाता है ?",
+      "instructions": "Question Nos. 21 to 26 are Short Answer Type. Answer any 3 questions. Each question carries 2 marks."
+    },
+    {
+      "id": "short_19",
+      "type": "short_answer",
+      "section": "Geography",
+      "chapter": "2",
+      "chapter_name": "Agriculture",
+      "confidence": 0.8,
+      "raw_choice": "Geography - 2. Agriculture (कृषि)",
+      "question": "What is meant by contour farming ?",
+      "prashna": "समोच्च कृषि से क्या अभिप्राय है ?",
+      "instructions": "Question Nos. 21 to 26 are Short Answer Type. Answer any 3 questions. Each question carries 2 marks."
     }
   ],
   "2026": [
@@ -861,6 +877,30 @@
         "B": "20°C - 30°C",
         "C": "30°C - 40°C",
         "D": "5°C - 10°C"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_65",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "2",
+      "chapter_name": "Agriculture",
+      "confidence": 0.6,
+      "raw_choice": "Geography - 2. Agriculture (कृषि)",
+      "question": "Who creates buffer stock of food grains in India ?",
+      "prashna": "भारत में खाद्यान्नों का बफर स्टॉक कौन बनाता है ?",
+      "options": {
+        "A": "NITI Aayog",
+        "B": "NABARD",
+        "C": "Food Corporation of India",
+        "D": "Bharatiya Kisan Union"
+      },
+      "vikalpa": {
+        "A": "नीति आयोग",
+        "B": "नाबार्ड",
+        "C": "भारतीय खाद्य निगम",
+        "D": "भारतीय किसान यूनियन"
       },
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },

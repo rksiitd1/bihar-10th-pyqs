@@ -35,18 +35,6 @@
       "prashna": "ओम के नियम को लिखें। एमीटर एवं वोल्टमीटर द्वारा इस नियम की जाँच करें।"
     }
   ],
-  "2014": [
-    {
-      "id": "long_2",
-      "type": "long_answer",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is called parallel combination of resistors? Obtain the expression for equivalent resistance when resistors $R_1, R_2$ and $R_3$ are connected in parallel.",
-      "prashna": "प्रतिरोधों का पार्श्वक्रम संयोजन किसे कहते हैं? प्रतिरोध $R_1, R_2$ तथा $R_3$ को पार्श्वक्रम में संयोजित करने पर समतुल्य प्रतिरोध का व्यंजक प्राप्त करें।"
-    }
-  ],
   "2015": [
     {
       "id": "long_1_1",
@@ -145,11 +133,11 @@
       "prashna": "निम्नलिखित मामलों में कुल प्रतिरोध के सूत्रों को व्युत्पन्न करें:",
       "sub_questions": {
         "A": "Prove that $R = R_1 + R_2$ where $R$ is the equivalent resistance of resistors $R_1$ and $R_2$ connected in series.",
-        "B": "Prove that $\frac{1}, {R} = \frac{1}, {R_1} + \frac{1}, {R_2}$ where $R$ is the equivalent resistance of resistors $R_1$ and $R_2$ connected in parallel."
+        "B": "Prove that $\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2}$ where $R$ is the equivalent resistance of resistors $R_1$ and $R_2$ connected in parallel."
       },
       "anuprashna": {
         "A": "सिद्ध करें, $R = R_1 + R_2$ जहाँ R, श्रेणीक्रम में संयोजित प्रतिरोधों $R_1$ और $R_2$ का समतुल्य प्रतिरोध है।",
-        "B": "सिद्ध करें, $\frac{1}, {R} = \frac{1}, {R_1} + \frac{1}, {R_2}$ जहाँ R, पार्श्वक्रम में संयोजित प्रतिरोधों $R_1$ और $R_2$ का समतुल्य प्रतिरोध है।"
+        "B": "सिद्ध करें, $\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2}$ जहाँ R, पार्श्वक्रम में संयोजित प्रतिरोधों $R_1$ और $R_2$ का समतुल्य प्रतिरोध है।"
       }
     },
     {

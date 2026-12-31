@@ -595,7 +595,7 @@
       "section": "Vyakaran",
       "chapter": "13",
       "chapter_name": "Unseen Passage",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
       "question": "अधोलिखित गद्यांशों को पढ़कर उसपर आधारित प्रश्नों के उत्तर निर्देशानुसार दें-",
       "prashna": "अधोलिखित गद्यांशों को पढ़कर उसपर आधारित प्रश्नों के उत्तर निर्देशानुसार दें-",
@@ -708,103 +708,42 @@
   ],
   "2019": [
     {
-      "id": "obj_5",
-      "type": "objective",
-      "section": "Vyakaran",
-      "chapter": "13",
-      "chapter_name": "Unseen Passage",
-      "confidence": 0.7,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "In 'Me and the Ecology Bit', the post office was........ from Mr. Johnson's house.",
-      "prashna": "In 'Me and the Ecology Bit', the post office was........ from Mr. Johnson's house.",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "one block away",
-        "B": "three blocks away",
-        "C": "two blocks away",
-        "D": "four blocks away"
-      },
-      "vikalpa": {
-        "A": "one block away",
-        "B": "three blocks away",
-        "C": "two blocks away",
-        "D": "four blocks away"
-      }
-    },
-    {
-      "id": "obj_6",
-      "type": "objective",
-      "section": "Vyakaran",
-      "chapter": "13",
-      "chapter_name": "Unseen Passage",
-      "confidence": 0.51,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "In 'The pace for Living,' R. C. Hutchinson discusses -",
-      "prashna": "In 'The pace for Living,' R. C. Hutchinson discusses -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "the happiness of men",
-        "B": "the agony of modern man",
-        "C": "the dilemma of people",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "the happiness of men",
-        "B": "the agony of modern man",
-        "C": "the dilemma of people",
-        "D": "None of these"
-      }
-    },
-    {
-      "id": "obj_9",
-      "type": "objective",
-      "section": "Vyakaran",
-      "chapter": "13",
-      "chapter_name": "Unseen Passage",
-      "confidence": 0.56,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "'Polythene Bag', when left to itself, .........environment.",
-      "prashna": "'Polythene Bag', when left to itself, .........environment.",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "pollutes",
-        "B": "decorates",
-        "C": "beautifies",
-        "D": "enriches"
-      },
-      "vikalpa": {
-        "A": "pollutes",
-        "B": "decorates",
-        "C": "beautifies",
-        "D": "enriches"
-      }
-    },
-    {
       "id": "gadyansh_1",
       "type": "comprehension",
       "section": "Vyakaran",
       "chapter": "13",
       "chapter_name": "Unseen Passage",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "context": "Spring is one of the most beautiful season, a transition between winter and summer, Spring signifies ideas of rebirth, regeneration, and growth. In this season the axis of the earth increases its tilt towards the sun. The length of the daylight rapidly increases for the relevant hemisphere. Many festivals are celebrated around spring time. The season of spring is a harbinger of joy.",
-      "instructions": "Read the following passage carefully and answer the questions that follow:",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification (verified against corrected raw question)",
+      "question": "अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उसपर आधारित प्रश्नों के उत्तर निर्देशानुसार दें—",
+      "prashna": "अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उसपर आधारित प्रश्नों के उत्तर निर्देशानुसार दें—",
+      "instructions": "अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उसपर आधारित प्रश्नों के उत्तर निर्देशानुसार दें—",
+      "context": "“छात्रजीवनं नृणां सर्वाङ्गीणविकासाथैम् अतीव महत्त्वपूर्णं भवति। सकल समृद्धिदात्र्याः विद्यायाः प्रकाशः अस्मिन् छात्रजीवने एव सुलभो भवति। छात्रजीवने सदाचारस्य संयमनियम-पालनस्य महिमा गरीयान् वर्तते। सफलं छात्रजीवनम् मानवतायाः विकासक्रमे प्रथमं सोपानम्। सर्वेषां महापुरुषाणां छात्रजीवनं तेषां व्यक्तिवनिर्माणे महत्त्वपूर्णम् अस्ति।”",
       "sub_questions": [
         {
-          "question": "(i) What type of season is spring?",
-          "marks": "1"
+          "id": "gadyansh_1_i_ka",
+          "question": "विद्यायाः प्रकाशः कस्मिन् जीवने सुलभो भवति?",
+          "instructions": "एकपदेन उत्तरत—"
         },
         {
-          "question": "(ii) What does the spring signify?",
-          "marks": "2"
+          "id": "gadyansh_1_i_kha",
+          "question": "कस्य पालनं छात्रजीवने गरीयान् वर्तते?",
+          "instructions": "एकपदेन उत्तरत—"
         },
         {
-          "question": "(iii) What happens to the earth in spring?",
-          "marks": "2"
+          "id": "gadyansh_1_ii_ka",
+          "question": "नृणां छात्रजीवनं किमर्थं महत्त्वपूर्णं भवति?",
+          "instructions": "पूर्णवाक्येन उत्तरत—"
         },
         {
-          "question": "(iv) What impact does spring bring to daylight?",
-          "marks": "2"
+          "id": "gadyansh_1_ii_kha",
+          "question": "मानवतायाः विकासक्रमे प्रथमं सोपानं किम्?",
+          "instructions": "पूर्णवाक्येन उत्तरत—"
+        },
+        {
+          "id": "gadyansh_1_iii",
+          "question": "अस्य गद्यांशस्य एकं समुचितं शीर्षकं लिखत।",
+          "instructions": ""
         }
       ]
     },
@@ -814,26 +753,37 @@
       "section": "Vyakaran",
       "chapter": "13",
       "chapter_name": "Unseen Passage",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "context": "Nine thousand years ago, people did not have money. They traded animals for things they wanted. They traded crops for what they wanted. In China, in about 1200 B.C., people traded shells for the things they wanted. Chinese people also traded metal tools for the things they wanted. Later in China, people made metal money. In about 100 B.C., the Chinese made money of animal skin. The first paper money was made from white - coloured deer skin.",
-      "instructions": "OR",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification (verified against corrected raw question)",
+      "question": "अथवा",
+      "prashna": "अथवा",
+      "instructions": "अथवा",
+      "context": "‘विद्या’ शब्दस्य अर्थः ‘ज्ञानम्’ अस्ति। एषा विद्या महता प्रयत्नेन लभ्यते। विद्वान् नरः एव सर्वत्र सम्मानं लभते। विद्या मानवस्य सर्वश्रेष्ठम् आभूषणं वर्तते। एषा कुरूपम् अपि सुरूपं करोति। विदेशे बन्धुवत् साहाय्यं करोति। अनया एव मानवः कीर्तिं धनम्-सुखम् च लभते। अतः सर्वैः जनैः स्वजीवने सुखं समृद्धिं च प्राप्तुं विद्या प्राप्तये प्रयत्नः करणीयः।",
       "sub_questions": [
         {
-          "question": "(i) How did people get the things of need nine thousand years ago?",
-          "marks": "2"
+          "id": "gadyansh_2_i_1",
+          "question": "कः सर्वत्र सम्मानं लभते?",
+          "instructions": "एकपदेन उत्तरत—"
         },
         {
-          "question": "(ii) In 1200 B.C., how did people in China get the things they wanted?",
-          "marks": "2"
+          "id": "gadyansh_2_i_2",
+          "question": "मानवस्य सर्वश्रेष्ठम् आभूषणं किम्?",
+          "instructions": "एकपदेन उत्तरत—"
         },
         {
-          "question": "(iii) From what was the first paper money made?",
-          "marks": "1"
+          "id": "gadyansh_2_ii_1",
+          "question": "विद्या विदेशे किं करोति?",
+          "instructions": "पूर्णवाक्येन उत्तरत—"
         },
         {
-          "question": "(iv) Make sentences with: Money, Trade",
-          "marks": "2"
+          "id": "gadyansh_2_ii_2",
+          "question": "विद्या-प्राप्तये किमर्थं यत्नः करणीयः?",
+          "instructions": "पूर्णवाक्येन उत्तरत—"
+        },
+        {
+          "id": "gadyansh_2_iii",
+          "question": "अस्य गद्यांशस्य एकं समुचितं शीर्षकं लिखत।",
+          "instructions": ""
         }
       ]
     },
@@ -843,26 +793,32 @@
       "section": "Vyakaran",
       "chapter": "13",
       "chapter_name": "Unseen Passage",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "context": "A great sage once had a group of disciples. They were all very bright and eager students and the sage had all the reasons to be proud of them. One day the sage realized that he had imparted enough knowledge to his disciples. Now they were all very learned. There was only one thing the sage had not taught them and that was the special verse that could bring the dead back to life. The sage knew that such knowledge was too wonderful and could prove to be a dangerous things in the hands of someone who was not very wise. The sage pondered over this for a long time. But he also knew that if he did not pass on this secret verse, it could die with him. So, at last he called his cleverest disciple aside and said, \"I am going to teach you a very special verse. If you chant this you can bring to life a dead person or animal. Use only when you need it and never misuse or test your powers vainly.\"",
-      "instructions": "Read the following passage carefully and answer the questions that follow:",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification (verified against corrected raw question)",
+      "question": "(ब) वर्तमानकाले विज्ञानस्य चमत्कारेषु अन्तरिक्षयानम् अपि वर्तते।",
+      "prashna": "(ब) वर्तमानकाले विज्ञानस्य चमत्कारेषु अन्तरिक्षयानम् अपि वर्तते।",
+      "instructions": "",
+      "context": "वर्तमानकाले विज्ञानस्य चमत्कारेषु अन्तरिक्षयानम् अपि वर्तते। अन्तरिक्षयानस्य संरचना अतीव जटिला बहुव्ययसाध्या भवति। इदं नैव सामान्येन्घनेन अपितु अणुशक्त्या प्रधावति। अस्यैव साहाय्येन मनुपुत्रेण चन्द्रधरातले निजचरणम् आरोपितम्। सौरमण्डलस्य सदस्यानां ग्रहाणां यात्रा अनेनैव संभवा भविष्यति।",
       "sub_questions": [
         {
-          "question": "(i) What made the sage proud?",
-          "marks": "2"
+          "id": "gadyansh_3_i_ka",
+          "question": "अन्तरिक्षयानस्य संरचना कीदृशी भवति?",
+          "instructions": "एकपदेन उत्तरत—"
         },
         {
-          "question": "(ii) Whom did the sage teach the special verse?",
-          "marks": "1"
+          "id": "gadyansh_3_i_kha",
+          "question": "ग्रहाणां यात्रा केन संभवा भविष्यति?",
+          "instructions": "एकपदेन उत्तरत—"
         },
         {
-          "question": "(iii) Why was the sage hesitating to teach the special verse?",
-          "marks": "2"
+          "id": "gadyansh_3_ii_ka",
+          "question": "अन्तरिक्षयानं अपि केषु वर्तते?",
+          "instructions": "पूर्णवाक्येन उत्तरत—"
         },
         {
-          "question": "(iv) What is the message of the passage?",
-          "marks": "2"
+          "id": "gadyansh_3_ii_kha",
+          "question": "इदं कया प्रधावति?",
+          "instructions": "पूर्णवाक्येन उत्तरत—"
         }
       ]
     },
@@ -872,51 +828,32 @@
       "section": "Vyakaran",
       "chapter": "13",
       "chapter_name": "Unseen Passage",
-      "confidence": 1.0,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "context": "India is a country of vast geographical expanse. India is marked by a diversity of physical features such as mountains, plateaus, plains, coasts and islands. In the north, it is bound by the lofty Himalayas. The Northern plains, Great Indian Desert, the Peninsular plateau and the Great Himalayas are the main physical divisions of India. There are seven countries that share land boundaries with India. These countries are – China, Pakistan, Nepal, Bhutan, Bangladesh, Myanmar and Afghanistan.",
-      "instructions": "OR",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification (verified against corrected raw question)",
+      "question": "अथवा",
+      "prashna": "अथवा",
+      "instructions": "अथवा",
+      "context": "पश्य, पश्य! तत्र एकं उद्यानम् अस्ति। उद्यानम् न केवलं सुन्दरम् अपितु विशालम् अपि अस्ति। जनाः न केवलं मनोरञ्जनाय अपितु विश्रामाय, चित्रस्य आह्लादाय, शुद्धपवनाय च उद्यानेषु भ्रमन्ति। तत्र उन्नताः वृक्षाः, मनोहराणि पुष्पाणि, खगानां च मधुरध्वनिः सर्वेभ्यः जीवेभ्यः सदैव सुखम् एव यच्छति। धन्यानि एतादृशानि उद्यानानि।",
       "sub_questions": [
         {
-          "question": "(i) What are the main physical divisions of India?",
-          "marks": "2"
+          "id": "gadyansh_4_i_1",
+          "question": "उद्याने कीदृशाः वृक्षाः सन्ति?",
+          "instructions": "एकपदेन उत्तरत—"
         },
         {
-          "question": "(ii) How many countries does India share its land boundaries with?",
-          "marks": "2"
+          "id": "gadyansh_4_i_2",
+          "question": "उद्याने केषां ध्वनि सुखं यच्छति?",
+          "instructions": "एकपदेन उत्तरत—"
         },
         {
-          "question": "(iii) What are the different physical features that India is marked by?",
-          "marks": "2"
+          "id": "gadyansh_4_ii_1",
+          "question": "उद्यानेषु के भ्रमन्ति?",
+          "instructions": "पूर्णवाक्येन उत्तरत—"
         },
         {
-          "question": "(iv) Make sentences with: Island, division",
-          "marks": "1"
-        }
-      ]
-    },
-    {
-      "id": "gadyansh_5",
-      "type": "comprehension",
-      "section": "Vyakaran",
-      "chapter": "13",
-      "chapter_name": "Unseen Passage",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "context": "Words are the food and dress of thought\nThey give it its body and swing\nAnd everyone's longing today to hear\nSome fresh and beautiful thing:\nBut only words can free a thought\nFrom its prison behind your eyes\nMay be your mind is holding now\nA marvellous new surprise!",
-      "instructions": "Read the poem carefully and answer the questions that follow:",
-      "sub_questions": [
-        {
-          "question": "(i) Define words according to the poem given above.",
-          "marks": "2"
-        },
-        {
-          "question": "(ii) What is everyone longing for?",
-          "marks": "2"
-        },
-        {
-          "question": "(iii) What could your mind be holding?",
-          "marks": "2"
+          "id": "gadyansh_4_ii_2",
+          "question": "उद्यानं कीदृशं अस्ति?",
+          "instructions": "पूर्णवाक्येन उत्तरत—"
         }
       ]
     },
@@ -1534,33 +1471,41 @@
       "chapter_name": "Unseen Passage",
       "confidence": 0.95,
       "raw_choice": "",
+      "question": "अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें-",
+      "prashna": "अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें-",
+      "instructions": "अपठित गद्यांश (13 अङ्का:)",
       "context": "(अ) अथ निरंतरं वर्धमानेन प्रदूषणेन मानवजाति: विविधै: रोगै: अक्रान्ता दृश्यते। वैज्ञानिका: अस्या: प्रदूषणसमस्याया: समाधाने दिवानिशं प्रयतन्ते किन्तु यावद् देशस्य जनता पर्यावरणस्य रक्षणे कृतसंकल्पा न भविष्यति, तावद् इयं समस्या तथैव स्थास्यति। जनै: सम्यग्ज्ञातव्यं यत्पर्यावरणस्य रक्षणे एव अस्माकं रक्षणं भविष्यति । एतदर्थं स्थाने-स्थाने वृक्षा: रोपणीया: । वनानां छेदनं रोद्धव्यम् । पवन: शुद्ध: भवेत् एतदर्थं प्रयत्न: करणीय:।",
-      "instructions": "अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें-",
       "sub_questions": [
         {
-          "id": "g1_i_k",
-          "question": "पर्यावरणस्य रक्षणे केषां रक्षणं भविष्यति ?",
-          "instructions": "एकपदेन उत्तरत-"
+          "instructions": "(i) एकपदेन उत्तरत-",
+          "questions": [
+            {
+              "id": "gadyansh_1_i_a",
+              "question": "(क) पर्यावरणस्य रक्षणे केषां रक्षणं भविष्यति ?"
+            },
+            {
+              "id": "gadyansh_1_i_b",
+              "question": "(ख) स्थाने-स्थाने के रोपणीया: ?"
+            }
+          ]
         },
         {
-          "id": "g1_i_kh",
-          "question": "स्थाने-स्थाने के रोपणीया: ?",
-          "instructions": "एकपदेन उत्तरत-"
+          "instructions": "(ii) पूर्णवाक्येन उत्तरत-",
+          "questions": [
+            {
+              "id": "gadyansh_1_ii_a",
+              "question": "(क) पर्यावरणस्य रक्षणार्थं जनै: किं कर्तव्यम् ?"
+            },
+            {
+              "id": "gadyansh_1_ii_b",
+              "question": "(ख) जनै: सम्यक् किं ज्ञातव्यम् ?"
+            }
+          ]
         },
         {
-          "id": "g1_ii_k",
-          "question": "पर्यावरणस्य रक्षणार्थं जनै: किं कर्तव्यम् ?",
-          "instructions": "पूर्णवाक्येन उत्तरत-"
-        },
-        {
-          "id": "g1_ii_kh",
-          "question": "जनै: सम्यक् किं ज्ञातव्यम् ?",
-          "instructions": "पूर्णवाक्येन उत्तरत-"
-        },
-        {
-          "id": "g1_iii",
-          "question": "अस्य गद्यांशस्य उपयुक्तं शीर्षकम् लिखत ।",
-          "instructions": "शीर्षकम् लिखत ।"
+          "id": "gadyansh_1_iii",
+          "instructions": "(iii) अस्य गद्यांशस्य उपयुक्तं शीर्षकं लिखत ।",
+          "question": "(iii) अस्य गद्यांशस्य उपयुक्तं शीर्षकं लिखत ।"
         }
       ]
     },
@@ -1572,33 +1517,41 @@
       "chapter_name": "Unseen Passage",
       "confidence": 0.95,
       "raw_choice": "",
-      "context": "अथवा\nपेंग्विनपक्षिराजस्य कुलाय व्यवहार: अद्भुत: वर्तते। तस्य स्त्री हिमस्य उपरि केवलम् एकमेव अण्डं सूते सपदि च समुद्रं प्रति निवर्तते। पुमान् पेंग्विनपक्षी स्वशावकस्य उद्भवपर्यन्तम् अण्डं सेवते। स तदण्डं स्वपादयो: समीपे कृत्वा स्वशरीरस्य अधोभागेन आवृत्य तिष्ठति । तदा स अन्यै: अनेकै: पुंभि: पेंग्विनपक्षिभि: साकं मासद्वयपर्यन्तम् अण्डं सेवमान: तिष्ठति । एतस्मिन् अन्तराले स किञ्चिदपि न खादति । अहो ! पितृवात्सल्यम् ।",
-      "instructions": "अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें-",
+      "question": "अथवा अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें-",
+      "prashna": "अथवा अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें-",
+      "instructions": "अपठित गद्यांश (13 अङ्का:)",
+      "context": "पेंग्विनपक्षिराजस्य कुलाय व्यवहार: अद्भुत: वर्तते। तस्य स्त्री हिमस्य उपरि केवलम् एकमेव अण्डं सूते सपदि च समुद्रं प्रति निवर्तते। पुमान् पेंग्विनपक्षी स्वशावकस्य उद्भवपर्यन्तम् अण्डं सेवते। स तदण्डं स्वपादयो: समीपे कृत्वा स्वशरीरस्य अधोभागेन आवृत्य तिष्ठति । तदा स: अन्यै: अनेकै: पुंभि: पेंग्विनपक्षिभि: साकं मासद्वयपर्यन्तम् अण्डं सेवमान: तिष्ठति । एतस्मिन् अन्तराले स किंचिदपि न खादति । अहो ! पितृवात्सल्यम् ।",
       "sub_questions": [
         {
-          "id": "g2_i_k",
-          "question": "स्त्रीपेंग्विनपक्षी एकस्मिन् समये कति अण्डं सूते ?",
-          "instructions": "एकपदेन उत्तरत-"
+          "instructions": "(i) एकपदेन उत्तरत-",
+          "questions": [
+            {
+              "id": "gadyansh_2_i_a",
+              "question": "(क) स्त्रीपेंग्विनपक्षी एकस्मिन् समये कति अण्डं सूते ?"
+            },
+            {
+              "id": "gadyansh_2_i_b",
+              "question": "(ख) पेग्विनपक्षिराजस्य क: अद्भुत: वर्तते ?"
+            }
+          ]
         },
         {
-          "id": "g2_i_kh",
-          "question": "पेग्विनपक्षिराजस्य क: अद्भुत: वर्तते ?",
-          "instructions": "एकपदेन उत्तरत-"
+          "instructions": "(ii) पूर्णवाक्येन उत्तरत-",
+          "questions": [
+            {
+              "id": "gadyansh_2_ii_a",
+              "question": "(क) पुमान् पेंग्विनपक्षी कदा पर्यन्तं अण्डं सेवते ?"
+            },
+            {
+              "id": "gadyansh_2_ii_b",
+              "question": "(ख) पुमान् पेंग्विनपक्षी कै: साकं अण्डं सेवमान: तिष्ठति ?"
+            }
+          ]
         },
         {
-          "id": "g2_ii_k",
-          "question": "पुमान् पेंग्विनपक्षी कदा पर्यन्तं अण्डं सेवते ?",
-          "instructions": "पूर्णवाक्येन उत्तरत-"
-        },
-        {
-          "id": "g2_ii_kh",
-          "question": "पुमान् पेंग्विनपक्षी कै: साकं अण्डं सेवमान: तिष्ठति ?",
-          "instructions": "पूर्णवाक्येन उत्तरत-"
-        },
-        {
-          "id": "g2_iii",
-          "question": "अस्य गद्यांशस्य उपयुक्तं शीर्षकम् लिखत ।",
-          "instructions": "शीर्षकम् लिखत ।"
+          "id": "gadyansh_2_iii",
+          "instructions": "(iii) अस्य गद्यांशस्य उपयुक्तं शीर्षकं लिखत ।",
+          "question": "(iii) अस्य गद्यांशस्य उपयुक्तं शीर्षकं लिखत ।"
         }
       ]
     },
@@ -1610,28 +1563,36 @@
       "chapter_name": "Unseen Passage",
       "confidence": 0.95,
       "raw_choice": "",
+      "question": "(ब) अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें-",
+      "prashna": "(ब) अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें-",
+      "instructions": "अपठित गद्यांश (13 अङ्का:)",
       "context": "(ब) जीवने किमपि लक्ष्यम् अवश्यं भवेत् । लक्ष्यहीनं जीवनं तु पशुतुल्यमेव । लक्ष्यम् अपि परहितकारकं भवेत्। एतादृश्येन लक्ष्येण अस्माकं जीवनम् उत्साहपूर्णं भविष्यति । परोपकारेण एव मनुष्य जीवने वास्तविकं सुखं शांति च प्राप्नोति । यदि जना: आलोचनाम् अपि कुर्वन्ति, तथापि फलस्य चिंता बिना अग्रे गमनम् एव अस्माकं कर्तव्यम्।",
-      "instructions": "अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें-",
       "sub_questions": [
         {
-          "id": "g3_i_k",
-          "question": "कस्य चिन्तां बिना अग्रे गन्तव्यम् ?",
-          "instructions": "एकपदेन उत्तरत-"
+          "instructions": "(i) एकपदेन उत्तरत-",
+          "questions": [
+            {
+              "id": "gadyansh_3_i_a",
+              "question": "(क) कस्य चिन्तां बिना अग्रे गन्तव्यम् ?"
+            },
+            {
+              "id": "gadyansh_3_i_b",
+              "question": "(ख) जीवने किम् अवश्यं भवेत् ?"
+            }
+          ]
         },
         {
-          "id": "g3_i_kh",
-          "question": "जीवने किम् अवश्यं भवेत् ?",
-          "instructions": "एकपदेन उत्तरत-"
-        },
-        {
-          "id": "g3_ii_k",
-          "question": "अस्माकं लक्ष्यं कीदृशं भवेत् ?",
-          "instructions": "पूर्णवाक्येन उत्तरत-"
-        },
-        {
-          "id": "g3_ii_kh",
-          "question": "मनुष्य जीवने केन सुखं प्राप्नोति ?",
-          "instructions": "पूर्णवाक्येन उत्तरत-"
+          "instructions": "(ii) पूर्णवाक्येन उत्तरत-",
+          "questions": [
+            {
+              "id": "gadyansh_3_ii_a",
+              "question": "(क) अस्माकं लक्ष्यं कीदृशं भवेत् ?"
+            },
+            {
+              "id": "gadyansh_3_ii_b",
+              "question": "(ख) मनुष्य जीवने केन सुखं प्राप्नोति ?"
+            }
+          ]
         }
       ]
     },
@@ -1643,28 +1604,36 @@
       "chapter_name": "Unseen Passage",
       "confidence": 0.95,
       "raw_choice": "",
-      "context": "अथवा\nकिं नाम संस्कृति ? चेतस: संस्करणं संस्कृति: इति अभिधीयते सा नाम संस्कृति: या मनस: मलं अपनयति, चेत: चाञ्चल्यं दूरीकरोति, आत्मनश्च अज्ञानावरणम् अपसारयति। एषा लोकस्य राष्ट्रस्य संस्कृतेश्च उपकरोति । अस्मिन् विश्वे सा एव संस्कृति: उपादेया वर्तते यया सर्वेषां स्वान्तेषु विश्वहितं विश्वबन्धुत्वं च आदर्शत्वेन उररीक्रियते।",
-      "instructions": "अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें-",
+      "question": "अथवा अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें-",
+      "prashna": "अथवा अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें-",
+      "instructions": "अपठित गद्यांश (13 अङ्का:)",
+      "context": "किं नाम संस्कृति ? चेतस: संस्करणं संस्कृति: इति अभिधीयते सा नाम संस्कृति: या मनस: मलं अपनयति, चेत: चाञ्चल्यं दूरीकरोति, आत्मनश्च अज्ञानावरणम् अपसारयति। एषा लोकस्य राष्ट्रस्य संसृतेश्च उपकरोति । अस्मिन् विश्वे सा एव संस्कृति: उपादेया वर्तते यया सर्वेषां स्वान्तेषु विश्वहितं विश्वबन्धुत्वं च आदर्शत्वेन उररीक्रियते।",
       "sub_questions": [
         {
-          "id": "g4_i_k",
-          "question": "कस्य संस्करणं संस्कृति: ?",
-          "instructions": "एकपदेन उत्तरत-"
+          "instructions": "(i) एकपदेन उत्तरत-",
+          "questions": [
+            {
+              "id": "gadyansh_4_i_a",
+              "question": "(क) कस्य संस्करणं संस्कृति: ?"
+            },
+            {
+              "id": "gadyansh_4_i_b",
+              "question": "(ख) का मनस: मलम् अपनयति ?"
+            }
+          ]
         },
         {
-          "id": "g4_i_kh",
-          "question": "का मनस: मलम् अपनयति ?",
-          "instructions": "एकपदेन उत्तरत-"
-        },
-        {
-          "id": "g4_ii_k",
-          "question": "संस्कृति: केषाम् उपकरोति ?",
-          "instructions": "पूर्णवाक्येन उत्तरत-"
-        },
-        {
-          "id": "g4_ii_kh",
-          "question": "अस्मिन् विश्वे का संस्कृति: उपादेया ?",
-          "instructions": "पूर्णवाक्येन उत्तरत-"
+          "instructions": "(ii) पूर्णवाक्येन उत्तरत-",
+          "questions": [
+            {
+              "id": "gadyansh_4_ii_a",
+              "question": "(क) संस्कृति: केषाम् उपकरोति ?"
+            },
+            {
+              "id": "gadyansh_4_ii_b",
+              "question": "(ख) अस्मिन् विश्वे का संस्कृति: उपादेया?"
+            }
+          ]
         }
       ]
     }
@@ -2287,10 +2256,10 @@
       "section": "Vyakaran",
       "chapter": "13",
       "chapter_name": "Unseen Passage",
-      "question": "अथवा (अ) छात्रजीवनं नृणां सर्वांगीणविकासार्थं अतीव महत्वपूर्णं भवति ।",
-      "prashna": "अथवा (अ) छात्रजीवनं नृणां सर्वांगीणविकासार्थं अतीव महत्वपूर्णं भवति ।",
+      "question": "अथवा (अ) छात्रजीवनं नृणां सर्वांगीणविकासाथर्म अतीव महत्वपूर्णं भवति ।",
+      "prashna": "अथवा (अ) छात्रजीवनं नृणां सर्वांगीणविकासाथर्म अतीव महत्वपूर्णं भवति ।",
       "instructions": "अपठित गद्यांश (अथवा विकल्प)",
-      "context": "‘छात्रजीवनं नृणां सर्वांगीणविकासार्थं अतीव महत्त्वपूर्णं भवति । सकल समृद्धिदात्र्याः विद्यायाः प्रकाशः अस्मिन् छात्रजीवने एव सुलभो भवति । छात्रजीवने सदाचारस्य संयमनियम-पालनस्य महिमा गरीयान् वर्तते । सफलं छात्रजीवनं मानवतायाः विकासक्रमे प्रथमं सोपानम् । सर्वेषां महापुरुषाणां छात्रजीवनं तेषां व्यक्तिनिर्माणं महत्त्वपूर्णम् अस्ति ।’",
+      "context": "‘छात्रजीवनं नृणां सर्वांगीणविकासाथर्म अतीव महत्त्वपूर्णं भवति । सकल समृद्धिदात्र्याः विद्यायाः प्रकाशः अस्मिन् छात्रजीवने एव सुलभो भवति । छात्रजीवने सदाचारस्य संयमनियम-पालनस्य महिमा गरीयान् वर्तते । सफलं छात्रजीवनं मानवतायाः विकासक्रमे प्रथमं सोपानम् । सर्वेषां महापुरुषाणां छात्रजीवनं तेषां व्यक्तिनिर्माणं महत्त्वपूर्णम् अस्ति ।’",
       "sub_questions": [
         {
           "q": "(क) विद्यायाः प्रकाशः कस्मिन् जीवने सुलभो भवति ?",
@@ -2390,7 +2359,7 @@
       "chapter_name": "Unseen Passage",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "(ब) 'विद्या' शब्दस्य अर्थ: 'ज्ञानम्' अस्ति । एषा विद्या महता प्रयत्नेन लभ्यते । विद्यावानं नर: एव सर्वत्र सम्मानं लभते । विद्या मानवस्य सर्वश्रेष्ठम् आभूषणं वर्तते । एषा कुरूपम् अपि सुरूपं करोति । विदेशे बन्धुवत् साहाय्यं करोति । अनया एव मानव: कीर्तिं धनम्-सुखं च लभते । अत: सर्वै: जनै: स्वजीवने सुखं समृद्धिं च प्राप्तुं विद्या-प्राप्तये प्रयत्न: करणीय: ।",
+      "question": "(ब) 'विद्या' शब्दस्य अर्थ: 'ज्ञानम्' अस्ति । एषा विद्या महता प्रयत्नेन लभ्यते । विद्यावान् नर: एव सर्वत्र सम्मानं लभते । विद्या मानवस्य सर्वश्रेष्ठम् आभूषणं वर्तते । एषा कुरूपम् अपि सुरूपं करोति । विदेशे बन्धुवत् साहाय्यं करोति । अनया एव मानव: कीर्तिं धनम्-सुखं च लभते । अत: सर्वै: जनै: स्वजीवने सुखं समृद्धिं च प्राप्तुं विद्या-प्राप्तये प्रयत्न: करणीय: ।",
       "prashna": "(ब)",
       "instructions": "Answer based on the passage provided.",
       "sub_questions": [
@@ -2445,44 +2414,31 @@
       "section": "Vyakaran",
       "chapter": "13",
       "chapter_name": "Unseen Passage",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "instructions": "अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें :",
-      "context": "(अ) किं नाम संस्कृतिः ? चेतसः संस्करणं संस्कृतिः इति अभिधीयते | सा नाम संस्कृतिः या मनसः मलं अपनयति, चेतसः चाञ्चल्यं दूरीकरोति, आत्मनश्च अज्ञानावरणम् अपसारयति | एषा लोकस्य राष्ट्रस्य संसृतेश्च उपकरोति | अस्मिन् विश्वे सा एव संस्कृतिः उपादेया वर्तते यया सर्वेषां स्वान्तेषु विश्वहितं विश्वबन्धुत्वं च आदर्शत्वेन उररीक्रियते |",
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
+      "question": "अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें :",
+      "prashna": "अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें :",
+      "instructions": "अपठित गद्यांश (13 अंक)",
+      "context": "(अ) कुम्भपर्व भारतवर्षे प्रतिद्वादश वर्षे समायोज्यते । भारतस्य चतु: स्थानेषु-हरिद्वारे, प्रयागे, नासिके उज्जयिन्याम् चेति कुम्भपर्व भवति । तदा तीर्थयात्रिण: गङ्गायां, त्रिवेण्यां, गोदावर्या, शिप्रायां च स्नानं दानादिकं च कृत्वा पुण्यलाभं कुर्वन्ति । सम्पूर्ण-देशात् आगता: जना: विविधकार्यक्रमेषु सम्मिलन्ति । अन्ते ते मनसि पवित्रभावान् आदाय पुलकिता: भूत्वा स्व-स्वगृहं गच्छन्ति, गृहम् आगत्य च आगामि-पर्वण: प्रतीक्षां कुर्वन्ति ।",
       "sub_questions": [
         {
           "type": "एकपदेन उत्तरत",
           "questions": [
-            {
-              "id": "g1_sq1",
-              "question": "(क) कस्य संस्करणं संस्कृतिः ?"
-            },
-            {
-              "id": "g1_sq2",
-              "question": "(ख) का मनसः मलम् अपसारयति ?"
-            }
+            "(क) कुम्भपर्वणि तीर्थयात्रिण: किं कुर्वन्ति ?",
+            "(ख) सम्पूर्ण-देशात् आगता: जना: केषु सम्मिलन्ति ?"
           ]
         },
         {
           "type": "पूर्णवाक्येन उत्तरत",
           "questions": [
-            {
-              "id": "g1_sq3",
-              "question": "(क) संस्कृतिः केषाम् उपकरोति ?"
-            },
-            {
-              "id": "g1_sq4",
-              "question": "(ख) अस्मिन् विश्वे का संस्कृतिः उपादेया ?"
-            }
+            "(क) तीर्थयात्रिण: किं कृत्वा पुण्यलाभं कुर्वन्ति ?",
+            "(ख) विविधकार्यक्रमेषु के सम्मिलन्ति ?"
           ]
         },
         {
-          "type": "शीर्षकं लिखत",
+          "type": "Title Writing",
           "questions": [
-            {
-              "id": "g1_sq5",
-              "question": "अस्य गद्यांशस्य एकं समुचितं शीर्षकं लिखत |"
-            }
+            "अस्य गद्यांशस्य एकं समुचितं शीर्षकं लिखत ।"
           ]
         }
       ]
@@ -2493,44 +2449,31 @@
       "section": "Vyakaran",
       "chapter": "13",
       "chapter_name": "Unseen Passage",
-      "confidence": 0.6,
+      "confidence": 1.0,
       "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "instructions": "अथवा (Alternative to Gadyansh 1A)",
-      "context": "रामायणं मम प्रियपुस्तकम् | भगवतो मर्यादापुरुषोत्तमस्य श्रीरामचन्द्रस्य पावनं चरितं रामायणे वर्णितम् अस्ति | अस्य लेखकः महर्षिः वाल्मीकिः आसीत् | तस्य रचना ‘आदिकाव्यम्’ इति विदुषां मतम् | अत एव वाल्मीकिः आदिकविः आसीत् | रामायणम् अनुष्टुप्-छन्दसि लिखितम् | अस्मिन् श्लोकसंख्या चतुर्विंशतिसहस्रम् वर्तते | अस्मात् कारणात् रामायणं महाकाव्यं ‘चतुर्विंशतिसाहस्री-संहिता’ इत्युच्यते विद्वद्भिः |",
+      "question": "अथवा (Alternative for Gadyansh 1a)",
+      "prashna": "अथवा (Alternative for Gadyansh 1a)",
+      "instructions": "अपठित गद्यांश",
+      "context": "अथ निरन्तरं वर्धमानेन प्रदूषणेन मानवजाति: विविधै: रोगै: आक्रान्ता दृश्यते । वैज्ञानिका: अस्या: प्रदूषण-समस्याया: समाधाने दिवानिशं प्रयतन्ते किन्तु यावद् देशस्य जनता पर्यावरणस्य रक्षणे कृतसंकल्पा न भविष्यति, तावद् इयं समस्या तथैव स्थास्यति । जनै: सम्यग् ज्ञातव्यं यत् पर्यावरणस्य रक्षणे अस्माकं रक्षणं भविष्यति । एतदर्थं स्थाने स्थाने वृक्षा: रोपणीया: । वनानां छेदनं रोद्धव्यम् पवन: शुद्ध: भवेत् तदर्थं प्रयत्न: करणीय: ।",
       "sub_questions": [
         {
           "type": "एकपदेन उत्तरत",
           "questions": [
-            {
-              "id": "g2_sq1",
-              "question": "(क) मम प्रियपुस्तकं किम् ?"
-            },
-            {
-              "id": "g2_sq2",
-              "question": "(ख) आदिकविः कः आसीत् ?"
-            }
+            "(क) वर्धमानेन प्रदूषणेन का आक्रान्ता दृश्यते ?",
+            "(ख) कै: सम्यग् ज्ञातव्यं यत् पर्यावरणस्य रक्षणे अस्माकं रक्षणं भविष्यति ?"
           ]
         },
         {
           "type": "पूर्णवाक्येन उत्तरत",
           "questions": [
-            {
-              "id": "g2_sq3",
-              "question": "(क) रामायणे किं वर्णितम् अस्ति ?"
-            },
-            {
-              "id": "g2_sq4",
-              "question": "(ख) विद्वद्भिः रामायणं किम् उच्यते ?"
-            }
+            "(क) वैज्ञानिका: किमर्थं प्रयतन्ते ?",
+            "(ख) जनै: पर्यावरणस्य रक्षणार्थं किं किं कर्त्तव्यम् ?"
           ]
         },
         {
-          "type": "शीर्षकं लिखत",
+          "type": "Title Writing",
           "questions": [
-            {
-              "id": "g2_sq5",
-              "question": "अस्य गद्यांशस्य एकं समुचितं शीर्षकं लिखत |"
-            }
+            "अस्य गद्यांशस्य एकं समुचितं शीर्षकं लिखत ।"
           ]
         }
       ]
@@ -2541,35 +2484,25 @@
       "section": "Vyakaran",
       "chapter": "13",
       "chapter_name": "Unseen Passage",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "instructions": "(ब) Unseen Passage",
-      "context": "‘विद्या’ शब्दस्य अर्थः ‘ज्ञानम्’ अस्ति | एषा विद्या महता प्रयत्नेन लभ्यते | विद्यावान् नरः एव सर्वत्र सम्मानं लभते | विद्या मानवस्य सर्वश्रेष्ठम् आभूषणं वर्तते | एषा कुरूपम् अपि सुरूपं करोति | विदेशे बन्धुवत् साहाय्यं करोति | अनया एव मानवः कीर्तिं धनम् सुखं च लभते | अतः सर्वैः जनैः स्वजीवने सुखं समृद्धिं च प्राप्तुं विद्या-प्राप्तये प्रयत्नः करणीयः |",
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
+      "question": "अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें :",
+      "prashna": "अधोलिखित गद्यांशों को ध्यानपूर्वक पढ़कर उस पर आधारित प्रश्नों के उत्तर निर्देशानुसार दें :",
+      "instructions": "अपठित गद्यांश (13 अंक)",
+      "context": "(ब) क्रोध: मनुष्यस्य महान् शत्रु: । क्रुद्ध: जन: गुरून् अपि निन्दति, अपभाषणं करोति, ज्येष्ठानां हितवचनानि अपि च न शृणोति । तस्माद् वयं क्रोधात् सावधाना: भवेम । यदि क्रोध: आगच्छति तदा तस्मिन्नेव क्षणे मौनं धारणीयम् । मौनेन मन: शांतं भवति । वाणी अपि नियन्त्रिता भवति । ईदृशे काले किञ्चित् पुस्तकं गृहीत्वा पठेम । कोपात् सर्वदा आत्मानं रक्षेम ।",
       "sub_questions": [
         {
           "type": "एकपदेन उत्तरत",
           "questions": [
-            {
-              "id": "g3_sq1",
-              "question": "(क) कः सर्वत्र सम्मानं लभते ?"
-            },
-            {
-              "id": "g3_sq2",
-              "question": "(ख) मानवस्य सर्वश्रेष्ठम् आभूषणं किम् ?"
-            }
+            "(क) मनुष्यस्य महान् शत्रु: क: ?",
+            "(ख) क्रोधे आगते किं धारणीयम् ?"
           ]
         },
         {
           "type": "पूर्णवाक्येन उत्तरत",
           "questions": [
-            {
-              "id": "g3_sq3",
-              "question": "(क) विद्या विदेशे किं करोति ?"
-            },
-            {
-              "id": "g3_sq4",
-              "question": "(ख) विद्या-प्राप्तये किमर्थं यत्नः करणीयः ?"
-            }
+            "(क) क्रुद्ध: जन: किं करोति ?",
+            "(ख) मौनेन किं भवति ?"
           ]
         }
       ]
@@ -2580,35 +2513,25 @@
       "section": "Vyakaran",
       "chapter": "13",
       "chapter_name": "Unseen Passage",
-      "confidence": 0.57,
+      "confidence": 1.0,
       "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "instructions": "अथवा (Alternative to Gadyansh 1B)",
-      "context": "कविकुलगुरुः कालिदासः संस्कृतसाहित्याकाशे शशि इव प्रकाशते | सः विक्रमादित्यभूपतेः राजसभायां नवरत्नेषु प्रमुखः आसीत् | कालिदासस्य काव्येषु भाषायाः रमणीयता, मानवीयप्रकृतेः स्वाभाविकं विश्लेषणं प्रकृतिदृश्यानां च सजीवचित्रणं विद्यते | अभिज्ञानशाकुन्तलं तस्य विश्वप्रसिद्धं नाटकमस्ति |",
+      "question": "अथवा (Alternative for Gadyansh 1b)",
+      "prashna": "अथवा (Alternative for Gadyansh 1b)",
+      "instructions": "अपठित गद्यांश",
+      "context": "जीवने किमपि लक्ष्यम् अवश्यं भवेत् । लक्ष्यहीनं जीवनं तु पशुतुल्यं भवति । लक्ष्यमपि उन्नतम् परहितकारकं च भवेत् । एतादृशेन लक्ष्येन अस्माकं जीवनम् उत्साहपूर्णं भविष्यति । परोपकारेण एव मनुष्य: जीवने वास्तविकं सुखं शान्तिं च आप्नोति । यदि जना: आलोचनां कुर्वन्तु तदापि फलस्य चिन्तां बिना अग्रे गमनम् एव अस्माकं कर्त्तव्यम् ।",
       "sub_questions": [
         {
           "type": "एकपदेन उत्तरत",
           "questions": [
-            {
-              "id": "g4_sq1",
-              "question": "(क) कः शशि इव प्रकाशते ?"
-            },
-            {
-              "id": "g4_sq2",
-              "question": "(ख) कालिदासस्य विश्वप्रसिद्धं नाटकं किम् अस्ति ?"
-            }
+            "(क) कस्य चिन्तां बिना अग्रे गन्तव्यम् ?",
+            "(ख) कीदृशं जीवनं पशुतुल्यं ?"
           ]
         },
         {
           "type": "पूर्णवाक्येन उत्तरत",
           "questions": [
-            {
-              "id": "g4_sq3",
-              "question": "(क) कालिदासस्य काव्येषु किं विद्यते ?"
-            },
-            {
-              "id": "g4_sq4",
-              "question": "(ख) कालिदासः केषु प्रमुखः आसीत् ?"
-            }
+            "(क) अस्माकं लक्ष्यं कीदृशं भवेत् ?",
+            "(ख) मनुष्य: परोपकारेण किम् आप्नोति ?"
           ]
         }
       ]

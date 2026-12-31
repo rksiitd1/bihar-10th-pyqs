@@ -180,6 +180,29 @@
   ],
   "2017": [
     {
+      "id": "obj_13",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "8",
+      "chapter_name": "Natural Disaster Management: Flood and Drought",
+      "confidence": 0.51,
+      "raw_choice": "Geography - 8. Natural Disaster Management: Flood and Drought (प्राकृतिक आपदा एवं प्रबंधन: बाढ़ एवं सुखाड़)",
+      "question": "What type of disaster is Drought?",
+      "prashna": "सूखा किस प्रकार की आपदा है?",
+      "options": {
+        "A": "Natural disaster",
+        "B": "Manmade disaster",
+        "C": "General disaster",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "प्राकृतिक आपदा",
+        "B": "मानव जनित आपदा",
+        "C": "सामान्य आपदा",
+        "D": "इनमें से कोई नहीं"
+      }
+    },
+    {
       "id": "short_13",
       "type": "short_answer",
       "section": "Geography",
@@ -1049,72 +1072,28 @@
       "prashna": "सूखे के लिए उत्तरदायी कारक क्या हैं ?"
     },
     {
-      "id": "obj_15",
+      "id": "obj_43",
       "type": "objective",
       "section": "Geography",
       "chapter": "8",
       "chapter_name": "Natural Disaster Management: Flood and Drought",
-      "confidence": 0.57,
+      "confidence": 0.88,
       "raw_choice": "Geography - 8. Natural Disaster Management: Flood and Drought (प्राकृतिक आपदा एवं प्रबंधन: बाढ़ एवं सुखाड़)",
-      "question": "Where is Bagmati project located?",
-      "prashna": "बागमती परियोजना कहाँ स्थित है?",
+      "question": "Which of the following is called the country of flood ?",
+      "prashna": "निम्न में से किसे बाढ़ का देश कहा जाता है ?",
       "options": {
-        "A": "Sitamarhi",
-        "B": "Darbhanga",
-        "C": "Saran",
-        "D": "Rohtas"
+        "A": "Pakistan",
+        "B": "Bangladesh",
+        "C": "Indonesia",
+        "D": "Bhutan"
       },
       "vikalpa": {
-        "A": "सीतामढ़ी",
-        "B": "दरभंगा",
-        "C": "सारण",
-        "D": "रोहतास"
-      }
-    },
-    {
-      "id": "obj_19",
-      "type": "objective",
-      "section": "Geography",
-      "chapter": "8",
-      "chapter_name": "Natural Disaster Management: Flood and Drought",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which river is called the 'Sorrow of Bengal'?",
-      "prashna": "किस नदी को 'बंगाल का शोक' कहा जाता है?",
-      "options": {
-        "A": "Ganga",
-        "B": "Damodar",
-        "C": "Kosi",
-        "D": "Brahmaputra"
+        "A": "पाकिस्तान",
+        "B": "बांग्लादेश",
+        "C": "इण्डोनेशिया",
+        "D": "भूटान"
       },
-      "vikalpa": {
-        "A": "गंगा",
-        "B": "दामोदर",
-        "C": "कोसी",
-        "D": "ब्रह्मपुत्र"
-      }
-    },
-    {
-      "id": "short_15",
-      "type": "short_answer",
-      "section": "Geography",
-      "chapter": "8",
-      "chapter_name": "Natural Disaster Management: Flood and Drought",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is the need for water conservation and management?",
-      "prashna": "जल संरक्षण एवं प्रबंधन की क्या आवश्यकता है?"
-    },
-    {
-      "id": "short_21",
-      "type": "short_answer",
-      "section": "Geography",
-      "chapter": "8",
-      "chapter_name": "Natural Disaster Management: Flood and Drought",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Suggest measures to reduce the incidence of flood.",
-      "prashna": "बाढ़ के प्रकोप को कम करने के उपाय सुझाइये।"
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
       "id": "short_22",
@@ -1122,10 +1101,11 @@
       "section": "Geography",
       "chapter": "8",
       "chapter_name": "Natural Disaster Management: Flood and Drought",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What are the factors responsible for drought?",
-      "prashna": "सूखे के लिए उत्तरदायी कारक क्या हैं?"
+      "confidence": 0.96,
+      "raw_choice": "Geography - 8. Natural Disaster Management: Flood and Drought (प्राकृतिक आपदा एवं प्रबंधन: बाढ़ एवं सुखाड़)",
+      "question": "Mention different types of drought.",
+      "prashna": "सूखे के विभिन्न प्रकारों का उल्लेख करें।",
+      "instructions": "Question Nos. 29 to 32 are Short Answer Type. Answer any 2 questions. Each question carries 2 marks."
     }
   ],
   "2026": [

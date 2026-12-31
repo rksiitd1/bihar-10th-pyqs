@@ -121,6 +121,18 @@
   ],
   "2019": [
     {
+      "id": "short_13",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "3",
+      "chapter_name": "Alasa-katha",
+      "confidence": 1.0,
+      "raw_choice": "Piyusham - 3. Alasa-katha (अलसकथा)",
+      "question": "'अलसकथा' पाठ में किसका वर्णन है?",
+      "prashna": "'अलसकथा' पाठ में किसका वर्णन है?",
+      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें—"
+    },
+    {
       "id": "short_3",
       "type": "short_answer",
       "section": "Piyusham",
@@ -192,9 +204,9 @@
       "chapter_name": "Alasa-katha",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "अलसशाला में आग क्यों लगाई गई ?",
-      "prashna": "अलसशाला में आग क्यों लगाई गई ?",
-      "instructions": "निम्नलिखित में किन्हीं आठ प्रश्नों के उत्तर दें-"
+      "question": "(घ) अलसशाला में आग क्यों लगाई गई ?",
+      "prashna": "(घ) अलसशाला में आग क्यों लगाई गई ?",
+      "instructions": "लघुउत्तरीय प्रश्ना (16 अङ्का). निम्नलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें-"
     }
   ],
   "2022": [
@@ -289,28 +301,28 @@
       "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
     },
     {
-      "id": "short_3",
+      "id": "short_1",
       "type": "short_answer",
       "section": "Piyusham",
       "chapter": "3",
       "chapter_name": "Alasa-katha",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "मंत्री वीरेश्वर की चारित्रिक विशेषताओं का वर्णन करें |",
-      "prashna": "मंत्री वीरेश्वर की चारित्रिक विशेषताओं का वर्णन करें |",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
+      "confidence": 1.0,
+      "raw_choice": "Piyusham - 3. Alasa-katha (अलसकथा)",
+      "question": "अलसशाला में आग क्यों लगाई गई ?",
+      "prashna": "अलसशाला में आग क्यों लगाई गई ?",
+      "instructions": "लघु-उत्तरीय प्रश्न (16 अंक), अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
     },
     {
-      "id": "short_8",
+      "id": "short_6",
       "type": "short_answer",
       "section": "Piyusham",
       "chapter": "3",
       "chapter_name": "Alasa-katha",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "अलसकथा पाठ का संदेश क्या है ?",
-      "prashna": "अलसकथा पाठ का संदेश क्या है ?",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
+      "confidence": 1.0,
+      "raw_choice": "Piyusham - 3. Alasa-katha (अलसकथा)",
+      "question": "अलसकथा पाठ से हमें क्या शिक्षा मिलती है ?",
+      "prashna": "अलसकथा पाठ से हमें क्या शिक्षा मिलती है ?",
+      "instructions": "लघु-उत्तरीय प्रश्न (16 अंक), अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
     }
   ],
   "2026": [

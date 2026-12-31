@@ -69,135 +69,85 @@
   ],
   "2014": [
     {
-      "id": "obj_41",
-      "type": "objective",
+      "id": "short_17",
+      "type": "short_answer",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Elements that form positive ions by losing electrons are called",
-      "prashna": "ऐसे तत्व जो इलेक्ट्रॉनों को त्यागकर धनात्मक आयन बनाते हैं, कहे जाते है",
-      "options": {
-        "A": "Metalloid",
-        "B": "Metal",
-        "C": "Non-metal",
-        "D": "Alloy"
+      "confidence": 0.99,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "Give an example each of a metal which is:",
+      "prashna": "ऐसे धातु का एक-एक उदाहरण दें जो :",
+      "sub_questions": {
+        "A": "Liquid at room temperature",
+        "B": "A poor conductor of heat"
       },
-      "vikalpa": {
-        "A": "उपधातु",
-        "B": "धातु",
-        "C": "अधातु",
-        "D": "मिश्रधातु"
+      "anuprashna": {
+        "A": "कमरे के ताप पर द्रव हो",
+        "B": "ऊष्मा का कुचालक हो"
       }
     },
     {
-      "id": "obj_42",
-      "type": "objective",
+      "id": "short_18",
+      "type": "short_answer",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
       "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The process of coating zinc on iron is called",
-      "prashna": "लोहा पर जिंक लेपित करने की क्रिया को कहते हैं",
-      "options": {
-        "A": "Electroplating",
-        "B": "Corrosion",
-        "C": "Galvanization",
-        "D": "Electrolysis"
-      },
-      "vikalpa": {
-        "A": "विद्युत लेपित करना",
-        "B": "संक्षारण",
-        "C": "गैल्वनीकरण",
-        "D": "विद्युत अपघटन"
-      }
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "Give a reason why sodium is kept immersed in kerosene oil.",
+      "prashna": "कारण दें कि सोडियम को केरोसीन तेल में डुबाकर क्यों रखा जाता है।"
     },
     {
-      "id": "obj_44",
+      "id": "short_19",
+      "type": "short_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "Ionic compounds have high melting points. Why?",
+      "prashna": "आयनिक यौगिकों का गलनांक उच्च होता है। क्यों ?"
+    },
+    {
+      "id": "obj_12",
       "type": "objective",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Gold used for making jewelry is",
-      "prashna": "आभूषण बनने वाला सोना होता है",
+      "confidence": 0.99,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "Which non-metal is liquid at room temperature?",
+      "prashna": "कौन-सा अधातु कमरे के ताप पर द्रव होता है ?",
       "options": {
-        "A": "of 24 carat",
-        "B": "of 16 carat",
-        "C": "of 22 carat",
-        "D": "of 15 carat"
+        "A": "Bromine",
+        "B": "Mercury",
+        "C": "Copper",
+        "D": "Aluminum"
       },
       "vikalpa": {
-        "A": "24 कैरेट का",
-        "B": "16 कैरेट का",
-        "C": "22 कैरेट का",
-        "D": "15 कैरेट का"
+        "A": "ब्रोमीन",
+        "B": "पारा",
+        "C": "ताँबा",
+        "D": "एलुमिनियम"
       }
     },
     {
-      "id": "obj_46",
-      "type": "objective",
-      "chapter": "3",
-      "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The alloy of copper and tin is called",
-      "prashna": "ताम्र एवं टीन के मिश्रधातु को कहते है",
-      "options": {
-        "A": "Bronze",
-        "B": "Brass",
-        "C": "Solder",
-        "D": "Duralumin"
-      },
-      "vikalpa": {
-        "A": "कांसा",
-        "B": "पीतल",
-        "C": "सोल्डर",
-        "D": "ड्यूरालुमिन"
-      }
-    },
-    {
-      "id": "obj_51",
-      "type": "objective",
-      "chapter": "3",
-      "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The ore of zinc is",
-      "prashna": "जस्ता का अयस्क है।",
-      "options": {
-        "A": "Cinnabar",
-        "B": "Zinc blende",
-        "C": "Bauxite",
-        "D": "Sodium chloride"
-      },
-      "vikalpa": {
-        "A": "सिनाबार",
-        "B": "जिंक ब्लेंड",
-        "C": "बॉक्साइट",
-        "D": "सोडियम क्लोराइड"
-      }
-    },
-    {
-      "id": "obj_62",
+      "id": "obj_13",
       "type": "objective",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
       "confidence": 1.0,
-      "raw_choice": "manual_review::Metals and Non-metals",
-      "question": "A good conductor of electricity is",
-      "prashna": "विद्युत का अच्छा चालक है",
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "The alloy of lead and tin is called-",
+      "prashna": "सीसा और टीन की मिश्रधातु को कहते हैं-",
       "options": {
-        "A": "Wood",
-        "B": "Plastic",
-        "C": "Carbon",
-        "D": "Silver"
+        "A": "Solder",
+        "B": "Steel",
+        "C": "Gun metal",
+        "D": "Metalloid"
       },
       "vikalpa": {
-        "A": "लकड़ी",
-        "B": "प्लास्टिक",
-        "C": "कार्बन",
-        "D": "चाँदी"
+        "A": "सोल्डर",
+        "B": "स्टील",
+        "C": "गन मेटल",
+        "D": "उपधातु"
       }
     },
     {
@@ -205,70 +155,48 @@
       "type": "short_answer",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is called ductility?",
-      "prashna": "तन्यता किसे कहते हैं?"
+      "confidence": 1.0,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "What is malleability?",
+      "prashna": "आघातवर्धता किसे कहते हैं?"
+    },
+    {
+      "id": "short_13",
+      "type": "short_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 0.57,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "Give an example of an amphoteric oxide.",
+      "prashna": "उभयधर्मी ऑक्साइड का एक उदाहरण दें।"
     },
     {
       "id": "short_14",
       "type": "short_answer",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Why is the galvanization of iron objects done?",
-      "prashna": "लोहा की वस्तुओं का जस्तीकरण क्यों किया जाता है?"
+      "confidence": 0.99,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "Between calcium and zinc, which is more reactive?",
+      "prashna": "कैल्सियम और जिंक में कौन अधिक अभिक्रियाशील है?"
     },
     {
-      "id": "long_4",
-      "type": "long_answer",
-      "chapter": "3",
-      "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "How is aluminum metal extracted from its ore?",
-      "prashna": "एल्युमिनियम धातु का निष्कर्षण उसके अयस्क से कैसे किया जाता है?"
-    },
-    {
-      "id": "short_9",
+      "id": "short_20",
       "type": "short_answer",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
       "confidence": 0.95,
-      "raw_choice": "",
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
       "question": "Copper is used to make hot water tanks, but steel is not. Why? Give reasons.",
-      "prashna": "गर्म जल का टैंक बनाने में ताँबे का उपयोग होता है, परंतु इस्पात का नहीं क्यों? कारण दें।"
-    },
-    {
-      "id": "obj_9",
-      "type": "objective",
-      "chapter": "3",
-      "chapter_name": "Metals and Non-metals",
-      "confidence": 1.0,
-      "raw_choice": "manual_review::Metals and Non-metals",
-      "question": "On passing electric current through an aqueous solution of sodium chloride, it decomposes to form sodium hydroxide. This process is called",
-      "prashna": "सोडियम क्लोराइड के जलीय विलयन से विद्युत धारा प्रवाहित करने पर यह वियोजित होकर सोडियम हाइड्रॉक्साइड बनाता है। इस प्रक्रिया को कहते हैं",
-      "options": {
-        "A": "Chlor-alkali process",
-        "B": "Chlor reaction",
-        "C": "Decomposition reaction",
-        "D": "Combination reaction"
-      },
-      "vikalpa": {
-        "A": "क्लोर-क्षार अभिक्रिया",
-        "B": "क्लोर अभिक्रिया",
-        "C": "वियोजन अभिक्रिया",
-        "D": "संयोजन अभिक्रिया"
-      }
+      "prashna": "गर्म जल का टैंक बनाने में ताँबे का उपयोग होता है, परन्तु इस्पात का नहीं। क्यों? कारण दें।"
     },
     {
       "id": "obj_11",
       "type": "objective",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
+      "confidence": 0.99,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
       "question": "Which of the following can be cut with a knife?",
       "prashna": "निम्नलिखित में से किसे चाकू से काटा जा सकता है?",
       "options": {
@@ -289,21 +217,21 @@
       "type": "objective",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is the most reactive?",
+      "confidence": 0.99,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "Which of the following is most reactive?",
       "prashna": "निम्नलिखित में कौन सबसे अधिक अभिक्रियाशील है?",
       "options": {
-        "A": "Cu",
-        "B": "Hg",
-        "C": "Ag",
-        "D": "Au"
+        "A": "$Cu$",
+        "B": "$Hg$",
+        "C": "$Ag$",
+        "D": "$Au$"
       },
       "vikalpa": {
-        "A": "Cu",
-        "B": "Hg",
-        "C": "Ag",
-        "D": "Au"
+        "A": "$Cu$",
+        "B": "$Hg$",
+        "C": "$Ag$",
+        "D": "$Au$"
       }
     }
   ],
@@ -313,7 +241,7 @@
       "type": "short_answer",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Metals and Non-metals",
       "question": "What is the colour of $Na$ in the flame test?",
       "prashna": "लौ परीक्षण में सोडियम का रंग कैसा होता है ?"
@@ -739,7 +667,7 @@
       "type": "short_answer",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Metals and Non-metals",
       "question": "Draw the electron dot structure for - (a) $H_2S$, (b) $F_2$",
       "prashna": "इलेक्ट्रॉन बिंदु संरचना बनाइए: (a) $H_2S$, (b) $F_2$",
@@ -1009,7 +937,7 @@
       "type": "objective",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Metals and Non-metals",
       "question": "Which of the following gases turns lime water milky?",
       "prashna": "निम्नलिखित में से कौन गैस चूने के पानी को दूधिया कर देता है ?",
@@ -1360,16 +1288,16 @@
       "question": "Which of the following is a basic oxide?",
       "prashna": "निम्नाकिंत में कौन क्षारीय आक्साइड है?",
       "options": {
-        "A": "$\text{SO}_2$",
-        "B": "$\text{NO}_2$",
-        "C": "$\text{P}_2\text{O}_5$",
-        "D": "$\text{Na}_2\text{O}$"
+        "A": "$\\text{SO}_2$",
+        "B": "$\\text{NO}_2$",
+        "C": "$\\text{P}_2\\text{O}_5$",
+        "D": "$\\text{Na}_2\\text{O}$"
       },
       "vikalpa": {
-        "A": "$\text{SO}_2$",
-        "B": "$\text{NO}_2$",
-        "C": "$\text{P}_2\text{O}_5$",
-        "D": "$\text{Na}_2\text{O}$"
+        "A": "$\\text{SO}_2$",
+        "B": "$\\text{NO}_2$",
+        "C": "$\\text{P}_2\\text{O}_5$",
+        "D": "$\\text{Na}_2\\text{O}$"
       }
     },
     {
@@ -1571,7 +1499,7 @@
       "type": "objective",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Metals and Non-metals",
       "question": "Which of the following is formed by hydrolysis of $Al_4C_3$?",
       "prashna": "$Al_4C_3$ के जर अऩघटन से ननम्नाॊककत भें कौन फनता है?",
@@ -1615,7 +1543,7 @@
       "type": "short_answer",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Metals and Non-metals",
       "question": "Give any two examples of amphoteric oxides. Write their chemical equations for the reaction with acid and base.",
       "prashna": "उबमधभी ऑक्साइड के कोई दो उदाहयर् दें। इनकी अम्र एिॊ ऺायक से अमबकक्रमा यासामननक सभीकयर् मरखी"
@@ -1659,7 +1587,7 @@
       "type": "objective",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Metals and Non-metals",
       "question": "How many bonds are there between two atoms of one molecule of oxygen gas ?",
       "prashna": "ऑक्सीजन गैस के एक अणु के दो परमाणुओं के बीच कितने आबंध पाए जाते हैं?",

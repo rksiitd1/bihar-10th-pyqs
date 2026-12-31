@@ -115,7 +115,7 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Life Processes",
       "question": "How is the balance of oxygen maintained in nature?",
       "prashna": "प्रकृति में ऑक्सीजन का संतुलन कैसे बना रहता है?",
@@ -142,15 +142,15 @@
       "question": "How much energy is released from the breakdown of ADP during respiration in plants?",
       "prashna": "पौधों में श्वसन क्रिया के अन्तर्गत $ADP$ के टूटने से कितनी ऊर्जा मुक्त होती है",
       "options": {
-        "A": "$30.5\text{ kJ/mol}$",
-        "B": "$305\text{ kJ/mol}$",
-        "C": "$3.5\text{ kJ/mol}$",
+        "A": "$30.5\\text{ kJ/mol}$",
+        "B": "$305\\text{ kJ/mol}$",
+        "C": "$3.5\\text{ kJ/mol}$",
         "D": "None of these"
       },
       "vikalpa": {
-        "A": "$30.5\text{ kJ/mol}$",
-        "B": "$305\text{ kJ/mol}$",
-        "C": "$3.5\text{ kJ/mol}$",
+        "A": "$30.5\\text{ kJ/mol}$",
+        "B": "$305\\text{ kJ/mol}$",
+        "C": "$3.5\\text{ kJ/mol}$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -186,15 +186,15 @@
       "question": "The average systolic pressure of the human heart is approximately",
       "prashna": "मानव हृदय का औसत प्रकुंचन दाब है लगभग",
       "options": {
-        "A": "$120\text{ mm Hg}$",
-        "B": "$150\text{ mm Hg}$",
-        "C": "$90\text{ mm Hg}$",
+        "A": "$120\\text{ mm Hg}$",
+        "B": "$150\\text{ mm Hg}$",
+        "C": "$90\\text{ mm Hg}$",
         "D": "None of these"
       },
       "vikalpa": {
-        "A": "$120\text{ mm Hg}$",
-        "B": "$150\text{ mm Hg}$",
-        "C": "$90\text{ mm Hg}$",
+        "A": "$120\\text{ mm Hg}$",
+        "B": "$150\\text{ mm Hg}$",
+        "C": "$90\\text{ mm Hg}$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -276,13 +276,13 @@
       "options": {
         "A": "$\\sin r / \\sin i$",
         "B": "$\\sin i / \\sin r$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       },
       "vikalpa": {
         "A": "$\\sin r / \\sin i$",
         "B": "$\\sin i / \\sin r$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       }
     },
@@ -362,13 +362,13 @@
       "question": "The formula for finding the resistance of a coil is",
       "prashna": "किस कुण्डली का प्रतिरोध ज्ञात करने के लिए सूत्र है",
       "options": {
-        "A": "$R = V \times I$",
+        "A": "$R = V \\times I$",
         "B": "$R = I / V$",
         "C": "$R = V / I$",
         "D": "$R = V - I$"
       },
       "vikalpa": {
-        "A": "$R = V \times I$",
+        "A": "$R = V \\times I$",
         "B": "$R = I / V$",
         "C": "$R = V / I$",
         "D": "$R = V - I$"
@@ -1329,364 +1329,12 @@
     {
       "id": "obj_1",
       "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "$1\text{ mA}$ is equal to",
-      "prashna": "$1\text{ mA}$ बराबर होता है",
-      "options": {
-        "A": "$10^{-3}\text{ A}$",
-        "B": "$10^{-2}\text{ A}$",
-        "C": "$10^{-1}\text{ A}$",
-        "D": "$10^{-6}\text{ A}$"
-      },
-      "vikalpa": {
-        "A": "$10^{-3}\text{ A}$",
-        "B": "$10^{-2}\text{ A}$",
-        "C": "$10^{-1}\text{ A}$",
-        "D": "$10^{-6}\text{ A}$"
-      }
-    },
-    {
-      "id": "obj_2",
-      "type": "objective",
-      "chapter": "14",
-      "chapter_name": "Sources of Energy",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Diesel is used in",
-      "prashna": "डीजल का उपयोग होता है।",
-      "options": {
-        "A": "In heavy vehicles",
-        "B": "In railway engines",
-        "C": "In power generation",
-        "D": "In all of these"
-      },
-      "vikalpa": {
-        "A": "भारी वाहनों में",
-        "B": "रेल के इंजनों में",
-        "C": "विद्युत उत्पादन में",
-        "D": "इन सभी में"
-      }
-    },
-    {
-      "id": "obj_3",
-      "type": "objective",
-      "chapter": "14",
-      "chapter_name": "Sources of Energy",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Solar cells convert solar energy into",
-      "prashna": "सौर सेल सौर ऊर्जा को रूपान्तरित करते है",
-      "options": {
-        "A": "Light energy",
-        "B": "Kinetic energy",
-        "C": "Heat energy",
-        "D": "Electrical energy"
-      },
-      "vikalpa": {
-        "A": "प्रकाश ऊर्जा में",
-        "B": "गतिज ऊर्जा में",
-        "C": "ताप ऊर्जा में",
-        "D": "विद्युत ऊर्जा में"
-      }
-    },
-    {
-      "id": "obj_4",
-      "type": "objective",
-      "chapter": "5",
-      "chapter_name": "Periodic Classification of Elements",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The atomic number of gold is",
-      "prashna": "सोना की परमाणु संख्या है",
-      "options": {
-        "A": "29",
-        "B": "89",
-        "C": "79",
-        "D": "39"
-      },
-      "vikalpa": {
-        "A": "29",
-        "B": "89",
-        "C": "79",
-        "D": "39"
-      }
-    },
-    {
-      "id": "obj_5",
-      "type": "objective",
-      "chapter": "1",
-      "chapter_name": "Chemical Reactions and Equations",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is not an oxidation reaction?",
-      "prashna": "निम्न में कौन ऑक्सीकरण की क्रिया नहीं है?",
-      "options": {
-        "A": "Combustion",
-        "B": "Respiration",
-        "C": "Digestion of food",
-        "D": "Precipitation"
-      },
-      "vikalpa": {
-        "A": "दहन",
-        "B": "श्वसन",
-        "C": "भोजन का पचना",
-        "D": "अवक्षेपण"
-      }
-    },
-    {
-      "id": "obj_6",
-      "type": "objective",
-      "chapter": "5",
-      "chapter_name": "Periodic Classification of Elements",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The valency of Oxygen is",
-      "prashna": "आक्सीजन की संयोजकता है",
-      "options": {
-        "A": "1",
-        "B": "0",
-        "C": "2",
-        "D": "3"
-      },
-      "vikalpa": {
-        "A": "1",
-        "B": "0",
-        "C": "2",
-        "D": "3"
-      }
-    },
-    {
-      "id": "obj_7",
-      "type": "objective",
-      "chapter": "2",
-      "chapter_name": "Acids, Bases and Salts",
-      "confidence": 0.64,
-      "raw_choice": "2. Acids, Bases and Salts (अम्ल, क्षारक एवं लवण)",
-      "question": "The pH value of acid rain water should be",
-      "prashna": "अम्लीय वर्षा के जल का pH मान होना चाहिए",
-      "options": {
-        "A": "5.6",
-        "B": "Less than 5.6",
-        "C": "More than 5.6",
-        "D": "7.0"
-      },
-      "vikalpa": {
-        "A": "5.6",
-        "B": "5.6 से कम",
-        "C": "5.6 से अधिक",
-        "D": "7.0"
-      }
-    },
-    {
-      "id": "obj_8",
-      "type": "objective",
-      "chapter": "2",
-      "chapter_name": "Acids, Bases and Salts",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which acid is found in the sting of an ant?",
-      "prashna": "चींटी के डंक में कौन-सा अम्ल पाया जाता है",
-      "options": {
-        "A": "Ethanoic acid",
-        "B": "Citric acid",
-        "C": "Methanoic acid",
-        "D": "Oxalic acid"
-      },
-      "vikalpa": {
-        "A": "इथेनॉइक अम्ल",
-        "B": "सिट्रिक अम्ल",
-        "C": "मिथेनॉइक अम्ल",
-        "D": "ऑक्जेलिक अम्ल है"
-      }
-    },
-    {
-      "id": "obj_9",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is vascular tissue?",
-      "prashna": "निम्नलिखित में कौन-सा संवहन ऊतक",
-      "options": {
-        "A": "Epidermis",
-        "B": "Phloem",
-        "C": "Xylem",
-        "D": "Both (B) and (C)"
-      },
-      "vikalpa": {
-        "A": "एपिडर्मिस",
-        "B": "फलोएम",
-        "C": "जाइलम",
-        "D": "(B) एवं (C) दोनों"
-      }
-    },
-    {
-      "id": "obj_10",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "How does protozoa excrete waste products?",
-      "prashna": "प्रोटोजोआ उत्सर्जी पदार्थों का निष्कासन कैसे करता है",
-      "options": {
-        "A": "By Osmosis",
-        "B": "By Diffusion",
-        "C": "By Absorption",
-        "D": "By Excretion"
-      },
-      "vikalpa": {
-        "A": "परासरण द्वारा",
-        "B": "विसरण द्वारा",
-        "C": "अवशोषण द्वारा",
-        "D": "निष्कासन द्वारा"
-      }
-    },
-    {
-      "id": "obj_11",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The largest gland of the human body is",
-      "prashna": "मनुष्य के शरीर की सबसे बड़ी ग्रन्थि है",
-      "options": {
-        "A": "Pancreas",
-        "B": "Ovary",
-        "C": "Adrenal",
-        "D": "Liver"
-      },
-      "vikalpa": {
-        "A": "अग्न्याशय",
-        "B": "अण्डाशय",
-        "C": "एड्रीनर",
-        "D": "यकृत"
-      }
-    },
-    {
-      "id": "obj_12",
-      "type": "objective",
-      "chapter": "7",
-      "chapter_name": "Control and Coordination",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "It maintains the balance of the body.",
-      "prashna": "शरीर का संतुलन बनाए रखता है।",
-      "options": {
-        "A": "Cerebellum",
-        "B": "Cranium",
-        "C": "Brain Stem",
-        "D": "Cerebrum"
-      },
-      "vikalpa": {
-        "A": "सेरीबेलम",
-        "B": "क्रेनियम",
-        "C": "मस्तिष्क स्टेम",
-        "D": "सेरीब्रभ"
-      }
-    },
-    {
-      "id": "obj_13",
-      "type": "objective",
-      "chapter": "7",
-      "chapter_name": "Control and Coordination",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The reason for physical changes occurring in adolescence is",
-      "prashna": "किशोरावस्था में होने वाले शारीरिक परिवर्तन का कारण है",
-      "options": {
-        "A": "Testosterone",
-        "B": "Estrogen",
-        "C": "Thyroxine",
-        "D": "Both (A) and (B)"
-      },
-      "vikalpa": {
-        "A": "टेस्टोस्टेरोन",
-        "B": "एस्ट्रोजेन",
-        "C": "थारॉक्सिन",
-        "D": "(A) और (B) दोनों"
-      }
-    },
-    {
-      "id": "obj_14",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "How many chambers are there in the human heart?",
-      "prashna": "मानव हृदय में कितने कोष्ठ होते हैं",
-      "options": {
-        "A": "Three",
-        "B": "Four",
-        "C": "Eight",
-        "D": "Two"
-      },
-      "vikalpa": {
-        "A": "तीन",
-        "B": "चार",
-        "C": "आठ",
-        "D": "दो"
-      }
-    },
-    {
-      "id": "obj_15",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is blood?",
-      "prashna": "रक्त क्या है",
-      "options": {
-        "A": "Tissue",
-        "B": "Cell",
-        "C": "Substance",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "ऊतक",
-        "B": "कोशिका",
-        "C": "पदार्थ",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_16",
-      "type": "objective",
-      "chapter": "9",
-      "chapter_name": "Heredity and Evolution",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Who presented the word 'Gene'?",
-      "prashna": "'जीन' शब्द किसने प्रस्तुत किया ?",
-      "options": {
-        "A": "Mendel",
-        "B": "Darwin",
-        "C": "Johannsen",
-        "D": "Lamarck"
-      },
-      "vikalpa": {
-        "A": "मेंडल",
-        "B": "डार्विन",
-        "C": "जोहनसन",
-        "D": "लैमार्क"
-      }
-    },
-    {
-      "id": "obj_17",
-      "type": "objective",
       "chapter": "13",
       "chapter_name": "Magnetic Effects of Electric Current",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which material rod is used to make electromagnets?",
-      "prashna": "विद्युत चुंबक बनाने के लिए किस पदार्थ के छड़ का उपयोग होता है",
+      "confidence": 1.0,
+      "raw_choice": "13. Magnetic Effects of Electric Current (विद्युत धारा के चुंबकीय प्रभाव)",
+      "question": "Which material's rod is usually used to make an electromagnet?",
+      "prashna": "विद्युत चुम्बक बनाने के लिए प्राय: किस पदार्थ के छड़ का उपयोग होता है ?",
       "options": {
         "A": "Steel",
         "B": "Brass",
@@ -1701,1389 +1349,421 @@
       }
     },
     {
-      "id": "obj_18",
+      "id": "obj_2",
       "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "When an electric current flows through a conducting wire, what is the moving particle?",
-      "prashna": "जब किसी चालक तार विद्युत धारा प्रवाहित होती है तो गतिशील कण क्या है?",
+      "chapter": "13",
+      "chapter_name": "Magnetic Effects of Electric Current",
+      "confidence": 0.69,
+      "raw_choice": "13. Magnetic Effects of Electric Current (विद्युत धारा के चुंबकीय प्रभाव)",
+      "question": "The electricity supplied to our homes is -",
+      "prashna": "हमारे घरों में जो विद्युत आपूर्ति की जाती है, वह-",
       "options": {
-        "A": "Atom",
-        "B": "Ion",
-        "C": "Proton",
-        "D": "Electron"
+        "A": "Direct current at $220 V$",
+        "B": "Direct current at $12 V$",
+        "C": "Alternating current at $220 V$",
+        "D": "Alternating current at $12 V$"
       },
       "vikalpa": {
-        "A": "परमाणु",
-        "B": "आयन",
-        "C": "प्रोटॉन",
-        "D": "इलेक्ट्रॉन"
+        "A": "$220 V$ पर दिष्ट धारा होती है",
+        "B": "$12 V$ पर दिष्ट धारा होती है",
+        "C": "$220 V$ पर प्रत्यावर्ती धारा होती है",
+        "D": "$12 V$ पर प्रत्यावर्ती धारा होती है"
+      }
+    },
+    {
+      "id": "obj_3",
+      "type": "objective",
+      "chapter": "11",
+      "chapter_name": "The Human Eye and the Colourful World",
+      "confidence": 0.99,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "The part of the eye on which the image of an object is formed is-",
+      "prashna": "किसी वस्तु का प्रतिबिम्ब आँख के जिस भाग पर पड़ता है, वह है-",
+      "options": {
+        "A": "Cornea",
+        "B": "Retina",
+        "C": "Pupil",
+        "D": "Iris"
+      },
+      "vikalpa": {
+        "A": "कॉर्निया",
+        "B": "रेटिना",
+        "C": "पुतली",
+        "D": "आइरिस"
+      }
+    },
+    {
+      "id": "obj_4",
+      "type": "objective",
+      "chapter": "11",
+      "chapter_name": "The Human Eye and the Colourful World",
+      "confidence": 0.98,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "The far point for a healthy eye is-",
+      "prashna": "एक स्वस्थ आँख के लिए दूर बिन्दु होता है-",
+      "options": {
+        "A": "$25$ cm",
+        "B": "Zero",
+        "C": "$250$ cm",
+        "D": "Infinity"
+      },
+      "vikalpa": {
+        "A": "$25$ सेमी",
+        "B": "शून्य",
+        "C": "$250$ सेमी",
+        "D": "अनन्त"
+      }
+    },
+    {
+      "id": "obj_5",
+      "type": "objective",
+      "chapter": "14",
+      "chapter_name": "Sources of Energy",
+      "confidence": 1.0,
+      "raw_choice": "14. Sources of Energy (ऊर्जा के स्रोत)",
+      "question": "The real source of energy of fossil fuel is-",
+      "prashna": "जीवाश्म ईंधन की ऊर्जा का वास्तविक स्रोत है-",
+      "options": {
+        "A": "Nuclear fusion",
+        "B": "Moon",
+        "C": "Sun",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "नाभिकीय संलयन",
+        "B": "चन्द्रमा",
+        "C": "सूर्य",
+        "D": "इनमें से कोई नहीं"
+      }
+    },
+    {
+      "id": "obj_6",
+      "type": "objective",
+      "chapter": "13",
+      "chapter_name": "Magnetic Effects of Electric Current",
+      "confidence": 1.0,
+      "raw_choice": "13. Magnetic Effects of Electric Current (विद्युत धारा के चुंबकीय प्रभाव)",
+      "question": "Who discovered electromagnetic induction?",
+      "prashna": "विद्युत चुम्बकीय प्रेरण की खोज किसने की थी ?",
+      "options": {
+        "A": "Faraday",
+        "B": "Maxwell",
+        "C": "Ampere",
+        "D": "Fleming"
+      },
+      "vikalpa": {
+        "A": "फैराडे ने",
+        "B": "मैक्सवेल ने",
+        "C": "एम्पियर ने",
+        "D": "फ्लेमिंग ने"
+      }
+    },
+    {
+      "id": "obj_7",
+      "type": "objective",
+      "chapter": "11",
+      "chapter_name": "The Human Eye and the Colourful World",
+      "confidence": 0.99,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "The eye which cannot see nearby objects clearly has-",
+      "prashna": "जो नेत्र निकट स्थित वस्तु को साफ नहीं देख सकता उस नेत्र में होता है-",
+      "options": {
+        "A": "Hypermetropia",
+        "B": "Myopia",
+        "C": "Presbyopia",
+        "D": "Color blindness"
+      },
+      "vikalpa": {
+        "A": "दूर दृष्टि दोष",
+        "B": "निकट दृष्टि दोष",
+        "C": "जरादृष्टि दोष",
+        "D": "वर्णांधता"
+      }
+    },
+    {
+      "id": "obj_8",
+      "type": "objective",
+      "chapter": "1",
+      "chapter_name": "Chemical Reactions and Equations",
+      "confidence": 0.98,
+      "raw_choice": "1. Chemical Reactions and Equations (रासायनिक अभिक्रियाएं एवं समीकरण)",
+      "question": "What type of reaction is the following equation: $CaCO_3(s) \\xrightarrow{Heat} CaO(s) + CO_2(g)$?",
+      "prashna": "समीकरण $CaCO_3(s) \\xrightarrow{ऊष्मा} CaO(s) + CO_2(g)$ किस प्रकार का समीकरण है ?",
+      "options": {
+        "A": "Decomposition",
+        "B": "Combination",
+        "C": "Reversible",
+        "D": "Substitution"
+      },
+      "vikalpa": {
+        "A": "वियोजन",
+        "B": "संयोजन",
+        "C": "उभयगामी",
+        "D": "प्रतिस्थापन"
+      }
+    },
+    {
+      "id": "obj_9",
+      "type": "objective",
+      "chapter": "1",
+      "chapter_name": "Chemical Reactions and Equations",
+      "confidence": 0.95,
+      "raw_choice": "1. Chemical Reactions and Equations (रासायनिक अभिक्रियाएं एवं समीकरण)",
+      "question": "The decomposition of vegetable matter into compost is an example of which reaction?",
+      "prashna": "शाक-सब्जियों का विघटित होकर कम्पोस्ट बनना किस अभिक्रिया का उदाहरण है ?",
+      "options": {
+        "A": "Endothermic",
+        "B": "Exothermic",
+        "C": "Reversible",
+        "D": "Substitution"
+      },
+      "vikalpa": {
+        "A": "ऊष्माशोषी",
+        "B": "ऊष्माक्षेपी",
+        "C": "उभयगामी",
+        "D": "प्रतिस्थापन"
+      }
+    },
+    {
+      "id": "obj_10",
+      "type": "objective",
+      "chapter": "2",
+      "chapter_name": "Acids, Bases and Salts",
+      "confidence": 0.81,
+      "raw_choice": "2. Acids, Bases and Salts (अम्ल, क्षारक एवं लवण)",
+      "question": "Which of the following is a heterogeneous compound?",
+      "prashna": "निम्नलिखित में कौन विजातीय यौगिक है ?",
+      "options": {
+        "A": "Limestone",
+        "B": "Chalk",
+        "C": "Marble",
+        "D": "Plaster of Paris"
+      },
+      "vikalpa": {
+        "A": "चूना पत्थर",
+        "B": "खड़िया",
+        "C": "संगमरमर",
+        "D": "प्लास्टर ऑफ पेरिस"
+      }
+    },
+    {
+      "id": "obj_11",
+      "type": "objective",
+      "chapter": "2",
+      "chapter_name": "Acids, Bases and Salts",
+      "confidence": 1.0,
+      "raw_choice": "2. Acids, Bases and Salts (अम्ल, क्षारक एवं लवण)",
+      "question": "Which of the following $pH$ values represents a basic solution?",
+      "prashna": "निम्नलिखित में से $pH$ का कौन-सा मान क्षारक विलयन का मान देता है ?",
+      "options": {
+        "A": "2",
+        "B": "7",
+        "C": "6",
+        "D": "13"
+      },
+      "vikalpa": {
+        "A": "2",
+        "B": "7",
+        "C": "6",
+        "D": "13"
+      }
+    },
+    {
+      "id": "obj_12",
+      "type": "objective",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 0.99,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "Which non-metal is liquid at room temperature?",
+      "prashna": "कौन-सा अधातु कमरे के ताप पर द्रव होता है ?",
+      "options": {
+        "A": "Bromine",
+        "B": "Mercury",
+        "C": "Copper",
+        "D": "Aluminum"
+      },
+      "vikalpa": {
+        "A": "ब्रोमीन",
+        "B": "पारा",
+        "C": "ताँबा",
+        "D": "एलुमिनियम"
+      }
+    },
+    {
+      "id": "obj_13",
+      "type": "objective",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "The alloy of lead and tin is called-",
+      "prashna": "सीसा और टीन की मिश्रधातु को कहते हैं-",
+      "options": {
+        "A": "Solder",
+        "B": "Steel",
+        "C": "Gun metal",
+        "D": "Metalloid"
+      },
+      "vikalpa": {
+        "A": "सोल्डर",
+        "B": "स्टील",
+        "C": "गन मेटल",
+        "D": "उपधातु"
+      }
+    },
+    {
+      "id": "obj_14",
+      "type": "objective",
+      "chapter": "4",
+      "chapter_name": "Carbon and its Compounds",
+      "confidence": 0.67,
+      "raw_choice": "4. Carbon and its Compounds (कार्बन एवं उसके यौगिक)",
+      "question": "How many bonds are found between two atoms of oxygen?",
+      "prashna": "ऑक्सीजन के दो परमाणुओं के बीच कितने आबंध पाए जाते हैं ?",
+      "options": {
+        "A": "One",
+        "B": "Two",
+        "C": "Three",
+        "D": "No bond"
+      },
+      "vikalpa": {
+        "A": "एक",
+        "B": "दो",
+        "C": "तीन",
+        "D": "कोई आबंध नहीं"
+      }
+    },
+    {
+      "id": "obj_15",
+      "type": "objective",
+      "chapter": "16",
+      "chapter_name": "Our Environment",
+      "confidence": 1.0,
+      "raw_choice": "16. Our Environment (हमारा पर्यावरण)",
+      "question": "Which of the following would you place in the category of 'consumer'?",
+      "prashna": "निम्नलिखित में से किसे आप 'उपभोक्ता' की श्रेणी में रखेंगे ?",
+      "options": {
+        "A": "Green plants",
+        "B": "Blue green algae",
+        "C": "Wild animals",
+        "D": "Flowers and leaves"
+      },
+      "vikalpa": {
+        "A": "हरे पौधे",
+        "B": "नील हरित शैवाल",
+        "C": "जंगली जानवर",
+        "D": "फूल और पत्ते"
+      }
+    },
+    {
+      "id": "obj_16",
+      "type": "objective",
+      "chapter": "6",
+      "chapter_name": "Life Processes",
+      "confidence": 0.96,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "Which is the mode of nutrition in fungi?",
+      "prashna": "कवक में पोषण की कौन-सी विधि है ?",
+      "options": {
+        "A": "Autotrophic",
+        "B": "Saprotrophic",
+        "C": "Holozoic",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "स्वपोषी",
+        "B": "मृतजीवी",
+        "C": "समभोजी",
+        "D": "इनमें से कोई नहीं"
+      }
+    },
+    {
+      "id": "obj_17",
+      "type": "objective",
+      "chapter": "8",
+      "chapter_name": "How do Organisms Reproduce?",
+      "confidence": 1.0,
+      "raw_choice": "8. How do Organisms Reproduce? (जीव जनन कैसे करते हैं?)",
+      "question": "Reproduction by budding occurs in?",
+      "prashna": "मुकुलन द्वारा प्रजनन किसमें होता है ?",
+      "options": {
+        "A": "Amoeba",
+        "B": "Yeast",
+        "C": "Malaria parasite",
+        "D": "Paramecium"
+      },
+      "vikalpa": {
+        "A": "अमीबा",
+        "B": "यीस्ट",
+        "C": "मलेरिया परजीवी",
+        "D": "पैरामीशियम"
+      }
+    },
+    {
+      "id": "obj_18",
+      "type": "objective",
+      "chapter": "6",
+      "chapter_name": "Life Processes",
+      "confidence": 1.0,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "In humans, the dialysis bag is-",
+      "prashna": "मानव में डायलिसिस थैली है-",
+      "options": {
+        "A": "Nephron",
+        "B": "Neuron",
+        "C": "Mitochondria",
+        "D": "None of these"
+      },
+      "vikalpa": {
+        "A": "नेफ्रॉन",
+        "B": "न्यूरॉन",
+        "C": "माइटोकॉन्ड्रिया",
+        "D": "इनमें से कोई नहीं"
       }
     },
     {
       "id": "obj_19",
       "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Ohm's law is",
-      "prashna": "ओम का नियम है",
+      "chapter": "8",
+      "chapter_name": "How do Organisms Reproduce?",
+      "confidence": 1.0,
+      "raw_choice": "8. How do Organisms Reproduce? (जीव जनन कैसे करते हैं?)",
+      "question": "Sexual reproduction in flowering plants takes place through?",
+      "prashna": "पुष्पी पौधे में लैंगिक जनन किसके द्वारा होता है ?",
       "options": {
-        "A": "$V = IR$",
-        "B": "$V = R^2 I$",
-        "C": "$V = I^2 R$",
-        "D": "$V = I + R$"
+        "A": "By leaves",
+        "B": "By stems",
+        "C": "By flowers",
+        "D": "By seeds"
       },
       "vikalpa": {
-        "A": "$V = IR$",
-        "B": "$V = R^2 I$",
-        "C": "$V = I^2 R$",
-        "D": "$V = I + R$"
+        "A": "पत्तियों द्वारा",
+        "B": "तने द्वारा",
+        "C": "फूलों द्वारा",
+        "D": "बीज द्वारा"
       }
     },
     {
       "id": "obj_20",
       "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is the S.I. unit of potential difference?",
-      "prashna": "विभवान्तर का S.I. मात्रक क्या है",
-      "options": {
-        "A": "Joule",
-        "B": "Watt",
-        "C": "Ampere",
-        "D": "Volt"
-      },
-      "vikalpa": {
-        "A": "जूल",
-        "B": "वाट",
-        "C": "एम्पीयर",
-        "D": "वोल्ट"
-      }
-    },
-    {
-      "id": "obj_21",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The resistance of an ammeter is",
-      "prashna": "आम्मीटर का प्रतिरोध होता है।",
-      "options": {
-        "A": "Small",
-        "B": "Large",
-        "C": "Very small",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "छोटा",
-        "B": "बड़ा",
-        "C": "बहुत छोटा",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_22",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Filament of an electric bulb is made of which of the following metals?",
-      "prashna": "विद्युत बल्ब का फिलामेंट निम्न में से किस धातु का बना होता है ?",
-      "options": {
-        "A": "Copper",
-        "B": "Nichrome",
-        "C": "Lead",
-        "D": "Tungsten"
-      },
-      "vikalpa": {
-        "A": "ताँबा",
-        "B": "नाइक्रोम",
-        "C": "सीसा",
-        "D": "टंगस्टन"
-      }
-    },
-    {
-      "id": "obj_23",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is the purpose of a rheostat?",
-      "prashna": "रिओस्टेट का उद्देश्य क्या है ?",
-      "options": {
-        "A": "Increase in the magnitude of current",
-        "B": "Decrease in the magnitude of current",
-        "C": "Increase or decrease in the magnitude of current",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "धारा का परिमाण में वृद्धि",
-        "B": "धारा का परिमाण में कमी",
-        "C": "धारा का परिमाण में वृद्धि या कमी",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_24",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The S.I. unit of electric charge is",
-      "prashna": "विद्युत आवेश का S.I. मात्रक होता है",
-      "options": {
-        "A": "Volt",
-        "B": "Ohm",
-        "C": "Joule",
-        "D": "Coulomb"
-      },
-      "vikalpa": {
-        "A": "वोल्ट",
-        "B": "ओम",
-        "C": "जूल",
-        "D": "कूलॉम"
-      }
-    },
-    {
-      "id": "obj_25",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "End products of respiration are",
-      "prashna": "श्वसन के अंतिम उत्पाद हैं",
-      "options": {
-        "A": "$\text{CO}_2$ and $\text{H}_2\text{O}$",
-        "B": "$\text{CO}_2$ and Energy",
-        "C": "$\text{H}_2\text{O}$ and Energy",
-        "D": "$\text{CO}_2$, $\text{H}_2\text{O}$ and Energy"
-      },
-      "vikalpa": {
-        "A": "$\text{CO}_2$ और $\text{H}_2\text{O}$",
-        "B": "$\text{CO}_2$ और ऊर्जा",
-        "C": "$\text{H}_2\text{O}$ और ऊर्जा",
-        "D": "$\text{CO}_2$, $\text{H}_2\text{O}$ और ऊर्जा"
-      }
-    },
-    {
-      "id": "obj_26",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The uppermost layer of a tooth is",
-      "prashna": "दाँत की सबसे ऊपरी परत है",
-      "options": {
-        "A": "Dentine",
-        "B": "Enamel",
-        "C": "Bone",
-        "D": "Crown"
-      },
-      "vikalpa": {
-        "A": "डेटाइन",
-        "B": "इनामेल",
-        "C": "अस्थि",
-        "D": "क्राउन"
-      }
-    },
-    {
-      "id": "obj_27",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The longest part of the human alimentary canal is",
-      "prashna": "मानव आहार नाल का सबसे लम्बा भाग है",
-      "options": {
-        "A": "Stomach",
-        "B": "Small Intestine",
-        "C": "Oesophagus",
-        "D": "Large Intestine"
-      },
-      "vikalpa": {
-        "A": "आमाशय",
-        "B": "छोटा आँत",
-        "C": "ग्रासनली",
-        "D": "बड़ी आँत"
-      }
-    },
-    {
-      "id": "obj_28",
-      "type": "objective",
-      "chapter": "8",
-      "chapter_name": "How do Organisms Reproduce?",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Pollen grains are formed inside which of the following?",
-      "prashna": "परागकण निम्न में से किसके अंदर बनते हैं",
-      "options": {
-        "A": "Anther",
-        "B": "Ovary",
-        "C": "Stigma",
-        "D": "Leaves"
-      },
-      "vikalpa": {
-        "A": "पराग-कोष",
-        "B": "अंडाशय",
-        "C": "वर्तिका",
-        "D": "पत्तियाँ"
-      }
-    },
-    {
-      "id": "obj_29",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Sieve tubes are found in",
-      "prashna": "चालनी नलिकाएँ पायी जाती हैं",
-      "options": {
-        "A": "In animals",
-        "B": "In Xylem",
-        "C": "In Phloem",
-        "D": "In unicellular plants"
-      },
-      "vikalpa": {
-        "A": "जंतुओं में",
-        "B": "जाइलम में",
-        "C": "फलोएम में",
-        "D": "एककोशिकीय पौधों में"
-      }
-    },
-    {
-      "id": "obj_30",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Life-span of R.B.C. is",
-      "prashna": "R.B.C. की जीवन-अवधि होती है",
-      "options": {
-        "A": "120 days",
-        "B": "180 days",
-        "C": "80 days",
-        "D": "220 days"
-      },
-      "vikalpa": {
-        "A": "120 दिन",
-        "B": "180 दिन",
-        "C": "80 दिन",
-        "D": "220 दिन"
-      }
-    },
-    {
-      "id": "obj_31",
-      "type": "objective",
-      "chapter": "7",
-      "chapter_name": "Control and Coordination",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The longest cell of the human body is",
-      "prashna": "मानव शरीर की सबसे लम्बी कोशिका है।",
-      "options": {
-        "A": "Bone cell",
-        "B": "Muscle cell",
-        "C": "Neuron",
-        "D": "Master cell"
-      },
-      "vikalpa": {
-        "A": "अस्थि कोशिका",
-        "B": "पेशी कोशिका",
-        "C": "न्यूरॉन",
-        "D": "मास्टर सेल"
-      }
-    },
-    {
-      "id": "obj_32",
-      "type": "objective",
-      "chapter": "8",
-      "chapter_name": "How do Organisms Reproduce?",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Ovum is fertilized in",
-      "prashna": "अंडाणु निषेचित होता है",
-      "options": {
-        "A": "In Vagina",
-        "B": "In Uterus",
-        "C": "In Ovary",
-        "D": "In Fallopian tube"
-      },
-      "vikalpa": {
-        "A": "योनि में",
-        "B": "गर्भाशय में",
-        "C": "अंडाशय में",
-        "D": "फैलोपियन नलिका में"
-      }
-    },
-    {
-      "id": "obj_33",
-      "type": "objective",
-      "chapter": "7",
-      "chapter_name": "Control and Coordination",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is not a plant hormone?",
-      "prashna": "निम्नांकित में कौन पादप हॉर्मोन नहीं है?",
-      "options": {
-        "A": "Ethylene",
-        "B": "Cytokinin",
-        "C": "Auxin",
-        "D": "Oxytocin"
-      },
-      "vikalpa": {
-        "A": "एथिलिन",
-        "B": "साइटोकाइनीन",
-        "C": "आक्सिन",
-        "D": "आक्सीटोसीन"
-      }
-    },
-    {
-      "id": "obj_34",
-      "type": "objective",
-      "chapter": "8",
-      "chapter_name": "How do Organisms Reproduce?",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Male reproductive organ in a flower is",
-      "prashna": "फूल में नर-प्रजनन अंग है।",
-      "options": {
-        "A": "Stamen",
-        "B": "Ovary",
-        "C": "Stigma",
-        "D": "Style"
-      },
-      "vikalpa": {
-        "A": "पुंकेसर",
-        "B": "अंडाशय",
-        "C": "वर्तिकाग्र",
-        "D": "वर्तिका"
-      }
-    },
-    {
-      "id": "obj_35",
-      "type": "objective",
-      "chapter": "8",
-      "chapter_name": "How do Organisms Reproduce?",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Binary fission does not occur in which of the following?",
-      "prashna": "निम्नलिखित में किसमें द्विखंडन नहीं होता",
-      "options": {
-        "A": "In Amoeba",
-        "B": "In Yeast",
-        "C": "In Paramecium",
-        "D": "In Euglena"
-      },
-      "vikalpa": {
-        "A": "अमीबा में",
-        "B": "यीस्ट में",
-        "C": "पैरामीशियम में",
-        "D": "युगलीना में"
-      }
-    },
-    {
-      "id": "obj_36",
-      "type": "objective",
       "chapter": "16",
       "chapter_name": "Our Environment",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The source of energy in an ecosystem is",
-      "prashna": "पारिस्थितिकी तंत्र में ऊर्जा का स्रोत है",
-      "options": {
-        "A": "Air",
-        "B": "Sunlight",
-        "C": "Rain water",
-        "D": "Soil"
-      },
-      "vikalpa": {
-        "A": "वायु",
-        "B": "सूर्य प्रकाश",
-        "C": "वर्षा जल",
-        "D": "मिट्टी"
-      }
-    },
-    {
-      "id": "obj_37",
-      "type": "objective",
-      "chapter": "9",
-      "chapter_name": "Heredity and Evolution",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is called 'Father of Genetics'?",
-      "prashna": "निम्नलिखित में से किसे 'आनुवंशिकी का पिता' कहा जाता है?",
-      "options": {
-        "A": "Charles Darwin",
-        "B": "Gregor Johann Mendel",
-        "C": "Lamarck",
-        "D": "Weismann"
-      },
-      "vikalpa": {
-        "A": "चार्ल्स डार्विन",
-        "B": "ग्रेगर जॉन मेंडल",
-        "C": "लामार्क",
-        "D": "वाइसमान"
-      }
-    },
-    {
-      "id": "obj_38",
-      "type": "objective",
-      "chapter": "16",
-      "chapter_name": "Our Environment",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Green plants are called",
-      "prashna": "हरे पौधे कहलाते हैं",
-      "options": {
-        "A": "Producers",
-        "B": "Consumers",
-        "C": "Decomposers",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "उत्पादक",
-        "B": "उपभोक्ता",
-        "C": "अपघटक",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_39",
-      "type": "objective",
-      "chapter": "9",
-      "chapter_name": "Heredity and Evolution",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The number of chromosomes in male gamete is",
-      "prashna": "नर- युग्मक में गुणसूत्र की संख्या होती है",
-      "options": {
-        "A": "22",
-        "B": "23",
-        "C": "24",
-        "D": "11"
-      },
-      "vikalpa": {
-        "A": "22",
-        "B": "23",
-        "C": "24",
-        "D": "11"
-      }
-    },
-    {
-      "id": "obj_40",
-      "type": "objective",
-      "chapter": "16",
-      "chapter_name": "Our Environment",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Ozone layer is found in",
-      "prashna": "ओजोन परत पायी जाती है",
-      "options": {
-        "A": "In Stratosphere",
-        "B": "In Exosphere",
-        "C": "In Ionosphere",
-        "D": "In Troposphere"
-      },
-      "vikalpa": {
-        "A": "स्ट्रेटोस्फियर में",
-        "B": "एक्सोस्फियर में",
-        "C": "आयनोस्फियर में",
-        "D": "ट्रोपोस्फियर में"
-      }
-    },
-    {
-      "id": "obj_41",
-      "type": "objective",
-      "chapter": "3",
-      "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Elements that form positive ions by losing electrons are called",
-      "prashna": "ऐसे तत्व जो इलेक्ट्रॉनों को त्यागकर धनात्मक आयन बनाते हैं, कहे जाते है",
-      "options": {
-        "A": "Metalloid",
-        "B": "Metal",
-        "C": "Non-metal",
-        "D": "Alloy"
-      },
-      "vikalpa": {
-        "A": "उपधातु",
-        "B": "धातु",
-        "C": "अधातु",
-        "D": "मिश्रधातु"
-      }
-    },
-    {
-      "id": "obj_42",
-      "type": "objective",
-      "chapter": "3",
-      "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The process of coating zinc on iron is called",
-      "prashna": "लोहा पर जिंक लेपित करने की क्रिया को कहते हैं",
-      "options": {
-        "A": "Electroplating",
-        "B": "Corrosion",
-        "C": "Galvanization",
-        "D": "Electrolysis"
-      },
-      "vikalpa": {
-        "A": "विद्युत लेपित करना",
-        "B": "संक्षारण",
-        "C": "गैल्वनीकरण",
-        "D": "विद्युत अपघटन"
-      }
-    },
-    {
-      "id": "obj_43",
-      "type": "objective",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.72,
-      "raw_choice": "4. Carbon and its Compounds (कार्बन एवं उसके यौगिक)",
-      "question": "Which of the following is a covalent compound?",
-      "prashna": "निम्न में कौन सहसंयोजी यौगिक है?",
-      "options": {
-        "A": "$\text{NaCl}$",
-        "B": "$\text{CaCl}_2$",
-        "C": "$\text{CH}_4$",
-        "D": "$\text{Na}_2\text{O}$"
-      },
-      "vikalpa": {
-        "A": "$\text{NaCl}$",
-        "B": "$\text{CaCl}_2$",
-        "C": "$\text{CH}_4$",
-        "D": "$\text{Na}_2\text{O}$"
-      }
-    },
-    {
-      "id": "obj_44",
-      "type": "objective",
-      "chapter": "3",
-      "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Gold used for making jewelry is",
-      "prashna": "आभूषण बनने वाला सोना होता है",
-      "options": {
-        "A": "of 24 carat",
-        "B": "of 16 carat",
-        "C": "of 22 carat",
-        "D": "of 15 carat"
-      },
-      "vikalpa": {
-        "A": "24 कैरेट का",
-        "B": "16 कैरेट का",
-        "C": "22 कैरेट का",
-        "D": "15 कैरेट का"
-      }
-    },
-    {
-      "id": "obj_45",
-      "type": "objective",
-      "chapter": "5",
-      "chapter_name": "Periodic Classification of Elements",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is a noble element?",
-      "prashna": "निम्न में कौन-सा उत्कृष्ट तत्व है।",
-      "options": {
-        "A": "Iodine",
-        "B": "Silicon",
-        "C": "Argon",
-        "D": "Bromine"
-      },
-      "vikalpa": {
-        "A": "आयोडीन",
-        "B": "सिलिकॉन",
-        "C": "आर्गन",
-        "D": "ब्रोमीन"
-      }
-    },
-    {
-      "id": "obj_46",
-      "type": "objective",
-      "chapter": "3",
-      "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The alloy of copper and tin is called",
-      "prashna": "ताम्र एवं टीन के मिश्रधातु को कहते है",
-      "options": {
-        "A": "Bronze",
-        "B": "Brass",
-        "C": "Solder",
-        "D": "Duralumin"
-      },
-      "vikalpa": {
-        "A": "कांसा",
-        "B": "पीतल",
-        "C": "सोल्डर",
-        "D": "ड्यूरालुमिन"
-      }
-    },
-    {
-      "id": "obj_47",
-      "type": "objective",
-      "chapter": "2",
-      "chapter_name": "Acids, Bases and Salts",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The chemical formula of Plaster of Paris is",
-      "prashna": "प्लास्टर ऑफ पेरिस का रासायनिक सूत्र है।",
-      "options": {
-        "A": "$\text{CaSO}_4 \\cdot 5\text{H}_2\text{O}$",
-        "B": "$\text{CaSO}_4 \\cdot \\frac{1}{2}\text{H}_2\text{O}$",
-        "C": "$\text{CaSO}_4 \\cdot 2\text{H}_2\text{O}$",
-        "D": "$\text{CaSO}_4 \\cdot \text{H}_2\text{O}$"
-      },
-      "vikalpa": {
-        "A": "$\text{CaSO}_4 \\cdot 5\text{H}_2\text{O}$",
-        "B": "$\text{CaSO}_4 \\cdot \\frac{1}{2}\text{H}_2\text{O}$",
-        "C": "$\text{CaSO}_4 \\cdot 2\text{H}_2\text{O}$",
-        "D": "$\text{CaSO}_4 \\cdot \text{H}_2\text{O}$"
-      }
-    },
-    {
-      "id": "obj_48",
-      "type": "objective",
-      "chapter": "2",
-      "chapter_name": "Acids, Bases and Salts",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Acid and base react with each other to form",
-      "prashna": "अम्ल और क्षार आपस में अभिक्रिया कर बनाते हैं",
-      "options": {
-        "A": "Strong base",
-        "B": "Strong acid",
-        "C": "Salt",
-        "D": "Base"
-      },
-      "vikalpa": {
-        "A": "प्रबल क्षार",
-        "B": "प्रबल अम्ल",
-        "C": "लवण",
-        "D": "क्षार"
-      }
-    },
-    {
-      "id": "obj_49",
-      "type": "objective",
-      "chapter": "2",
-      "chapter_name": "Acids, Bases and Salts",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Slaked lime is",
-      "prashna": "बुझा हुआ चूना है।",
-      "options": {
-        "A": "$\text{Ca(OH)}_2$",
-        "B": "$\text{CaO}$",
-        "C": "$\text{CaCO}_3$",
-        "D": "$\text{Ca}$"
-      },
-      "vikalpa": {
-        "A": "$\text{Ca(OH)}_2$",
-        "B": "$\text{CaO}$",
-        "C": "$\text{CaCO}_3$",
-        "D": "$\text{Ca}$"
-      }
-    },
-    {
-      "id": "obj_50",
-      "type": "objective",
-      "chapter": "2",
-      "chapter_name": "Acids, Bases and Salts",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is not a base?",
-      "prashna": "निम्न में कौन भस्म नहीं है?",
-      "options": {
-        "A": "$\text{CaO}$",
-        "B": "$\text{NaCl}$",
-        "C": "$\text{NaOH}$",
-        "D": "$\text{Na}_2\text{CO}_3$"
-      },
-      "vikalpa": {
-        "A": "$\text{CaO}$",
-        "B": "$\text{NaCl}$",
-        "C": "$\text{NaOH}$",
-        "D": "$\text{Na}_2\text{CO}_3$"
-      }
-    },
-    {
-      "id": "obj_51",
-      "type": "objective",
-      "chapter": "3",
-      "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The ore of zinc is",
-      "prashna": "जस्ता का अयस्क है।",
-      "options": {
-        "A": "Cinnabar",
-        "B": "Zinc blende",
-        "C": "Bauxite",
-        "D": "Sodium chloride"
-      },
-      "vikalpa": {
-        "A": "सिनाबार",
-        "B": "जिंक ब्लेंड",
-        "C": "बॉक्साइट",
-        "D": "सोडियम क्लोराइड"
-      }
-    },
-    {
-      "id": "obj_52",
-      "type": "objective",
-      "chapter": "5",
-      "chapter_name": "Periodic Classification of Elements",
-      "confidence": 0.6,
-      "raw_choice": "5. Periodic Classification of Elements (तत्वों का आवर्त वर्गीकरण)",
-      "question": "Silicon is a/an",
-      "prashna": "सिलिकन है एक",
-      "options": {
-        "A": "Metal",
-        "B": "Non-metal",
-        "C": "Metalloid",
-        "D": "Alloy"
-      },
-      "vikalpa": {
-        "A": "धातु",
-        "B": "अधातु",
-        "C": "उपधातु",
-        "D": "मिश्रधातु"
-      }
-    },
-    {
-      "id": "obj_53",
-      "type": "objective",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which element is present in alcohol?",
-      "prashna": "एल्कोहोल में कौन-सा तत्त्व उपस्थित है?",
-      "options": {
-        "A": "Carbon",
-        "B": "Oxygen",
-        "C": "Hydrogen",
-        "D": "Nitrogen"
-      },
-      "vikalpa": {
-        "A": "कार्बन",
-        "B": "ऑक्सीजन",
-        "C": "हाइड्रोजन",
-        "D": "नाइट्रोजन"
-      }
-    },
-    {
-      "id": "obj_54",
-      "type": "objective",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Common name of methanoic acid is",
-      "prashna": "मेथनॉइक अम्ल का सामान्य नाम है",
-      "options": {
-        "A": "Formic acid",
-        "B": "Acetic acid",
-        "C": "Lactic acid",
-        "D": "Lactic acid"
-      },
-      "vikalpa": {
-        "A": "फॉर्मिक अम्ल",
-        "B": "एसीटीक अम्ल",
-        "C": "लैक्टिक अम्ल",
-        "D": "लैक्टिक अम्ल"
-      }
-    },
-    {
-      "id": "obj_55",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Essential for autotrophic nutrition is",
-      "prashna": "स्वपोषी पोषण के लिए आवश्यक है",
-      "options": {
-        "A": "Chlorophyll",
-        "B": "Carbon dioxide and water",
-        "C": "Sunlight",
-        "D": "All of these"
-      },
-      "vikalpa": {
-        "A": "क्लोरोफिल",
-        "B": "कार्बन डाइऑक्साइड तथा जल",
-        "C": "सूर्य का प्रकाश",
-        "D": "इनमें से सभी"
-      }
-    },
-    {
-      "id": "obj_56",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Magnesium is found in",
-      "prashna": "मैग्नीशियम पाया जाता है",
-      "options": {
-        "A": "Chlorophyll",
-        "B": "Red blood cells",
-        "C": "Chromoplast",
-        "D": "White blood cells"
-      },
-      "vikalpa": {
-        "A": "क्लोरोफिल में",
-        "B": "लाल रक्त कण में",
-        "C": "वर्णी लवक में",
-        "D": "श्वेत रक्त कण में"
-      }
-    },
-    {
-      "id": "obj_57",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
       "confidence": 1.0,
-      "raw_choice": "manual_review::Light – Reflection and Refraction",
-      "question": "Oily paper is",
-      "prashna": "तैलीय कागज होता है",
+      "raw_choice": "16. Our Environment (हमारा पर्यावरण)",
+      "question": "Which of the following is a substance decomposed by a biological process?",
+      "prashna": "निम्न में से कौन एक जैविक प्रक्रम द्वारा अपघटित होने वाला पदार्थ है ?",
       "options": {
-        "A": "Transparent",
-        "B": "Opaque",
-        "C": "Translucent",
-        "D": "None of these"
+        "A": "Dry grass and leaves",
+        "B": "Polythene bags",
+        "C": "Rubber",
+        "D": "Plastic bottles"
       },
       "vikalpa": {
-        "A": "पारदर्शक",
-        "B": "अपारदर्शक",
-        "C": "पारभासक",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_58",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is the S.I. unit of magnification produced by a lens?",
-      "prashna": "लेंस द्वारा उत्पन्न आवर्धन की S.I. इकाई क्या है?",
-      "options": {
-        "A": "m",
-        "B": "cm",
-        "C": "mm",
-        "D": "Unitless"
-      },
-      "vikalpa": {
-        "A": "मी",
-        "B": "सेमी",
-        "C": "मिमी",
-        "D": "मात्रक विहीन"
-      }
-    },
-    {
-      "id": "obj_59",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Speed of light in different media is",
-      "prashna": "प्रकाश की चाल विभिन्न माध्यमों में",
-      "options": {
-        "A": "Same",
-        "B": "Different",
-        "C": "Both (A) and (B)",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "समान होती है",
-        "B": "भिन्न-भिन्न होती है",
-        "C": "(A) और (B) दोनों",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_60",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Speed of light in air compared to vacuum is",
-      "prashna": "वायु में प्रकाश की चाल निर्वात की अपेक्षा होती है",
-      "options": {
-        "A": "Less",
-        "B": "More",
-        "C": "Same",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "कम",
-        "B": "ज्यादा",
-        "C": "समान",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_61",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The number of principal foci in a lens is",
-      "prashna": "लेंस में मुख्य फोकस की संख्या होती है",
-      "options": {
-        "A": "1",
-        "B": "2",
-        "C": "3",
-        "D": "4"
-      },
-      "vikalpa": {
-        "A": "1",
-        "B": "2",
-        "C": "3",
-        "D": "4"
-      }
-    },
-    {
-      "id": "obj_62",
-      "type": "objective",
-      "chapter": "3",
-      "chapter_name": "Metals and Non-metals",
-      "confidence": 1.0,
-      "raw_choice": "manual_review::Metals and Non-metals",
-      "question": "A good conductor of electricity is",
-      "prashna": "विद्युत का अच्छा चालक है",
-      "options": {
-        "A": "Wood",
-        "B": "Plastic",
-        "C": "Carbon",
-        "D": "Silver"
-      },
-      "vikalpa": {
-        "A": "लकड़ी",
-        "B": "प्लास्टिक",
-        "C": "कार्बन",
-        "D": "चाँदी"
-      }
-    },
-    {
-      "id": "obj_63",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Negative electrode in a dry cell is made of",
-      "prashna": "शुष्क सेल में ऋण इलेक्ट्रोड बना होता है",
-      "options": {
-        "A": "Copper",
-        "B": "Carbon",
-        "C": "Zinc",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "ताँबा का",
-        "B": "कार्बन का",
-        "C": "जस्ता का",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_64",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.69,
-      "raw_choice": "12. Electricity (विद्युत)",
-      "question": "The value of 1 Joule is",
-      "prashna": "1 जूल का मान होता है",
-      "options": {
-        "A": "0.24 calorie",
-        "B": "4.18 calorie",
-        "C": "0.42 calorie",
-        "D": "2.4 calorie"
-      },
-      "vikalpa": {
-        "A": "0.24 कैलोरी",
-        "B": "4.18 कैलोरी",
-        "C": "0.42 कैलोरी",
-        "D": "2.4 कैलोरी"
-      }
-    },
-    {
-      "id": "obj_65",
-      "type": "objective",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Vegetable oils contain",
-      "prashna": "वनस्पति तेलों में होती है",
-      "options": {
-        "A": "Long saturated hydrocarbon chains",
-        "B": "Long unsaturated hydrocarbon chains",
-        "C": "Short unsaturated hydrocarbon chains",
-        "D": "Short saturated hydrocarbon chains"
-      },
-      "vikalpa": {
-        "A": "लंबी संतृप्त हाइड्रोकार्बन श्रृंखलाएँ",
-        "B": "लंबी असंतृप्त हाइड्रोकार्बन श्रृंखलाएँ",
-        "C": "लघु असंतृप्त हाइड्रोकार्बन श्रृंखलाएँ",
-        "D": "लघु संतृप्त हाइड्रोकार्बन श्रृंखलाएँ"
-      }
-    },
-    {
-      "id": "obj_66",
-      "type": "objective",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "How many isomers of butane are possible?",
-      "prashna": "ब्यूटेन के कितने समावयवी संभव हैं?",
-      "options": {
-        "A": "5",
-        "B": "2",
-        "C": "3",
-        "D": "4"
-      },
-      "vikalpa": {
-        "A": "5",
-        "B": "2",
-        "C": "3",
-        "D": "4"
-      }
-    },
-    {
-      "id": "obj_67",
-      "type": "objective",
-      "chapter": "5",
-      "chapter_name": "Periodic Classification of Elements",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is the basis of element classification in Mendeleev's periodic law?",
-      "prashna": "मेंडलीफ के आवर्त नियम में तत्व वर्गीकरण का आधार क्या है?",
-      "options": {
-        "A": "Atomic radius",
-        "B": "Atomic density",
-        "C": "Atomic number",
-        "D": "Atomic mass"
-      },
-      "vikalpa": {
-        "A": "परमाणु त्रिज्या",
-        "B": "परमाणु घनत्व",
-        "C": "परमाणु संख्या",
-        "D": "परमाणु द्रव्यमान"
-      }
-    },
-    {
-      "id": "obj_68",
-      "type": "objective",
-      "chapter": "1",
-      "chapter_name": "Chemical Reactions and Equations",
-      "confidence": 0.58,
-      "raw_choice": "1. Chemical Reactions and Equations (रासायनिक अभिक्रियाएं एवं समीकरण)",
-      "question": "The ratio of nitrogen and hydrogen atoms in an ammonia molecule is",
-      "prashna": "अमोनिया के अणु में नाइट्रोजन एवं हाइड्रोजन के परमाणुओं की संख्या का अनुपात है।",
-      "options": {
-        "A": "3:1",
-        "B": "2:1",
-        "C": "1:2",
-        "D": "1:3"
-      },
-      "vikalpa": {
-        "A": "3:1",
-        "B": "2:1",
-        "C": "1:2",
-        "D": "1:3"
-      }
-    },
-    {
-      "id": "obj_69",
-      "type": "objective",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is liquid at room temperature?",
-      "prashna": "निम्न में कौन कमरे के तापक्रम पर द्रव है",
-      "options": {
-        "A": "Ethane",
-        "B": "Ethyne",
-        "C": "Ethanol",
-        "D": "Methane"
-      },
-      "vikalpa": {
-        "A": "एथेन",
-        "B": "एथाइन",
-        "C": "एथनॉल",
-        "D": "मिथेन"
-      }
-    },
-    {
-      "id": "obj_70",
-      "type": "objective",
-      "chapter": "2",
-      "chapter_name": "Acids, Bases and Salts",
-      "confidence": 0.54,
-      "raw_choice": "2. Acids, Bases and Salts (अम्ल, क्षारक एवं लवण)",
-      "question": "Which of the following acids is found in vinegar?",
-      "prashna": "सिरका में निम्न में कौन-सा अम्ल पाया जाता है?",
-      "options": {
-        "A": "Sulphuric acid",
-        "B": "Hydrochloric acid",
-        "C": "Formic acid",
-        "D": "Acetic acid"
-      },
-      "vikalpa": {
-        "A": "गंधकाम्ल",
-        "B": "हाइड्रोक्लोरिक अम्ल",
-        "C": "फॉर्मिल अम्ल",
-        "D": "ऐसीटिक अम्ल"
-      }
-    },
-    {
-      "id": "obj_71",
-      "type": "objective",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following are allotropes of carbon?",
-      "prashna": "निम्न में कौन कार्बन के अपररूप हैं?",
-      "options": {
-        "A": "Graphite",
-        "B": "Diamond",
-        "C": "Fullerene",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "ग्रेफाइट",
-        "B": "हीरा",
-        "C": "फुलेरिन",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_72",
-      "type": "objective",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Compounds having same molecular formula but different structural formula are called",
-      "prashna": "एक अणुसूत्र परन्तु विभिन्न सूत्र वाले यौगिक कहलाते हैं।",
-      "options": {
-        "A": "Isomers",
-        "B": "Allotropes",
-        "C": "Catalyst",
-        "D": "Polymer"
-      },
-      "vikalpa": {
-        "A": "समावयवी",
-        "B": "अपररूप",
-        "C": "उत्प्रेरक",
-        "D": "बहुलक"
-      }
-    },
-    {
-      "id": "obj_73",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which mirror is used for shaving?",
-      "prashna": "दाढ़ी बनाने के लिए कौन-सा दर्पण प्रयुक्त होता है",
-      "options": {
-        "A": "Convex mirror",
-        "B": "Plane mirror",
-        "C": "Concave mirror",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "उत्तर दर्पण",
-        "B": "समतल दर्पण",
-        "C": "अवतल दर्पण",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_74",
-      "type": "objective",
-      "chapter": "11",
-      "chapter_name": "The Human Eye and the Colourful World",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "In white light spectrum, which color ray has maximum deviation?",
-      "prashna": "श्वेत प्रकाश वर्णक्रम में किस रंग की किरण का विचलन अधिक होता है?",
-      "options": {
-        "A": "Red",
-        "B": "Green",
-        "C": "Yellow",
-        "D": "Violet"
-      },
-      "vikalpa": {
-        "A": "लाल",
-        "B": "हरा",
-        "C": "पीला",
-        "D": "बैंगनी"
-      }
-    },
-    {
-      "id": "obj_75",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Focal length of a plane mirror is",
-      "prashna": "समतल दर्पण की फोकस दूरी होती है",
-      "options": {
-        "A": "Infinite",
-        "B": "Zero",
-        "C": "100 cm",
-        "D": "50 cm"
-      },
-      "vikalpa": {
-        "A": "अनंत",
-        "B": "शून्य",
-        "C": "100 cm",
-        "D": "50 cm"
-      }
-    },
-    {
-      "id": "obj_76",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Where should an object be placed in front of a concave mirror so that the image formed is inverted, real and of same size?",
-      "prashna": "अवतल दर्पण के सामने वस्तु को कहाँ रखा जाय ताकि प्रतिबिम्ब उल्टा, वास्तविक और समान आकार बने ?",
-      "options": {
-        "A": "At pole",
-        "B": "At infinity",
-        "C": "At centre of curvature",
-        "D": "At focus"
-      },
-      "vikalpa": {
-        "A": "ध्रुव पर",
-        "B": "अनंत पर",
-        "C": "वक्रता केन्द्र पर",
-        "D": "फोकस पर"
-      }
-    },
-    {
-      "id": "obj_77",
-      "type": "objective",
-      "chapter": "11",
-      "chapter_name": "The Human Eye and the Colourful World",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Twinkling of stars is due to",
-      "prashna": "तारे के टिमटिमाने का कारण है।",
-      "options": {
-        "A": "Atmospheric reflection",
-        "B": "Total reflection",
-        "C": "Atmospheric refraction",
-        "D": "Total refraction"
-      },
-      "vikalpa": {
-        "A": "वायुमंडलीय परावर्तन",
-        "B": "कुल परावर्तन",
-        "C": "वायुमंडलीय अपवर्तन",
-        "D": "कुल अपवर्तन"
-      }
-    },
-    {
-      "id": "obj_78",
-      "type": "objective",
-      "chapter": "11",
-      "chapter_name": "The Human Eye and the Colourful World",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The persistence of vision for human eye is",
-      "prashna": "मानव नेत्र के लिए दृष्टि का स्थायित्व होता है।",
-      "options": {
-        "A": "1/10 sec",
-        "B": "1/16 sec",
-        "C": "1/6 sec",
-        "D": "1/18 sec"
-      },
-      "vikalpa": {
-        "A": "1/10 sec",
-        "B": "1/16 sec",
-        "C": "1/6 sec",
-        "D": "1/18 sec"
-      }
-    },
-    {
-      "id": "obj_79",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Virtual image formed by a convex mirror is",
-      "prashna": "उत्तर दर्पण से बना काल्पनिक प्रतिबिम्ब होता है",
-      "options": {
-        "A": "Erect and magnified",
-        "B": "Inverted and magnified",
-        "C": "Erect and diminished",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "सीधा एवं आवर्धित",
-        "B": "अल्टा एवं आवर्धित",
-        "C": "सीधा एवं हासित",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_80",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Magnification (m) of a concave lens is equal to",
-      "prashna": "अवतल लेंस का आवर्धन (m) बराबर होता है",
-      "options": {
-        "A": "$v/u$",
-        "B": "$uv$",
-        "C": "$u/v$",
-        "D": "$u + v$"
-      },
-      "vikalpa": {
-        "A": "$v/u$",
-        "B": "$uv$",
-        "C": "$u/v$",
-        "D": "$u + v$"
+        "A": "सूखे घास-पत्ते",
+        "B": "पॉलीथीन बैग",
+        "C": "रबर",
+        "D": "प्लास्टिक की बोतलें"
       }
     },
     {
@@ -3091,20 +1771,20 @@
       "type": "objective",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Choose the correct option from the following: The relation between potential difference V, resistance R, and current I across the ends of a conductor is",
-      "prashna": "निम्नांकित विकल्पों में से सही विकल्प चुनें। किसी चालक के छोरों के बीच विभवांतर V, प्रतिरोध R एवं प्रवाहित धारा I के बीच संबंध है",
+      "confidence": 1.0,
+      "raw_choice": "12. Electricity (विद्युत)",
+      "question": "The relationship between the potential difference $V$ across the ends of a conductor, resistance $R$ and the current flowing $I$ is-",
+      "prashna": "किसी चालक के छोरों के बीच विभवान्तर $V$, प्रतिरोध $R$ एवं प्रवाहित धारा $I$ के बीच सम्बन्ध है-",
       "options": {
-        "A": "$I = \\frac{R}{V}$",
-        "B": "$R = \\frac{I}{V}$",
-        "C": "$R = \\frac{V}{I}$",
+        "A": "$I = \frac{R}, {V}$",
+        "B": "$R = \frac{I}, {V}$",
+        "C": "$R = \frac{V}, {I}$",
         "D": "None of these"
       },
       "vikalpa": {
-        "A": "$I = \\frac{R}{V}$",
-        "B": "$R = \\frac{I}{V}$",
-        "C": "$R = \\frac{V}{I}$",
+        "A": "$I = \frac{R}, {V}$",
+        "B": "$R = \frac{I}, {V}$",
+        "C": "$R = \frac{V}, {I}$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -3113,10 +1793,10 @@
       "type": "objective",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "A 100 W electric bulb is connected to a 250 V electric main. The value of current flowing through the bulb will be",
-      "prashna": "100 W का विद्युत बल्ब 250 V के विद्युत मेन से जोड़ा जाता है। बल्ब से प्रवाहित धारा का मान होगा",
+      "confidence": 1.0,
+      "raw_choice": "12. Electricity (विद्युत)",
+      "question": "A 100 W electric bulb is connected to a 250 V electric main. The value of current flowing through the bulb will be-",
+      "prashna": "100 W का विद्युत बल्ब 250 V के विद्युत मेन से जोड़ा जाता है। बल्ब से प्रवाहित धारा का मान होगा-",
       "options": {
         "A": "0.1 Ampere",
         "B": "0.4 Ampere",
@@ -3124,9 +1804,9 @@
         "D": "10 Ampere"
       },
       "vikalpa": {
-        "A": "0.1 ऐम्पियर",
+        "A": "0.1 एम्पियर",
         "B": "0.4 एम्पियर",
-        "C": "2.5 ऐम्पियर",
+        "C": "2.5 एम्पियर",
         "D": "10 एम्पियर"
       }
     },
@@ -3135,21 +1815,21 @@
       "type": "objective",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 0.56,
+      "confidence": 0.69,
       "raw_choice": "12. Electricity (विद्युत)",
-      "question": "An electric fuse is based on",
-      "prashna": "विद्युत फ्यूज आधारित है",
+      "question": "Electric fuse is based on-",
+      "prashna": "विद्युत फ्यूज आधारित है-",
       "options": {
-        "A": "Heating effect of current",
-        "B": "Magnetic effect of current",
-        "C": "Chemical effect of current",
-        "D": "Electromagnetic effect of current"
+        "A": "heating effect of current",
+        "B": "magnetic effect of current",
+        "C": "chemical effect of current",
+        "D": "electromagnetic effect of current"
       },
       "vikalpa": {
         "A": "धारा के ऊष्मीय प्रभाव पर",
-        "B": "धारा के चुंबकीय प्रभाव पर",
+        "B": "धारा के चुम्बकीय प्रभाव पर",
         "C": "धारा के रासायनिक प्रभाव पर",
-        "D": "धारा के विद्युत-चुंबकीय प्रभाव पर"
+        "D": "धारा के विद्युत-चुम्बकीय प्रभाव पर"
       }
     },
     {
@@ -3157,10 +1837,10 @@
       "type": "objective",
       "chapter": "13",
       "chapter_name": "Magnetic Effects of Electric Current",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The device used for producing electric current is called",
-      "prashna": "विद्युत धारा उत्पन्न करने की युक्ति को कहते हैं",
+      "confidence": 0.98,
+      "raw_choice": "13. Magnetic Effects of Electric Current (विद्युत धारा के चुंबकीय प्रभाव)",
+      "question": "The device used for producing electric current is called-",
+      "prashna": "विद्युत धारा उत्पन्न करने की युक्ति को कहते हैं-",
       "options": {
         "A": "Generator",
         "B": "Galvanometer",
@@ -3179,10 +1859,10 @@
       "type": "objective",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "When electric current flows through a conducting wire, the moving particles are",
-      "prashna": "जब किसी चालक तार से विद्युत धारा प्रवाहित होती है तो गतिशील कण होते हैं।",
+      "confidence": 0.97,
+      "raw_choice": "12. Electricity (विद्युत)",
+      "question": "When electric current flows through a conducting wire, the moving particles are-",
+      "prashna": "जब किसी चालक तार से विद्युत धारा प्रवाहित होती है तो गतिशील कण होते हैं-",
       "options": {
         "A": "Atoms",
         "B": "Ions",
@@ -3201,9 +1881,9 @@
       "type": "objective",
       "chapter": "14",
       "chapter_name": "Sources of Energy",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is not an example of a biomass energy source?",
+      "confidence": 1.0,
+      "raw_choice": "14. Sources of Energy (ऊर्जा के स्रोत)",
+      "question": "Which of the following is not an example of biomass energy source?",
       "prashna": "जीव द्रव्यमान ऊर्जा स्रोत का उदाहरण निम्नलिखित में कौन नहीं है?",
       "options": {
         "A": "Petroleum",
@@ -3223,10 +1903,10 @@
       "type": "objective",
       "chapter": "14",
       "chapter_name": "Sources of Energy",
-      "confidence": 0.95,
-      "raw_choice": "",
+      "confidence": 1.0,
+      "raw_choice": "14. Sources of Energy (ऊर्जा के स्रोत)",
       "question": "What should be the minimum speed of wind in a wind electric generator?",
-      "prashna": "पवन विद्युत जनित्र में पवन की चाल कम-से-कम कितनी होनी चाहिए?",
+      "prashna": "पवन विद्युत जनित्र में पवन की चाल कम से कम कितनी होनी चाहिए?",
       "options": {
         "A": "15 km/h",
         "B": "150 km/h",
@@ -3245,9 +1925,9 @@
       "type": "objective",
       "chapter": "1",
       "chapter_name": "Chemical Reactions and Equations",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following products is obtained on heating Lead Nitrate?",
+      "confidence": 1.0,
+      "raw_choice": "1. Chemical Reactions and Equations (रासायनिक अभिक्रियाएं एवं समीकरण)",
+      "question": "Which of the following products is obtained on heating lead nitrate?",
       "prashna": "निम्नलिखित में से कौन-सा उत्पाद लेड नाइट्रेट को गर्म करने पर प्राप्त होता है?",
       "options": {
         "A": "$O_2$",
@@ -3265,15 +1945,15 @@
     {
       "id": "obj_9",
       "type": "objective",
-      "chapter": "3",
-      "chapter_name": "Metals and Non-metals",
-      "confidence": 1.0,
-      "raw_choice": "manual_review::Metals and Non-metals",
-      "question": "On passing electric current through an aqueous solution of sodium chloride, it decomposes to form sodium hydroxide. This process is called",
-      "prashna": "सोडियम क्लोराइड के जलीय विलयन से विद्युत धारा प्रवाहित करने पर यह वियोजित होकर सोडियम हाइड्रॉक्साइड बनाता है। इस प्रक्रिया को कहते हैं",
+      "chapter": "2",
+      "chapter_name": "Acids, Bases and Salts",
+      "confidence": 0.56,
+      "raw_choice": "2. Acids, Bases and Salts (अम्ल, क्षारक एवं लवण)",
+      "question": "When an electric current is passed through an aqueous solution of sodium chloride, it decomposes to form sodium hydroxide. This process is called-",
+      "prashna": "सोडियम क्लोराइड के जलीय विलयन से विद्युत धारा प्रवाहित करने पर यह वियोजित होकर सोडियम हाइड्रॉक्साइड बनाता है। इस प्रक्रिया को कहते हैं-",
       "options": {
         "A": "Chlor-alkali process",
-        "B": "Chlor reaction",
+        "B": "Chlor process",
         "C": "Decomposition reaction",
         "D": "Combination reaction"
       },
@@ -3289,10 +1969,10 @@
       "type": "objective",
       "chapter": "2",
       "chapter_name": "Acids, Bases and Salts",
-      "confidence": 0.95,
-      "raw_choice": "",
+      "confidence": 1.0,
+      "raw_choice": "2. Acids, Bases and Salts (अम्ल, क्षारक एवं लवण)",
       "question": "Which of the following is correct?",
-      "prashna": "निम्नलिखित में से कौन सही है ?",
+      "prashna": "निम्नलिखित में कौन सही है?",
       "options": {
         "A": "$Na_2CO_3 \\cdot 5H_2O$",
         "B": "$Na_2CO_3 \\cdot 10H_2O$",
@@ -3311,8 +1991,8 @@
       "type": "objective",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
+      "confidence": 0.99,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
       "question": "Which of the following can be cut with a knife?",
       "prashna": "निम्नलिखित में से किसे चाकू से काटा जा सकता है?",
       "options": {
@@ -3333,9 +2013,9 @@
       "type": "objective",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following hydrocarbons contains a triple bond?",
+      "confidence": 1.0,
+      "raw_choice": "4. Carbon and its Compounds (कार्बन एवं उसके यौगिक)",
+      "question": "Which of the following hydrocarbons has triple bonds?",
       "prashna": "निम्न में से किस हाइड्रोकार्बन में तीन आबंध होते हैं?",
       "options": {
         "A": "$CH_4$",
@@ -3355,21 +2035,21 @@
       "type": "objective",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
+      "confidence": 1.0,
+      "raw_choice": "4. Carbon and its Compounds (कार्बन एवं उसके यौगिक)",
       "question": "Which is the carbonyl group functional group?",
       "prashna": "कार्बोनिल ग्रुप प्रतिकारक कौन है?",
       "options": {
-        "A": "$-CHO$",
-        "B": "$>CO$",
-        "C": "$-COOH$",
-        "D": "$-O-$"
+        "A": "$\text{-CHO}$",
+        "B": "$>\text{CO}$",
+        "C": "$\text{-COOH}$",
+        "D": "$\text{-O-}$"
       },
       "vikalpa": {
-        "A": "$-CHO$",
-        "B": "$>CO$",
-        "C": "$-COOH$",
-        "D": "$-O-$"
+        "A": "$\text{-CHO}$",
+        "B": "$>\text{CO}$",
+        "C": "$\text{-COOH}$",
+        "D": "$\text{-O-}$"
       }
     },
     {
@@ -3377,21 +2057,21 @@
       "type": "objective",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is the most reactive?",
+      "confidence": 0.99,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "Which of the following is most reactive?",
       "prashna": "निम्नलिखित में कौन सबसे अधिक अभिक्रियाशील है?",
       "options": {
-        "A": "Cu",
-        "B": "Hg",
-        "C": "Ag",
-        "D": "Au"
+        "A": "$Cu$",
+        "B": "$Hg$",
+        "C": "$Ag$",
+        "D": "$Au$"
       },
       "vikalpa": {
-        "A": "Cu",
-        "B": "Hg",
-        "C": "Ag",
-        "D": "Au"
+        "A": "$Cu$",
+        "B": "$Hg$",
+        "C": "$Ag$",
+        "D": "$Au$"
       }
     },
     {
@@ -3399,10 +2079,10 @@
       "type": "objective",
       "chapter": "14",
       "chapter_name": "Sources of Energy",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The main source of energy on Earth in nature is",
-      "prashna": "प्रकृति में पृथ्वी पर ऊर्जा का मुख्य स्रोत है",
+      "confidence": 0.82,
+      "raw_choice": "14. Sources of Energy (ऊर्जा के स्रोत)",
+      "question": "In nature, the main source of energy on earth is-",
+      "prashna": "प्रकृति में पृथ्वी पर ऊर्जा का मुख्य स्रोत है-",
       "options": {
         "A": "Coal",
         "B": "Sun",
@@ -3421,10 +2101,10 @@
       "type": "objective",
       "chapter": "16",
       "chapter_name": "Our Environment",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Green plants are called",
-      "prashna": "हरे पौधे कहलाते हैं",
+      "confidence": 0.98,
+      "raw_choice": "16. Our Environment (हमारा पर्यावरण)",
+      "question": "Green plants are called-",
+      "prashna": "हरे पौधे कहलाते हैं-",
       "options": {
         "A": "Producers",
         "B": "Decomposers",
@@ -3435,7 +2115,7 @@
         "A": "उत्पादक",
         "B": "अपघटक",
         "C": "उपभोक्ता",
-        "D": "आहार शृंखला"
+        "D": "आहार-शृंखला"
       }
     },
     {
@@ -3443,10 +2123,10 @@
       "type": "objective",
       "chapter": "9",
       "chapter_name": "Heredity and Evolution",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What type of organs are the wings of insects and the wings of bats?",
-      "prashna": "कीटों के पंख और चमगादड़ के पंख किस तरह के अंग है?",
+      "confidence": 1.0,
+      "raw_choice": "9. Heredity and Evolution (आनुवंशिकता एवं जैव विकास)",
+      "question": "What kind of organs are the wings of insects and the wings of bats?",
+      "prashna": "कीटों के पंख और चमगादड़ के पंख किस तरह के अंग हैं?",
       "options": {
         "A": "Homologous organs",
         "B": "Vestigial organs",
@@ -3456,23 +2136,23 @@
       "vikalpa": {
         "A": "समजात अंग",
         "B": "अवशेषी अंग",
-        "C": "समवृत्ति अंग",
+        "C": "संवृत्ति अंग",
         "D": "इनमें से कोई नहीं"
       }
     },
     {
       "id": "obj_18",
       "type": "objective",
-      "chapter": "1",
-      "chapter_name": "Chemical Reactions and Equations",
-      "confidence": 0.61,
-      "raw_choice": "1. Chemical Reactions and Equations (रासायनिक अभिक्रियाएं एवं समीकरण)",
+      "chapter": "6",
+      "chapter_name": "Life Processes",
+      "confidence": 0.5,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
       "question": "What type of reaction is the digestion of food?",
       "prashna": "भोजन का पचना किस प्रकार की अभिक्रिया है?",
       "options": {
-        "A": "Oxidation (Upchayan)",
+        "A": "Oxidation",
         "B": "Combination",
-        "C": "Reduction (Apchayan)",
+        "C": "Reduction",
         "D": "Displacement"
       },
       "vikalpa": {
@@ -3487,10 +2167,10 @@
       "type": "objective",
       "chapter": "8",
       "chapter_name": "How do Organisms Reproduce?",
-      "confidence": 0.95,
-      "raw_choice": "",
+      "confidence": 0.99,
+      "raw_choice": "8. How do Organisms Reproduce? (जीव जनन कैसे करते हैं?)",
       "question": "Which of the following is a hermaphrodite animal?",
-      "prashna": "निम्नलिखित में से कौन एक उभयलिंगी जंतु है?",
+      "prashna": "निम्नलिखित में से कौन एक उभयलिंगी जन्तु है?",
       "options": {
         "A": "Earthworm",
         "B": "Fish",
@@ -3498,7 +2178,7 @@
         "D": "Goat"
       },
       "vikalpa": {
-        "A": "केचुआ",
+        "A": "केंचुआ",
         "B": "मछली",
         "C": "शेर",
         "D": "बकरी"
@@ -3507,11 +2187,11 @@
     {
       "id": "obj_20",
       "type": "objective",
-      "chapter": "16",
-      "chapter_name": "Our Environment",
-      "confidence": 0.5,
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.47,
       "raw_choice": "16. Our Environment (हमारा पर्यावरण)",
-      "question": "Which of the following is an example of 'ground water'?",
+      "question": "Which of the following is an example of 'underground water'?",
       "prashna": "निम्नलिखित में से कौन एक 'भूमिगत जल' का उदाहरण है?",
       "options": {
         "A": "River",
@@ -3540,8 +2220,8 @@
       "options": {
         "A": "very high",
         "B": "very low",
-        "C": "$3\text{ A}$",
-        "D": "$4\text{ A}$"
+        "C": "$3\\text{ A}$",
+        "D": "$4\\text{ A}$"
       },
       "vikalpa": {
         "A": "बहुत अधिक",
@@ -3579,8 +2259,8 @@
       "chapter_name": "Electricity",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The current of $2\text{ A}$ at $220\text{ V}$ is flowing through an electric bulb. The resistance of filament will be",
-      "prashna": "किसी बल्ब से $220\text{ V}$ पर $2\text{ A}$ की धारा प्रवाहित होती है, तो फिलामेंट का प्रतिरोध होगा",
+      "question": "The current of $2\\text{ A}$ at $220\\text{ V}$ is flowing through an electric bulb. The resistance of filament will be",
+      "prashna": "किसी बल्ब से $220\\text{ V}$ पर $2\\text{ A}$ की धारा प्रवाहित होती है, तो फिलामेंट का प्रतिरोध होगा",
       "options": {
         "A": "$55\\ \\Omega$",
         "B": "$110\\ \\Omega$",
@@ -3606,13 +2286,13 @@
       "options": {
         "A": "$\\frac{\\sin i}{\\sin r}$",
         "B": "$\\frac{\\sin r}{\\sin i}$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       },
       "vikalpa": {
         "A": "$\\frac{\\sin i}{\\sin r}$",
         "B": "$\\frac{\\sin r}{\\sin i}$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       }
     },
@@ -3623,19 +2303,19 @@
       "chapter_name": "Electricity",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$1\text{ kWh}$ is equal to",
-      "prashna": "$1\text{ kWh}$ तुल्य है",
+      "question": "$1\\text{ kWh}$ is equal to",
+      "prashna": "$1\\text{ kWh}$ तुल्य है",
       "options": {
-        "A": "$3600\text{ J}$",
-        "B": "$3.6 \times 10^6\text{ J}$",
-        "C": "$36 \times 10^6\text{ J}$",
-        "D": "$36.00\text{ J}$"
+        "A": "$3600\\text{ J}$",
+        "B": "$3.6 \\times 10^6\\text{ J}$",
+        "C": "$36 \\times 10^6\\text{ J}$",
+        "D": "$36.00\\text{ J}$"
       },
       "vikalpa": {
-        "A": "$3600\text{ J}$ का",
-        "B": "$3.6 \times 10^6\text{ J}$ का",
-        "C": "$36 \times 10^6\text{ J}$ का",
-        "D": "$36.00\text{ J}$ का"
+        "A": "$3600\\text{ J}$ का",
+        "B": "$3.6 \\times 10^6\\text{ J}$ का",
+        "C": "$36 \\times 10^6\\text{ J}$ का",
+        "D": "$36.00\\text{ J}$ का"
       }
     },
     {
@@ -4046,13 +2726,13 @@
       "options": {
         "A": "$\\sin i / \\sin r$",
         "B": "$\\sin r / \\sin i$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       },
       "vikalpa": {
         "A": "$\\sin i / \\sin r$",
         "B": "$\\sin r / \\sin i$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       }
     },
@@ -4063,19 +2743,19 @@
       "chapter_name": "Electricity",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$1 \text{ kWh}$ is equal to:",
-      "prashna": "$1 \text{ kWh}$ तुल्य है:",
+      "question": "$1 \\text{ kWh}$ is equal to:",
+      "prashna": "$1 \\text{ kWh}$ तुल्य है:",
       "options": {
-        "A": "$3600 \text{ J}$",
-        "B": "$3.6 \times 10^6 \text{ J}$",
-        "C": "$36 \times 10^6 \text{ J}$",
-        "D": "$36.00 \text{ J}$"
+        "A": "$3600 \\text{ J}$",
+        "B": "$3.6 \\times 10^6 \\text{ J}$",
+        "C": "$36 \\times 10^6 \\text{ J}$",
+        "D": "$36.00 \\text{ J}$"
       },
       "vikalpa": {
-        "A": "$3600 \text{ J}$ का",
-        "B": "$3.6 \times 10^6 \text{ J}$ का",
-        "C": "$36 \times 10^6 \text{ J}$ का",
-        "D": "$36.00 \text{ J}$ का"
+        "A": "$3600 \\text{ J}$ का",
+        "B": "$3.6 \\times 10^6 \\text{ J}$ का",
+        "C": "$36 \\times 10^6 \\text{ J}$ का",
+        "D": "$36.00 \\text{ J}$ का"
       }
     },
     {
@@ -4571,8 +3251,8 @@
       "chapter_name": "Chemical Reactions and Equations",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$CuO + H_2 \rightarrow Cu + H_2O$ is what type of reaction ?",
-      "prashna": "$CuO + H_2 \rightarrow Cu + H_2O$ किस प्रकार की अभिक्रिया है ?",
+      "question": "$CuO + H_2 \\rightarrow Cu + H_2O$ is what type of reaction ?",
+      "prashna": "$CuO + H_2 \\rightarrow Cu + H_2O$ किस प्रकार की अभिक्रिया है ?",
       "options": {
         "A": "Oxidation",
         "B": "Reduction",
@@ -4995,8 +3675,8 @@
       "type": "objective",
       "chapter": "1",
       "chapter_name": "Chemical Reactions and Equations",
-      "question": "What type of reaction is $CuO + H_2 \rightarrow Cu + H_2O$?",
-      "prashna": "$CuO + H_2 \rightarrow Cu + H_2O$ किस प्रकार की अभिक्रिया है?",
+      "question": "What type of reaction is $CuO + H_2 \\rightarrow Cu + H_2O$?",
+      "prashna": "$CuO + H_2 \\rightarrow Cu + H_2O$ किस प्रकार की अभिक्रिया है?",
       "options": {
         "A": "Oxidation",
         "B": "Reduction",
@@ -6449,8 +5129,8 @@
       "chapter_name": "Chemical Reactions and Equations",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The above chemical equation $Na_2SO_4(aq) + BaCl_2(aq) \rightarrow BaSO_4(S) + 2 NaCl(aq)$ is -",
-      "prashna": "$Na_2SO_4(aq) + BaCl_2(aq) \rightarrow BaSO_4(S) + 2 NaCl(aq)$ उपर्युक्त रासायनिक अभिक्रिया है -",
+      "question": "The above chemical equation $Na_2SO_4(aq) + BaCl_2(aq) \\rightarrow BaSO_4(S) + 2 NaCl(aq)$ is -",
+      "prashna": "$Na_2SO_4(aq) + BaCl_2(aq) \\rightarrow BaSO_4(S) + 2 NaCl(aq)$ उपर्युक्त रासायनिक अभिक्रिया है -",
       "options": {
         "A": "Combination reaction",
         "B": "Decomposition reaction",
@@ -7043,19 +5723,19 @@
       "chapter_name": "Light – Reflection and Refraction",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Which one of the following is focal length of the convex mirror whose radius of curvature is $32\text{ cm}$?",
-      "prashna": "निम्नलिखित में से कौन उत्तल दर्पण की फोकस दूरी है जिसकी वक्रता त्रिज्या $32\text{ cm}$ है?",
+      "question": "Which one of the following is focal length of the convex mirror whose radius of curvature is $32\\text{ cm}$?",
+      "prashna": "निम्नलिखित में से कौन उत्तल दर्पण की फोकस दूरी है जिसकी वक्रता त्रिज्या $32\\text{ cm}$ है?",
       "options": {
-        "A": "$+8\text{ cm}$",
-        "B": "$-8\text{ cm}$",
-        "C": "$+16\text{ cm}$",
-        "D": "$-16\text{ cm}$"
+        "A": "$+8\\text{ cm}$",
+        "B": "$-8\\text{ cm}$",
+        "C": "$+16\\text{ cm}$",
+        "D": "$-16\\text{ cm}$"
       },
       "vikalpa": {
-        "A": "$+8\text{ cm}$",
-        "B": "$-8\text{ cm}$",
-        "C": "$+16\text{ cm}$",
-        "D": "$-16\text{ cm}$"
+        "A": "$+8\\text{ cm}$",
+        "B": "$-8\\text{ cm}$",
+        "C": "$+16\\text{ cm}$",
+        "D": "$-16\\text{ cm}$"
       }
     },
     {
@@ -7134,16 +5814,16 @@
       "question": "In India, the frequency of produced alternating current is -",
       "prashna": "भारत में उत्पादित प्रत्यावर्ती विद्युत धारा की आवृत्ति है -",
       "options": {
-        "A": "$50\text{ Hz}$",
-        "B": "$60\text{ Hz}$",
-        "C": "$70\text{ Hz}$",
-        "D": "$80\text{ Hz}$"
+        "A": "$50\\text{ Hz}$",
+        "B": "$60\\text{ Hz}$",
+        "C": "$70\\text{ Hz}$",
+        "D": "$80\\text{ Hz}$"
       },
       "vikalpa": {
-        "A": "$50\text{ Hz}$",
-        "B": "$60\text{ Hz}$",
-        "C": "$70\text{ Hz}$",
-        "D": "$80\text{ Hz}$"
+        "A": "$50\\text{ Hz}$",
+        "B": "$60\\text{ Hz}$",
+        "C": "$70\\text{ Hz}$",
+        "D": "$80\\text{ Hz}$"
       }
     },
     {
@@ -7153,19 +5833,19 @@
       "chapter_name": "Electricity",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "There are 20 divisions between $0\text{V}$ and $1\text{V}$ on the scale of a voltmeter. The least count of the voltmeter is -",
-      "prashna": "किसी वोल्टमीटर के स्केल पर $0\text{V}$ और $1\text{V}$ के बीच $20$ विभाजन चिन्ह हैं, तो उस वोल्टमीटर का अल्प मापांक (Least count) है -",
+      "question": "There are 20 divisions between $0\\text{V}$ and $1\\text{V}$ on the scale of a voltmeter. The least count of the voltmeter is -",
+      "prashna": "किसी वोल्टमीटर के स्केल पर $0\\text{V}$ और $1\\text{V}$ के बीच $20$ विभाजन चिन्ह हैं, तो उस वोल्टमीटर का अल्प मापांक (Least count) है -",
       "options": {
-        "A": "$0.5\text{V}$",
-        "B": "$0.05\text{V}$",
-        "C": "$0.005\text{V}$",
-        "D": "$0.0005\text{V}$"
+        "A": "$0.5\\text{V}$",
+        "B": "$0.05\\text{V}$",
+        "C": "$0.005\\text{V}$",
+        "D": "$0.0005\\text{V}$"
       },
       "vikalpa": {
-        "A": "$0.5\text{V}$",
-        "B": "$0.05\text{V}$",
-        "C": "$0.005\text{V}$",
-        "D": "$0.0005\text{V}$"
+        "A": "$0.5\\text{V}$",
+        "B": "$0.05\\text{V}$",
+        "C": "$0.005\\text{V}$",
+        "D": "$0.0005\\text{V}$"
       }
     },
     {
@@ -7178,16 +5858,16 @@
       "question": "Which one of the following is one micro ampere of electric current?",
       "prashna": "एक माइक्रो एम्पीयर विद्युत धारा निम्नलिखित में कौन सी है?",
       "options": {
-        "A": "$10^{-4}\text{A}$",
-        "B": "$10^{-5}\text{A}$",
-        "C": "$10^{-6}\text{A}$",
-        "D": "$10^{-7}\text{A}$"
+        "A": "$10^{-4}\\text{A}$",
+        "B": "$10^{-5}\\text{A}$",
+        "C": "$10^{-6}\\text{A}$",
+        "D": "$10^{-7}\\text{A}$"
       },
       "vikalpa": {
-        "A": "$10^{-4}\text{A}$",
-        "B": "$10^{-5}\text{A}$",
-        "C": "$10^{-6}\text{A}$",
-        "D": "$10^{-7}\text{A}$"
+        "A": "$10^{-4}\\text{A}$",
+        "B": "$10^{-5}\\text{A}$",
+        "C": "$10^{-6}\\text{A}$",
+        "D": "$10^{-7}\\text{A}$"
       }
     },
     {
@@ -7329,8 +6009,8 @@
       "chapter_name": "Chemical Reactions and Equations",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$Zn + CuSO_4 \rightarrow ZnSO_4 + Cu$\nThe above reaction is an example of a -",
-      "prashna": "$Zn + CuSO_4 \rightarrow ZnSO_4 + Cu$\nऊपर दी गयी रासायनिक अभिक्रिया किस प्रकार की है?",
+      "question": "$Zn + CuSO_4 \\rightarrow ZnSO_4 + Cu$\nThe above reaction is an example of a -",
+      "prashna": "$Zn + CuSO_4 \\rightarrow ZnSO_4 + Cu$\nऊपर दी गयी रासायनिक अभिक्रिया किस प्रकार की है?",
       "options": {
         "A": "Combination reaction",
         "B": "displacement reaction",
@@ -7439,8 +6119,8 @@
       "chapter_name": "Carbon and its Compounds",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Which one of the following is the functional group of $-\text{CHO}$?",
-      "prashna": "$-\text{CHO}$ का प्रकार्यात्मक समूह निम्नलिखित में कौन है?",
+      "question": "Which one of the following is the functional group of $-\\text{CHO}$?",
+      "prashna": "$-\\text{CHO}$ का प्रकार्यात्मक समूह निम्नलिखित में कौन है?",
       "options": {
         "A": "Ketone",
         "B": "Carboxylic acid",
@@ -7833,7 +6513,7 @@
       "type": "objective",
       "chapter": "8",
       "chapter_name": "How do Organisms Reproduce?",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::How do Organisms Reproduce?",
       "question": "The slide is first focussed under Compound Microscope at -",
       "prashna": "स्लाइड को सर्वप्रथम कम्पाउंड माइक्रोस्कोप से देखा जाता है -",
@@ -7844,10 +6524,10 @@
         "D": "45x"
       },
       "vikalpa": {
-        "A": "$5\text{x}$ पर",
-        "B": "$10\text{x}$ पर",
-        "C": "$25\text{x}$ पर",
-        "D": "$45\text{x}$ पर"
+        "A": "$5\\text{x}$ पर",
+        "B": "$10\\text{x}$ पर",
+        "C": "$25\\text{x}$ पर",
+        "D": "$45\\text{x}$ पर"
       }
     },
     {
@@ -8891,7 +7571,7 @@
       "type": "objective",
       "chapter": "16",
       "chapter_name": "Our Environment",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Our Environment",
       "question": "Which state has 'Surangam' water harvesting system?",
       "prashna": "सुरंगम किस राज्य की जल संग्रहण व्यवस्था है?",
@@ -9844,7 +8524,7 @@
       "question": "When positively charged particle (alpha-particle) is projected towards west and deflected towards north by a magnetic field, the direction of magnetic field will be",
       "prashna": "जब पश्चिम की ओर प्रक्षेपित कोई धनावेशित कण (अल्फा-कण) किसी चुंबकीय क्षेत्र द्वारा उत्तर की ओर विक्षेपित हो जाता है तो चुंबकीय क्षेत्र की दिशा होगी",
       "options": {
-        "A": "towards south",
+        "A": "toward south",
         "B": "towards east",
         "C": "downward",
         "D": "upward"
@@ -9866,16 +8546,16 @@
       "question": "The domestic supply of electric current is",
       "prashna": "हमारे घरों में जो विद्युत् आपूर्ति की जाती है, वह",
       "options": {
-        "A": "direct current at $220\text{ V}$",
-        "B": "direct current at $12\text{ V}$",
-        "C": "alternating current at $220\text{ V}$",
-        "D": "alternating current at $12\text{ V}$"
+        "A": "direct current at $220\\text{ V}$",
+        "B": "direct current at $12\\text{ V}$",
+        "C": "alternating current at $220\\text{ V}$",
+        "D": "alternating current at $12\\text{ V}$"
       },
       "vikalpa": {
-        "A": "$220\text{ V}$ पर दिष्ट धारा होती है",
-        "B": "$12\text{ V}$ पर दिष्ट धारा होती है",
-        "C": "$220\text{ V}$ पर प्रत्यावर्ती धारा होती है",
-        "D": "$12\text{ V}$ पर प्रत्यावर्ती धारा होती है"
+        "A": "$220\\text{ V}$ पर दिष्ट धारा होती है",
+        "B": "$12\\text{ V}$ पर दिष्ट धारा होती है",
+        "C": "$220\\text{ V}$ पर प्रत्यावर्ती धारा होती है",
+        "D": "$12\\text{ V}$ पर प्रत्यावर्ती धारा होती है"
       }
     },
     {
@@ -10279,7 +8959,7 @@
       "type": "objective",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Metals and Non-metals",
       "question": "Which of the following gases turns lime water milky?",
       "prashna": "निम्नलिखित में से कौन गैस चूने के पानी को दूधिया कर देता है ?",
@@ -10367,7 +9047,7 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Life Processes",
       "question": "Which disease is caused by the deficiency of iodine?",
       "prashna": "आयोडीन की कमी से कौन-सा रोग होता है ?",
@@ -10768,16 +9448,16 @@
       "question": "Mirror's formula is",
       "prashna": "दर्पण का सूत्र है",
       "options": {
-        "A": "$\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}$",
-        "B": "$\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$",
-        "C": "$\\frac{1}{f} + \\frac{1}{u} = \\frac{1}{v}$",
-        "D": "$\\frac{1}{f} + \\frac{1}{v} = \\frac{1}{u}$"
+        "A": "$\\frac{1}{v} + \frac{1}{u} = \frac{1}{f}$",
+        "B": "$\\frac{1}{v} - \frac{1}{u} = \frac{1}{f}$",
+        "C": "$\\frac{1}{f} + \frac{1}{u} = \frac{1}{v}$",
+        "D": "$\\frac{1}{f} + \frac{1}{v} = \frac{1}{u}$"
       },
       "vikalpa": {
-        "A": "$\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}$",
-        "B": "$\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$",
-        "C": "$\\frac{1}{f} + \\frac{1}{u} = \\frac{1}{v}$",
-        "D": "$\\frac{1}{f} + \\frac{1}{v} = \\frac{1}{u}$"
+        "A": "$\\frac{1}{v} + \frac{1}{u} = \frac{1}{f}$",
+        "B": "$\\frac{1}{v} - \frac{1}{u} = \frac{1}{f}$",
+        "C": "$\\frac{1}{f} + \frac{1}{u} = \frac{1}{v}$",
+        "D": "$\\frac{1}{f} + \frac{1}{v} = \frac{1}{u}$"
       }
     },
     {
@@ -10878,16 +9558,16 @@
       "question": "Which of the following is a carboxyl group ?",
       "prashna": "निम्नलिखित में कौन कार्बोक्सिल समूह है ?",
       "options": {
-        "A": "$-\text{CHO}$",
-        "B": "$>\text{CO}$",
-        "C": "$-\text{COOH}$",
-        "D": "$-\text{O}-$"
+        "A": "$-\\text{CHO}$",
+        "B": "$>\\text{CO}$",
+        "C": "$-\\text{COOH}$",
+        "D": "$-\\text{O}-$"
       },
       "vikalpa": {
-        "A": "$-\text{CHO}$",
-        "B": "$>\text{CO}$",
-        "C": "$-\text{COOH}$",
-        "D": "$-\text{O}-$"
+        "A": "$-\\text{CHO}$",
+        "B": "$>\\text{CO}$",
+        "C": "$-\\text{COOH}$",
+        "D": "$-\\text{O}-$"
       }
     },
     {
@@ -11159,7 +9839,7 @@
       "type": "objective",
       "chapter": "14",
       "chapter_name": "Sources of Energy",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Sources of Energy",
       "question": "Ultimate source of energy for all living organisms is",
       "prashna": "सभी जीव-जन्तुओं के लिए ऊर्जा का अंतिम स्रोत है",
@@ -13610,13 +12290,13 @@
       "options": {
         "A": "$\\sin r / \\sin i$",
         "B": "$\\sin i / \\sin r$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       },
       "vikalpa": {
         "A": "$\\sin r / \\sin i$",
         "B": "$\\sin i / \\sin r$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       }
     },
@@ -13627,8 +12307,8 @@
       "chapter_name": "Light – Reflection and Refraction",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "If the focal length of a spherical mirror is $+20\text{ cm}$, then what kind of spherical mirror is it?",
-      "prashna": "एक गोलीय दर्पण की फोकस दूरी $+20\text{ cm}$ है, तो यह गोलीय दर्पण कैसा है?",
+      "question": "If the focal length of a spherical mirror is $+20\\text{ cm}$, then what kind of spherical mirror is it?",
+      "prashna": "एक गोलीय दर्पण की फोकस दूरी $+20\\text{ cm}$ है, तो यह गोलीय दर्पण कैसा है?",
       "options": {
         "A": "Convex",
         "B": "Concave",
@@ -13740,16 +12420,16 @@
       "question": "The value of one unit of electrical energy is",
       "prashna": "एक यूनिट विद्युत ऊर्जा का मान है,",
       "options": {
-        "A": "$3.6 \times 10^3\text{ J}$",
-        "B": "$3.6 \times 10^5\text{ J}$",
-        "C": "$3.6 \times 10^4\text{ J}$",
-        "D": "$3.6 \times 10^6\text{ J}$"
+        "A": "$3.6 \\times 10^3\\text{ J}$",
+        "B": "$3.6 \\times 10^5\\text{ J}$",
+        "C": "$3.6 \\times 10^4\\text{ J}$",
+        "D": "$3.6 \\times 10^6\\text{ J}$"
       },
       "vikalpa": {
-        "A": "$3.6 \times 10^3\text{ J}$",
-        "B": "$3.6 \times 10^5\text{ J}$",
-        "C": "$3.6 \times 10^4\text{ J}$",
-        "D": "$3.6 \times 10^6\text{ J}$"
+        "A": "$3.6 \\times 10^3\\text{ J}$",
+        "B": "$3.6 \\times 10^5\\text{ J}$",
+        "C": "$3.6 \\times 10^4\\text{ J}$",
+        "D": "$3.6 \\times 10^6\\text{ J}$"
       }
     },
     {
@@ -13916,16 +12596,16 @@
       "question": "What is the molecular formula of Benzene?",
       "prashna": "बेंजीन का अणुसूत्र क्या है?",
       "options": {
-        "A": "$\text{CH}_4$",
-        "B": "$\text{C}_2\text{H}_6$",
-        "C": "$\text{C}_6\text{H}_6$",
-        "D": "$\text{C}_2\text{H}_4$"
+        "A": "$\\text{CH}_4$",
+        "B": "$\\text{C}_2\\text{H}_6$",
+        "C": "$\\text{C}_6\\text{H}_6$",
+        "D": "$\\text{C}_2\\text{H}_4$"
       },
       "vikalpa": {
-        "A": "$\text{CH}_4$",
-        "B": "$\text{C}_2\text{H}_6$",
-        "C": "$\text{C}_6\text{H}_6$",
-        "D": "$\text{C}_2\text{H}_4$"
+        "A": "$\\text{CH}_4$",
+        "B": "$\\text{C}_2\\text{H}_6$",
+        "C": "$\\text{C}_6\\text{H}_6$",
+        "D": "$\\text{C}_2\\text{H}_4$"
       }
     },
     {
@@ -13957,8 +12637,8 @@
       "chapter_name": "Carbon and its Compounds",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$\text{C}_n\text{H}_{2n}$ is the general formula of which of the following?",
-      "prashna": "$\text{C}_n\text{H}_{2n}$ निम्नलिखित में किसका सामान्य सूत्र है?",
+      "question": "$\\text{C}_n\\text{H}_{2n}$ is the general formula of which of the following?",
+      "prashna": "$\\text{C}_n\\text{H}_{2n}$ निम्नलिखित में किसका सामान्य सूत्र है?",
       "options": {
         "A": "Alkane",
         "B": "Alkene",
@@ -14048,16 +12728,16 @@
       "question": "Which of the following compounds is an acid?",
       "prashna": "निम्नांकित यौगिकों में कौन अम्ल है?",
       "options": {
-        "A": "$\text{CuO}$",
-        "B": "$\text{H}_2\text{SO}_4$",
-        "C": "$\text{Na}_2\text{O}$",
-        "D": "$\text{Ca(OH)}_2$"
+        "A": "$\\text{CuO}$",
+        "B": "$\\text{H}_2\\text{SO}_4$",
+        "C": "$\\text{Na}_2\\text{O}$",
+        "D": "$\\text{Ca(OH)}_2$"
       },
       "vikalpa": {
-        "A": "$\text{CuO}$",
-        "B": "$\text{H}_2\text{SO}_4$",
-        "C": "$\text{Na}_2\text{O}$",
-        "D": "$\text{Ca(OH)}_2$"
+        "A": "$\\text{CuO}$",
+        "B": "$\\text{H}_2\\text{SO}_4$",
+        "C": "$\\text{Na}_2\\text{O}$",
+        "D": "$\\text{Ca(OH)}_2$"
       }
     },
     {
@@ -14089,8 +12769,8 @@
       "chapter_name": "Carbon and its Compounds",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "What is the name of the compound with the $-\text{OH}$ functional group?",
-      "prashna": "$-\text{OH}$ अभिक्रियाशील मूलक वाले यौगिक का नाम क्या है?",
+      "question": "What is the name of the compound with the $-\\text{OH}$ functional group?",
+      "prashna": "$-\\text{OH}$ अभिक्रियाशील मूलक वाले यौगिक का नाम क्या है?",
       "options": {
         "A": "Ketone",
         "B": "Alcohol",
@@ -14202,16 +12882,16 @@
       "question": "Which of the following is a basic oxide?",
       "prashna": "निम्नाकिंत में कौन क्षारीय आक्साइड है?",
       "options": {
-        "A": "$\text{SO}_2$",
-        "B": "$\text{NO}_2$",
-        "C": "$\text{P}_2\text{O}_5$",
-        "D": "$\text{Na}_2\text{O}$"
+        "A": "$\\text{SO}_2$",
+        "B": "$\\text{NO}_2$",
+        "C": "$\\text{P}_2\\text{O}_5$",
+        "D": "$\\text{Na}_2\\text{O}$"
       },
       "vikalpa": {
-        "A": "$\text{SO}_2$",
-        "B": "$\text{NO}_2$",
-        "C": "$\text{P}_2\text{O}_5$",
-        "D": "$\text{Na}_2\text{O}$"
+        "A": "$\\text{SO}_2$",
+        "B": "$\\text{NO}_2$",
+        "C": "$\\text{P}_2\\text{O}_5$",
+        "D": "$\\text{Na}_2\\text{O}$"
       }
     },
     {
@@ -14224,16 +12904,16 @@
       "question": "Baking powder is a mixture of",
       "prashna": "बेकिंग पाउडर एक मिश्रण है।",
       "options": {
-        "A": "$\text{Na}_2\text{CO}_3$ and $\text{CaO}$",
-        "B": "$\text{NaHCO}_3$ and Acetic acid",
-        "C": "$\text{Ca(OH)}_2$ and $\text{Na}_2\text{O}$",
-        "D": "$\text{NaHCO}_3$ and Tartaric acid"
+        "A": "$\\text{Na}_2\\text{CO}_3$ and $\\text{CaO}$",
+        "B": "$\\text{NaHCO}_3$ and Acetic acid",
+        "C": "$\\text{Ca(OH)}_2$ and $\\text{Na}_2\\text{O}$",
+        "D": "$\\text{NaHCO}_3$ and Tartaric acid"
       },
       "vikalpa": {
-        "A": "$\text{Na}_2\text{CO}_3$ एवं $\text{CaO}$ का",
-        "B": "$\text{NaHCO}_3$ एवं ऐसीटिक अम्ल का",
-        "C": "$\text{Ca(OH)}_2$ एवं $\text{Na}_2\text{O}$ का",
-        "D": "$\text{NaHCO}_3$ एवं टार्टरिक अम्ल का"
+        "A": "$\\text{Na}_2\\text{CO}_3$ एवं $\\text{CaO}$ का",
+        "B": "$\\text{NaHCO}_3$ एवं ऐसीटिक अम्ल का",
+        "C": "$\\text{Ca(OH)}_2$ एवं $\\text{Na}_2\\text{O}$ का",
+        "D": "$\\text{NaHCO}_3$ एवं टार्टरिक अम्ल का"
       }
     },
     {
@@ -14241,7 +12921,7 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Life Processes",
       "question": "The word 'nucleus' was given by whom?",
       "prashna": "'न्यूक्लियस' शब्द किनके द्वारा दी गई है ?",
@@ -14285,7 +12965,7 @@
       "type": "objective",
       "chapter": "9",
       "chapter_name": "Heredity and Evolution",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Heredity and Evolution",
       "question": "By whom was the famous book 'Micrographia' written?",
       "prashna": "प्रसिद्ध पुस्तक 'द माइक्रोग्राफिया' किनके द्वारा लिखी गई थी ?",
@@ -14774,16 +13454,16 @@
       "question": "The charge on an electron is",
       "prashna": "इलेक्ट्रॉन पर आवेश होता है",
       "options": {
-        "A": "$-1.6 \times 10^{20}\text{ Coulomb}$",
-        "B": "$-1.6 \times 10^{-27}\text{ Coulomb}$",
-        "C": "$-1.6 \times 10^{-19}\text{ Coulomb}$",
-        "D": "$-1.6 \times 10^{-19}\text{ Coulomb}$"
+        "A": "$-1.6 \\times 10^{20}\\text{ Coulomb}$",
+        "B": "$-1.6 \\times 10^{-27}\\text{ Coulomb}$",
+        "C": "$-1.6 \\times 10^{-19}\\text{ Coulomb}$",
+        "D": "$-1.6 \\times 10^{-19}\\text{ Coulomb}$"
       },
       "vikalpa": {
-        "A": "$-1.6 \times 10^{20}$ कूलम्ब",
-        "B": "$-1.6 \times 10^{-27}$ कूलम्ब",
-        "C": "$-1.6 \times 10^{-19}$ कूलम्ब",
-        "D": "$-1.6 \times 10^{-19}$ कूलम्ब"
+        "A": "$-1.6 \\times 10^{20}$ कूलम्ब",
+        "B": "$-1.6 \\times 10^{-27}$ कूलम्ब",
+        "C": "$-1.6 \\times 10^{-19}$ कूलम्ब",
+        "D": "$-1.6 \\times 10^{-19}$ कूलम्ब"
       }
     },
     {
@@ -14840,16 +13520,16 @@
       "question": "Which of the following is an example of a displacement reaction?",
       "prashna": "निम्न में से कौन विस्थापन अभिक्रिया का एक उदाहरण है?",
       "options": {
-        "A": "$\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$",
-        "B": "$\text{CaO} + \text{H}_2\text{O} \rightarrow \text{Ca(OH)}_2$",
-        "C": "$\text{Fe} + \text{CuSO}_4 \rightarrow \text{FeSO}_4 + \text{Cu}$",
-        "D": "$\text{NaOH} + \text{HCl} \rightarrow \text{NaCl} + \text{H}_2\text{O}$"
+        "A": "$\\text{CaCO}_3 \\rightarrow \\text{CaO} + \\text{CO}_2$",
+        "B": "$\\text{CaO} + \\text{H}_2\\text{O} \\rightarrow \\text{Ca(OH)}_2$",
+        "C": "$\\text{Fe} + \\text{CuSO}_4 \\rightarrow \\text{FeSO}_4 + \\text{Cu}$",
+        "D": "$\\text{NaOH} + \\text{HCl} \\rightarrow \\text{NaCl} + \\text{H}_2\\text{O}$"
       },
       "vikalpa": {
-        "A": "$\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$",
-        "B": "$\text{CaO} + \text{H}_2\text{O} \rightarrow \text{Ca(OH)}_2$",
-        "C": "$\text{Fe} + \text{CuSO}_4 \rightarrow \text{FeSO}_4 + \text{Cu}$",
-        "D": "$\text{NaOH} + \text{HCl} \rightarrow \text{NaCl} + \text{H}_2\text{O}$"
+        "A": "$\\text{CaCO}_3 \\rightarrow \\text{CaO} + \\text{CO}_2$",
+        "B": "$\\text{CaO} + \\text{H}_2\\text{O} \\rightarrow \\text{Ca(OH)}_2$",
+        "C": "$\\text{Fe} + \\text{CuSO}_4 \\rightarrow \\text{FeSO}_4 + \\text{Cu}$",
+        "D": "$\\text{NaOH} + \\text{HCl} \\rightarrow \\text{NaCl} + \\text{H}_2\\text{O}$"
       }
     },
     {
@@ -14884,16 +13564,16 @@
       "question": "Which of the following is a salt?",
       "prashna": "निम्नलिखित में लवण कौन है?",
       "options": {
-        "A": "$\text{NaOH}$",
-        "B": "$\text{NaCl}$",
-        "C": "$\text{HCl}$",
-        "D": "$\text{KOH}$"
+        "A": "$\\text{NaOH}$",
+        "B": "$\\text{NaCl}$",
+        "C": "$\\text{HCl}$",
+        "D": "$\\text{KOH}$"
       },
       "vikalpa": {
-        "A": "$\text{NaOH}$",
-        "B": "$\text{NaCl}$",
-        "C": "$\text{HCl}$",
-        "D": "$\text{KOH}$"
+        "A": "$\\text{NaOH}$",
+        "B": "$\\text{NaCl}$",
+        "C": "$\\text{HCl}$",
+        "D": "$\\text{KOH}$"
       }
     },
     {
@@ -14906,16 +13586,16 @@
       "question": "The molecular formula of Tutiya (blue vitriol) is",
       "prashna": "तुतीया (नीला थोथा) का अणुसूत्र है।",
       "options": {
-        "A": "$\text{CuSO}_4 \\cdot 5\text{H}_2\text{O}$",
-        "B": "$\text{Na}_2\text{B}_4\text{O}_7 \\cdot 10\text{H}_2\text{O}$",
-        "C": "$\text{CHCl}_3$",
-        "D": "$\text{KOH}$"
+        "A": "$\\text{CuSO}_4 \\cdot 5\\text{H}_2\\text{O}$",
+        "B": "$\\text{Na}_2\\text{B}_4\\text{O}_7 \\cdot 10\\text{H}_2\\text{O}$",
+        "C": "$\\text{CHCl}_3$",
+        "D": "$\\text{KOH}$"
       },
       "vikalpa": {
-        "A": "$\text{CuSO}_4 \\cdot 5\text{H}_2\text{O}$",
-        "B": "$\text{Na}_2\text{B}_4\text{O}_7 \\cdot 10\text{H}_2\text{O}$",
-        "C": "$\text{CHCl}_3$",
-        "D": "$\text{KOH}$"
+        "A": "$\\text{CuSO}_4 \\cdot 5\\text{H}_2\\text{O}$",
+        "B": "$\\text{Na}_2\\text{B}_4\\text{O}_7 \\cdot 10\\text{H}_2\\text{O}$",
+        "C": "$\\text{CHCl}_3$",
+        "D": "$\\text{KOH}$"
       }
     },
     {
@@ -14967,7 +13647,7 @@
       "type": "objective",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Carbon and its Compounds",
       "question": "Carbon is a",
       "prashna": "कार्बन है",
@@ -14994,15 +13674,15 @@
       "question": "Which of the following is an unsaturated hydrocarbon?",
       "prashna": "निम्न में से कौन-सा असंतृप्त हाइड्रोकार्बन है ?",
       "options": {
-        "A": "$\text{CH}_4$",
-        "B": "$\text{C}_2\text{H}_6$",
-        "C": "$\text{C}_2\text{H}_4$",
+        "A": "$\\text{CH}_4$",
+        "B": "$\\text{C}_2\\text{H}_6$",
+        "C": "$\\text{C}_2\\text{H}_4$",
         "D": "All of these"
       },
       "vikalpa": {
-        "A": "$\text{CH}_4$",
-        "B": "$\text{C}_2\text{H}_6$",
-        "C": "$\text{C}_2\text{H}_4$",
+        "A": "$\\text{CH}_4$",
+        "B": "$\\text{C}_2\\text{H}_6$",
+        "C": "$\\text{C}_2\\text{H}_4$",
         "D": "इनमें से सभी"
       }
     },
@@ -15016,16 +13696,16 @@
       "question": "Which is an aromatic hydrocarbon?",
       "prashna": "ऐरोमेटिक हाइड्रोकार्बन है।",
       "options": {
-        "A": "$\text{CH}_4$",
-        "B": "$\text{C}_2\text{H}_4$",
-        "C": "$\text{C}_6\text{H}_6$",
-        "D": "$\text{C}_3\text{H}_8$"
+        "A": "$\\text{CH}_4$",
+        "B": "$\\text{C}_2\\text{H}_4$",
+        "C": "$\\text{C}_6\\text{H}_6$",
+        "D": "$\\text{C}_3\\text{H}_8$"
       },
       "vikalpa": {
-        "A": "$\text{CH}_4$",
-        "B": "$\text{C}_2\text{H}_4$",
-        "C": "$\text{C}_6\text{H}_6$",
-        "D": "$\text{C}_3\text{H}_8$"
+        "A": "$\\text{CH}_4$",
+        "B": "$\\text{C}_2\\text{H}_4$",
+        "C": "$\\text{C}_6\\text{H}_6$",
+        "D": "$\\text{C}_3\\text{H}_8$"
       }
     },
     {
@@ -15060,16 +13740,16 @@
       "question": "Which of the following is a metalloid?",
       "prashna": "निम्नाकिंत में कौन उपधातु है ?",
       "options": {
-        "A": "$\text{Cu}$",
-        "B": "$\text{Ni}$",
-        "C": "$\text{Sb}$",
-        "D": "$\text{Fe}$"
+        "A": "$\\text{Cu}$",
+        "B": "$\\text{Ni}$",
+        "C": "$\\text{Sb}$",
+        "D": "$\\text{Fe}$"
       },
       "vikalpa": {
-        "A": "$\text{Cu}$",
-        "B": "$\text{Ni}$",
-        "C": "$\text{Sb}$",
-        "D": "$\text{Fe}$"
+        "A": "$\\text{Cu}$",
+        "B": "$\\text{Ni}$",
+        "C": "$\\text{Sb}$",
+        "D": "$\\text{Fe}$"
       }
     },
     {
@@ -15280,15 +13960,15 @@
       "question": "The average weight of the human brain is",
       "prashna": "मानव मस्तिष्क का औसत भार है",
       "options": {
-        "A": "$1\text{ kg}$",
-        "B": "$2\text{ kg}$",
-        "C": "$1.4\text{ kg}$",
+        "A": "$1\\text{ kg}$",
+        "B": "$2\\text{ kg}$",
+        "C": "$1.4\\text{ kg}$",
         "D": "None of these"
       },
       "vikalpa": {
-        "A": "$1\text{ kg}$",
-        "B": "$2\text{ kg}$",
-        "C": "$1.4\text{ kg}$",
+        "A": "$1\\text{ kg}$",
+        "B": "$2\\text{ kg}$",
+        "C": "$1.4\\text{ kg}$",
         "D": "इनमें से कोई नहीं"
       }
     }
@@ -15585,7 +14265,7 @@
       "type": "objective",
       "chapter": "10",
       "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Light – Reflection and Refraction",
       "question": "Wavelength is commonly expressed in",
       "prashna": "तरंगदैर्ध्य को सामान्यतः व्यक्त किया जाता है",
@@ -16228,14 +14908,14 @@
       "question": "Which of the following statements is true ?",
       "prashna": "निम्नांकित में कौन-सा कथन सत्य है ?",
       "options": {
-        "A": "joule = volt $\times$ ampere",
-        "B": "joule = coulomb $\times$ volt",
+        "A": "joule = volt $\\times$ ampere",
+        "B": "joule = coulomb $\\times$ volt",
         "C": "joule = $\\frac{ampere}{volt}$",
         "D": "joule = $\\frac{coulomb}{volt}$"
       },
       "vikalpa": {
-        "A": "जूल = वोल्ट $\times$ ऐम्पियर",
-        "B": "जूल = कूलॉम $\times$ वोल्ट",
+        "A": "जूल = वोल्ट $\\times$ ऐम्पियर",
+        "B": "जूल = कूलॉम $\\times$ वोल्ट",
         "C": "जूल = $\\frac{ऐम्पियर}{वोल्ट}$",
         "D": "जूल = $\\frac{कूलॉम}{वोल्ट}$"
       }
@@ -16335,8 +15015,8 @@
       "chapter_name": "Chemical Reactions and Equations",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The reaction, $CaO + H_2O \rightarrow Ca(OH)_2$ is of which type ?",
-      "prashna": "अभिक्रिया, $CaO + H_2O \rightarrow Ca(OH)_2$ किस प्रकार की अभिक्रिया है ?",
+      "question": "The reaction, $CaO + H_2O \\rightarrow Ca(OH)_2$ is of which type ?",
+      "prashna": "अभिक्रिया, $CaO + H_2O \\rightarrow Ca(OH)_2$ किस प्रकार की अभिक्रिया है ?",
       "options": {
         "A": "Dissociation",
         "B": "Combination",
@@ -17345,7 +16025,7 @@
       "type": "objective",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Carbon and its Compounds",
       "question": "Tincture iodine is made by dissolving iodine in which of the following liquids?",
       "prashna": "आमोडीन को ननम्नमरखखत भें ककस द्रि भें घोरने से दटक्ॊ चय आमोडीन फनता ह?ै",
@@ -18030,7 +16710,7 @@
       "confidence": 0.95,
       "raw_choice": "",
       "question": "Twinkling of stars shows which phenomenon of light?",
-      "prashna": "तायों का दैटभदटभाना, प्रकाश की ककस घटना को दशाथता है ?",
+      "prashna": "तायों का दटभदटभाना, प्रकाश की ककस घटना को दशाथता है ?",
       "options": {
         "A": "Refraction of light",
         "B": "Dispersion of light",
@@ -18049,7 +16729,7 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Life Processes",
       "question": "Latex is generally found in",
       "prashna": "रैटेक्स साभानमत् कहाॉ ऩामा जाता है ?",
@@ -18624,7 +17304,7 @@
       "confidence": 0.95,
       "raw_choice": "",
       "question": "The number of periods in the periodic table is",
-      "prashna": "आितथ सारणी भें आितों की सॊख्मा होती है।",
+      "prashna": "आितथ सायर्ी भें आितों की सॊख्मा होती है।",
       "options": {
         "A": "7",
         "B": "9",
@@ -18709,7 +17389,7 @@
       "type": "objective",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Metals and Non-metals",
       "question": "Which of the following is formed by hydrolysis of $Al_4C_3$?",
       "prashna": "$Al_4C_3$ के जर अऩघटन से ननम्नाॊककत भें कौन फनता है?",
@@ -19134,16 +17814,16 @@
       "question": "Which of the following equations is not balanced?",
       "prashna": "निम्नलिखित में से कौन समीकरण संतुलित नहीं है?",
       "options": {
-        "A": "$2H_2 + O_2 \rightarrow 2H_2O$",
-        "B": "$2KClO_3 \rightarrow 2KCl + 3O_2$",
-        "C": "$H_2 + Cl_2 \rightarrow 2HCl$",
-        "D": "$Pb(NO_3)_2 \rightarrow PbO + NO_2 + O_2$"
+        "A": "$2H_2 + O_2 \\rightarrow 2H_2O$",
+        "B": "$2KClO_3 \\rightarrow 2KCl + 3O_2$",
+        "C": "$H_2 + Cl_2 \\rightarrow 2HCl$",
+        "D": "$Pb(NO_3)_2 \\rightarrow PbO + NO_2 + O_2$"
       },
       "vikalpa": {
-        "A": "$2H_2 + O_2 \rightarrow 2H_2O$",
-        "B": "$2KClO_3 \rightarrow 2KCl + 3O_2$",
-        "C": "$H_2 + Cl_2 \rightarrow 2HCl$",
-        "D": "$Pb(NO_3)_2 \rightarrow PbO + NO_2 + O_2$"
+        "A": "$2H_2 + O_2 \\rightarrow 2H_2O$",
+        "B": "$2KClO_3 \\rightarrow 2KCl + 3O_2$",
+        "C": "$H_2 + Cl_2 \\rightarrow 2HCl$",
+        "D": "$Pb(NO_3)_2 \\rightarrow PbO + NO_2 + O_2$"
       }
     },
     {
@@ -19855,7 +18535,7 @@
       "type": "objective",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Metals and Non-metals",
       "question": "How many bonds are there between two atoms of one molecule of oxygen gas ?",
       "prashna": "ऑक्सीजन गैस के एक अणु के दो परमाणुओं के बीच कितने आबंध पाए जाते हैं?",
@@ -20039,13 +18719,13 @@
         "A": "$\\frac{\\sin i}{\\sin r}$",
         "B": "$\\frac{\\sin r}{\\sin i}$",
         "C": "$\\sin i + \\sin r$",
-        "D": "$\\sin i \times \\sin r$"
+        "D": "$\\sin i \\times \\sin r$"
       },
       "vikalpa": {
         "A": "$\\frac{\\sin i}{\\sin r}$",
         "B": "$\\frac{\\sin r}{\\sin i}$",
         "C": "$\\sin i + \\sin r$",
-        "D": "$\\sin i \times \\sin r$"
+        "D": "$\\sin i \\times \\sin r$"
       }
     },
     {
@@ -20297,8 +18977,8 @@
       "chapter_name": "Chemical Reactions and Equations",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$Fe_2O_3 + 2Al \rightarrow Al_2O_3 + 2Fe$ is which of the following types reaction?",
-      "prashna": "$Fe_2O_3 + 2Al \rightarrow Al_2O_3 + 2Fe$ निम्नलिखित में से किस प्रकार की अभिक्रिया है।",
+      "question": "$Fe_2O_3 + 2Al \\rightarrow Al_2O_3 + 2Fe$ is which of the following types reaction?",
+      "prashna": "$Fe_2O_3 + 2Al \\rightarrow Al_2O_3 + 2Fe$ निम्नलिखित में से किस प्रकार की अभिक्रिया है।",
       "options": {
         "A": "Combination",
         "B": "Decomposition",
@@ -20979,7 +19659,7 @@
       "type": "objective",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Electricity",
       "question": "What is present in cathode rays ?",
       "prashna": "कैथोड किरणों में क्या उपस्थित रहते हैं ?",
@@ -21905,8 +20585,8 @@
       "chapter_name": "Chemical Reactions and Equations",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$Zn + CuSO_4 \rightarrow ZnSO_4 + Cu$. The above reaction is an example of a",
-      "prashna": "$Zn + CuSO_4 \rightarrow ZnSO_4 + Cu$. ऊपर दी गयी रासायनिक अभिक्रिया किस प्रकार की है ?",
+      "question": "$Zn + CuSO_4 \\rightarrow ZnSO_4 + Cu$. The above reaction is an example of a",
+      "prashna": "$Zn + CuSO_4 \\rightarrow ZnSO_4 + Cu$. ऊपर दी गयी रासायनिक अभिक्रिया किस प्रकार की है ?",
       "options": {
         "A": "Combination reaction",
         "B": "Displacement reaction",
@@ -22257,18 +20937,18 @@
       "chapter_name": "Light – Reflection and Refraction",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The magnification produced by a concave mirror of focal length $10\text{ cm}$ is positive, if the value of object distance is",
-      "prashna": "फोकस दूरी $10\text{ cm}$ के अवतल दर्पण द्वारा उत्पन्न आवर्धन धनात्मक होगा यदि वस्तु दूरी का मान है",
+      "question": "The magnification produced by a concave mirror of focal length $10\\text{ cm}$ is positive, if the value of object distance is",
+      "prashna": "फोकस दूरी $10\\text{ cm}$ के अवतल दर्पण द्वारा उत्पन्न आवर्धन धनात्मक होगा यदि वस्तु दूरी का मान है",
       "options": {
-        "A": "more than $10\text{ cm}$",
-        "B": "more than $20\text{ cm}$",
-        "C": "less than $10\text{ cm}$",
+        "A": "more than $10\\text{ cm}$",
+        "B": "more than $20\\text{ cm}$",
+        "C": "less than $10\\text{ cm}$",
         "D": "none of these"
       },
       "vikalpa": {
-        "A": "$10\text{ cm}$ से अधिक",
-        "B": "$20\text{ cm}$ से अधिक",
-        "C": "$10\text{ cm}$ से कम",
+        "A": "$10\\text{ cm}$ से अधिक",
+        "B": "$20\\text{ cm}$ से अधिक",
+        "C": "$10\\text{ cm}$ से कम",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -22519,7 +21199,7 @@
       "type": "objective",
       "chapter": "16",
       "chapter_name": "Our Environment",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Our Environment",
       "question": "Hydrilla is found",
       "prashna": "हाइड्रिला पाया जाता है",
@@ -22546,16 +21226,16 @@
       "question": "Systolic blood pressure of a healthy person is",
       "prashna": "स्वस्थ व्यक्ति का सिस्टोलिक रक्तचाप होता है",
       "options": {
-        "A": "$140\text{ mm Hg}$",
-        "B": "$120\text{ mm Hg}$",
-        "C": "$100\text{ mm Hg}$",
-        "D": "$80\text{ mm Hg}$"
+        "A": "$140\\text{ mm Hg}$",
+        "B": "$120\\text{ mm Hg}$",
+        "C": "$100\\text{ mm Hg}$",
+        "D": "$80\\text{ mm Hg}$"
       },
       "vikalpa": {
-        "A": "$140\text{ mm Hg}$",
-        "B": "$120\text{ mm Hg}$",
-        "C": "$100\text{ mm Hg}$",
-        "D": "$80\text{ mm Hg}$"
+        "A": "$140\\text{ mm Hg}$",
+        "B": "$120\\text{ mm Hg}$",
+        "C": "$100\\text{ mm Hg}$",
+        "D": "$80\\text{ mm Hg}$"
       }
     },
     {
@@ -23140,16 +21820,16 @@
       "question": "What should be the minimum speed of wind in a wind electric generator?",
       "prashna": "पवन विद्युत जनित्र में पवन की चाल कम-से-कम कितनी होनी चाहिए ?",
       "options": {
-        "A": "$1500\text{ km/h}$",
-        "B": "$150\text{ km/h}$",
-        "C": "$15\text{ km/h}$",
-        "D": "$1.5\text{ km/h}$"
+        "A": "$1500\\text{ km/h}$",
+        "B": "$150\\text{ km/h}$",
+        "C": "$15\\text{ km/h}$",
+        "D": "$1.5\\text{ km/h}$"
       },
       "vikalpa": {
-        "A": "$1500\text{ किमी/घंटा}$",
-        "B": "$150\text{ किमी/घंटा}$",
-        "C": "$15\text{ किमी/घंटा}$",
-        "D": "$1.5\text{ किमी/घंटा}$"
+        "A": "$1500\\text{ किमी/घंटा}$",
+        "B": "$150\\text{ किमी/घंटा}$",
+        "C": "$15\\text{ किमी/घंटा}$",
+        "D": "$1.5\\text{ किमी/घंटा}$"
       }
     },
     {
@@ -23250,16 +21930,16 @@
       "question": "The frequency of alternating current in household electric circuit is",
       "prashna": "घरेलू विद्युत परिपथ में प्रत्यावर्ती धारा की आवृत्ति होती है",
       "options": {
-        "A": "$50\text{ Hz}$",
-        "B": "$60\text{ Hz}$",
-        "C": "$100\text{ Hz}$",
-        "D": "$220\text{ Hz}$"
+        "A": "$50\\text{ Hz}$",
+        "B": "$60\\text{ Hz}$",
+        "C": "$100\\text{ Hz}$",
+        "D": "$220\\text{ Hz}$"
       },
       "vikalpa": {
-        "A": "$50\text{ Hz}$",
-        "B": "$60\text{ Hz}$",
-        "C": "$100\text{ Hz}$",
-        "D": "$220\text{ Hz}$"
+        "A": "$50\\text{ Hz}$",
+        "B": "$60\\text{ Hz}$",
+        "C": "$100\\text{ Hz}$",
+        "D": "$220\\text{ Hz}$"
       }
     },
     {
@@ -23619,7 +22299,7 @@
       "type": "objective",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Carbon and its Compounds",
       "question": "How many bonds are there between two atoms in a nitrogen?",
       "prashna": "नाइट्रोजन के अणु में दो परमाणुओं के बीच कितने आबंध हैं ?",
@@ -23668,15 +22348,15 @@
       "question": "The far point for the normal vision is",
       "prashna": "सामान्य नेत्र के लिए दूर बिन्दु है",
       "options": {
-        "A": "$25\text{ mm}$",
-        "B": "$25\text{ cm}$",
-        "C": "$25\text{ m}$",
+        "A": "$25\\text{ mm}$",
+        "B": "$25\\text{ cm}$",
+        "C": "$25\\text{ m}$",
         "D": "infinity"
       },
       "vikalpa": {
-        "A": "$25\text{ मिमी}$",
-        "B": "$25\text{ सेमी}$",
-        "C": "$25\text{ मी}$",
+        "A": "$25\\text{ मिमी}$",
+        "B": "$25\\text{ सेमी}$",
+        "C": "$25\\text{ मी}$",
         "D": "अनंत"
       }
     },
@@ -23951,8 +22631,8 @@
       "chapter_name": "Chemical Reactions and Equations",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$CaCO_3(s) \rightarrow CaO(s) + CO_2(g)$ is what type of reaction?",
-      "prashna": "$CaCO_3(s) \rightarrow CaO(s) + CO_2(g)$ किस प्रकार की अभिक्रिया है ?",
+      "question": "$CaCO_3(s) \\rightarrow CaO(s) + CO_2(g)$ is what type of reaction?",
+      "prashna": "$CaCO_3(s) \\rightarrow CaO(s) + CO_2(g)$ किस प्रकार की अभिक्रिया है ?",
       "options": {
         "A": "Decomposition",
         "B": "Combination",
@@ -23976,16 +22656,16 @@
       "question": "Which of the following equations is balanced?",
       "prashna": "निम्नांकित में कौन समीकरण संतुलित है ?",
       "options": {
-        "A": "$Mg + O_2 \rightarrow MgO$",
-        "B": "$Zn + H_2SO_4 \rightarrow ZnSO_4 + H_2$",
-        "C": "$Fe + Cl_2 \rightarrow FeCl_3$",
-        "D": "$H_2 + Cl_2 \rightarrow HCl$"
+        "A": "$Mg + O_2 \\rightarrow MgO$",
+        "B": "$Zn + H_2SO_4 \\rightarrow ZnSO_4 + H_2$",
+        "C": "$Fe + Cl_2 \\rightarrow FeCl_3$",
+        "D": "$H_2 + Cl_2 \\rightarrow HCl$"
       },
       "vikalpa": {
-        "A": "$Mg + O_2 \rightarrow MgO$",
-        "B": "$Zn + H_2SO_4 \rightarrow ZnSO_4 + H_2$",
-        "C": "$Fe + Cl_2 \rightarrow FeCl_3$",
-        "D": "$H_2 + Cl_2 \rightarrow HCl$"
+        "A": "$Mg + O_2 \\rightarrow MgO$",
+        "B": "$Zn + H_2SO_4 \\rightarrow ZnSO_4 + H_2$",
+        "C": "$Fe + Cl_2 \\rightarrow FeCl_3$",
+        "D": "$H_2 + Cl_2 \\rightarrow HCl$"
       }
     },
     {
@@ -24727,13 +23407,13 @@
       "prashna": "लेंस की फोकस दूरी $f$ एवं क्षमता $P$ हो, तो",
       "options": {
         "A": "$f + P = 0.5$",
-        "B": "$f \times P = 1$",
+        "B": "$f \\times P = 1$",
         "C": "$P + f = 1$",
         "D": "$P + f = 2$"
       },
       "vikalpa": {
         "A": "$f + P = 0.5$",
-        "B": "$f \times P = 1$",
+        "B": "$f \\times P = 1$",
         "C": "$P + f = 1$",
         "D": "$P + f = 2$"
       }
@@ -24771,15 +23451,15 @@
       "prashna": "एक स्वस्थ मानव नेत्र के लिए निकट-बिन्दु तथा दूर-बिन्दु क्रमशः होते हैं",
       "options": {
         "A": "$0$ and infinity",
-        "B": "$25 \text{ cm}$ and $250 \text{ cm}$",
-        "C": "$25 \text{ cm}$ and infinity",
-        "D": "$0$ and $25 \text{ cm}$"
+        "B": "$25 \\text{ cm}$ and $250 \\text{ cm}$",
+        "C": "$25 \\text{ cm}$ and infinity",
+        "D": "$0$ and $25 \\text{ cm}$"
       },
       "vikalpa": {
         "A": "$0$ एवं अनंत",
-        "B": "$25 \text{ cm}$ एवं $250 \text{ cm}$",
-        "C": "$25 \text{ cm}$ एवं अनंत",
-        "D": "$0$ एवं $25 \text{ cm}$"
+        "B": "$25 \\text{ cm}$ एवं $250 \\text{ cm}$",
+        "C": "$25 \\text{ cm}$ एवं अनंत",
+        "D": "$0$ एवं $25 \\text{ cm}$"
       }
     },
     {
@@ -24836,14 +23516,14 @@
       "question": "The unit of resistivity in a conductor is",
       "prashna": "किसी चालक की प्रतिरोधकता का मात्रक है",
       "options": {
-        "A": "$\\Omega \text{ m}$",
-        "B": "$\\Omega / \text{m}$",
+        "A": "$\\Omega \\text{ m}$",
+        "B": "$\\Omega / \\text{m}$",
         "C": "$\\Omega^{-1}$",
         "D": "None of these"
       },
       "vikalpa": {
-        "A": "$\\Omega \text{ m}$",
-        "B": "$\\Omega / \text{m}$",
+        "A": "$\\Omega \\text{ m}$",
+        "B": "$\\Omega / \\text{m}$",
         "C": "$\\Omega^{-1}$",
         "D": "इनमें से कोई नहीं"
       }
@@ -24853,7 +23533,7 @@
       "type": "objective",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Electricity",
       "question": "How many calories are there in 1 joule?",
       "prashna": "1 जूल में कितनी कैलोरी होती है ?",
@@ -25227,7 +23907,7 @@
       "type": "objective",
       "chapter": "2",
       "chapter_name": "Acids, Bases and Salts",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Acids, Bases and Salts",
       "question": "Which of the following compounds would be the most basic?",
       "prashna": "निम्नलिखित में से कौन यौगिक सबसे अधिक क्षारकीय होगा ?",
@@ -25540,16 +24220,16 @@
       "question": "Which of the following reactions is an example of decomposition reaction?",
       "prashna": "निम्नलिखित अभिक्रियाओं में से कौन अपघटन की अभिक्रिया का एक उदाहरण है ?",
       "options": {
-        "A": "$H_2 + I_2 \rightarrow 2HI$",
-        "B": "$NH_4CNO \rightarrow H_2NCONH_2$",
-        "C": "$NaOH + HCl \rightarrow NaCl + H_2O$",
-        "D": "$2KClO_3 \rightarrow KCl + 3O_2$"
+        "A": "$H_2 + I_2 \\rightarrow 2HI$",
+        "B": "$NH_4CNO \\rightarrow H_2NCONH_2$",
+        "C": "$NaOH + HCl \\rightarrow NaCl + H_2O$",
+        "D": "$2KClO_3 \\rightarrow KCl + 3O_2$"
       },
       "vikalpa": {
-        "A": "$H_2 + I_2 \rightarrow 2HI$",
-        "B": "$NH_4CNO \rightarrow H_2NCONH_2$",
-        "C": "$NaOH + HCl \rightarrow NaCl + H_2O$",
-        "D": "$2KClO_3 \rightarrow KCl + 3O_2$"
+        "A": "$H_2 + I_2 \\rightarrow 2HI$",
+        "B": "$NH_4CNO \\rightarrow H_2NCONH_2$",
+        "C": "$NaOH + HCl \\rightarrow NaCl + H_2O$",
+        "D": "$2KClO_3 \\rightarrow KCl + 3O_2$"
       }
     },
     {
@@ -25645,7 +24325,7 @@
       "type": "objective",
       "chapter": "16",
       "chapter_name": "Our Environment",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Our Environment",
       "question": "Which of the following is not an ancient method of water harvesting?",
       "prashna": "निम्नलिखित में कौन जल संचयन की प्राचीन विधि नहीं है ?",
@@ -25870,16 +24550,16 @@
       "question": "The correct food chain is",
       "prashna": "सही आहार श्रृंखला है",
       "options": {
-        "A": "Fish $\rightarrow$ Grass $\rightarrow$ Cow",
-        "B": "Goat $\rightarrow$ Grass $\rightarrow$ Deer",
-        "C": "Grass $\rightarrow$ Deer $\rightarrow$ Lion",
-        "D": "Bird $\rightarrow$ Snake $\rightarrow$ Grass"
+        "A": "Fish $\\rightarrow$ Grass $\\rightarrow$ Cow",
+        "B": "Goat $\\rightarrow$ Grass $\\rightarrow$ Deer",
+        "C": "Grass $\\rightarrow$ Deer $\\rightarrow$ Lion",
+        "D": "Bird $\\rightarrow$ Snake $\\rightarrow$ Grass"
       },
       "vikalpa": {
-        "A": "मछली $\rightarrow$ घास $\rightarrow$ गाय",
-        "B": "बकरी $\rightarrow$ घास $\rightarrow$ हिरण",
-        "C": "घास $\rightarrow$ हिरण $\rightarrow$ शेर",
-        "D": "चिड़िया $\rightarrow$ साँप $\rightarrow$ घास"
+        "A": "मछली $\\rightarrow$ घास $\\rightarrow$ गाय",
+        "B": "बकरी $\\rightarrow$ घास $\\rightarrow$ हिरण",
+        "C": "घास $\\rightarrow$ हिरण $\\rightarrow$ शेर",
+        "D": "चिड़िया $\\rightarrow$ साँप $\\rightarrow$ घास"
       }
     },
     {
@@ -26068,16 +24748,16 @@
       "question": "Electrical resistivity of silver at $20^{\\circ}C$ is",
       "prashna": "$20^{\\circ}C$ पर सिल्वर की विद्युत प्रतिरोधकता है",
       "options": {
-        "A": "$49 \times 10^{-6} \\Omega m$",
-        "B": "$1.60 \times 10^{-8} \\Omega m$",
+        "A": "$49 \\times 10^{-6} \\Omega m$",
+        "B": "$1.60 \\times 10^{-8} \\Omega m$",
         "C": "$10^{12} \\Omega m$",
-        "D": "$6.84 \times 10^{-8} \\Omega m$"
+        "D": "$6.84 \\times 10^{-8} \\Omega m$"
       },
       "vikalpa": {
-        "A": "$49 \times 10^{-6} \\Omega m$",
-        "B": "$1.60 \times 10^{-8} \\Omega m$",
+        "A": "$49 \\times 10^{-6} \\Omega m$",
+        "B": "$1.60 \\times 10^{-8} \\Omega m$",
         "C": "$10^{12} \\Omega m$",
-        "D": "$6.84 \times 10^{-8} \\Omega m$"
+        "D": "$6.84 \\times 10^{-8} \\Omega m$"
       }
     },
     {
@@ -26129,7 +24809,7 @@
       "type": "objective",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Carbon and its Compounds",
       "question": "Tincture iodine solution is prepared in",
       "prashna": "टिंचर आयोडीन विलयन बना होता है",
@@ -26283,7 +24963,7 @@
       "type": "objective",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Carbon and its Compounds",
       "question": "How many bonds are found between the two atoms of a molecule of oxygen gas ?",
       "prashna": "ऑक्सीजन गैस के एक अणु के दो परमाणुओं के बीच कितने आबंध पाए जाते हैं ?",
@@ -26393,7 +25073,7 @@
       "type": "objective",
       "chapter": "15",
       "chapter_name": "Improvement in Food Resources",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Improvement in Food Resources",
       "question": "'Ahar and Pyne' is the water harvesting system of which state ?",
       "prashna": "'आहर और पइन' किस राज्य की जल-संचयन व्यवस्था है ?",
@@ -26459,7 +25139,7 @@
       "type": "objective",
       "chapter": "7",
       "chapter_name": "Control and Coordination",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Control and Coordination",
       "question": "We can get iodine in adequate quantity from which of the following ?",
       "prashna": "हमें किससे उचित मात्रा में आयोडीन प्राप्त हो सकता है ?",
@@ -26657,7 +25337,7 @@
       "type": "objective",
       "chapter": "10",
       "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Light – Reflection and Refraction",
       "question": "Oiled paper is",
       "prashna": "तेल लगा कागज होता है",
@@ -27126,13 +25806,13 @@
       "options": {
         "A": "$R = V - I$",
         "B": "$R = \\frac{V}{I}$",
-        "C": "$R = V \times I$",
+        "C": "$R = V \\times I$",
         "D": "$R = \\frac{I}{V}$"
       },
       "vikalpa": {
         "A": "$R = V - I$",
         "B": "$R = \\frac{V}{I}$",
-        "C": "$R = V \times I$",
+        "C": "$R = V \\times I$",
         "D": "$R = \\frac{I}{V}$"
       }
     },

@@ -248,8 +248,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $4 \tan \theta = 4$, then the value of $\theta$ is",
-        "prashna": "यदि $4 \tan \theta = 4$ तो $\theta$ का मान है",
+        "question": "If $4 \\tan \\theta = 4$, then the value of $\\theta$ is",
+        "prashna": "यदि $4 \\tan \\theta = 4$ तो $\\theta$ का मान है",
         "options": {
             "A": "$0^\\circ$",
             "B": "$30^\\circ$",
@@ -270,8 +270,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\text{cosec} \\, \theta = \\frac{17}{8}$, then $\tan \theta =$",
-        "prashna": "यदि $\text{cosec} \\, \theta = \\frac{17}{8}$ तो $\tan \theta =$",
+        "question": "If $\\text{cosec} \\, \\theta = \\frac{17}{8}$, then $\\tan \\theta =$",
+        "prashna": "यदि $\\text{cosec} \\, \\theta = \\frac{17}{8}$ तो $\\tan \\theta =$",
         "options": {
             "A": "$\\frac{8}{17}$",
             "B": "$\\frac{8}{15}$",
@@ -424,8 +424,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\theta = 90^\\circ$, then $\\sin \theta - \\cos \theta =$",
-        "prashna": "यदि $\theta = 90^\\circ$ तो $\\sin \theta - \\cos \theta =$",
+        "question": "If $\\theta = 90^\\circ$, then $\\sin \\theta - \\cos \\theta =$",
+        "prashna": "यदि $\\theta = 90^\\circ$ तो $\\sin \\theta - \\cos \\theta =$",
         "options": {
             "A": "$0$",
             "B": "$1$",
@@ -490,8 +490,8 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "In the given $\triangle EFG$, if $LM \\parallel FG$ then $LE =$",
-        "prashna": "दिए गए $\triangle EFG$ में $LM \\parallel FG$ तो $LE =$",
+        "question": "In the given $\\triangle EFG$, if $LM \\parallel FG$ then $LE =$",
+        "prashna": "दिए गए $\\triangle EFG$ में $LM \\parallel FG$ तो $LE =$",
         "options": {
             "A": "$1.8$ cm",
             "B": "$2.4$ cm",
@@ -644,19 +644,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Which of the following is equal to $\text{sec} \\, 60^\\circ$?",
-        "prashna": "निम्नलिखित में कौन-सा $\text{sec} \\, 60^\\circ$ के बराबर है ?",
+        "question": "Which of the following is equal to $\\text{sec} \\, 60^\\circ$?",
+        "prashna": "निम्नलिखित में कौन-सा $\\text{sec} \\, 60^\\circ$ के बराबर है ?",
         "options": {
-            "A": "$\text{cosec} \\, 30^\\circ$",
-            "B": "$\text{cosec} \\, 60^\\circ$",
+            "A": "$\\text{cosec} \\, 30^\\circ$",
+            "B": "$\\text{cosec} \\, 60^\\circ$",
             "C": "$\\cot 30^\\circ$",
-            "D": "$\tan 60^\\circ$"
+            "D": "$\\tan 60^\\circ$"
         },
         "vikalpa": {
-            "A": "$\text{cosec} \\, 30^\\circ$",
-            "B": "$\text{cosec} \\, 60^\\circ$",
+            "A": "$\\text{cosec} \\, 30^\\circ$",
+            "B": "$\\text{cosec} \\, 60^\\circ$",
             "C": "$\\cot 30^\\circ$",
-            "D": "$\tan 60^\\circ$"
+            "D": "$\\tan 60^\\circ$"
         }
     },
     {
@@ -692,15 +692,15 @@
         "prashna": "यदि समांतर श्रेढ़ी का पहला पद '$a$' तथा सार्वअन्तर '$d$' हो, तो प्रथम '$n$' पदों का योगफल होगा",
         "options": {
             "A": "$\\frac{n(n+1)}{2}$",
-            "B": "$\\frac{n}{2} \\{2a + (n-1) \times d\\}$",
-            "C": "$n \\{2a + (n-1) \times d\\}$",
-            "D": "$\\frac{1}{2} \\{2a + (n-1) \times d\\}$"
+            "B": "$\\frac{n}{2} \\{2a + (n-1) \\times d\\}$",
+            "C": "$n \\{2a + (n-1) \\times d\\}$",
+            "D": "$\\frac{1}{2} \\{2a + (n-1) \\times d\\}$"
         },
         "vikalpa": {
             "A": "$\\frac{n(n+1)}{2}$",
-            "B": "$\\frac{n}{2} \\{2a + (n-1) \times d\\}$",
-            "C": "$n \\{2a + (n-1) \times d\\}$",
-            "D": "$\\frac{1}{2} \\{2a + (n-1) \times d\\}$"
+            "B": "$\\frac{n}{2} \\{2a + (n-1) \\times d\\}$",
+            "C": "$n \\{2a + (n-1) \\times d\\}$",
+            "D": "$\\frac{1}{2} \\{2a + (n-1) \\times d\\}$"
         }
     },
     {
@@ -710,19 +710,19 @@
         "chapter_name": "Quadratic Equations",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $ax^2 - bx + c = 0$ ($a \neq 0$), then $x =$",
-        "prashna": "यदि $ax^2 - bx + c = 0$ ($a \neq 0$) तो $x =$",
+        "question": "If $ax^2 - bx + c = 0$ ($a \\neq 0$), then $x =$",
+        "prashna": "यदि $ax^2 - bx + c = 0$ ($a \\neq 0$) तो $x =$",
         "options": {
-            "A": "$\\frac{-b \\pm \\sqrt{4ac - b^2}}, {2a}$",
+            "A": "$\\frac{-b \\pm \\sqrt{4ac - b^2}}{2a}$",
             "B": "$b \\pm 4ac$",
-            "C": "$\\frac{-b \\pm \\sqrt{b^2 + 4ac}}, {2a}$",
-            "D": "$\\frac{-b \\pm \\sqrt{b^2 - 4ac}}, {2a}$"
+            "C": "$\\frac{-b \\pm \\sqrt{b^2 + 4ac}}{2a}$",
+            "D": "$\\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$"
         },
         "vikalpa": {
-            "A": "$\\frac{-b \\pm \\sqrt{4ac - b^2}}, {2a}$",
+            "A": "$\\frac{-b \\pm \\sqrt{4ac - b^2}}{2a}$",
             "B": "$b \\pm 4ac$",
-            "C": "$\\frac{-b \\pm \\sqrt{b^2 + 4ac}}, {2a}$",
-            "D": "$\\frac{-b \\pm \\sqrt{b^2 - 4ac}}, {2a}$"
+            "C": "$\\frac{-b \\pm \\sqrt{b^2 + 4ac}}{2a}$",
+            "D": "$\\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$"
         }
     },
     {
@@ -754,17 +754,17 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\text{cosec}^2 \theta - 1 =$",
-        "prashna": "$\text{cosec}^2 \theta - 1 =$",
+        "question": "$\\text{cosec}^2 \\theta - 1 =$",
+        "prashna": "$\\text{cosec}^2 \\theta - 1 =$",
         "options": {
-            "A": "$\tan^2 \theta$",
-            "B": "$\\cot^2 \theta$",
+            "A": "$\\tan^2 \\theta$",
+            "B": "$\\cot^2 \\theta$",
             "C": "$0$",
             "D": "$1$"
         },
         "vikalpa": {
-            "A": "$\tan^2 \theta$",
-            "B": "$\\cot^2 \theta$",
+            "A": "$\\tan^2 \\theta$",
+            "B": "$\\cot^2 \\theta$",
             "C": "$0$",
             "D": "$1$"
         }
@@ -776,19 +776,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\sec (90^\\circ - \theta) =$",
-        "prashna": "$\\sec (90^\\circ - \theta) =$",
+        "question": "$\\sec (90^\\circ - \\theta) =$",
+        "prashna": "$\\sec (90^\\circ - \\theta) =$",
         "options": {
-            "A": "$\\sec \theta$",
-            "B": "$\\cos \theta$",
-            "C": "$\text{cosec} \theta$",
-            "D": "$\\sin \theta$"
+            "A": "$\\sec \\theta$",
+            "B": "$\\cos \\theta$",
+            "C": "$\\text{cosec} \\theta$",
+            "D": "$\\sin \\theta$"
         },
         "vikalpa": {
-            "A": "$\\sec \theta$",
-            "B": "$\\cos \theta$",
-            "C": "$\text{cosec} \theta$",
-            "D": "$\\sin \theta$"
+            "A": "$\\sec \\theta$",
+            "B": "$\\cos \\theta$",
+            "C": "$\\text{cosec} \\theta$",
+            "D": "$\\sin \\theta$"
         }
     },
     {
@@ -820,19 +820,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\tan 50^\\circ + \\cot 40^\\circ =$",
-        "prashna": "$\tan 50^\\circ + \\cot 40^\\circ =$",
+        "question": "$\\tan 50^\\circ + \\cot 40^\\circ =$",
+        "prashna": "$\\tan 50^\\circ + \\cot 40^\\circ =$",
         "options": {
             "A": "$1$",
             "B": "$\\cot 40^\\circ$",
-            "C": "$\tan 50^\\circ$",
-            "D": "$2 \tan 50^\\circ$"
+            "C": "$\\tan 50^\\circ$",
+            "D": "$2 \\tan 50^\\circ$"
         },
         "vikalpa": {
             "A": "$1$",
             "B": "$\\cot 40^\\circ$",
-            "C": "$\tan 50^\\circ$",
-            "D": "$2 \tan 50^\\circ$"
+            "C": "$\\tan 50^\\circ$",
+            "D": "$2 \\tan 50^\\circ$"
         }
     },
     {
@@ -864,8 +864,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\cos A \times \tan A =$",
-        "prashna": "$\\cos A \times \tan A =$",
+        "question": "$\\cos A \\times \\tan A =$",
+        "prashna": "$\\cos A \\times \\tan A =$",
         "options": {
             "A": "$1$",
             "B": "$\\sin A$",
@@ -1018,8 +1018,8 @@
         "chapter_name": "Real Numbers",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$8^0 \times 2^0 =$",
-        "prashna": "$8^0 \times 2^0 =$",
+        "question": "$8^0 \\times 2^0 =$",
+        "prashna": "$8^0 \\times 2^0 =$",
         "options": {
             "A": "$0$",
             "B": "$1$",
@@ -1040,8 +1040,8 @@
         "chapter_name": "Polynomials",
         "confidence": 0.74,
         "raw_choice": "2. Polynomials (बहुपद)",
-        "question": "$y^2 \\left( \\frac{1}{y} + 3 \right) =$",
-        "prashna": "$y^2 \\left( \\frac{1}{y} + 3 \right) =$",
+        "question": "$y^2 \\left( \\frac{1}{y} + 3 \\right) =$",
+        "prashna": "$y^2 \\left( \\frac{1}{y} + 3 \\right) =$",
         "options": {
             "A": "$y$",
             "B": "$y + 3y^3$",
@@ -1304,7 +1304,7 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "In $\triangle ABC$, $AB^2 = BC^2 + CA^2$, then $\\angle C =$",
+        "question": "In $\\triangle ABC$, $AB^2 = BC^2 + CA^2$, then $\\angle C =$",
         "prashna": "त्रिभुज $ABC$ में, $AB^2 = BC^2 + CA^2$ तो $\\angle C =$",
         "options": {
             "A": "$30^\\circ$",
@@ -1370,8 +1370,8 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "In $\triangle ABC$, points $D$ and $E$ are on sides $AB$ and $AC$ respectively such that $DE \\parallel BC$. If $\\frac{AD}{DB} = \\frac{1}{2}$ and $AC = 27$ cm, then $EC =$",
-        "prashna": "$\triangle ABC$ में बिन्दु $D$ और $E$ क्रमशः भुजाओं $AB$ और $AC$ पर इस प्रकार है कि $DE \\parallel BC$ यदि $\\frac{AD}{DB} = \\frac{1}{2}$ और $AC = 27$ cm तो $EC =$",
+        "question": "In $\\triangle ABC$, points $D$ and $E$ are on sides $AB$ and $AC$ respectively such that $DE \\parallel BC$. If $\\frac{AD}{DB} = \\frac{1}{2}$ and $AC = 27$ cm, then $EC =$",
+        "prashna": "$\\triangle ABC$ में बिन्दु $D$ और $E$ क्रमशः भुजाओं $AB$ और $AC$ पर इस प्रकार है कि $DE \\parallel BC$ यदि $\\frac{AD}{DB} = \\frac{1}{2}$ और $AC = 27$ cm तो $EC =$",
         "options": {
             "A": "$9$ cm",
             "B": "$18$ cm",
@@ -1480,8 +1480,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $0^\\circ < \theta < 90^\\circ$ and $\\sin \theta = y$, then the value of $\\cos \theta$ is",
-        "prashna": "यदि $0^\\circ < \theta < 90^\\circ$ तथा $\\sin \theta = y$ तो $\\cos \theta$ का मान है",
+        "question": "If $0^\\circ < \\theta < 90^\\circ$ and $\\sin \\theta = y$, then the value of $\\cos \\theta$ is",
+        "prashna": "यदि $0^\\circ < \\theta < 90^\\circ$ तथा $\\sin \\theta = y$ तो $\\cos \\theta$ का मान है",
         "options": {
             "A": "$1 - y^2$",
             "B": "$1 + y^2$",
@@ -1986,19 +1986,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "In the given right triangle $\triangle ABC$, $\\frac{AB}{AC} =$",
-        "prashna": "दिए गए समकोण $\triangle ABC$ में, $\\frac{AB}{AC} =$",
+        "question": "In the given right triangle $\\triangle ABC$, $\\frac{AB}{AC} =$",
+        "prashna": "दिए गए समकोण $\\triangle ABC$ में, $\\frac{AB}{AC} =$",
         "options": {
             "A": "$\\sin \\alpha$",
             "B": "$\\cos \\alpha$",
             "C": "$\\sec \\alpha$",
-            "D": "$\text{cosec} \\alpha$"
+            "D": "$\\text{cosec} \\alpha$"
         },
         "vikalpa": {
             "A": "$\\sin \\alpha$",
             "B": "$\\cos \\alpha$",
             "C": "$\\sec \\alpha$",
-            "D": "$\text{cosec} \\alpha$"
+            "D": "$\\text{cosec} \\alpha$"
         }
     },
     {
@@ -2008,17 +2008,17 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\text{cosec} \\, \theta = \\frac{b}{a}$, then the value of $\\sec \theta$ is",
-        "prashna": "यदि $\text{cosec} \\, \theta = \\frac{b}{a}$, तो $\\sec \theta$ का मान है",
+        "question": "If $\\text{cosec} \\, \\theta = \\frac{b}{a}$, then the value of $\\sec \\theta$ is",
+        "prashna": "यदि $\\text{cosec} \\, \\theta = \\frac{b}{a}$, तो $\\sec \\theta$ का मान है",
         "options": {
             "A": "$\\frac{b}{\\sqrt{b^2 - a^2}}$",
-            "B": "$\\frac{\\sqrt{b^2 - a^2}}, {b}$",
+            "B": "$\\frac{\\sqrt{b^2 - a^2}}{b}$",
             "C": "$\\frac{a}{\\sqrt{b^2 - a^2}}$",
             "D": "$\\frac{b}{a}$"
         },
         "vikalpa": {
             "A": "$\\frac{b}{\\sqrt{b^2 - a^2}}$",
-            "B": "$\\frac{\\sqrt{b^2 - a^2}}, {b}$",
+            "B": "$\\frac{\\sqrt{b^2 - a^2}}{b}$",
             "C": "$\\frac{a}{\\sqrt{b^2 - a^2}}$",
             "D": "$\\frac{b}{a}$"
         }
@@ -2030,8 +2030,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\tan 1^\\circ \\cdot \tan 2^\\circ \\cdot \tan 3^\\circ \\dots \tan 89^\\circ =$",
-        "prashna": "$\tan 1^\\circ \\cdot \tan 2^\\circ \\cdot \tan 3^\\circ \\dots \tan 89^\\circ =$",
+        "question": "$\\tan 1^\\circ \\cdot \\tan 2^\\circ \\cdot \\tan 3^\\circ \\dots \\tan 89^\\circ =$",
+        "prashna": "$\\tan 1^\\circ \\cdot \\tan 2^\\circ \\cdot \\tan 3^\\circ \\dots \\tan 89^\\circ =$",
         "options": {
             "A": "$0$",
             "B": "$1$",
@@ -2057,14 +2057,14 @@
         "options": {
             "A": "$\\cos A$",
             "B": "$\\sin A$",
-            "C": "$\tan A$",
-            "D": "$\text{cosec} A$"
+            "C": "$\\tan A$",
+            "D": "$\\text{cosec} A$"
         },
         "vikalpa": {
             "A": "$\\cos A$",
             "B": "$\\sin A$",
-            "C": "$\tan A$",
-            "D": "$\text{cosec} A$"
+            "C": "$\\tan A$",
+            "D": "$\\text{cosec} A$"
         }
     },
     {
@@ -2074,8 +2074,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $A = 35^\\circ$, then the value of $\\sin A \times \text{cosec} A$ will be",
-        "prashna": "यदि $A = 35^\\circ$ तो $\\sin A \times \text{cosec} A$ का मान होगा",
+        "question": "If $A = 35^\\circ$, then the value of $\\sin A \\times \\text{cosec} A$ will be",
+        "prashna": "यदि $A = 35^\\circ$ तो $\\sin A \\times \\text{cosec} A$ का मान होगा",
         "options": {
             "A": "$0$",
             "B": "$-1$",
@@ -2096,16 +2096,16 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $3 \theta = 90^\\circ$, then $\\cos \theta =$",
-        "prashna": "यदि $3 \theta = 90^\\circ$ तो $\\cos \theta =$",
+        "question": "If $3 \\theta = 90^\\circ$, then $\\cos \\theta =$",
+        "prashna": "यदि $3 \\theta = 90^\\circ$ तो $\\cos \\theta =$",
         "options": {
-            "A": "$\\frac{\\sqrt{3}}, {2}$",
+            "A": "$\\frac{\\sqrt{3}}{2}$",
             "B": "$\\frac{1}{\\sqrt{2}}$",
             "C": "$\\frac{1}{2}$",
             "D": "$0$"
         },
         "vikalpa": {
-            "A": "$\\frac{\\sqrt{3}}, {2}$",
+            "A": "$\\frac{\\sqrt{3}}{2}$",
             "B": "$\\frac{1}{\\sqrt{2}}$",
             "C": "$\\frac{1}{2}$",
             "D": "$0$"
@@ -2140,19 +2140,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$(\\sec \theta + \tan \theta) (1 - \\sin \theta) =$",
-        "prashna": "$(\\sec \theta + \tan \theta) (1 - \\sin \theta) =$",
+        "question": "$(\\sec \\theta + \\tan \\theta) (1 - \\sin \\theta) =$",
+        "prashna": "$(\\sec \\theta + \\tan \\theta) (1 - \\sin \\theta) =$",
         "options": {
-            "A": "$\\sin \theta$",
-            "B": "$\text{cosec} \theta$",
-            "C": "$\\cos \theta$",
-            "D": "$\\sec \theta$"
+            "A": "$\\sin \\theta$",
+            "B": "$\\text{cosec} \\theta$",
+            "C": "$\\cos \\theta$",
+            "D": "$\\sec \\theta$"
         },
         "vikalpa": {
-            "A": "$\\sin \theta$",
-            "B": "$\text{cosec} \theta$",
-            "C": "$\\cos \theta$",
-            "D": "$\\sec \theta$"
+            "A": "$\\sin \\theta$",
+            "B": "$\\text{cosec} \\theta$",
+            "C": "$\\cos \\theta$",
+            "D": "$\\sec \\theta$"
         }
     },
     {
@@ -2184,8 +2184,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$9 \tan^2 \\alpha - 9 \\sec^2 \\alpha =$",
-        "prashna": "$9 \tan^2 \\alpha - 9 \\sec^2 \\alpha =$",
+        "question": "$9 \\tan^2 \\alpha - 9 \\sec^2 \\alpha =$",
+        "prashna": "$9 \\tan^2 \\alpha - 9 \\sec^2 \\alpha =$",
         "options": {
             "A": "$9$",
             "B": "$-9$",
@@ -2216,8 +2216,8 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "In the given figure, $\triangle AOD \\sim \triangle COB$. Prove that $AD \\parallel BC$.",
-        "prashna": "दी गई आकृति में $\triangle AOD \\sim \triangle COB$ तो सिद्ध करें कि $AD \\parallel BC$।"
+        "question": "In the given figure, $\\triangle AOD \\sim \\triangle COB$. Prove that $AD \\parallel BC$.",
+        "prashna": "दी गई आकृति में $\\triangle AOD \\sim \\triangle COB$ तो सिद्ध करें कि $AD \\parallel BC$।"
     },
     {
         "id": "short_3",
@@ -2266,8 +2266,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Find the value of $\\cot^2 45^\\circ + \text{cosec}^2 30^\\circ - \\sin^2 90^\\circ + \\sec^2 60^\\circ$.",
-        "prashna": "$\\cot^2 45^\\circ + \text{cosec}^2 30^\\circ - \\sin^2 90^\\circ + \\sec^2 60^\\circ$ का मान ज्ञात करें।"
+        "question": "Find the value of $\\cot^2 45^\\circ + \\text{cosec}^2 30^\\circ - \\sin^2 90^\\circ + \\sec^2 60^\\circ$.",
+        "prashna": "$\\cot^2 45^\\circ + \\text{cosec}^2 30^\\circ - \\sin^2 90^\\circ + \\sec^2 60^\\circ$ का मान ज्ञात करें।"
     },
     {
         "id": "short_8",
@@ -2276,8 +2276,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan \theta = \\cot \\phi$, then prove that $\theta + \\phi = 90^\\circ$.",
-        "prashna": "यदि $\tan \theta = \\cot \\phi$ तो सिद्ध कीजिए कि $\theta + \\phi = 90^\\circ$।"
+        "question": "If $\\tan \\theta = \\cot \\phi$, then prove that $\\theta + \\phi = 90^\\circ$.",
+        "prashna": "यदि $\\tan \\theta = \\cot \\phi$ तो सिद्ध कीजिए कि $\\theta + \\phi = 90^\\circ$।"
     },
     {
         "id": "short_9",
@@ -2466,8 +2466,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that $\\sqrt{\\frac{1 - \\cos \\alpha}{1 + \\cos \\alpha}} = \text{cosec} \\alpha - \\cot \\alpha$.",
-        "prashna": "सिद्ध करें कि $\\sqrt{\\frac{1 - \\cos \\alpha}{1 + \\cos \\alpha}} = \text{cosec} \\alpha - \\cot \\alpha$."
+        "question": "Prove that $\\sqrt{\\frac{1 - \\cos \\alpha}{1 + \\cos \\alpha}} = \\text{cosec} \\alpha - \\cot \\alpha$.",
+        "prashna": "सिद्ध करें कि $\\sqrt{\\frac{1 - \\cos \\alpha}{1 + \\cos \\alpha}} = \\text{cosec} \\alpha - \\cot \\alpha$."
     },
     {
         "id": "short_28",
@@ -2476,8 +2476,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sec \theta = \\frac{13}{12}$, then find the value of $\\cos \theta + \tan \theta$.",
-        "prashna": "यदि $\\sec \theta = \\frac{13}{12}$ तो $\\cos \theta + \tan \theta$ का मान ज्ञात करें।"
+        "question": "If $\\sec \\theta = \\frac{13}{12}$, then find the value of $\\cos \\theta + \\tan \\theta$.",
+        "prashna": "यदि $\\sec \\theta = \\frac{13}{12}$ तो $\\cos \\theta + \\tan \\theta$ का मान ज्ञात करें।"
     },
     {
         "id": "short_29",
@@ -2486,8 +2486,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan A = \\sqrt{3}$, then find the value of $\\frac{1 - \\cos^2 A}{3 - \\sin^2 A}$.",
-        "prashna": "यदि $\tan A = \\sqrt{3}$ हो, तो $\\frac{1 - \\cos^2 A}{3 - \\sin^2 A}$ का मान ज्ञात करें।"
+        "question": "If $\\tan A = \\sqrt{3}$, then find the value of $\\frac{1 - \\cos^2 A}{3 - \\sin^2 A}$.",
+        "prashna": "यदि $\\tan A = \\sqrt{3}$ हो, तो $\\frac{1 - \\cos^2 A}{3 - \\sin^2 A}$ का मान ज्ञात करें।"
     },
     {
         "id": "short_30",
@@ -2496,8 +2496,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that $\\sin^6 \theta + \\cos^6 \theta + 3 \\sin^2 \theta \\cdot \\cos^2 \theta = 1$.",
-        "prashna": "सिद्ध करें कि $\\sin^6 \theta + \\cos^6 \theta + 3 \\sin^2 \theta \\cdot \\cos^2 \theta = 1$."
+        "question": "Prove that $\\sin^6 \\theta + \\cos^6 \\theta + 3 \\sin^2 \\theta \\cdot \\cos^2 \\theta = 1$.",
+        "prashna": "सिद्ध करें कि $\\sin^6 \\theta + \\cos^6 \\theta + 3 \\sin^2 \\theta \\cdot \\cos^2 \\theta = 1$."
     },
     {
         "id": "long_1",
@@ -2566,8 +2566,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that $\\frac{1 + \\sec \theta}{\\sec \theta} = \\frac{\\sin^2 \theta}{1 - \\cos \theta}$.",
-        "prashna": "सिद्ध करें कि $\\frac{1 + \\sec \theta}{\\sec \theta} = \\frac{\\sin^2 \theta}{1 - \\cos \theta}$."
+        "question": "Prove that $\\frac{1 + \\sec \\theta}{\\sec \\theta} = \\frac{\\sin^2 \\theta}{1 - \\cos \\theta}$.",
+        "prashna": "सिद्ध करें कि $\\frac{1 + \\sec \\theta}{\\sec \\theta} = \\frac{\\sin^2 \\theta}{1 - \\cos \\theta}$."
     },
     {
         "id": "long_8",

@@ -73,69 +73,69 @@
   ],
   "2014": [
     {
-      "id": "obj_74",
+      "id": "obj_3",
       "type": "objective",
       "chapter": "11",
       "chapter_name": "The Human Eye and the Colourful World",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "In white light spectrum, which color ray has maximum deviation?",
-      "prashna": "श्वेत प्रकाश वर्णक्रम में किस रंग की किरण का विचलन अधिक होता है?",
+      "confidence": 0.99,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "The part of the eye on which the image of an object is formed is-",
+      "prashna": "किसी वस्तु का प्रतिबिम्ब आँख के जिस भाग पर पड़ता है, वह है-",
       "options": {
-        "A": "Red",
-        "B": "Green",
-        "C": "Yellow",
-        "D": "Violet"
+        "A": "Cornea",
+        "B": "Retina",
+        "C": "Pupil",
+        "D": "Iris"
       },
       "vikalpa": {
-        "A": "लाल",
-        "B": "हरा",
-        "C": "पीला",
-        "D": "बैंगनी"
+        "A": "कॉर्निया",
+        "B": "रेटिना",
+        "C": "पुतली",
+        "D": "आइरिस"
       }
     },
     {
-      "id": "obj_77",
+      "id": "obj_4",
       "type": "objective",
       "chapter": "11",
       "chapter_name": "The Human Eye and the Colourful World",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Twinkling of stars is due to",
-      "prashna": "तारे के टिमटिमाने का कारण है।",
+      "confidence": 0.98,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "The far point for a healthy eye is-",
+      "prashna": "एक स्वस्थ आँख के लिए दूर बिन्दु होता है-",
       "options": {
-        "A": "Atmospheric reflection",
-        "B": "Total reflection",
-        "C": "Atmospheric refraction",
-        "D": "Total refraction"
+        "A": "$25$ cm",
+        "B": "Zero",
+        "C": "$250$ cm",
+        "D": "Infinity"
       },
       "vikalpa": {
-        "A": "वायुमंडलीय परावर्तन",
-        "B": "कुल परावर्तन",
-        "C": "वायुमंडलीय अपवर्तन",
-        "D": "कुल अपवर्तन"
+        "A": "$25$ सेमी",
+        "B": "शून्य",
+        "C": "$250$ सेमी",
+        "D": "अनन्त"
       }
     },
     {
-      "id": "obj_78",
+      "id": "obj_7",
       "type": "objective",
       "chapter": "11",
       "chapter_name": "The Human Eye and the Colourful World",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The persistence of vision for human eye is",
-      "prashna": "मानव नेत्र के लिए दृष्टि का स्थायित्व होता है।",
+      "confidence": 0.99,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "The eye which cannot see nearby objects clearly has-",
+      "prashna": "जो नेत्र निकट स्थित वस्तु को साफ नहीं देख सकता उस नेत्र में होता है-",
       "options": {
-        "A": "1/10 sec",
-        "B": "1/16 sec",
-        "C": "1/6 sec",
-        "D": "1/18 sec"
+        "A": "Hypermetropia",
+        "B": "Myopia",
+        "C": "Presbyopia",
+        "D": "Color blindness"
       },
       "vikalpa": {
-        "A": "1/10 sec",
-        "B": "1/16 sec",
-        "C": "1/6 sec",
-        "D": "1/18 sec"
+        "A": "दूर दृष्टि दोष",
+        "B": "निकट दृष्टि दोष",
+        "C": "जरादृष्टि दोष",
+        "D": "वर्णांधता"
       }
     }
   ],
@@ -860,7 +860,7 @@
       "confidence": 0.95,
       "raw_choice": "",
       "question": "Twinkling of stars shows which phenomenon of light?",
-      "prashna": "तायों का दैटभदटभाना, प्रकाश की ककस घटना को दशाथता है ?",
+      "prashna": "तायों का दटभदटभाना, प्रकाश की ककस घटना को दशाथता है ?",
       "options": {
         "A": "Refraction of light",
         "B": "Dispersion of light",
@@ -1152,15 +1152,15 @@
       "question": "The far point for the normal vision is",
       "prashna": "सामान्य नेत्र के लिए दूर बिन्दु है",
       "options": {
-        "A": "$25\text{ mm}$",
-        "B": "$25\text{ cm}$",
-        "C": "$25\text{ m}$",
+        "A": "$25\\text{ mm}$",
+        "B": "$25\\text{ cm}$",
+        "C": "$25\\text{ m}$",
         "D": "infinity"
       },
       "vikalpa": {
-        "A": "$25\text{ मिमी}$",
-        "B": "$25\text{ सेमी}$",
-        "C": "$25\text{ मी}$",
+        "A": "$25\\text{ मिमी}$",
+        "B": "$25\\text{ सेमी}$",
+        "C": "$25\\text{ मी}$",
         "D": "अनंत"
       }
     },
@@ -1221,15 +1221,15 @@
       "prashna": "एक स्वस्थ मानव नेत्र के लिए निकट-बिन्दु तथा दूर-बिन्दु क्रमशः होते हैं",
       "options": {
         "A": "$0$ and infinity",
-        "B": "$25 \text{ cm}$ and $250 \text{ cm}$",
-        "C": "$25 \text{ cm}$ and infinity",
-        "D": "$0$ and $25 \text{ cm}$"
+        "B": "$25 \\text{ cm}$ and $250 \\text{ cm}$",
+        "C": "$25 \\text{ cm}$ and infinity",
+        "D": "$0$ and $25 \\text{ cm}$"
       },
       "vikalpa": {
         "A": "$0$ एवं अनंत",
-        "B": "$25 \text{ cm}$ एवं $250 \text{ cm}$",
-        "C": "$25 \text{ cm}$ एवं अनंत",
-        "D": "$0$ एवं $25 \text{ cm}$"
+        "B": "$25 \\text{ cm}$ एवं $250 \\text{ cm}$",
+        "C": "$25 \\text{ cm}$ एवं अनंत",
+        "D": "$0$ एवं $25 \\text{ cm}$"
       }
     },
     {

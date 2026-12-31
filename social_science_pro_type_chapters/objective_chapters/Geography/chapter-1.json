@@ -1380,6 +1380,29 @@
       }
     },
     {
+      "id": "obj_12",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "India: Resources and Utilization",
+      "confidence": 0.54,
+      "raw_choice": "Geography - 1. India: Resources and Utilization (भारत: संसाधन एवं उपयोग)",
+      "question": "Brundtland Commission is related to",
+      "prashna": "ब्रंटलैंड आयोग सम्बन्धित है",
+      "options": {
+        "A": "Inclusive development",
+        "B": "Infrastructural development",
+        "C": "Sustainable development",
+        "D": "Economic development"
+      },
+      "vikalpa": {
+        "A": "समावेशी विकास से",
+        "B": "आधारभूत संरचना से",
+        "C": "सतत विकास से",
+        "D": "आर्थिक विकास से"
+      }
+    },
+    {
       "id": "obj_19",
       "type": "objective",
       "section": "Geography",
@@ -1457,7 +1480,7 @@
       "confidence": 0.95,
       "raw_choice": "",
       "question": "Which satellite is used for the exploration and management of resources?",
-      "prashna": "संसाधकों की खोज एवं प्रबंधन के लिए किस उपग्रह का प्रयोग किया जाता है?",
+      "prashna": "संसाधनों की खोज एवं प्रबंधन के लिए किस उपग्रह का प्रयोग किया जाता है?",
       "options": {
         "A": "Communication Satellite",
         "B": "Remote Sensing Satellite",
@@ -2352,188 +2375,172 @@
       }
     },
     {
-      "id": "obj_9",
+      "id": "obj_1",
       "type": "objective",
       "section": "Geography",
       "chapter": "1",
       "chapter_name": "India: Resources and Utilization",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which is the best type of coal?",
-      "prashna": "सर्वोत्तम कोयले का प्रकार कौन है?",
-      "options": {
-        "A": "Peat",
-        "B": "Lignite",
-        "C": "Anthracite",
-        "D": "Bituminous"
-      },
-      "vikalpa": {
-        "A": "पीट",
-        "B": "लिग्नाइट",
-        "C": "एन्थ्रासाइट",
-        "D": "बिटुमिनस"
-      }
-    },
-    {
-      "id": "obj_12",
-      "type": "objective",
-      "section": "Geography",
-      "chapter": "1",
-      "chapter_name": "India: Resources and Utilization",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which Earth Summit was held in Johannesburg?",
-      "prashna": "जोहानसबर्ग में कौन-सा पृथ्वी सम्मेलन आयोजित हुआ था?",
-      "options": {
-        "A": "First",
-        "B": "Second",
-        "C": "Third",
-        "D": "Fourth"
-      },
-      "vikalpa": {
-        "A": "प्रथम",
-        "B": "द्वितीय",
-        "C": "तृतीय",
-        "D": "चतुर्थ"
-      }
-    },
-    {
-      "id": "obj_20",
-      "type": "objective",
-      "section": "Geography",
-      "chapter": "1",
-      "chapter_name": "India: Resources and Utilization",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which is the largest artificial lake in India?",
-      "prashna": "भारत की सबसे बड़ी कृत्रिम झील कौन है?",
-      "options": {
-        "A": "Govind Sagar",
-        "B": "Pant Sagar",
-        "C": "Sardar Sarovar",
-        "D": "Krishna Sagar"
-      },
-      "vikalpa": {
-        "A": "गोविंद सागर",
-        "B": "पंत सागर",
-        "C": "सरदार सरोवर",
-        "D": "कृष्णा सागर"
-      }
-    },
-    {
-      "id": "obj_22",
-      "type": "objective",
-      "section": "Geography",
-      "chapter": "1",
-      "chapter_name": "India: Resources and Utilization",
-      "confidence": 0.51,
+      "confidence": 0.97,
       "raw_choice": "Geography - 1. India: Resources and Utilization (भारत: संसाधन एवं उपयोग)",
-      "question": "What was India's position in the world in terms of population in 2011?",
-      "prashna": "2011 में जनसंख्या की दृष्टि से भारत का विश्व में कौन स्थान था?",
+      "question": "Which soil is becoming infertile due to high amount of iron?",
+      "prashna": "लोहे की मात्रा अधिक होने के कारण कौन-सी मृदा अनुर्वर होती जा रही है ?",
       "options": {
-        "A": "First",
-        "B": "Second",
-        "C": "Third",
-        "D": "Fourth"
+        "A": "Alluvial soil",
+        "B": "Black soil",
+        "C": "Laterite soil",
+        "D": "Desert soil"
       },
       "vikalpa": {
-        "A": "प्रथम",
-        "B": "द्वितीय",
-        "C": "तृतीय",
-        "D": "चतुर्थ"
-      }
+        "A": "जलोढ़ मृदा",
+        "B": "काली मृदा",
+        "C": "लैटराइट मृदा",
+        "D": "मरुस्थलीय मृदा"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "obj_24",
+      "id": "obj_2",
       "type": "objective",
       "section": "Geography",
       "chapter": "1",
       "chapter_name": "India: Resources and Utilization",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is the old alluvial soil of Ganga plain called?",
-      "prashna": "गंगा मैदान की पुरानी जलोढ़ मृदा क्या कहलाती है?",
+      "confidence": 0.97,
+      "raw_choice": "Geography - 1. India: Resources and Utilization (भारत: संसाधन एवं उपयोग)",
+      "question": "In which state is the maximum expansion of Regur soil ?",
+      "prashna": "रेगुर मृदा का सर्वाधिक विस्तार किस राज्य में है ?",
       "options": {
-        "A": "Khadar",
-        "B": "Bhangar",
-        "C": "Regur",
-        "D": "None of these"
+        "A": "Maharashtra",
+        "B": "Uttar Pradesh",
+        "C": "Kerala",
+        "D": "Punjab"
       },
       "vikalpa": {
-        "A": "खादर",
-        "B": "बांगर",
-        "C": "रेगुर",
-        "D": "इनमें से कोई नहीं"
-      }
+        "A": "महाराष्ट्र",
+        "B": "उत्तर प्रदेश",
+        "C": "केरल",
+        "D": "पंजाब"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "obj_34",
+      "id": "obj_3",
       "type": "objective",
       "section": "Geography",
       "chapter": "1",
       "chapter_name": "India: Resources and Utilization",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Where is Sariska Wildlife Sanctuary located?",
-      "prashna": "सरिस्का वन्य जीव अभयारण्य कहाँ स्थित है?",
+      "confidence": 0.58,
+      "raw_choice": "Geography - 1. India: Resources and Utilization (भारत: संसाधन एवं उपयोग)",
+      "question": "Where is Similipal Wildlife Sanctuary located ?",
+      "prashna": "सिमलीपाल वन्य जीव अभयारण्य कहाँ स्थित है ?",
+      "options": {
+        "A": "Uttarakhand",
+        "B": "Odisha",
+        "C": "Gujarat",
+        "D": "Tripura"
+      },
+      "vikalpa": {
+        "A": "उत्तराखण्ड",
+        "B": "ओडिशा",
+        "C": "गुजरात",
+        "D": "त्रिपुरा"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_13",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "India: Resources and Utilization",
+      "confidence": 0.84,
+      "raw_choice": "Geography - 1. India: Resources and Utilization (भारत: संसाधन एवं उपयोग)",
+      "question": "In which state of India is Monazite found in abundance ?",
+      "prashna": "भारत के किस राज्य में मोनाजाइट प्रचुरता में पाया जाता है ?",
       "options": {
         "A": "Odisha",
-        "B": "Maharashtra",
-        "C": "Rajasthan",
-        "D": "Karnataka"
+        "B": "Kerala",
+        "C": "Tamil Nadu",
+        "D": "Andhra Pradesh"
       },
       "vikalpa": {
         "A": "ओडिशा",
-        "B": "महाराष्ट्र",
-        "C": "राजस्थान",
-        "D": "कर्नाटक"
-      }
+        "B": "केरल",
+        "C": "तमिलनाडु",
+        "D": "आन्ध्र प्रदेश"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "obj_37",
+      "id": "obj_14",
       "type": "objective",
       "section": "Geography",
       "chapter": "1",
       "chapter_name": "India: Resources and Utilization",
-      "confidence": 0.61,
+      "confidence": 0.85,
       "raw_choice": "Geography - 1. India: Resources and Utilization (भारत: संसाधन एवं उपयोग)",
-      "question": "By which name is Brahmaputra river known in Tibet?",
-      "prashna": "ब्रह्मपुत्र नदी तिब्बत में किस नाम से जानी जाती है?",
+      "question": "How many Biosphere Reserves of India have been recognized by UNESCO ?",
+      "prashna": "यूनेस्को द्वारा भारत के कितने जैवमण्डल आरक्षित क्षेत्रों को मान्यता दी गई है ?",
       "options": {
-        "A": "Jamuna river",
-        "B": "Tsangpo river",
-        "C": "Yangtze river",
-        "D": "Manas river"
+        "A": "12",
+        "B": "18",
+        "C": "15",
+        "D": "20"
       },
       "vikalpa": {
-        "A": "जमुना नदी",
-        "B": "सांग्पो नदी",
-        "C": "यांग्त्जी नदी",
-        "D": "मानस नदी"
-      }
+        "A": "12",
+        "B": "18",
+        "C": "15",
+        "D": "20"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "obj_40",
+      "id": "obj_19",
       "type": "objective",
       "section": "Geography",
       "chapter": "1",
       "chapter_name": "India: Resources and Utilization",
-      "confidence": 0.63,
+      "confidence": 0.6,
       "raw_choice": "Geography - 1. India: Resources and Utilization (भारत: संसाधन एवं उपयोग)",
-      "question": "Natural gas is found with which mineral?",
-      "prashna": "प्राकृतिक गैस किस खनिज के साथ पायी जाती है?",
+      "question": "Nellore is famous for the production of which mineral ?",
+      "prashna": "नेल्लोर किस खनिज के उत्पादन के लिए प्रसिद्ध है ?",
       "options": {
-        "A": "Uranium",
-        "B": "Limestone",
-        "C": "Coal",
-        "D": "Petroleum"
+        "A": "Mica",
+        "B": "Bauxite",
+        "C": "Iron ore",
+        "D": "Diamond"
       },
       "vikalpa": {
-        "A": "यूरेनियम",
-        "B": "चूनापत्थर",
-        "C": "कोयला",
-        "D": "पेट्रोलियम"
-      }
+        "A": "अभ्रक",
+        "B": "बॉक्साइट",
+        "C": "लौह अयस्क",
+        "D": "हीरा"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_46",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "1",
+      "chapter_name": "India: Resources and Utilization",
+      "confidence": 0.62,
+      "raw_choice": "Geography - 1. India: Resources and Utilization (भारत: संसाधन एवं उपयोग)",
+      "question": "Brundtland Commission is related to which of the following ?",
+      "prashna": "ब्रंटलैंड आयोग निम्नलिखित में से किससे संबंधित है ?",
+      "options": {
+        "A": "Sustainable Development",
+        "B": "Poverty",
+        "C": "Unemployment",
+        "D": "Inclusive Development"
+      },
+      "vikalpa": {
+        "A": "धारणीय विकास",
+        "B": "गरीबी",
+        "C": "बेरोजगारी",
+        "D": "समावेशी विकास"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     }
   ],
   "2026": [

@@ -1,99 +1,51 @@
 {
-  "2019": [
+  "2023": [
     {
-      "id": "obj_30",
+      "id": "obj_97",
       "type": "objective",
       "section": "Vyakaran",
       "chapter": "10",
       "chapter_name": "Sentence Correction and Transformation",
-      "confidence": 0.58,
-      "raw_choice": "Vyakaran - 10. Sentence Correction and Transformation (वाक्य-शुद्धि एवं परिवर्तन)",
-      "question": "Naveen says to me, \"I am your friend.\"",
-      "prashna": "Naveen says to me, \"I am your friend.\"",
-      "instructions": "Direction (34 - 36) - Choose the indirect speech of the given sentences :",
+      "confidence": 0.8,
+      "raw_choice": "Gemini model classification",
+      "question": "मध्यकाले पाटलिपुत्रं वर्षसहस्रपरिमितं जीर्णतामन्वभूत्। रेखांकित पद का प्रश्न निर्माण निम्न में कौन-सा है ?",
+      "prashna": "मध्यकाले पाटलिपुत्रं वर्षसहस्रपरिमितं जीर्णतामन्वभूत्। रेखांकित पद का प्रश्न निर्माण निम्न में कौन-सा है ?",
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
       "options": {
-        "A": "Naveen says to me that I am his friend.",
-        "B": "Naveen tells me that he is my friend.",
-        "C": "Naveen says to me that he was my friend.",
-        "D": "Naveen says to me that I am your friend."
+        "A": "कुत्र",
+        "B": "कदा",
+        "C": "कीदृशी",
+        "D": "किम्"
       },
       "vikalpa": {
-        "A": "Naveen says to me that I am his friend.",
-        "B": "Naveen tells me that he is my friend.",
-        "C": "Naveen says to me that he was my friend.",
-        "D": "Naveen says to me that I am your friend."
+        "A": "कुत्र",
+        "B": "कदा",
+        "C": "कीदृशी",
+        "D": "किम्"
       }
     },
     {
-      "id": "obj_31",
+      "id": "obj_99",
       "type": "objective",
       "section": "Vyakaran",
       "chapter": "10",
       "chapter_name": "Sentence Correction and Transformation",
-      "confidence": 0.52,
-      "raw_choice": "Vyakaran - 10. Sentence Correction and Transformation (वाक्य-शुद्धि एवं परिवर्तन)",
-      "question": "I said to her, \"I am a good player.\"",
-      "prashna": "I said to her, \"I am a good player.\"",
-      "instructions": "Direction (34 - 36) - Choose the indirect speech of the given sentences :",
+      "confidence": 0.8,
+      "raw_choice": "Gemini model classification",
+      "question": "धूूर्ताः कृत्रिमालस्यं दर्शयित्वा भोजनं प्राप्नुवन्ति। रेखांकित पद का प्रश्ननिर्माण क्या होगा ?",
+      "prashna": "धूूर्ताः कृत्रिमालस्यं दर्शयित्वा भोजनं प्राप्नुवन्ति। रेखांकित पद का प्रश्ननिर्माण क्या होगा ?",
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
       "options": {
-        "A": "I said to her that I am a good player.",
-        "B": "I told her that I am a good player.",
-        "C": "I said to her that I had been a good player.",
-        "D": "I told her that I was a good player."
+        "A": "कम्",
+        "B": "किम्",
+        "C": "कुत्र",
+        "D": "के"
       },
       "vikalpa": {
-        "A": "I said to her that I am a good player.",
-        "B": "I told her that I am a good player.",
-        "C": "I said to her that I had been a good player.",
-        "D": "I told her that I was a good player."
-      }
-    },
-    {
-      "id": "obj_32",
-      "type": "objective",
-      "section": "Vyakaran",
-      "chapter": "10",
-      "chapter_name": "Sentence Correction and Transformation",
-      "confidence": 0.5,
-      "raw_choice": "Vyakaran - 10. Sentence Correction and Transformation (वाक्य-शुद्धि एवं परिवर्तन)",
-      "question": "Early to bed and early to rise ...... a man healthy, wealthy and wise",
-      "prashna": "Early to bed and early to rise ...... a man healthy, wealthy and wise",
-      "instructions": "Direction (37 - 39) - Choose the correct form of verb :",
-      "options": {
-        "A": "make",
-        "B": "made",
-        "C": "makes",
-        "D": "making"
-      },
-      "vikalpa": {
-        "A": "make",
-        "B": "made",
-        "C": "makes",
-        "D": "making"
-      }
-    },
-    {
-      "id": "obj_34",
-      "type": "objective",
-      "section": "Vyakaran",
-      "chapter": "10",
-      "chapter_name": "Sentence Correction and Transformation",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Neither food nor water ............ given.",
-      "prashna": "Neither food nor water ............ given.",
-      "instructions": "Direction (37 - 39) - Choose the correct form of verb :",
-      "options": {
-        "A": "was",
-        "B": "are",
-        "C": "were",
-        "D": "has"
-      },
-      "vikalpa": {
-        "A": "was",
-        "B": "are",
-        "C": "were",
-        "D": "has"
+        "A": "कम्",
+        "B": "किम्",
+        "C": "कुत्र",
+        "D": "के"
       }
     }
   ]

@@ -239,6 +239,29 @@
   ],
   "2022": [
     {
+      "id": "obj_26",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "5",
+      "chapter_name": "Sun and Moon",
+      "confidence": 0.56,
+      "raw_choice": "Panorama_Reader - 5. Sun and Moon (सन एंड मून)",
+      "question": "Who was 'a perfect little ton of bricks'?",
+      "options": {
+        "A": "Moon",
+        "B": "Cook",
+        "C": "Sun",
+        "D": "Nurse"
+      },
+      "prashna": "'इट्स की एक परम छोटी सी ईंटों का टन' कौन था?",
+      "vikalpa": {
+        "A": "चांद",
+        "B": "रसोइया",
+        "C": "सूरज",
+        "D": "नर्स"
+      }
+    },
+    {
       "id": "obj_31",
       "type": "objective",
       "section": "Panorama_Reader",
@@ -451,6 +474,29 @@
     }
   ],
   "2025": [
+    {
+      "id": "obj_8",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "5",
+      "chapter_name": "Sun and Moon",
+      "confidence": 0.57,
+      "raw_choice": "Panorama_Reader - 5. Sun and Moon (सन एंड मून)",
+      "question": "The children ............... the conduct of the guests.",
+      "prashna": "बच्चों को मेहमानों का आचरण ...............",
+      "options": {
+        "A": "liked",
+        "B": "disliked",
+        "C": "appreciated",
+        "D": "ignored"
+      },
+      "vikalpa": {
+        "A": "पसंद आया",
+        "B": "नापसंद आया",
+        "C": "प्रशंसा की",
+        "D": "अनदेखा किया"
+      }
+    },
     {
       "id": "obj_25",
       "type": "objective",

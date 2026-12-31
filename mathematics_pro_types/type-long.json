@@ -74,7 +74,7 @@
       "confidence": 0.95,
       "raw_choice": "",
       "question": "Construct a triangle $ABC$ in which side $BC = 6$ cm, $AB = 5$ cm and $\\angle ABC = 60^\\circ$. Construct a triangle similar to this triangle whose sides are $3/4$th of the corresponding sides of triangle $ABC$.",
-      "prashna": "$\triangle ABC$ की रचना करें जिसमें $BC = 6$ सेमी, $AB = 5$ सेमी तथा $\\angle ABC = 60^\\circ$ है। इसके समरूप एक अन्य त्रिभुज बनायें जिसकी भुजाएँ $\triangle ABC$ की संगत भुजाओं का $3/4$ हों।",
+      "prashna": "$\\triangle ABC$ की रचना करें जिसमें $BC = 6$ सेमी, $AB = 5$ सेमी तथा $\\angle ABC = 60^\\circ$ है। इसके समरूप एक अन्य त्रिभुज बनायें जिसकी भुजाएँ $\\triangle ABC$ की संगत भुजाओं का $3/4$ हों।",
       "marks": 5
     }
   ],
@@ -244,8 +244,8 @@
       "type": "long_answer",
       "chapter": "8",
       "chapter_name": "Introduction to Trigonometry",
-      "question": "If $\text{cosec } \theta = \\frac{5}{3}$, then find the value of $\\sec^2 \theta - \tan^2 \theta$.",
-      "prashna": "यदि $\text{cosec } \theta = \\frac{5}{3}$ हो, तो $\\sec^2 \theta - \tan^2 \theta$ का मान निकालें।"
+      "question": "If $\\text{cosec } \\theta = \\frac{5}, {3}$, then find the value of $\\sec^2 \\theta - \\tan^2 \\theta$.",
+      "prashna": "यदि $\\text{cosec } \\theta = \\frac{5}, {3}$ हो, तो $\\sec^2 \\theta - \\tan^2 \\theta$ का मान निकालें।"
     },
     {
       "id": "long_3",
@@ -260,8 +260,8 @@
       "type": "long_answer",
       "chapter": "3",
       "chapter_name": "Pair of Linear Equations in Two Variables",
-      "question": "A fraction becomes $\\frac{1}{3}$ when $1$ is subtracted from the numerator and it becomes $\\frac{1}{4}$ when $8$ is added to its denominator. Find the fraction.",
-      "prashna": "किसी भिन्न के अंश से $1$ घटाने पर $\\frac{1}{3}$ हो जाता है तथा इसके हर में $8$ जोड़ने पर $\\frac{1}{4}$ हो जाता है। भिन्न ज्ञात करें।"
+      "question": "A fraction becomes $\\frac{1}, {3}$ when $1$ is subtracted from the numerator and it becomes $\\frac{1}, {4}$ when $8$ is added to its denominator. Find the fraction.",
+      "prashna": "किसी भिन्न के अंश से $1$ घटाने पर $\\frac{1}, {3}$ हो जाता है तथा इसके हर में $8$ जोड़ने पर $\\frac{1}, {4}$ हो जाता है। भिन्न ज्ञात करें।"
     },
     {
       "id": "long_5",
@@ -284,16 +284,16 @@
       "type": "long_answer",
       "chapter": "8",
       "chapter_name": "Introduction to Trigonometry",
-      "question": "If $\\cos 3\theta = \\sin 2\theta$, then prove that $\theta = 18^\\circ$.",
-      "prashna": "यदि $\\cos 3\theta = \\sin 2\theta$ हो, तो साबित करें कि $\theta = 18^\\circ$."
+      "question": "If $\\cos 3\\theta = \\sin 2\\theta$, then prove that $\\theta = 18^\\circ$.",
+      "prashna": "यदि $\\cos 3\\theta = \\sin 2\\theta$ हो, तो साबित करें कि $\\theta = 18^\\circ$."
     },
     {
       "id": "long_8",
       "type": "long_answer",
       "chapter": "14",
       "chapter_name": "Statistics",
-      "question": "Find the mean for the following frequency distribution:\n| Class Interval | 0-8 | 8-16 | 16-24 | 24-32 | 32-40 | 40-48 |\n|---|---|---|---|---|---|---|\n| Frequency | 10 | 20 | 14 | 16 | 18 | 22 |",
-      "prashna": "निम्नलिखित बारम्बारता बंटन के लिए माध्य निकालें:\n| वर्ग-अन्तराल | 0-8 | 8-16 | 16-24 | 24-32 | 32-40 | 40-48 |\n|---|---|---|---|---|---|---|\n| बारम्बारता | 10 | 20 | 14 | 16 | 18 | 22 |"
+      "question": "Find the mean for the following frequency distribution:\\n| Class Interval | 0-8 | 8-16 | 16-24 | 24-32 | 32-40 | 40-48 |\\n|---|---|---|---|---|---|---|\\n| Frequency | 10 | 20 | 14 | 16 | 18 | 22 |",
+      "prashna": "निम्नलिखित बारम्बारता बंटन के लिए माध्य निकालें:\\n| वर्ग-अन्तराल | 0-8 | 8-16 | 16-24 | 24-32 | 32-40 | 40-48 |\\n|---|---|---|---|---|---|---|\\n| बारम्बारता | 10 | 20 | 14 | 16 | 18 | 22 |"
     },
     {
       "id": "long_9",
@@ -308,8 +308,8 @@
       "type": "long_answer",
       "chapter": "11",
       "chapter_name": "Constructions",
-      "question": "Construct a triangle with sides $4$ cm, $5$ cm and $6$ cm and then construct another triangle similar to it whose sides are $\\frac{2}{3}$ of the corresponding sides of the first triangle.",
-      "prashna": "$4$ सेमी०, $5$ सेमी० और $6$ सेमी० भुजाओं वाला एक त्रिभुज बनाएं तथा इसके समरूप एक दूसरे त्रिभुज की रचना करें जिसकी भुजाएं पहले त्रिभुज की संगत भुजाओं का $\\frac{2}{3}$ हो।"
+      "question": "Construct a triangle with sides $4$ cm, $5$ cm and $6$ cm and then construct another triangle similar to it whose sides are $\\frac{2}, {3}$ of the corresponding sides of the first triangle.",
+      "prashna": "$4$ सेमी०, $5$ सेमी० और $6$ सेमी० भुजाओं वाला एक त्रिभुज बनाएं तथा इसके समरूप एक दूसरे त्रिभुज की रचना करें जिसकी भुजाएं पहले त्रिभुज की संगत भुजाओं का $\\frac{2}, {3}$ हो।"
     }
   ],
   "2018": [
@@ -320,7 +320,7 @@
       "chapter_name": "Pair of Linear Equations in Two Variables",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "A train covered a certain distance at a uniform speed. If the train would have been $10\text{km/hr}$ faster, it would have taken 2 hours less than the scheduled time, but if the train were slower by $10\text{km/hr}$, it would have taken 3 hours more than scheduled time. Find the distance covered by the train.",
+      "question": "A train covered a certain distance at a uniform speed. If the train would have been $10\\text{km/hr}$ faster, it would have taken 2 hours less than the scheduled time, but if the train were slower by $10\\text{km/hr}$, it would have taken 3 hours more than scheduled time. Find the distance covered by the train.",
       "prashna": "एक ट्रेन एक नियत दूरी को एक समान गति से तय करती है। यदि ट्रेन की गति $10$ कि.मी./घण्टा अधिक होती तो यह दूरी नियत समय से $2$ घण्टा पहले पूरी हो जाती, परन्तु यदि ट्रेन की गति $10$ कि. मी./घण्टा कम होती तो यह दूरी नियत समय से $3$ घण्टा अधिक में पूरी होती। ट्रेन द्वारा तय की गयी दूरी की गणना करें।"
     },
     {
@@ -348,8 +348,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In the given figure: $DE \\parallel BC$ and $\\frac{BD}{DA} = \\frac{5}{3}$ then, find $\\frac{ar(\triangle ADE)}{ar(\\Delta ABFC)}$",
-      "prashna": "दिये गये चित्र में $DE \\parallel BC$ तथा $\\frac{BD}{DA} = \\frac{5}{3}$ तो $\\frac{ar(\triangle ADE)}{ar(\\Delta ABFC)}$ ज्ञात करें।"
+      "question": "In the given figure: $DE \\parallel BC$ and $\\frac{BD}{DA} = \\frac{5}{3}$ then, find $\\frac{ar(\\triangle ADE)}{ar(\\Delta ABFC)}$",
+      "prashna": "दिये गये चित्र में $DE \\parallel BC$ तथा $\\frac{BD}{DA} = \\frac{5}{3}$ तो $\\frac{ar(\\triangle ADE)}{ar(\\Delta ABFC)}$ ज्ञात करें।"
     },
     {
       "id": "long_2_2",
@@ -358,25 +358,25 @@
       "chapter_name": "Circles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The in-circle of a triangle ABC touches the sides BC, CA and AB at D, E and F respectively. Prove that: $AF + BD + CE = AE + CD + BF = \\frac{1}{2}(\text{Perimeter of } \triangle ABC)$",
-      "prashna": "$\triangle ABC$ का अन्तःवृत भुजाओं $BC, CA$ तथा $AB$ को क्रमशः $D, E$ तथा $F$ पर स्पर्श करता है। सिद्ध कीजिए कि - $AF + BD + CE = AE + CD + BF = \\frac{1}{2}(\triangle ABC \text{ का परिमाप})$"
+      "question": "The in-circle of a triangle ABC touches the sides BC, CA and AB at D, E and F respectively. Prove that: $AF + BD + CE = AE + CD + BF = \\frac{1}{2}(\\text{Perimeter of } \\triangle ABC)$",
+      "prashna": "$\\triangle ABC$ का अन्तःवृत भुजाओं $BC, CA$ तथा $AB$ को क्रमशः $D, E$ तथा $F$ पर स्पर्श करता है। सिद्ध कीजिए कि - $AF + BD + CE = AE + CD + BF = \\frac{1}{2}(\\triangle ABC \\text{ का परिमाप})$"
     },
     {
       "id": "long_3_1",
       "type": "long_answer",
       "chapter": "8",
       "chapter_name": "Introduction to Trigonometry",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Introduction to Trigonometry",
       "question": "Prove that -",
       "prashna": "सिद्ध करें -",
       "sub_questions": {
-        "i": "$\\sin A (1 + \tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
-        "ii": "$\frac{\\sin \theta - \\cos \theta + 1}, {\\sin \theta + \\cos \theta - 1} = \frac{1}, {\\sec \theta - \tan \theta}$"
+        "i": "$\\sin A (1 + \\tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
+        "ii": "$\\frac{\\sin \\theta - \\cos \\theta + 1}{\\sin \\theta + \\cos \\theta - 1} = \\frac{1}{\\sec \\theta - \\tan \\theta}$"
       },
       "anuprashna": {
-        "i": "$\\sin A (1 + \tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
-        "ii": "$\frac{\\sin \theta - \\cos \theta + 1}, {\\sin \theta + \\cos \theta - 1} = \frac{1}, {\\sec \theta - \tan \theta}$"
+        "i": "$\\sin A (1 + \\tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
+        "ii": "$\\frac{\\sin \\theta - \\cos \\theta + 1}{\\sin \\theta + \\cos \\theta - 1} = \\frac{1}{\\sec \\theta - \\tan \\theta}$"
       }
     },
     {
@@ -386,7 +386,7 @@
       "chapter_name": "Some Applications of Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "A person standing on the bank of a river, observes that the angle of elevation of the top of a tree, standing on opposite bank is $60^\\circ$. When he moves $40\text{m}$ away from the bank, he finds the angle of elevation to be $30^\\circ$. Find the Width of the river.",
+      "question": "A person standing on the bank of a river, observes that the angle of elevation of the top of a tree, standing on opposite bank is $60^\\circ$. When he moves $40\\text{m}$ away from the bank, he finds the angle of elevation to be $30^\\circ$. Find the Width of the river.",
       "prashna": "नदी के एक किनारे पर खड़े आदमी को दूसरे सिरे पर खड़े पेड़ का उन्नयन कोण $60^\\circ$ दिखता है। जब आदमी किनारे से $40$ मीटर दूर चलता है, तो उन्नयन कोण $30^\\circ$ हो जाता है। नदी की चौड़ाई ज्ञात करें।"
     },
     {
@@ -396,7 +396,7 @@
       "chapter_name": "Surface Areas and Volumes",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The canvass of a circus has height $11\text{dm}$ (decimetre) in cylindrical section and above it, there is a conical shape. The maximum height of canvass is $16\text{dm}$ and the diameter of canvass is $24\text{dm}$. Evaluate the total area of the canvass.",
+      "question": "The canvass of a circus has height $11\\text{dm}$ (decimetre) in cylindrical section and above it, there is a conical shape. The maximum height of canvass is $16\\text{dm}$ and the diameter of canvass is $24\\text{dm}$. Evaluate the total area of the canvass.",
       "prashna": "सरकस का एक तंबू $11$ डेसीमीटर की ऊँचाई तक तो बेलनाकार है और फिर इसके ऊपर शंकुवाकार है। यदि उसका व्यास $24$ डेसीमीटर है तथा शंकु के शीर्ष की ऊँचाई जमीन से $16$ डेसीमीटर है, तो उस कैनवास के कुल क्षेत्रफल की गणना करें।"
     },
     {
@@ -406,7 +406,7 @@
       "chapter_name": "Surface Areas and Volumes",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The radius and height of a cone are in the ratio $4:3$. The area of base is $154\text{ cm}^2$. Find the area of curved surface.",
+      "question": "The radius and height of a cone are in the ratio $4:3$. The area of base is $154\\text{ cm}^2$. Find the area of curved surface.",
       "prashna": "एक शंकु (कोन) की त्रिज्या व ऊँचाई का अनुपात $4:3$ है। वृत्ताकार आधार का क्षेत्रफल $154$ सेमी$^2$ है। वक्र क्षेत्र का क्षेत्रफल ज्ञात करें।"
     },
     {
@@ -416,7 +416,7 @@
       "chapter_name": "Pair of Linear Equations in Two Variables",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "A train covered a certain distance at a uniform speed. If the train would have been $10\text{km/hr}$ faster, it would have taken 2 hours less than the scheduled time, but if the train were slower by $10\text{km/hr}$, it would have taken 3 hours more than scheduled time. Find the distance covered by the train.",
+      "question": "A train covered a certain distance at a uniform speed. If the train would have been $10\\text{km/hr}$ faster, it would have taken 2 hours less than the scheduled time, but if the train were slower by $10\\text{km/hr}$, it would have taken 3 hours more than scheduled time. Find the distance covered by the train.",
       "prashna": "एक ट्रेन एक नियत दूरी को एक समान गति से तय करती है। यदि ट्रेन की गति 10 कि.मी./घण्टा अधिक होती तो यह दूरी नियत समय से 2 घंटा पहले पूरी हो जाती, परन्तु यदि ट्रेन की गति 10 कि.मी./घण्टा कम होती तो यह दूरी नियत समय से 3 घंटा अधिक में पूरी होती। ट्रेन द्वारा तय की गयी दूरी की गणना करें।"
     },
     {
@@ -444,8 +444,8 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "In the given figure: $DE \\parallel BC$ and $\\frac{BD}{DA} = \\frac{5}{3}$ then, find $\\frac{\text{ar}(\triangle DEF)}, {\text{ar}(\triangle BFC)}$.",
-      "prashna": "दिये गये चित्र में $DE \\parallel BC$ तथा $\\frac{BD}{DA} = \\frac{5}{3}$ तो $\\frac{\text{ar}(\triangle DEF)}, {\text{ar}(\triangle BFC)}$ ज्ञात करें।"
+      "question": "In the given figure: $DE \\parallel BC$ and $\\frac{BD}{DA} = \\frac{5}{3}$ then, find $\\frac{\\text{ar}(\\triangle DEF)}{\\text{ar}(\\triangle BFC)}$.",
+      "prashna": "दिये गये चित्र में $DE \\parallel BC$ तथा $\\frac{BD}{DA} = \\frac{5}{3}$ तो $\\frac{\\text{ar}(\\triangle DEF)}{\\text{ar}(\\triangle BFC)}$ ज्ञात करें।"
     },
     {
       "id": "long_2_2",
@@ -454,8 +454,8 @@
       "chapter_name": "Circles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The in-circle of a triangle ABC touches the sides BC, CA and AB at D, E and F respectively. Prove that: $AF + BD + CE = AE + CD + BF = \\frac{1}{2}(\text{Perimeter of } \triangle ABC)$.",
-      "prashna": "$\triangle ABC$ का अन्तः वृत्त भुजाओं BC, CA तथा AB को क्रमशः D, E तथा F पर स्पर्श करता है। सिद्ध कीजिए कि - $AF + BD + CE = AE + CD + BF = \\frac{1}{2}(\triangle ABC \text{ का परिमाप})$."
+      "question": "The in-circle of a triangle ABC touches the sides BC, CA and AB at D, E and F respectively. Prove that: $AF + BD + CE = AE + CD + BF = \\frac{1}{2}(\\text{Perimeter of } \\triangle ABC)$.",
+      "prashna": "$\\triangle ABC$ का अन्तः वृत्त भुजाओं BC, CA तथा AB को क्रमशः D, E तथा F पर स्पर्श करता है। सिद्ध कीजिए कि - $AF + BD + CE = AE + CD + BF = \\frac{1}{2}(\\triangle ABC \\text{ का परिमाप})$."
     },
     {
       "id": "long_3_1",
@@ -464,15 +464,15 @@
       "chapter_name": "Introduction to Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Prove that - (i) $\\sin A (1 + \tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$, (ii) $\\frac{\\sin\theta - \\cos\theta + 1}{\\sin\theta + \\cos\theta - 1} = \\frac{1}{\\sec\theta - \tan\theta}$.",
-      "prashna": "सिद्ध करें - (i) $\\sin A (1 + \tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$, (ii) $\\frac{\\sin\theta - \\cos\theta + 1}{\\sin\theta + \\cos\theta - 1} = \\frac{1}{\\sec\theta - \tan\theta}$.",
+      "question": "Prove that - (i) $\\sin A (1 + \\tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$, (ii) $\\frac{\\sin\\theta - \\cos\\theta + 1}{\\sin\\theta + \\cos\\theta - 1} = \\frac{1}{\\sec\\theta - \\tan\\theta}$.",
+      "prashna": "सिद्ध करें - (i) $\\sin A (1 + \\tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$, (ii) $\\frac{\\sin\\theta - \\cos\\theta + 1}{\\sin\\theta + \\cos\\theta - 1} = \\frac{1}{\\sec\\theta - \\tan\\theta}$.",
       "sub_questions": {
-        "A": "$\\sin A (1 + \tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
-        "B": "$\frac{\\sin\theta - \\cos\theta + 1}, {\\sin\theta + \\cos\theta - 1} = \frac{1}, {\\sec\theta - \tan\theta}$"
+        "A": "$\\sin A (1 + \\tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
+        "B": "$\\frac{\\sin\\theta - \\cos\\theta + 1}{\\sin\\theta + \\cos\\theta - 1} = \\frac{1}{\\sec\\theta - \\tan\\theta}$"
       },
       "anuprashna": {
-        "A": "$\\sin A (1 + \tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
-        "B": "$\frac{\\sin\theta - \\cos\theta + 1}, {\\sin\theta + \\cos\theta - 1} = \frac{1}, {\\sec\theta - \tan\theta}$"
+        "A": "$\\sin A (1 + \\tan A) + \\cos A (1 + \\cot A) = \\sec A + \\csc A$",
+        "B": "$\\frac{\\sin\\theta - \\cos\\theta + 1}{\\sin\\theta + \\cos\\theta - 1} = \\frac{1}{\\sec\\theta - \\tan\\theta}$"
       }
     },
     {
@@ -492,7 +492,7 @@
       "chapter_name": "Surface Areas and Volumes",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The canvass of a circus has height $11 \text{ dm (decimetre)}$ in cylindrical section and above it, there is a conical shape. The maximum height of canvass is $16 \text{ decimetre}$ and the diameter of canvass is $24 \text{ decimetre}$. Evaluate the total area of the canvass.",
+      "question": "The canvass of a circus has height $11 \\text{ dm (decimetre)}$ in cylindrical section and above it, there is a conical shape. The maximum height of canvass is $16 \\text{ decimetre}$ and the diameter of canvass is $24 \\text{ decimetre}$. Evaluate the total area of the canvass.",
       "prashna": "सरकस का एक तंबू 11 डेसीमीटर की ऊँचाई तक तो बेलनाकार है और फिर इसके ऊपर शंकुकार है। यदि उसका व्यास 24 डेसीमीटर है तथा शंकु के शीर्ष की ऊँचाई जमीन से 16 डेसीमीटर है, तो उस कैनवास के कुल क्षेत्रफल की गणना करें।"
     },
     {
@@ -502,7 +502,7 @@
       "chapter_name": "Surface Areas and Volumes",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The radius and height of a cone are in the ratio 4:3. The area of base is $154 \text{ cm}^2$. Find the area of curved surface.",
+      "question": "The radius and height of a cone are in the ratio 4:3. The area of base is $154 \\text{ cm}^2$. Find the area of curved surface.",
       "prashna": "एक शंकु (कोन) की त्रिज्या व ऊँचाई का अनुपात 4:3 है। वृत्ताकार आधार का क्षेत्रफल 154 सेमी$^2$ है। वक्र क्षेत्र का क्षेत्रफल ज्ञात करें।"
     }
   ],
@@ -554,8 +554,8 @@
       "chapter_name": "Introduction to Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Prove that - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \tan^2 A + \\cot^2 A$",
-      "prashna": "सिद्ध करें कि - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \tan^2 A + \\cot^2 A$"
+      "question": "Prove that - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \\tan^2 A + \\cot^2 A$",
+      "prashna": "सिद्ध करें कि - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \\tan^2 A + \\cot^2 A$"
     },
     {
       "id": "long_6",
@@ -634,8 +634,8 @@
       "chapter_name": "Introduction to Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Prove that - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \tan^2 A + \\cot^2 A$",
-      "prashna": "सिद्ध करें कि - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \tan^2 A + \\cot^2 A$"
+      "question": "Prove that - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \\tan^2 A + \\cot^2 A$",
+      "prashna": "सिद्ध करें कि - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \\tan^2 A + \\cot^2 A$"
     },
     {
       "id": "long_6",
@@ -717,8 +717,8 @@
       "chapter_name": "Introduction to Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Prove that $\\frac{\tan A}{1 - \\cot A} + \\frac{\\cot A}{1 - \tan A} = (1 + \tan A + \\cot A)$.",
-      "prashna": "सिद्ध करें कि $\\frac{\tan A}{1 - \\cot A} + \\frac{\\cot A}{1 - \tan A} = (1 + \tan A + \\cot A)$।"
+      "question": "Prove that $\\frac{\\tan A}, {1 - \\cot A} + \\frac{\\cot A}, {1 - \\tan A} = (1 + \\tan A + \\cot A)$.",
+      "prashna": "सिद्ध करें कि $\\frac{\\tan A}, {1 - \\cot A} + \\frac{\\cot A}, {1 - \\tan A} = (1 + \\tan A + \\cot A)$।"
     },
     {
       "id": "long_33",
@@ -767,8 +767,8 @@
       "chapter_name": "Some Applications of Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "When viewed from the top of a multi-storied building, the angles of depressions of the top and bottom of an $8 \text{ m}$ high building are $30^{\\circ}$ and $45^{\\circ}$ respectively. Find the height of the multi-storied building and the distance between the two buildings.",
-      "prashna": "एक बहुमंजिला भवन के शिखर से देखने पर एक $8 \text{ m}$ ऊँचे भवन के शिखर और तल के अवनमन कोण क्रमशः $30^{\\circ}$ और $45^{\\circ}$ हैं। बहुमंजिला भवन की ऊँचाई और दोनों भवनों के बीच की दूरी ज्ञात करें।"
+      "question": "When viewed from the top of a multi-storied building, the angles of depressions of the top and bottom of an $8 \\text{ m}$ high building are $30^{\\circ}$ and $45^{\\circ}$ respectively. Find the height of the multi-storied building and the distance between the two buildings.",
+      "prashna": "एक बहुमंजिला भवन के शिखर से देखने पर एक $8 \\text{ m}$ ऊँचे भवन के शिखर और तल के अवनमन कोण क्रमशः $30^{\\circ}$ और $45^{\\circ}$ हैं। बहुमंजिला भवन की ऊँचाई और दोनों भवनों के बीच की दूरी ज्ञात करें।"
     },
     {
       "id": "long_3",
@@ -797,8 +797,8 @@
       "chapter_name": "Introduction to Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Prove that $(\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\tan A + \\cot A}$",
-      "prashna": "सिद्ध करें कि $(\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\tan A + \\cot A}$"
+      "question": "Prove that $(\\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\\tan A + \\cot A}$",
+      "prashna": "सिद्ध करें कि $(\\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\\tan A + \\cot A}$"
     },
     {
       "id": "long_6",
@@ -807,8 +807,8 @@
       "chapter_name": "Constructions",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Draw a triangle $ABC$ in which $AB = 5\text{cm}, BC = 6\text{cm}$ and $\\angle ABC = 60^{\\circ}$. Then construct a triangle whose sides are $\\frac{3}{4}$ times the corresponding sides of $\triangle ABC$.",
-      "prashna": "एक त्रिभुज $ABC$ की रचना करें जिसमें $AB = 5\text{cm}, BC = 6\text{cm}$ तथा $\\angle ABC = 60^{\\circ}$ है। फिर, एक त्रिभुज की रचना करें जिसकी भुजाएँ $\triangle ABC$ की संगत भुजाओं की $\\frac{3}{4}$ गुनी हों।"
+      "question": "Draw a triangle $ABC$ in which $AB = 5\\text{cm}, BC = 6\\text{cm}$ and $\\angle ABC = 60^{\\circ}$. Then construct a triangle whose sides are $\\frac{3}{4}$ times the corresponding sides of $\\triangle ABC$.",
+      "prashna": "एक त्रिभुज $ABC$ की रचना करें जिसमें $AB = 5\\text{cm}, BC = 6\\text{cm}$ तथा $\\angle ABC = 60^{\\circ}$ है। फिर, एक त्रिभुज की रचना करें जिसकी भुजाएँ $\\triangle ABC$ की संगत भुजाओं की $\\frac{3}{4}$ गुनी हों।"
     },
     {
       "id": "long_7",
@@ -817,8 +817,8 @@
       "chapter_name": "Pair of Linear Equations in Two Variables",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "A motor boat covers $30 \text{ km}$ upstream and $28 \text{ km}$ downstream in $7$ hours. Also, it covers $21 \text{ km}$ upstream and come back in $5$ hours. Find the speed of the motor boat in still water and that of the stream.",
-      "prashna": "एक मोटर बोट को धारा के प्रतिकूल $30 \text{ km}$ और धारा के अनुकूल $28 \text{ km}$ जाने में $7$ घंटे का समय लगता है। वह धारा के प्रतिकूल $21 \text{ km}$ जाकर $5$ घंटे में वापस आ सकती है। शांत जल में मोटर बोट की चाल और धारा की चाल ज्ञात करें।"
+      "question": "A motor boat covers $30 \\text{ km}$ upstream and $28 \\text{ km}$ downstream in $7$ hours. Also, it covers $21 \\text{ km}$ upstream and come back in $5$ hours. Find the speed of the motor boat in still water and that of the stream.",
+      "prashna": "एक मोटर बोट को धारा के प्रतिकूल $30 \\text{ km}$ और धारा के अनुकूल $28 \\text{ km}$ जाने में $7$ घंटे का समय लगता है। वह धारा के प्रतिकूल $21 \\text{ km}$ जाकर $5$ घंटे में वापस आ सकती है। शांत जल में मोटर बोट की चाल और धारा की चाल ज्ञात करें।"
     },
     {
       "id": "long_8",
@@ -827,8 +827,8 @@
       "chapter_name": "Circles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "A triangle $ABC$ is drawn to circumscribe a circle of radius $4 \text{ cm}$ such that the segments $BD$ and $DC$ into which $BC$ is divided by the point of contact $D$ are of lengths $6 \text{ cm}$ and $8 \text{ cm}$ respectively. Find the lengths of the sides $AB$ and $AC$.",
-      "prashna": "एक त्रिभुज $ABC$ के अंत:वृत्त की त्रिज्या $4 \text{ cm}$ है तथा उन दो रेखाखंडों $BD$ तथा $DC$ की लंबाईयाँ, जिनमें भुजा $BC$ स्पर्शबिन्दु $D$ द्वारा विभाजित होती है, $6 \text{ cm}$ तथा $8 \text{ cm}$ हैं। भुजाओं $AB$ तथा $AC$ की लंबाईयाँ ज्ञात करें।"
+      "question": "A triangle $ABC$ is drawn to circumscribe a circle of radius $4 \\text{ cm}$ such that the segments $BD$ and $DC$ into which $BC$ is divided by the point of contact $D$ are of lengths $6 \\text{ cm}$ and $8 \\text{ cm}$ respectively. Find the lengths of the sides $AB$ and $AC$.",
+      "prashna": "एक त्रिभुज $ABC$ के अंत:वृत्त की त्रिज्या $4 \\text{ cm}$ है तथा उन दो रेखाखंडों $BD$ तथा $DC$ की लंबाईयाँ, जिनमें भुजा $BC$ स्पर्शबिन्दु $D$ द्वारा विभाजित होती है, $6 \\text{ cm}$ तथा $8 \\text{ cm}$ हैं। भुजाओं $AB$ तथा $AC$ की लंबाईयाँ ज्ञात करें।"
     }
   ],
   "2021": [
@@ -979,8 +979,8 @@
       "chapter_name": "Introduction to Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Prove that $\\frac{1 + \\sec \theta}{\\sec \theta} = \\frac{\\sin^2 \theta}{1 - \\cos \theta}$.",
-      "prashna": "सिद्ध करें कि $\\frac{1 + \\sec \theta}{\\sec \theta} = \\frac{\\sin^2 \theta}{1 - \\cos \theta}$."
+      "question": "Prove that $\\frac{1 + \\sec \\theta}{\\sec \\theta} = \\frac{\\sin^2 \\theta}{1 - \\cos \\theta}$.",
+      "prashna": "सिद्ध करें कि $\\frac{1 + \\sec \\theta}{\\sec \\theta} = \\frac{\\sin^2 \\theta}{1 - \\cos \\theta}$."
     },
     {
       "id": "long_8",
@@ -1021,8 +1021,8 @@
       "chapter_name": "Introduction to Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Prove that $\\frac{\\sin \theta - \\cos \theta + 1}{\\sin \theta + \\cos \theta - 1} = \\frac{1}{\\sec \theta - \tan \theta}$.",
-      "prashna": "सिद्ध करें कि $\\frac{\\sin \theta - \\cos \theta + 1}{\\sin \theta + \\cos \theta - 1} = \\frac{1}{\\sec \theta - \tan \theta}$।"
+      "question": "Prove that $\\frac{\\sin \\theta - \\cos \\theta + 1}{\\sin \\theta + \\cos \\theta - 1} = \\frac{1}{\\sec \\theta - \\tan \\theta}$.",
+      "prashna": "सिद्ध करें कि $\\frac{\\sin \\theta - \\cos \\theta + 1}{\\sin \\theta + \\cos \\theta - 1} = \\frac{1}{\\sec \\theta - \\tan \\theta}$।"
     },
     {
       "id": "long_4",
@@ -1091,7 +1091,7 @@
       "chapter_name": "Triangles",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The perpendicular of a right angled triangle is $7 \text{ cm}$ less than its base and its hypotenuse is $13 \text{ cm}$. Find the base of the triangle.",
+      "question": "The perpendicular of a right angled triangle is $7 \\text{ cm}$ less than its base and its hypotenuse is $13 \\text{ cm}$. Find the base of the triangle.",
       "prashna": "एक समकोण त्रिभुज का लम्ब उसके आधार से $7$ सेमी कम है तथा कर्ण $13$ सेमी है। त्रिभुज का आधार ज्ञात करें।"
     },
     {
@@ -1111,7 +1111,7 @@
       "chapter_name": "Constructions",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Construct a triangle $ABC$ in which $BC = 6 \text{ cm}, AB = 5 \text{ cm}$ and $\\angle ABC = 60^\\circ$; then construct a similar triangle whose sides are $\\frac{3}{4}$ times the corresponding sides of $\\Delta ABC$.",
+      "question": "Construct a triangle $ABC$ in which $BC = 6 \\text{ cm}, AB = 5 \\text{ cm}$ and $\\angle ABC = 60^\\circ$; then construct a similar triangle whose sides are $\\frac{3}{4}$ times the corresponding sides of $\\Delta ABC$.",
       "prashna": "एक त्रिभुज $ABC$ की रचना करें जिसकी भुजा $BC = 6$ सेमी, $AB = 5$ सेमी एवं $\\angle ABC = 60^\\circ$, फिर एक समरूप त्रिभुज की रचना करें जिसकी भुजाएँ $\\Delta ABC$ की संगत भुजाओं की $\\frac{3}{4}$ है।"
     },
     {
@@ -1121,8 +1121,8 @@
       "chapter_name": "Introduction to Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Prove that $(\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\tan A + \\cot A}$.",
-      "prashna": "सिद्ध करें कि $(\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\tan A + \\cot A}$।"
+      "question": "Prove that $(\\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\\tan A + \\cot A}$.",
+      "prashna": "सिद्ध करें कि $(\\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\\tan A + \\cot A}$।"
     },
     {
       "id": "long_6",
@@ -1131,7 +1131,7 @@
       "chapter_name": "Some Applications of Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Two ships are approaching a lighthouse from opposite directions. The angles of depression of the two ships from the top of lighthouse are $60^\\circ$ and $45^\\circ$. If the distance between two ships is $100 \text{ m}$, find the height of the lighthouse.",
+      "question": "Two ships are approaching a lighthouse from opposite directions. The angles of depression of the two ships from the top of lighthouse are $60^\\circ$ and $45^\\circ$. If the distance between two ships is $100 \\text{ m}$, find the height of the lighthouse.",
       "prashna": "दो जहाज विपरीत दिशा से एक लाईटहाउस की तरफ बढ़ रही हैं। दोनों जहाजों का अवनमन कोण लाईटहाउस के शीर्ष से $60^\\circ$ एवं $45^\\circ$ हैं। यदि दोनों जहाजों के बीच की दूरी $100$ मीटर है तो लाईटहाउस की ऊँचाई ज्ञात करें।"
     },
     {
@@ -1141,7 +1141,7 @@
       "chapter_name": "Surface Areas and Volumes",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "A solid cube of edge $22 \text{ cm}$ is melted to form a circular cylinder of length $7 \text{ cm}$. Find the radius of cylinder.",
+      "question": "A solid cube of edge $22 \\text{ cm}$ is melted to form a circular cylinder of length $7 \\text{ cm}$. Find the radius of cylinder.",
       "prashna": "$22$ सेमी किनारे वाले एक ठोस घन को पिघलाकर एक $7$ सेमी लम्बा वृत्ताकार बेलन बनाया जाता है। बेलन की त्रिज्या ज्ञात करें।"
     },
     {
@@ -1173,8 +1173,8 @@
       "chapter_name": "Quadratic Equations",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Divide 50 into two parts so that the sum of their reciprocals is $\\frac{1}{12}$.",
-      "prashna": "50 को दो भागों में इस प्रकार बाँटें कि उनके व्युत्क्रमों का योग $\\frac{1}{12}$ हो।"
+      "question": "Divide 50 into two parts so that the sum of their reciprocals is $\\frac{1}, {12}$.",
+      "prashna": "50 को दो भागों में इस प्रकार बाँटें कि उनके व्युत्क्रमों का योग $\\frac{1}, {12}$ हो।"
     },
     {
       "id": "long_3",
@@ -1183,8 +1183,8 @@
       "chapter_name": "Statistics",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Find the mean of the following distribution : \n Class-interval: 5-15, 15-25, 25-35, 35-45, 45-55, 55-65 \n Frequency: 6, 11, 21, 23, 14, 5",
-      "prashna": "निम्नलिखित बंटन का माध्य ज्ञात करें : \n वर्ग-अंतराल: 5-15, 15-25, 25-35, 35-45, 45-55, 55-65 \n बारंबारता: 6, 11, 21, 23, 14, 5"
+      "question": "Find the mean of the following distribution : \\n Class-interval: 5-15, 15-25, 25-35, 35-45, 45-55, 55-65 \\n Frequency: 6, 11, 21, 23, 14, 5",
+      "prashna": "निम्नलिखित बंटन का माध्य ज्ञात करें : \\n वर्ग-अंतराल: 5-15, 15-25, 25-35, 35-45, 45-55, 55-65 \\n बारंबारता: 6, 11, 21, 23, 14, 5"
     },
     {
       "id": "long_4",
@@ -1193,8 +1193,8 @@
       "chapter_name": "Some Applications of Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Two poles of equal heights are standing opposite to each other on either sides of the road which is $80\text{ m}$ wide. From a point $P$ between them on the road the angle of elevation of the top of one pole is $60^\\circ$ and the angle of depression of the point $P$ from the top of another pole is $30^\\circ$. Find the height of each pole and distances of the point $P$ from the poles.",
-      "prashna": "समान ऊँचाई के दो खंभे $80\text{ मी}$ चौड़ी सड़क के दोनों ओर एक दूसरे के सम्मुख हैं। इन दोनों खंभों के बीच सड़क के किसी बिन्दु $P$ पर एक खंभे के शीर्ष का उन्नयन कोण $60^\\circ$ है तथा दूसरे खंभे के शीर्ष से बिन्दु $P$ का अवनमन कोण $30^\\circ$ है। खंभों की ऊँचाइयाँ तथा बिन्दु $P$ की खंभों से दूरियाँ ज्ञात करें।"
+      "question": "Two poles of equal heights are standing opposite to each other on either sides of the road which is $80\\text{ m}$ wide. From a point $P$ between them on the road the angle of elevation of the top of one pole is $60^\\circ$ and the angle of depression of the point $P$ from the top of another pole is $30^\\circ$. Find the height of each pole and distances of the point $P$ from the poles.",
+      "prashna": "समान ऊँचाई के दो खंभे $80\\text{ मी}$ चौड़ी सड़क के दोनों ओर एक दूसरे के सम्मुख हैं। इन दोनों खंभों के बीच सड़क के किसी बिन्दु $P$ पर एक खंभे के शीर्ष का उन्नयन कोण $60^\\circ$ है तथा दूसरे खंभे के शीर्ष से बिन्दु $P$ का अवनमन कोण $30^\\circ$ है। खंभों की ऊँचाइयाँ तथा बिन्दु $P$ की खंभों से दूरियाँ ज्ञात करें।"
     },
     {
       "id": "long_5",
@@ -1203,8 +1203,8 @@
       "chapter_name": "Constructions",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Draw a right angled triangle $ABC$ in which $AB = 6\text{ cm}, BC = 8\text{ cm}$ and $\\angle B = 90^\\circ$, $D$ is the foot of perpendicular $BD$ from $B$ on $AC$. Draw circumcircle of $\\Delta BCD$ and draw a tangent from $A$ on this circle.",
-      "prashna": "एक समकोण त्रिभुज $ABC$ खींचें जिसमें $AB = 6\text{ सेमी}, BC = 8\text{ सेमी}$ तथा $\\angle B = 90^\\circ$, $B$ से $AC$ पर लंब $BD$ का पाद $D$ है। $\\Delta BCD$ का परिवृत्त खींचें और $A$ से इस वृत्त पर एक स्पर्शी खींचें।"
+      "question": "Draw a right angled triangle $ABC$ in which $AB = 6\\text{ cm}, BC = 8\\text{ cm}$ and $\\angle B = 90^\\circ$, $D$ is the foot of perpendicular $BD$ from $B$ on $AC$. Draw circumcircle of $\\Delta BCD$ and draw a tangent from $A$ on this circle.",
+      "prashna": "एक समकोण त्रिभुज $ABC$ खींचें जिसमें $AB = 6\\text{ सेमी}, BC = 8\\text{ सेमी}$ तथा $\\angle B = 90^\\circ$, $B$ से $AC$ पर लंब $BD$ का पाद $D$ है। $\\Delta BCD$ का परिवृत्त खींचें और $A$ से इस वृत्त पर एक स्पर्शी खींचें।"
     },
     {
       "id": "long_6",
@@ -1213,8 +1213,8 @@
       "chapter_name": "Surface Areas and Volumes",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "A well of diameter $3\text{ m}$ is dug $14\text{ m}$ deep. The soil taken out of it has been spread evenly all around it in the shape of a circular ring of width $4\text{ m}$ to form an embankment. Find the height of the embankment.",
-      "prashna": "व्यास $3\text{ मी}$ का एक कुआँ $14\text{ मी}$ की गहराई तक खोदा जाता है। इससे निकली हुई मिट्टी को कुएँ के चारों ओर $4\text{ मी}$ चौड़ी एक वृत्ताकार वलय बनाते हुए समान रूप से फैलाकर एक प्रकार का बाँध बनाया जाता है। इस बाँध की ऊँचाई ज्ञात करें।"
+      "question": "A well of diameter $3\\text{ m}$ is dug $14\\text{ m}$ deep. The soil taken out of it has been spread evenly all around it in the shape of a circular ring of width $4\\text{ m}$ to form an embankment. Find the height of the embankment.",
+      "prashna": "व्यास $3\\text{ मी}$ का एक कुआँ $14\\text{ मी}$ की गहराई तक खोदा जाता है। इससे निकली हुई मिट्टी को कुएँ के चारों ओर $4\\text{ मी}$ चौड़ी एक वृत्ताकार वलय बनाते हुए समान रूप से फैलाकर एक प्रकार का बाँध बनाया जाता है। इस बाँध की ऊँचाई ज्ञात करें।"
     },
     {
       "id": "long_7",
@@ -1223,8 +1223,8 @@
       "chapter_name": "Introduction to Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Prove that $\tan 7^\\circ \\cdot \tan 23^\\circ \\cdot \tan 60^\\circ \\cdot \tan 67^\\circ \\cdot \tan 83^\\circ = \\sqrt{3}$.",
-      "prashna": "सिद्ध करें कि $\tan 7^\\circ \\cdot \tan 23^\\circ \\cdot \tan 60^\\circ \\cdot \tan 67^\\circ \\cdot \tan 83^\\circ = \\sqrt{3}$।"
+      "question": "Prove that $\\tan 7^\\circ \\cdot \\tan 23^\\circ \\cdot \\tan 60^\\circ \\cdot \\tan 67^\\circ \\cdot \\tan 83^\\circ = \\sqrt{3}$.",
+      "prashna": "सिद्ध करें कि $\\tan 7^\\circ \\cdot \\tan 23^\\circ \\cdot \\tan 60^\\circ \\cdot \\tan 67^\\circ \\cdot \\tan 83^\\circ = \\sqrt{3}$।"
     },
     {
       "id": "long_8",
@@ -1275,8 +1275,8 @@
       "chapter_name": "Introduction to Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Prove that $\\frac{\\sec^3 \theta}{\\sec^2 \theta - 1} + \\frac{\text{cosec}^3 \theta}, {\text{cosec}^2 \theta - 1} = \\sec \theta \text{cosec } \theta (\\sec \theta + \text{cosec } \theta)$.",
-      "prashna": "सिद्ध करें कि $\\frac{\\sec^3 \theta}{\\sec^2 \theta - 1} + \\frac{\text{cosec}^3 \theta}, {\text{cosec}^2 \theta - 1} = \\sec \theta \text{cosec } \theta (\\sec \theta + \text{cosec } \theta)$।"
+      "question": "Prove that $\\frac{\\sec^3 \\theta}{\\sec^2 \\theta - 1} + \\frac{\\text{cosec}^3 \\theta}{\\text{cosec}^2 \\theta - 1} = \\sec \\theta \\text{cosec } \\theta (\\sec \\theta + \\text{cosec } \\theta)$.",
+      "prashna": "सिद्ध करें कि $\\frac{\\sec^3 \\theta}{\\sec^2 \\theta - 1} + \\frac{\\text{cosec}^3 \\theta}{\\text{cosec}^2 \\theta - 1} = \\sec \\theta \\text{cosec } \\theta (\\sec \\theta + \\text{cosec } \\theta)$।"
     },
     {
       "id": "long_8",
@@ -1295,8 +1295,8 @@
       "chapter_name": "Introduction to Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Prove that $\\left(\\frac{\\sin A}{1 + \\cos A} + \\frac{1 + \\cos A}{\\sin A}\right)\\left(\\frac{\\sin A}{1 - \\cos A} - \\frac{1 - \\cos A}{\\sin A}\right) = 4 \\csc A \\cot A$.",
-      "prashna": "सिद्ध करें कि $\\left(\\frac{\\sin A}{1 + \\cos A} + \\frac{1 + \\cos A}{\\sin A}\right)\\left(\\frac{\\sin A}{1 - \\cos A} - \\frac{1 - \\cos A}{\\sin A}\right) = 4 \\csc A \\cot A$."
+      "question": "Prove that $\\left(\\frac{\\sin A}{1 + \\cos A} + \\frac{1 + \\cos A}{\\sin A}\\right)\\left(\\frac{\\sin A}{1 - \\cos A} - \\frac{1 - \\cos A}{\\sin A}\\right) = 4 \\csc A \\cot A$.",
+      "prashna": "सिद्ध करें कि $\\left(\\frac{\\sin A}{1 + \\cos A} + \\frac{1 + \\cos A}{\\sin A}\\right)\\left(\\frac{\\sin A}{1 - \\cos A} - \\frac{1 - \\cos A}{\\sin A}\\right) = 4 \\csc A \\cot A$."
     },
     {
       "id": "long_2",
@@ -1365,7 +1365,7 @@
       "type": "long_answer",
       "chapter": "4",
       "chapter_name": "Quadratic Equations",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Quadratic Equations",
       "question": "A two digit number is four times of the sum of its digits and twice the product of its digits. Find the number.",
       "prashna": "दो अंकों की एक संख्या अपने अंकों के जोड़ की चार गुनी है एवं अपने अंकों के गुणनफल की दुगुनी है तो संख्या ज्ञात करें।"
@@ -1387,8 +1387,8 @@
       "chapter_name": "Introduction to Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Prove that $\\frac{(\\sec \theta - \tan \theta)}{(\\sec \theta + \tan \theta)} = 1 + 2 \tan^2 \theta - 2 \\sec \theta \\cdot \tan \theta$.",
-      "prashna": "सिद्ध करें कि $\\frac{(\\sec \theta - \tan \theta)}{(\\sec \theta + \tan \theta)} = 1 + 2 \tan^2 \theta - 2 \\sec \theta \\cdot \tan \theta$।"
+      "question": "Prove that $\\frac{(\\sec \\theta - \\tan \\theta)}{(\\sec \\theta + \\tan \\theta)} = 1 + 2 \\tan^2 \\theta - 2 \\sec \\theta \\cdot \\tan \\theta$.",
+      "prashna": "सिद्ध करें कि $\\frac{(\\sec \\theta - \\tan \\theta)}{(\\sec \\theta + \\tan \\theta)} = 1 + 2 \\tan^2 \\theta - 2 \\sec \\theta \\cdot \\tan \\theta$।"
     },
     {
       "id": "long_6",
@@ -1621,8 +1621,8 @@
       "chapter_name": "Introduction to Trigonometry",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Prove that \\left( \\frac{1 - \tan \theta}{1 - \\cot \theta} \right)^2 = \\frac{1 + \tan^2 \theta}{1 + \\cot^2 \theta} = \tan^2 \theta.",
-      "prashna": "सिद्ध करें कि \\left( \\frac{1 - \tan \theta}{1 - \\cot \theta} \right)^2 = \\frac{1 + \tan^2 \theta}{1 + \\cot^2 \theta} = \tan^2 \theta."
+      "question": "Prove that \\left( \frac{1 - \tan \theta}, {1 - \\cot \theta} \right)^2 = \frac{1 + \tan^2 \theta}, {1 + \\cot^2 \theta} = \tan^2 \theta.",
+      "prashna": "सिद्ध करें कि \\left( \frac{1 - \tan \theta}, {1 - \\cot \theta} \right)^2 = \frac{1 + \tan^2 \theta}, {1 + \\cot^2 \theta} = \tan^2 \theta."
     }
   ]
 }

@@ -25,6 +25,17 @@
   ],
   "2012": [
     {
+      "id": "long_2_1",
+      "type": "long_answer",
+      "section": "Civics",
+      "chapter": "6",
+      "chapter_name": "Political Parties",
+      "confidence": 0.57,
+      "raw_choice": "Civics - 6. Political Parties (राजनीतिक दल)",
+      "question": "How do political parties share power?",
+      "prashna": "राजनीतिक दल किस तरह सत्ता में साझेदारी करते हैं?"
+    },
+    {
       "id": "short_18",
       "type": "short_answer",
       "section": "Civics",
@@ -177,6 +188,17 @@
       "raw_choice": "Civics - 6. Political Parties (राजनीतिक दल)",
       "question": "What is secret ballot ?",
       "prashna": "गुप्त मतदान पत्र क्या है ?"
+    },
+    {
+      "id": "long_3_1",
+      "type": "long_answer",
+      "section": "Civics",
+      "chapter": "6",
+      "chapter_name": "Political Parties",
+      "confidence": 0.59,
+      "raw_choice": "Civics - 6. Political Parties (राजनीतिक दल)",
+      "question": "How do familycracy and casteism affect the democracy in Bihar ?",
+      "prashna": "परिवारवाद और जातिवाद बिहार में किस तरह लोकतंत्र को प्रभावित करते हैं ?"
     },
     {
       "id": "long_3_2",
@@ -1103,7 +1125,7 @@
       "confidence": 0.95,
       "raw_choice": "",
       "question": "In which country was the foundation of political parties laid for the first time?",
-      "prashna": "राजनीतिक दलों की नींव सर्वप्रथम किस देश में पड़ा ?",
+      "prashna": "राजनीतिक दलों की नींव सर्वप्रथम किस देश में पड़ी ?",
       "options": {
         "A": "Britain",
         "B": "India",
@@ -1280,73 +1302,64 @@
       }
     },
     {
-      "id": "obj_72",
+      "id": "obj_75",
       "type": "objective",
       "section": "Civics",
       "chapter": "6",
       "chapter_name": "Political Parties",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Who allots election symbols to political parties?",
-      "prashna": "राजनीतिक दलों को चुनाव चिह्न कौन आवंटित करता है?",
+      "confidence": 0.98,
+      "raw_choice": "Civics - 6. Political Parties (राजनीतिक दल)",
+      "question": "Shiromani Akali Dal is the political Party of which state ?",
+      "prashna": "शिरोमणि अकाली दल किस राज्य का राजनीतिक दल है ?",
       "options": {
-        "A": "Government of India",
-        "B": "Constitution of India",
-        "C": "Election Commission",
-        "D": "President"
-      },
-      "vikalpa": {
-        "A": "भारत सरकार",
-        "B": "भारतीय संविधान",
-        "C": "चुनाव आयोग",
-        "D": "राष्ट्रपति"
-      }
-    },
-    {
-      "id": "obj_74",
-      "type": "objective",
-      "section": "Civics",
-      "chapter": "6",
-      "chapter_name": "Political Parties",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Who formed Lok Janshakti Party?",
-      "prashna": "लोक जनशक्ति पार्टी का गठन किसने किया?",
-      "options": {
-        "A": "Ram Vilas Paswan",
-        "B": "Mulayam Singh",
-        "C": "Kanshi Ram",
-        "D": "Sharad Yadav"
-      },
-      "vikalpa": {
-        "A": "राम विलास पासवान",
-        "B": "मुलायम सिंह",
-        "C": "कांशीराम",
-        "D": "शरद यादव"
-      }
-    },
-    {
-      "id": "obj_80",
-      "type": "objective",
-      "section": "Civics",
-      "chapter": "6",
-      "chapter_name": "Political Parties",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Biju Janata Dal belongs to which state?",
-      "prashna": "बिजू जनता दल किस राज्य से संबंधित है?",
-      "options": {
-        "A": "Bihar",
+        "A": "Haryana",
         "B": "Jharkhand",
-        "C": "Odisha",
-        "D": "Chattisgarh"
+        "C": "Punjab",
+        "D": "Himachal Pradesh"
       },
       "vikalpa": {
-        "A": "बिहार",
-        "B": "झारखण्ड",
-        "C": "ओडिशा",
-        "D": "छत्तीसगढ़"
-      }
+        "A": "हरियाणा",
+        "B": "झारखंड",
+        "C": "पंजाब",
+        "D": "हिमाचल प्रदेश"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_78",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "6",
+      "chapter_name": "Political Parties",
+      "confidence": 0.81,
+      "raw_choice": "Civics - 6. Political Parties (राजनीतिक दल)",
+      "question": "Which Lok Sabha elections were held in 2024 ?",
+      "prashna": "2024 में कौन-सी लोकसभा का चुनाव हुआ था ?",
+      "options": {
+        "A": "14th",
+        "B": "15th",
+        "C": "18th",
+        "D": "20th"
+      },
+      "vikalpa": {
+        "A": "14 वीं",
+        "B": "15 वीं",
+        "C": "18 वीं",
+        "D": "20 वीं"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "long_4",
+      "type": "long_answer",
+      "section": "Civics",
+      "chapter": "6",
+      "chapter_name": "Political Parties",
+      "confidence": 0.98,
+      "raw_choice": "Civics - 6. Political Parties (राजनीतिक दल)",
+      "question": "Give important suggestions to make political parties effective.",
+      "prashna": "राजनीतिक दलों को प्रभावशाली बनाने के लिए महत्वपूर्ण सुझाव दीजिए।",
+      "instructions": "Question Nos. 13 and 14 are Long Answer Type. Answer any one of them. Each question carries 4 marks."
     }
   ],
   "2026": [

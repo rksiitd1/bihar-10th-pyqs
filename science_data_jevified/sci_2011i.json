@@ -282,7 +282,7 @@
         "type": "objective",
         "chapter": "6",
         "chapter_name": "Life Processes",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "manual_review::Life Processes",
         "question": "How is the balance of oxygen maintained in nature?",
         "prashna": "प्रकृति में ऑक्सीजन का संतुलन कैसे बना रहता है?",
@@ -309,15 +309,15 @@
         "question": "How much energy is released from the breakdown of ADP during respiration in plants?",
         "prashna": "पौधों में श्वसन क्रिया के अन्तर्गत $ADP$ के टूटने से कितनी ऊर्जा मुक्त होती है",
         "options": {
-            "A": "$30.5\text{ kJ/mol}$",
-            "B": "$305\text{ kJ/mol}$",
-            "C": "$3.5\text{ kJ/mol}$",
+            "A": "$30.5\\text{ kJ/mol}$",
+            "B": "$305\\text{ kJ/mol}$",
+            "C": "$3.5\\text{ kJ/mol}$",
             "D": "None of these"
         },
         "vikalpa": {
-            "A": "$30.5\text{ kJ/mol}$",
-            "B": "$305\text{ kJ/mol}$",
-            "C": "$3.5\text{ kJ/mol}$",
+            "A": "$30.5\\text{ kJ/mol}$",
+            "B": "$305\\text{ kJ/mol}$",
+            "C": "$3.5\\text{ kJ/mol}$",
             "D": "इनमें से कोई नहीं"
         }
     },
@@ -353,15 +353,15 @@
         "question": "The average systolic pressure of the human heart is approximately",
         "prashna": "मानव हृदय का औसत प्रकुंचन दाब है लगभग",
         "options": {
-            "A": "$120\text{ mm Hg}$",
-            "B": "$150\text{ mm Hg}$",
-            "C": "$90\text{ mm Hg}$",
+            "A": "$120\\text{ mm Hg}$",
+            "B": "$150\\text{ mm Hg}$",
+            "C": "$90\\text{ mm Hg}$",
             "D": "None of these"
         },
         "vikalpa": {
-            "A": "$120\text{ mm Hg}$",
-            "B": "$150\text{ mm Hg}$",
-            "C": "$90\text{ mm Hg}$",
+            "A": "$120\\text{ mm Hg}$",
+            "B": "$150\\text{ mm Hg}$",
+            "C": "$90\\text{ mm Hg}$",
             "D": "इनमें से कोई नहीं"
         }
     },
@@ -443,13 +443,13 @@
         "options": {
             "A": "$\\sin r / \\sin i$",
             "B": "$\\sin i / \\sin r$",
-            "C": "$\\sin i \times \\sin r$",
+            "C": "$\\sin i \\times \\sin r$",
             "D": "$\\sin i + \\sin r$"
         },
         "vikalpa": {
             "A": "$\\sin r / \\sin i$",
             "B": "$\\sin i / \\sin r$",
-            "C": "$\\sin i \times \\sin r$",
+            "C": "$\\sin i \\times \\sin r$",
             "D": "$\\sin i + \\sin r$"
         }
     },
@@ -529,13 +529,13 @@
         "question": "The formula for finding the resistance of a coil is",
         "prashna": "किस कुण्डली का प्रतिरोध ज्ञात करने के लिए सूत्र है",
         "options": {
-            "A": "$R = V \times I$",
+            "A": "$R = V \\times I$",
             "B": "$R = I / V$",
             "C": "$R = V / I$",
             "D": "$R = V - I$"
         },
         "vikalpa": {
-            "A": "$R = V \times I$",
+            "A": "$R = V \\times I$",
             "B": "$R = I / V$",
             "C": "$R = V / I$",
             "D": "$R = V - I$"

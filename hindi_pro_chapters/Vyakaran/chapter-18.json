@@ -97,6 +97,29 @@
         "C": "राम ने पुस्तक खरीदी",
         "D": "इनमें से सभी"
       }
+    },
+    {
+      "id": "obj_15",
+      "type": "objective",
+      "section": "Vyakaran",
+      "chapter": "18",
+      "chapter_name": "Sentence Correction",
+      "confidence": 0.65,
+      "raw_choice": "Vyakaran - 18. Sentence Correction (वाक्य शुद्धि)",
+      "question": "निम्नांकित में कौन शब्द शुद्ध है ?",
+      "prashna": "निम्नांकित में कौन शब्द शुद्ध है ?",
+      "options": {
+        "A": "देवनागरी",
+        "B": "देवीनागरी",
+        "C": "देवेनागरी",
+        "D": "देवनागरि"
+      },
+      "vikalpa": {
+        "A": "देवनागरी",
+        "B": "देवीनागरी",
+        "C": "देवेनागरी",
+        "D": "देवनागरि"
+      }
     }
   ],
   "2021": [
@@ -121,6 +144,29 @@
         "B": "साहित्य और जीवन का घोर संबंध है।",
         "C": "वहाँ भारी भरकम भीड़ जमा थी।",
         "D": "श्रीकृष्ण के अनेक नाम हैं।"
+      }
+    },
+    {
+      "id": "obj_23",
+      "type": "objective",
+      "section": "Vyakaran",
+      "chapter": "18",
+      "chapter_name": "Sentence Correction",
+      "confidence": 0.55,
+      "raw_choice": "Vyakaran - 18. Sentence Correction (वाक्य शुद्धि)",
+      "question": "निम्न में शुद्ध है",
+      "prashna": "निम्न में शुद्ध है",
+      "options": {
+        "A": "सिंदुर",
+        "B": "सूर्य",
+        "C": "साशन",
+        "D": "वनवास"
+      },
+      "vikalpa": {
+        "A": "सिंदुर",
+        "B": "सूर्य",
+        "C": "साशन",
+        "D": "वनवास"
       }
     },
     {

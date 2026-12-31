@@ -52,13 +52,13 @@
       "question": "The formula for finding the resistance of a coil is",
       "prashna": "किस कुण्डली का प्रतिरोध ज्ञात करने के लिए सूत्र है",
       "options": {
-        "A": "$R = V \times I$",
+        "A": "$R = V \\times I$",
         "B": "$R = I / V$",
         "C": "$R = V / I$",
         "D": "$R = V - I$"
       },
       "vikalpa": {
-        "A": "$R = V \times I$",
+        "A": "$R = V \\times I$",
         "B": "$R = I / V$",
         "C": "$R = V / I$",
         "D": "$R = V - I$"
@@ -157,274 +157,64 @@
   ],
   "2014": [
     {
-      "id": "obj_1",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "$1\text{ mA}$ is equal to",
-      "prashna": "$1\text{ mA}$ बराबर होता है",
-      "options": {
-        "A": "$10^{-3}\text{ A}$",
-        "B": "$10^{-2}\text{ A}$",
-        "C": "$10^{-1}\text{ A}$",
-        "D": "$10^{-6}\text{ A}$"
-      },
-      "vikalpa": {
-        "A": "$10^{-3}\text{ A}$",
-        "B": "$10^{-2}\text{ A}$",
-        "C": "$10^{-1}\text{ A}$",
-        "D": "$10^{-6}\text{ A}$"
-      }
-    },
-    {
-      "id": "obj_18",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "When an electric current flows through a conducting wire, what is the moving particle?",
-      "prashna": "जब किसी चालक तार विद्युत धारा प्रवाहित होती है तो गतिशील कण क्या है?",
-      "options": {
-        "A": "Atom",
-        "B": "Ion",
-        "C": "Proton",
-        "D": "Electron"
-      },
-      "vikalpa": {
-        "A": "परमाणु",
-        "B": "आयन",
-        "C": "प्रोटॉन",
-        "D": "इलेक्ट्रॉन"
-      }
-    },
-    {
-      "id": "obj_19",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Ohm's law is",
-      "prashna": "ओम का नियम है",
-      "options": {
-        "A": "$V = IR$",
-        "B": "$V = R^2 I$",
-        "C": "$V = I^2 R$",
-        "D": "$V = I + R$"
-      },
-      "vikalpa": {
-        "A": "$V = IR$",
-        "B": "$V = R^2 I$",
-        "C": "$V = I^2 R$",
-        "D": "$V = I + R$"
-      }
-    },
-    {
-      "id": "obj_20",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is the S.I. unit of potential difference?",
-      "prashna": "विभवान्तर का S.I. मात्रक क्या है",
-      "options": {
-        "A": "Joule",
-        "B": "Watt",
-        "C": "Ampere",
-        "D": "Volt"
-      },
-      "vikalpa": {
-        "A": "जूल",
-        "B": "वाट",
-        "C": "एम्पीयर",
-        "D": "वोल्ट"
-      }
-    },
-    {
-      "id": "obj_21",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The resistance of an ammeter is",
-      "prashna": "आम्मीटर का प्रतिरोध होता है।",
-      "options": {
-        "A": "Small",
-        "B": "Large",
-        "C": "Very small",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "छोटा",
-        "B": "बड़ा",
-        "C": "बहुत छोटा",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_22",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Filament of an electric bulb is made of which of the following metals?",
-      "prashna": "विद्युत बल्ब का फिलामेंट निम्न में से किस धातु का बना होता है ?",
-      "options": {
-        "A": "Copper",
-        "B": "Nichrome",
-        "C": "Lead",
-        "D": "Tungsten"
-      },
-      "vikalpa": {
-        "A": "ताँबा",
-        "B": "नाइक्रोम",
-        "C": "सीसा",
-        "D": "टंगस्टन"
-      }
-    },
-    {
-      "id": "obj_23",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is the purpose of a rheostat?",
-      "prashna": "रिओस्टेट का उद्देश्य क्या है ?",
-      "options": {
-        "A": "Increase in the magnitude of current",
-        "B": "Decrease in the magnitude of current",
-        "C": "Increase or decrease in the magnitude of current",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "धारा का परिमाण में वृद्धि",
-        "B": "धारा का परिमाण में कमी",
-        "C": "धारा का परिमाण में वृद्धि या कमी",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_24",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The S.I. unit of electric charge is",
-      "prashna": "विद्युत आवेश का S.I. मात्रक होता है",
-      "options": {
-        "A": "Volt",
-        "B": "Ohm",
-        "C": "Joule",
-        "D": "Coulomb"
-      },
-      "vikalpa": {
-        "A": "वोल्ट",
-        "B": "ओम",
-        "C": "जूल",
-        "D": "कूलॉम"
-      }
-    },
-    {
-      "id": "obj_63",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Negative electrode in a dry cell is made of",
-      "prashna": "शुष्क सेल में ऋण इलेक्ट्रोड बना होता है",
-      "options": {
-        "A": "Copper",
-        "B": "Carbon",
-        "C": "Zinc",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "ताँबा का",
-        "B": "कार्बन का",
-        "C": "जस्ता का",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_64",
-      "type": "objective",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.69,
-      "raw_choice": "12. Electricity (विद्युत)",
-      "question": "The value of 1 Joule is",
-      "prashna": "1 जूल का मान होता है",
-      "options": {
-        "A": "0.24 calorie",
-        "B": "4.18 calorie",
-        "C": "0.42 calorie",
-        "D": "2.4 calorie"
-      },
-      "vikalpa": {
-        "A": "0.24 कैलोरी",
-        "B": "4.18 कैलोरी",
-        "C": "0.42 कैलोरी",
-        "D": "2.4 कैलोरी"
-      }
-    },
-    {
-      "id": "short_4",
+      "id": "short_3",
       "type": "short_answer",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "If the resistance of the filament of an electric bulb is $1200\\Omega$, how much current will the bulb draw from a $220\text{ V}$ source?",
-      "prashna": "यदि किसी विद्युत बल्ब के तंतु का प्रतिरोध $1200\\Omega$ है तो बल्ब $220\text{ V}$ स्रोत से कितनी विद्युत धारा लेगा?"
+      "confidence": 0.94,
+      "raw_choice": "12. Electricity (विद्युत)",
+      "question": "Of which element is the wire coil in an electric heater made?",
+      "prashna": "विद्युत हीटर में तार की कुंडली किस तत्व की बनी होती है ?"
     },
     {
       "id": "short_7",
       "type": "short_answer",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Give the definition of the strength of electric current.",
+      "confidence": 1.0,
+      "raw_choice": "12. Electricity (विद्युत)",
+      "question": "Define the strength of electric current.",
       "prashna": "विद्युत धारा की प्रबलता की परिभाषा दें।"
     },
     {
-      "id": "long_2",
-      "type": "long_answer",
+      "id": "short_10",
+      "type": "short_answer",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is called parallel combination of resistors? Obtain the expression for equivalent resistance when resistors $R_1, R_2$ and $R_3$ are connected in parallel.",
-      "prashna": "प्रतिरोधों का पार्श्वक्रम संयोजन किसे कहते हैं? प्रतिरोध $R_1, R_2$ तथा $R_3$ को पार्श्वक्रम में संयोजित करने पर समतुल्य प्रतिरोध का व्यंजक प्राप्त करें।"
+      "confidence": 1.0,
+      "raw_choice": "12. Electricity (विद्युत)",
+      "question": "$100$ Joules of heat are produced per second from a $4 \\Omega$ resistor. Find the potential difference across the ends of the resistor.",
+      "prashna": "$4 \\Omega$ प्रतिरोध से प्रति सेकेण्ड $100$ जूल ऊष्मा उत्पन्न होती है। प्रतिरोध के सिरों के बीच विभवान्तर ज्ञात करें।"
+    },
+    {
+      "id": "short_5",
+      "type": "short_answer",
+      "chapter": "12",
+      "chapter_name": "Electricity",
+      "confidence": 1.0,
+      "raw_choice": "12. Electricity (विद्युत)",
+      "question": "Is an ammeter connected in parallel or series in an electric circuit?",
+      "prashna": "एमीटर को विद्युत परिपथ के समान्तर क्रम में जोड़ा जाता है या श्रेणी क्रम में?"
     },
     {
       "id": "obj_1",
       "type": "objective",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Choose the correct option from the following: The relation between potential difference V, resistance R, and current I across the ends of a conductor is",
-      "prashna": "निम्नांकित विकल्पों में से सही विकल्प चुनें। किसी चालक के छोरों के बीच विभवांतर V, प्रतिरोध R एवं प्रवाहित धारा I के बीच संबंध है",
+      "confidence": 1.0,
+      "raw_choice": "12. Electricity (विद्युत)",
+      "question": "The relationship between the potential difference $V$ across the ends of a conductor, resistance $R$ and the current flowing $I$ is-",
+      "prashna": "किसी चालक के छोरों के बीच विभवान्तर $V$, प्रतिरोध $R$ एवं प्रवाहित धारा $I$ के बीच सम्बन्ध है-",
       "options": {
-        "A": "$I = \\frac{R}{V}$",
-        "B": "$R = \\frac{I}{V}$",
-        "C": "$R = \\frac{V}{I}$",
+        "A": "$I = \frac{R}, {V}$",
+        "B": "$R = \frac{I}, {V}$",
+        "C": "$R = \frac{V}, {I}$",
         "D": "None of these"
       },
       "vikalpa": {
-        "A": "$I = \\frac{R}{V}$",
-        "B": "$R = \\frac{I}{V}$",
-        "C": "$R = \\frac{V}{I}$",
+        "A": "$I = \frac{R}, {V}$",
+        "B": "$R = \frac{I}, {V}$",
+        "C": "$R = \frac{V}, {I}$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -433,10 +223,10 @@
       "type": "objective",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "A 100 W electric bulb is connected to a 250 V electric main. The value of current flowing through the bulb will be",
-      "prashna": "100 W का विद्युत बल्ब 250 V के विद्युत मेन से जोड़ा जाता है। बल्ब से प्रवाहित धारा का मान होगा",
+      "confidence": 1.0,
+      "raw_choice": "12. Electricity (विद्युत)",
+      "question": "A 100 W electric bulb is connected to a 250 V electric main. The value of current flowing through the bulb will be-",
+      "prashna": "100 W का विद्युत बल्ब 250 V के विद्युत मेन से जोड़ा जाता है। बल्ब से प्रवाहित धारा का मान होगा-",
       "options": {
         "A": "0.1 Ampere",
         "B": "0.4 Ampere",
@@ -444,9 +234,9 @@
         "D": "10 Ampere"
       },
       "vikalpa": {
-        "A": "0.1 ऐम्पियर",
+        "A": "0.1 एम्पियर",
         "B": "0.4 एम्पियर",
-        "C": "2.5 ऐम्पियर",
+        "C": "2.5 एम्पियर",
         "D": "10 एम्पियर"
       }
     },
@@ -455,21 +245,21 @@
       "type": "objective",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 0.56,
+      "confidence": 0.69,
       "raw_choice": "12. Electricity (विद्युत)",
-      "question": "An electric fuse is based on",
-      "prashna": "विद्युत फ्यूज आधारित है",
+      "question": "Electric fuse is based on-",
+      "prashna": "विद्युत फ्यूज आधारित है-",
       "options": {
-        "A": "Heating effect of current",
-        "B": "Magnetic effect of current",
-        "C": "Chemical effect of current",
-        "D": "Electromagnetic effect of current"
+        "A": "heating effect of current",
+        "B": "magnetic effect of current",
+        "C": "chemical effect of current",
+        "D": "electromagnetic effect of current"
       },
       "vikalpa": {
         "A": "धारा के ऊष्मीय प्रभाव पर",
-        "B": "धारा के चुंबकीय प्रभाव पर",
+        "B": "धारा के चुम्बकीय प्रभाव पर",
         "C": "धारा के रासायनिक प्रभाव पर",
-        "D": "धारा के विद्युत-चुंबकीय प्रभाव पर"
+        "D": "धारा के विद्युत-चुम्बकीय प्रभाव पर"
       }
     },
     {
@@ -477,10 +267,10 @@
       "type": "objective",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "When electric current flows through a conducting wire, the moving particles are",
-      "prashna": "जब किसी चालक तार से विद्युत धारा प्रवाहित होती है तो गतिशील कण होते हैं।",
+      "confidence": 0.97,
+      "raw_choice": "12. Electricity (विद्युत)",
+      "question": "When electric current flows through a conducting wire, the moving particles are-",
+      "prashna": "जब किसी चालक तार से विद्युत धारा प्रवाहित होती है तो गतिशील कण होते हैं-",
       "options": {
         "A": "Atoms",
         "B": "Ions",
@@ -543,8 +333,8 @@
       "chapter_name": "Electricity",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The current of $2\text{ A}$ at $220\text{ V}$ is flowing through an electric bulb. The resistance of filament will be",
-      "prashna": "किसी बल्ब से $220\text{ V}$ पर $2\text{ A}$ की धारा प्रवाहित होती है, तो फिलामेंट का प्रतिरोध होगा",
+      "question": "The current of $2\\text{ A}$ at $220\\text{ V}$ is flowing through an electric bulb. The resistance of filament will be",
+      "prashna": "किसी बल्ब से $220\\text{ V}$ पर $2\\text{ A}$ की धारा प्रवाहित होती है, तो फिलामेंट का प्रतिरोध होगा",
       "options": {
         "A": "$55\\ \\Omega$",
         "B": "$110\\ \\Omega$",
@@ -565,19 +355,19 @@
       "chapter_name": "Electricity",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$1\text{ kWh}$ is equal to",
-      "prashna": "$1\text{ kWh}$ तुल्य है",
+      "question": "$1\\text{ kWh}$ is equal to",
+      "prashna": "$1\\text{ kWh}$ तुल्य है",
       "options": {
-        "A": "$3600\text{ J}$",
-        "B": "$3.6 \times 10^6\text{ J}$",
-        "C": "$36 \times 10^6\text{ J}$",
-        "D": "$36.00\text{ J}$"
+        "A": "$3600\\text{ J}$",
+        "B": "$3.6 \\times 10^6\\text{ J}$",
+        "C": "$36 \\times 10^6\\text{ J}$",
+        "D": "$36.00\\text{ J}$"
       },
       "vikalpa": {
-        "A": "$3600\text{ J}$ का",
-        "B": "$3.6 \times 10^6\text{ J}$ का",
-        "C": "$36 \times 10^6\text{ J}$ का",
-        "D": "$36.00\text{ J}$ का"
+        "A": "$3600\\text{ J}$ का",
+        "B": "$3.6 \\times 10^6\\text{ J}$ का",
+        "C": "$36 \\times 10^6\\text{ J}$ का",
+        "D": "$36.00\\text{ J}$ का"
       }
     },
     {
@@ -651,19 +441,19 @@
       "chapter_name": "Electricity",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$1 \text{ kWh}$ is equal to:",
-      "prashna": "$1 \text{ kWh}$ तुल्य है:",
+      "question": "$1 \\text{ kWh}$ is equal to:",
+      "prashna": "$1 \\text{ kWh}$ तुल्य है:",
       "options": {
-        "A": "$3600 \text{ J}$",
-        "B": "$3.6 \times 10^6 \text{ J}$",
-        "C": "$36 \times 10^6 \text{ J}$",
-        "D": "$36.00 \text{ J}$"
+        "A": "$3600 \\text{ J}$",
+        "B": "$3.6 \\times 10^6 \\text{ J}$",
+        "C": "$36 \\times 10^6 \\text{ J}$",
+        "D": "$36.00 \\text{ J}$"
       },
       "vikalpa": {
-        "A": "$3600 \text{ J}$ का",
-        "B": "$3.6 \times 10^6 \text{ J}$ का",
-        "C": "$36 \times 10^6 \text{ J}$ का",
-        "D": "$36.00 \text{ J}$ का"
+        "A": "$3600 \\text{ J}$ का",
+        "B": "$3.6 \\times 10^6 \\text{ J}$ का",
+        "C": "$36 \\times 10^6 \\text{ J}$ का",
+        "D": "$36.00 \\text{ J}$ का"
       }
     },
     {
@@ -995,19 +785,19 @@
       "chapter_name": "Electricity",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "There are 20 divisions between $0\text{V}$ and $1\text{V}$ on the scale of a voltmeter. The least count of the voltmeter is -",
-      "prashna": "किसी वोल्टमीटर के स्केल पर $0\text{V}$ और $1\text{V}$ के बीच $20$ विभाजन चिन्ह हैं, तो उस वोल्टमीटर का अल्प मापांक (Least count) है -",
+      "question": "There are 20 divisions between $0\\text{V}$ and $1\\text{V}$ on the scale of a voltmeter. The least count of the voltmeter is -",
+      "prashna": "किसी वोल्टमीटर के स्केल पर $0\\text{V}$ और $1\\text{V}$ के बीच $20$ विभाजन चिन्ह हैं, तो उस वोल्टमीटर का अल्प मापांक (Least count) है -",
       "options": {
-        "A": "$0.5\text{V}$",
-        "B": "$0.05\text{V}$",
-        "C": "$0.005\text{V}$",
-        "D": "$0.0005\text{V}$"
+        "A": "$0.5\\text{V}$",
+        "B": "$0.05\\text{V}$",
+        "C": "$0.005\\text{V}$",
+        "D": "$0.0005\\text{V}$"
       },
       "vikalpa": {
-        "A": "$0.5\text{V}$",
-        "B": "$0.05\text{V}$",
-        "C": "$0.005\text{V}$",
-        "D": "$0.0005\text{V}$"
+        "A": "$0.5\\text{V}$",
+        "B": "$0.05\\text{V}$",
+        "C": "$0.005\\text{V}$",
+        "D": "$0.0005\\text{V}$"
       }
     },
     {
@@ -1020,16 +810,16 @@
       "question": "Which one of the following is one micro ampere of electric current?",
       "prashna": "एक माइक्रो एम्पीयर विद्युत धारा निम्नलिखित में कौन सी है?",
       "options": {
-        "A": "$10^{-4}\text{A}$",
-        "B": "$10^{-5}\text{A}$",
-        "C": "$10^{-6}\text{A}$",
-        "D": "$10^{-7}\text{A}$"
+        "A": "$10^{-4}\\text{A}$",
+        "B": "$10^{-5}\\text{A}$",
+        "C": "$10^{-6}\\text{A}$",
+        "D": "$10^{-7}\\text{A}$"
       },
       "vikalpa": {
-        "A": "$10^{-4}\text{A}$",
-        "B": "$10^{-5}\text{A}$",
-        "C": "$10^{-6}\text{A}$",
-        "D": "$10^{-7}\text{A}$"
+        "A": "$10^{-4}\\text{A}$",
+        "B": "$10^{-5}\\text{A}$",
+        "C": "$10^{-6}\\text{A}$",
+        "D": "$10^{-7}\\text{A}$"
       }
     },
     {
@@ -1039,8 +829,8 @@
       "chapter_name": "Electricity",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Draw a schematic diagram of a circuit consisting of a battery of three cells of $2\text{V}$ each, a $5\\Omega$ resistor, an $8\\Omega$ resistor, a $12\\Omega$ resistor and a plug key, all connected in series.",
-      "prashna": "किसी विद्युत परिपथ का व्यवस्था आरेख खींचें जिसमें $2\text{V}$ के तीन सेलों की बैटरी, एक $5\\Omega$ प्रतिरोधक, एक $8\\Omega$ प्रतिरोधक तथा एक $12\\Omega$ प्रतिरोधक तथा एक प्लग कुंजी सभी श्रेणीक्रम में संयोजित हों।"
+      "question": "Draw a schematic diagram of a circuit consisting of a battery of three cells of $2\\text{V}$ each, a $5\\Omega$ resistor, an $8\\Omega$ resistor, a $12\\Omega$ resistor and a plug key, all connected in series.",
+      "prashna": "किसी विद्युत परिपथ का व्यवस्था आरेख खींचें जिसमें $2\\text{V}$ के तीन सेलों की बैटरी, एक $5\\Omega$ प्रतिरोधक, एक $8\\Omega$ प्रतिरोधक तथा एक $12\\Omega$ प्रतिरोधक तथा एक प्लग कुंजी सभी श्रेणीक्रम में संयोजित हों।"
     },
     {
       "id": "short_4",
@@ -1151,11 +941,11 @@
       "prashna": "निम्नलिखित मामलों में कुल प्रतिरोध के सूत्रों को व्युत्पन्न करें:",
       "sub_questions": {
         "A": "Prove that $R = R_1 + R_2$ where $R$ is the equivalent resistance of resistors $R_1$ and $R_2$ connected in series.",
-        "B": "Prove that $\frac{1}, {R} = \frac{1}, {R_1} + \frac{1}, {R_2}$ where $R$ is the equivalent resistance of resistors $R_1$ and $R_2$ connected in parallel."
+        "B": "Prove that $\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2}$ where $R$ is the equivalent resistance of resistors $R_1$ and $R_2$ connected in parallel."
       },
       "anuprashna": {
         "A": "सिद्ध करें, $R = R_1 + R_2$ जहाँ R, श्रेणीक्रम में संयोजित प्रतिरोधों $R_1$ और $R_2$ का समतुल्य प्रतिरोध है।",
-        "B": "सिद्ध करें, $\frac{1}, {R} = \frac{1}, {R_1} + \frac{1}, {R_2}$ जहाँ R, पार्श्वक्रम में संयोजित प्रतिरोधों $R_1$ और $R_2$ का समतुल्य प्रतिरोध है।"
+        "B": "सिद्ध करें, $\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2}$ जहाँ R, पार्श्वक्रम में संयोजित प्रतिरोधों $R_1$ और $R_2$ का समतुल्य प्रतिरोध है।"
       }
     },
     {
@@ -1700,16 +1490,16 @@
       "question": "The value of one unit of electrical energy is",
       "prashna": "एक यूनिट विद्युत ऊर्जा का मान है,",
       "options": {
-        "A": "$3.6 \times 10^3\text{ J}$",
-        "B": "$3.6 \times 10^5\text{ J}$",
-        "C": "$3.6 \times 10^4\text{ J}$",
-        "D": "$3.6 \times 10^6\text{ J}$"
+        "A": "$3.6 \\times 10^3\\text{ J}$",
+        "B": "$3.6 \\times 10^5\\text{ J}$",
+        "C": "$3.6 \\times 10^4\\text{ J}$",
+        "D": "$3.6 \\times 10^6\\text{ J}$"
       },
       "vikalpa": {
-        "A": "$3.6 \times 10^3\text{ J}$",
-        "B": "$3.6 \times 10^5\text{ J}$",
-        "C": "$3.6 \times 10^4\text{ J}$",
-        "D": "$3.6 \times 10^6\text{ J}$"
+        "A": "$3.6 \\times 10^3\\text{ J}$",
+        "B": "$3.6 \\times 10^5\\text{ J}$",
+        "C": "$3.6 \\times 10^4\\text{ J}$",
+        "D": "$3.6 \\times 10^6\\text{ J}$"
       }
     },
     {
@@ -1832,16 +1622,16 @@
       "question": "The charge on an electron is",
       "prashna": "इलेक्ट्रॉन पर आवेश होता है",
       "options": {
-        "A": "$-1.6 \times 10^{20}\text{ Coulomb}$",
-        "B": "$-1.6 \times 10^{-27}\text{ Coulomb}$",
-        "C": "$-1.6 \times 10^{-19}\text{ Coulomb}$",
-        "D": "$-1.6 \times 10^{-19}\text{ Coulomb}$"
+        "A": "$-1.6 \\times 10^{20}\\text{ Coulomb}$",
+        "B": "$-1.6 \\times 10^{-27}\\text{ Coulomb}$",
+        "C": "$-1.6 \\times 10^{-19}\\text{ Coulomb}$",
+        "D": "$-1.6 \\times 10^{-19}\\text{ Coulomb}$"
       },
       "vikalpa": {
-        "A": "$-1.6 \times 10^{20}$ कूलम्ब",
-        "B": "$-1.6 \times 10^{-27}$ कूलम्ब",
-        "C": "$-1.6 \times 10^{-19}$ कूलम्ब",
-        "D": "$-1.6 \times 10^{-19}$ कूलम्ब"
+        "A": "$-1.6 \\times 10^{20}$ कूलम्ब",
+        "B": "$-1.6 \\times 10^{-27}$ कूलम्ब",
+        "C": "$-1.6 \\times 10^{-19}$ कूलम्ब",
+        "D": "$-1.6 \\times 10^{-19}$ कूलम्ब"
       }
     },
     {
@@ -2128,14 +1918,14 @@
       "question": "Which of the following statements is true ?",
       "prashna": "निम्नांकित में कौन-सा कथन सत्य है ?",
       "options": {
-        "A": "joule = volt $\times$ ampere",
-        "B": "joule = coulomb $\times$ volt",
+        "A": "joule = volt $\\times$ ampere",
+        "B": "joule = coulomb $\\times$ volt",
         "C": "joule = $\\frac{ampere}{volt}$",
         "D": "joule = $\\frac{coulomb}{volt}$"
       },
       "vikalpa": {
-        "A": "जूल = वोल्ट $\times$ ऐम्पियर",
-        "B": "जूल = कूलॉम $\times$ वोल्ट",
+        "A": "जूल = वोल्ट $\\times$ ऐम्पियर",
+        "B": "जूल = कूलॉम $\\times$ वोल्ट",
         "C": "जूल = $\\frac{ऐम्पियर}{वोल्ट}$",
         "D": "जूल = $\\frac{कूलॉम}{वोल्ट}$"
       }
@@ -2285,7 +2075,7 @@
       "type": "short_answer",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Electricity",
       "question": "Why are inert gases filled in electric bulbs?",
       "prashna": "विद्मतु फल्ि भें ननजष्क्रम गैस क्मों बयी जाती ह?ै"
@@ -2407,7 +2197,7 @@
       "type": "objective",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Electricity",
       "question": "What is present in cathode rays ?",
       "prashna": "कैथोड किरणों में क्या उपस्थित रहते हैं ?",
@@ -2750,14 +2540,14 @@
       "question": "The unit of resistivity in a conductor is",
       "prashna": "किसी चालक की प्रतिरोधकता का मात्रक है",
       "options": {
-        "A": "$\\Omega \text{ m}$",
-        "B": "$\\Omega / \text{m}$",
+        "A": "$\\Omega \\text{ m}$",
+        "B": "$\\Omega / \\text{m}$",
         "C": "$\\Omega^{-1}$",
         "D": "None of these"
       },
       "vikalpa": {
-        "A": "$\\Omega \text{ m}$",
-        "B": "$\\Omega / \text{m}$",
+        "A": "$\\Omega \\text{ m}$",
+        "B": "$\\Omega / \\text{m}$",
         "C": "$\\Omega^{-1}$",
         "D": "इनमें से कोई नहीं"
       }
@@ -2767,7 +2557,7 @@
       "type": "objective",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Electricity",
       "question": "How many calories are there in 1 joule?",
       "prashna": "1 जूल में कितनी कैलोरी होती है ?",
@@ -2811,7 +2601,7 @@
       "type": "short_answer",
       "chapter": "12",
       "chapter_name": "Electricity",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Electricity",
       "question": "Why is inert gas filled in electric bulb?",
       "prashna": "विद्युत बल्ब में निष्क्रिय गैस क्यों भरी जाती है ?"
@@ -2880,16 +2670,16 @@
       "question": "Electrical resistivity of silver at $20^{\\circ}C$ is",
       "prashna": "$20^{\\circ}C$ पर सिल्वर की विद्युत प्रतिरोधकता है",
       "options": {
-        "A": "$49 \times 10^{-6} \\Omega m$",
-        "B": "$1.60 \times 10^{-8} \\Omega m$",
+        "A": "$49 \\times 10^{-6} \\Omega m$",
+        "B": "$1.60 \\times 10^{-8} \\Omega m$",
         "C": "$10^{12} \\Omega m$",
-        "D": "$6.84 \times 10^{-8} \\Omega m$"
+        "D": "$6.84 \\times 10^{-8} \\Omega m$"
       },
       "vikalpa": {
-        "A": "$49 \times 10^{-6} \\Omega m$",
-        "B": "$1.60 \times 10^{-8} \\Omega m$",
+        "A": "$49 \\times 10^{-6} \\Omega m$",
+        "B": "$1.60 \\times 10^{-8} \\Omega m$",
         "C": "$10^{12} \\Omega m$",
-        "D": "$6.84 \times 10^{-8} \\Omega m$"
+        "D": "$6.84 \\times 10^{-8} \\Omega m$"
       }
     },
     {
@@ -2904,13 +2694,13 @@
       "options": {
         "A": "$R = V - I$",
         "B": "$R = \\frac{V}{I}$",
-        "C": "$R = V \times I$",
+        "C": "$R = V \\times I$",
         "D": "$R = \\frac{I}{V}$"
       },
       "vikalpa": {
         "A": "$R = V - I$",
         "B": "$R = \\frac{V}{I}$",
-        "C": "$R = V \times I$",
+        "C": "$R = V \\times I$",
         "D": "$R = \\frac{I}{V}$"
       }
     },

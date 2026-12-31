@@ -311,6 +311,18 @@
       "prashna": "मैं शिक्षक से संस्कृत पढ़ता हूँ ।"
     },
     {
+      "id": "short_answer_15",
+      "type": "short_answer",
+      "section": "Vyakaran",
+      "chapter": "11",
+      "chapter_name": "Translation (Sanskrit to Hindi/English)",
+      "confidence": 0.9,
+      "raw_choice": "Gemini model classification",
+      "instructions": "निम्नलिखित गद्यांशों का अनुवाद हिन्दी में करें :",
+      "question": "विपुलं संस्कृतसाहित्यं विभिन्नकविभिः शास्त्रकारैश्च संवर्धितम् ।",
+      "prashna": "विपुलं संस्कृतसाहित्यं विभिन्नकविभिः शास्त्रकारैश्च संवर्धितम् ।"
+    },
+    {
       "id": "translation_1",
       "type": "translation",
       "section": "Vyakaran",
@@ -594,23 +606,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "वह कही नहीं जा सकता।",
-      "prashna": "वह कही नहीं जा सकता।",
-      "instructions": "Direction (46- 50) - Choose the most suitable translation :",
-      "options": {
-        "A": "He cannot go somewhere.",
-        "B": "He can go anywhere.",
-        "C": "He cannot go anywhere.",
-        "D": "He can not go any where."
-      },
-      "vikalpa": {
-        "A": "He cannot go somewhere.",
-        "B": "He can go anywhere.",
-        "C": "He cannot go anywhere.",
-        "D": "He can not go any where."
-      }
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "भारतवर्ष देवों की भूमि है।",
+      "prashna": "भारतवर्ष देवों की भूमि है।",
+      "instructions": "अधोलिखित में से किन्हीं छः वाक्यों का अनुवाद संस्कृत में करें—"
     },
     {
       "id": "translation_2",
@@ -618,23 +618,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "एवरेस्ट संसार में सबसे ऊँची चोटी है।",
-      "prashna": "एवरेस्ट संसार में सबसे ऊँची चोटी है।",
-      "instructions": "Direction (46- 50) - Choose the most suitable translation :",
-      "options": {
-        "A": "Everest is very high peak in the world.",
-        "B": "Everest is the highest peak in the world.",
-        "C": "Everest is most high peak in the world.",
-        "D": "Everest was the highest peak in the world."
-      },
-      "vikalpa": {
-        "A": "Everest is very high peak in the world.",
-        "B": "Everest is the highest peak in the world.",
-        "C": "Everest is most high peak in the world.",
-        "D": "Everest was the highest peak in the world."
-      }
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "चार भाइयों में राम सबसे बड़े थे।",
+      "prashna": "चार भाइयों में राम सबसे बड़े थे।",
+      "instructions": "अधोलिखित में से किन्हीं छः वाक्यों का अनुवाद संस्कृत में करें—"
     },
     {
       "id": "translation_3",
@@ -642,23 +630,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "जो लड़का तुमसे मिलने आया था वह बहुत ही गरीब है।",
-      "prashna": "जो लड़का तुमसे मिलने आया था वह बहुत ही गरीब है।",
-      "instructions": "Direction (46- 50) - Choose the most suitable translation :",
-      "options": {
-        "A": "The boy who came to see you he was very poor.",
-        "B": "The boy who has come to see you is very poor.",
-        "C": "The boy who came to see you is very poor.",
-        "D": "The boy who had come to see you was very poor."
-      },
-      "vikalpa": {
-        "A": "The boy who came to see you he was very poor.",
-        "B": "The boy who has come to see you is very poor.",
-        "C": "The boy who came to see you is very poor.",
-        "D": "The boy who had come to see you was very poor."
-      }
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "बिहार की राजधानी पटना है।",
+      "prashna": "बिहार की राजधानी पटना है।",
+      "instructions": "अधोलिखित में से किन्हीं छः वाक्यों का अनुवाद संस्कृत में करें—"
     },
     {
       "id": "translation_4",
@@ -666,23 +642,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "मैं अपना काम आप ही करता हूँ।",
-      "prashna": "मैं अपना काम आप ही करता हूँ।",
-      "instructions": "Direction (46- 50) - Choose the most suitable translation :",
-      "options": {
-        "A": "I have to do my work.",
-        "B": "I do my work myself.",
-        "C": "I can do my work myself.",
-        "D": "I am to do my own work."
-      },
-      "vikalpa": {
-        "A": "I have to do my work.",
-        "B": "I do my work myself.",
-        "C": "I can do my work myself.",
-        "D": "I am to do my own work."
-      }
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "नदियों में गंगा सबसे पवित्र है।",
+      "prashna": "नदियों में गंगा सबसे पवित्र है।",
+      "instructions": "अधोलिखित में से किन्हीं छः वाक्यों का अनुवाद संस्कृत में करें—"
     },
     {
       "id": "translation_5",
@@ -690,23 +654,71 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "आप वहाँ कितनी देर रहेंगे?",
-      "prashna": "आप वहाँ कितनी देर रहेंगे?",
-      "instructions": "Direction (46- 50) - Choose the most suitable translation :",
-      "options": {
-        "A": "How much will you stay there?",
-        "B": "How long will you stay there?",
-        "C": "How long you will stay there?",
-        "D": "How more will you stay there?"
-      },
-      "vikalpa": {
-        "A": "How much will you stay there?",
-        "B": "How long will you stay there?",
-        "C": "How long you will stay there?",
-        "D": "How more will you stay there?"
-      }
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "वे सब अपने-अपने घर को चले गए।",
+      "prashna": "वे सब अपने-अपने घर को चले गए।",
+      "instructions": "अधोलिखित में से किन्हीं छः वाक्यों का अनुवाद संस्कृत में करें—"
+    },
+    {
+      "id": "translation_6",
+      "type": "translation",
+      "section": "Vyakaran",
+      "chapter": "11",
+      "chapter_name": "Translation (Sanskrit to Hindi/English)",
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "वह पढ़कर खेलने चला जाता है।",
+      "prashna": "वह पढ़कर खेलने चला जाता है।",
+      "instructions": "अधोलिखित में से किन्हीं छः वाक्यों का अनुवाद संस्कृत में करें—"
+    },
+    {
+      "id": "translation_7",
+      "type": "translation",
+      "section": "Vyakaran",
+      "chapter": "11",
+      "chapter_name": "Translation (Sanskrit to Hindi/English)",
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "जल में मछलियाँ तैरती हैं।",
+      "prashna": "जल में मछलियाँ तैरती हैं।",
+      "instructions": "अधोलिखित में से किन्हीं छः वाक्यों का अनुवाद संस्कृत में करें—"
+    },
+    {
+      "id": "translation_8",
+      "type": "translation",
+      "section": "Vyakaran",
+      "chapter": "11",
+      "chapter_name": "Translation (Sanskrit to Hindi/English)",
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "गोपालक गाँव से घी लाता है।",
+      "prashna": "गोपालक गाँव से घी लाता है।",
+      "instructions": "अधोलिखित में से किन्हीं छः वाक्यों का अनुवाद संस्कृत में करें—"
+    },
+    {
+      "id": "translation_9",
+      "type": "translation",
+      "section": "Vyakaran",
+      "chapter": "11",
+      "chapter_name": "Translation (Sanskrit to Hindi/English)",
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "राम के साथ लक्ष्मण भी वन गए।",
+      "prashna": "राम के साथ लक्ष्मण भी वन गए।",
+      "instructions": "अधोलिखित में से किन्हीं छः वाक्यों का अनुवाद संस्कृत में करें—"
+    },
+    {
+      "id": "translation_10",
+      "type": "translation",
+      "section": "Vyakaran",
+      "chapter": "11",
+      "chapter_name": "Translation (Sanskrit to Hindi/English)",
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "पंचवटी में राक्षसों का साम्राज्य था।",
+      "prashna": "पंचवटी में राक्षसों का साम्राज्य था।",
+      "instructions": "अधोलिखित में से किन्हीं छः वाक्यों का अनुवाद संस्कृत में करें—"
     },
     {
       "id": "translation_1",
@@ -1224,9 +1236,9 @@
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "संस्कृत भाषा सभी भाषाओं की जननी है।",
-      "prashna": "संस्कृत भाषा सभी भाषाओं की जननी है।",
-      "instructions": "अधोलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें।"
+      "question": "(क) संस्कृत भाषा सभी भाषाओं की जननी है।",
+      "prashna": "(क) संस्कृत भाषा सभी भाषाओं की जननी है।",
+      "instructions": "अधोलिखित में से किन्हीं छ: वाक्यों का अनुवाद संस्कृत में करें।"
     },
     {
       "id": "translation_2",
@@ -1236,9 +1248,9 @@
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "वह गीता के साथ पढ़ने के लिए जायेगी।",
-      "prashna": "वह गीता के साथ पढ़ने के लिए जायेगी।",
-      "instructions": "अधोलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें।"
+      "question": "(ख) वह गीता के साथ पढ़ने के लिए जायेगी।",
+      "prashna": "(ख) वह गीता के साथ पढ़ने के लिए जायेगी।",
+      "instructions": "अधोलिखित में से किन्हीं छ: वाक्यों का अनुवाद संस्कृत में करें।"
     },
     {
       "id": "translation_3",
@@ -1248,9 +1260,9 @@
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "हमेशा लोकहित सोचना चाहिए।",
-      "prashna": "हमेशा लोकहित सोचना चाहिए।",
-      "instructions": "अधोलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें।"
+      "question": "(ग) हमेशा लोकहित सोचना चाहिए।",
+      "prashna": "(ग) हमेशा लोकहित सोचना चाहिए।",
+      "instructions": "अधोलिखित में से किन्हीं छ: वातियों का अनुवाद संस्कृत में करें।"
     },
     {
       "id": "translation_4",
@@ -1260,9 +1272,9 @@
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "मैं सूर्य उगने पर जाऊँगा।",
-      "prashna": "मैं सूर्य उगने पर जाऊँगा।",
-      "instructions": "अधोलिखित में से किन्हीं छह वातियों का अनुवाद संस्कृत में करें।"
+      "question": "(घ) मैं सूर्य उगने पर जाऊँगा।",
+      "prashna": "(घ) मैं सूर्य उगने पर जाऊँगा।",
+      "instructions": "अधोलिखित में से किन्हीं छ: वाक्यों का अनुवाद संस्कृत में करें।"
     },
     {
       "id": "translation_5",
@@ -1272,9 +1284,9 @@
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "हम सब प्रात: भ्रमण करते हैं।",
-      "prashna": "हम सब प्रात: भ्रमण करते हैं।",
-      "instructions": "अधोलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें।"
+      "question": "(ङ) हम सब प्रात: भ्रमण करते हैं।",
+      "prashna": "(ङ) हम सब प्रात: भ्रमण करते हैं।",
+      "instructions": "अधोलिखित में से किन्हीं छ: वाक्यों का अनुवाद संस्कृत में करें।"
     },
     {
       "id": "translation_6",
@@ -1284,9 +1296,9 @@
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "मुझे मिठाई पसंद है।",
-      "prashna": "मुझे मिठाई पसंद है।",
-      "instructions": "अधोलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें।"
+      "question": "(च) मुझे मिठाई पसंद है।",
+      "prashna": "(च) मुझे मिठाई पसंद है।",
+      "instructions": "अधोलिखित में से किन्हीं छ: वाक्यों का अनुवाद संस्कृत में करें।"
     },
     {
       "id": "translation_7",
@@ -1296,9 +1308,9 @@
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "डॉ० राजेन्द्र प्रसाद भारत के प्रथम राष्ट्रपति थे।",
-      "prashna": "डॉ० राजेन्द्र प्रसाद भारत के प्रथम राष्ट्रपति थे।",
-      "instructions": "अधोलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें।"
+      "question": "(छ) डॉ० राजेन्द्र प्रसाद भारत के प्रथम राष्ट्रपति थे।",
+      "prashna": "(छ) डॉ० राजेन्द्र प्रसाद भारत के प्रथम राष्ट्रपति थे।",
+      "instructions": "अधोलिखित में से किन्हीं छ: वाक्यों का अनुवाद संस्कृत में करें।"
     },
     {
       "id": "translation_8",
@@ -1308,9 +1320,9 @@
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "श्रीगणेश को नमस्कार है।",
-      "prashna": "श्रीगणेश को नमस्कार है।",
-      "instructions": "अधोलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें।"
+      "question": "(ज) श्रीगणेश को नमस्कार है।",
+      "prashna": "(ज) श्रीगणेश को नमस्कार है।",
+      "instructions": "अधोलिखित में से किन्हीं छ: वाक्यों का अनुवाद संस्कृत में करें।"
     },
     {
       "id": "translation_9",
@@ -1320,9 +1332,9 @@
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "नदियों में गङ्गा सबसे पवित्र है।",
-      "prashna": "नदियों में गङ्गा सबसे पवित्र है।",
-      "instructions": "अधोलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें।"
+      "question": "(झ) नदियों में गङ्गा सबसे पवित्र है।",
+      "prashna": "(झ) नदियों में गङ्गा सबसे पवित्र है।",
+      "instructions": "अधोलिखित में से किन्हीं छ: वाक्यों का अनुवाद संस्कृत में करें।"
     },
     {
       "id": "translation_10",
@@ -1332,9 +1344,9 @@
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "गङ्गा हिमालय से निकलती है।",
-      "prashna": "गङ्गा हिमालय से निकलती है।",
-      "instructions": "अधोलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें।"
+      "question": "(ञ) गंगा हिमालय से निकलती है।",
+      "prashna": "(ञ) गंगा हिमालय से निकलती है।",
+      "instructions": "अधोलिखित में से किन्हीं छ: वाक्यों का अनुवाद संस्कृत में करें।"
     },
     {
       "id": "translation_11",
@@ -1344,9 +1356,9 @@
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "राम चार भाई थे।",
-      "prashna": "राम चार भाई थे।",
-      "instructions": "अधोलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें।"
+      "question": "(ट) राम चार भाई थे।",
+      "prashna": "(ट) राम चार भाई थे।",
+      "instructions": "अधोलिखित में से किन्हीं छ: वाक्यों का अनुवाद संस्कृत में करें।"
     },
     {
       "id": "translation_12",
@@ -1356,9 +1368,9 @@
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "राम की पत्नी सीता थी।",
-      "prashna": "राम की पत्नी सीता थी।",
-      "instructions": "अधोलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें।"
+      "question": "(ठ) राम की पत्नी सीता थी।",
+      "prashna": "(ठ) राम की पत्नी सीता थी।",
+      "instructions": "अधोलिखित में से किन्हीं छ: वाक्यों का अनुवाद संस्कृत में करें।"
     }
   ],
   "2022": [
@@ -1600,7 +1612,7 @@
       "raw_choice": "",
       "question": "तुम मोहन को बाघ से बचाते हो ।",
       "prashna": "तुम मोहन को बाघ से बचाते हो ।",
-      "instructions": "निम्नलिखित में से किन्हीं छह वातियों का अनुवाद संस्कृत में करें :"
+      "instructions": "निम्नलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें :"
     },
     {
       "id": "translation_9",
@@ -2136,11 +2148,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "आलस्य मनुष्य का शत्रु है |",
-      "prashna": "आलस्य मनुष्य का शत्रु है |",
-      "instructions": "निम्नलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "समय बहुमूल्य है।",
+      "prashna": "समय बहुमूल्य है।",
+      "instructions": "निम्नलिखित में से किन्हीं छ: वाक्यों के अनुवाद संस्कृत में करें :"
     },
     {
       "id": "translation_2",
@@ -2148,11 +2160,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "आम मीठा होता है |",
-      "prashna": "आम मीठा होता है |",
-      "instructions": "निम्नलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "मैं एक छात्र हूँ।",
+      "prashna": "मैं एक छात्र हूँ।",
+      "instructions": "निम्नलिखित में से किन्हीं छ: वाक्यों के अनुवाद संस्कृत में करें :"
     },
     {
       "id": "translation_3",
@@ -2160,11 +2172,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "वह स्वभाव से सज्जन है |",
-      "prashna": "वह स्वभाव से सज्जन है |",
-      "instructions": "निम्नलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "तुम्हारा नाम क्या है ?",
+      "prashna": "तुम्हारा नाम क्या है ?",
+      "instructions": "निम्नलिखित में से किन्हीं छ: वाक्यों के अनुवाद संस्कृत में करें :"
     },
     {
       "id": "translation_4",
@@ -2172,11 +2184,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "मेरा मित्र पटना में रहता है |",
-      "prashna": "मेरा मित्र पटना में रहता है |",
-      "instructions": "निम्नलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "संस्कृत भाषाओं की जननी है।",
+      "prashna": "संस्कृत भाषाओं की जननी है।",
+      "instructions": "निम्नलिखित में से किन्हीं छ: वाक्यों के अनुवाद संस्कृत में करें :"
     },
     {
       "id": "translation_5",
@@ -2184,11 +2196,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "तालाब में कमल खिलते हैं |",
-      "prashna": "तालाब में कमल खिलते हैं |",
-      "instructions": "निम्नलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "वे लोग आज नहीं आयेंगे।",
+      "prashna": "वे लोग आज नहीं आयेंगे।",
+      "instructions": "निम्नलिखित में से किन्हीं छ: वाक्यों के अनुवाद संस्कृत में करें :"
     },
     {
       "id": "translation_6",
@@ -2196,11 +2208,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "तुम चलो, मैं आता हूँ |",
-      "prashna": "तुम चलो, मैं आता हूँ |",
-      "instructions": "निम्नलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "शायद तुम जानते हो।",
+      "prashna": "शायद तुम जानते हो।",
+      "instructions": "निम्नलिखित में से किन्हीं छ: वाक्यों के अनुवाद संस्कृत में करें :"
     },
     {
       "id": "translation_7",
@@ -2208,11 +2220,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "रोहन का भाई मोहन है |",
-      "prashna": "रोहन का भाई मोहन है |",
-      "instructions": "निम्नलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "जल में मछलियाँ तैरती हैं।",
+      "prashna": "जल में मछलियाँ तैरती हैं।",
+      "instructions": "निम्नलिखित में से किन्हीं छ: वाक्यों के अनुवाद संस्कृत में करें :"
     },
     {
       "id": "translation_8",
@@ -2220,11 +2232,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "परिश्रम के बिना विद्या नहीं |",
-      "prashna": "परिश्रम के बिना विद्या नहीं |",
-      "instructions": "निम्नलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "सुरेश रात-दिन पढ़ता है।",
+      "prashna": "सुरेश रात-दिन पढ़ता है।",
+      "instructions": "निम्नलिखित में से किन्हीं छ: वाक्यों के अनुवाद संस्कृत में करें :"
     },
     {
       "id": "translation_9",
@@ -2232,11 +2244,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "मैं मन से पढ़ता हूँ |",
-      "prashna": "मैं मन से पढ़ता हूँ |",
-      "instructions": "निम्नलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "पेड़ से पत्ते गिरते हैं।",
+      "prashna": "पेड़ से पत्ते गिरते हैं।",
+      "instructions": "निम्नलिखित में से किन्हीं छ: वाक्यों के अनुवाद संस्कृत में करें :"
     },
     {
       "id": "translation_10",
@@ -2244,11 +2256,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "तुम कौन हो ?",
-      "prashna": "तुम कौन हो ?",
-      "instructions": "निम्नलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "सदा सत्य बोलो।",
+      "prashna": "सदा सत्य बोलो।",
+      "instructions": "निम्नलिखित में से किन्हीं छ: वाक्यों के अनुवाद संस्कृत में करें :"
     },
     {
       "id": "translation_11",
@@ -2256,11 +2268,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "तुम्हारे पिताजी कब आएँगे ?",
-      "prashna": "तुम्हारे पिताजी कब आएँगे ?",
-      "instructions": "निम्नलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "कुछ मत बोलो।",
+      "prashna": "कुछ मत बोलो।",
+      "instructions": "निम्नलिखित में से किन्हीं छ: वाक्यों के अनुवाद संस्कृत में करें :"
     },
     {
       "id": "translation_12",
@@ -2268,11 +2280,11 @@
       "section": "Vyakaran",
       "chapter": "11",
       "chapter_name": "Translation (Sanskrit to Hindi/English)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "सभी भाइयों में राम श्रेष्ठ थे |",
-      "prashna": "सभी भाइयों में राम श्रेष्ठ थे |",
-      "instructions": "निम्नलिखित में से किन्हीं छह वाक्यों का अनुवाद संस्कृत में करें :"
+      "confidence": 1.0,
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "विद्यालय के दोनों ओर मार्ग हैं।",
+      "prashna": "विद्यालय के दोनों ओर मार्ग हैं।",
+      "instructions": "निम्नलिखित में से किन्हीं छ: वाक्यों के अनुवाद संस्कृत में करें :"
     }
   ],
   "2026": [

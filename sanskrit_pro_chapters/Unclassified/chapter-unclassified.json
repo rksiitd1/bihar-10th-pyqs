@@ -6,7 +6,7 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.12,
+      "confidence": 0.09,
       "raw_choice": "Piyusham - 5. Bharat-mahima (भारतमहिमा)",
       "instructions": "निम्नलिखित प्रश्नों के उत्तर दें-",
       "question": "'ध्रुवोपाख्यानम्' पाठ से हमें क्या शिक्षा मिलती है?",
@@ -18,8 +18,8 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.29,
-      "raw_choice": "Piyusham - 14. Shastrakarah (शास्त्रकाराः)",
+      "confidence": 0.39,
+      "raw_choice": "Piyusham - 4. Sanskrit-sahitye Lekhika: (संस्कृतसाहित्ये लेखिकाः)",
       "instructions": "निम्नलिखित प्रश्नों के उत्तर दें-",
       "question": "जयदेव कौन थे?",
       "prashna": "जयदेव कौन थे?"
@@ -30,292 +30,108 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.37,
+      "confidence": 0.34,
       "raw_choice": "Piyusham - 9. Swami-Dayanandah (स्वामी दयानन्दः)",
       "instructions": "निम्नलिखित प्रश्नों के उत्तर दें-",
       "question": "1893 में विश्व धर्म सम्मेलन कहाँ हुआ था ?",
       "prashna": "1893 में विश्व धर्म सम्मेलन कहाँ हुआ था ?"
-    },
-    {
-      "id": "short_4",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.4,
-      "raw_choice": "Vyakaran - 5. Samas (Compound Words) (समास)",
-      "instructions": "निम्नलिखित प्रश्नों के उत्तर दें-",
-      "question": "पंचवटी के धार्मिक महत्त्व का उल्लेख करें।",
-      "prashna": "पंचवटी के धार्मिक महत्त्व का उल्लेख करें।"
     }
   ],
-  "2016": [
+  "2019": [
     {
-      "id": "short_answer_15",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.49,
-      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
-      "instructions": "निम्नलिखित गद्यांशों का अनुवाद हिन्दी में करें :",
-      "question": "विपुलं संस्कृतसाहित्यं विभिन्नकविभिः शास्त्रकारैश्च संवर्धितम् ।",
-      "prashna": "विपुलं संस्कृतसाहित्यं विभिन्नकविभिः शास्त्रकारैश्च संवर्धितम् ।"
-    },
-    {
-      "id": "short_answer_20",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.41,
-      "raw_choice": "Piyusham - 14. Shastrakarah (शास्त्रकाराः)",
-      "instructions": "निम्नलिखित प्रश्नों के उत्तर संस्कृत में दें :",
-      "question": "शास्त्रार्थ कुशला का आसीत् ?",
-      "prashna": "शास्त्रार्थ कुशला का आसीत् ?"
-    },
-    {
-      "id": "short_answer_27",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.29,
-      "raw_choice": "Piyusham - 10. Mandakini-varnanam (मन्दाकिनीवर्णनम्)",
-      "instructions": "निम्नलिखित प्रश्नों के उत्तर संस्कृत में लिखें :",
-      "question": "कोदृशानि तोयानि रतिं संजनयन्ति ?",
-      "prashna": "कोदृशानि तोयानि रतिं संजनयन्ति ?"
-    },
-    {
-      "id": "short_answer_28",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.34,
-      "raw_choice": "Piyusham - 1. Mangalam (मङ्गलम्)",
-      "instructions": "निम्नलिखित प्रश्नों के उत्तर संस्कृत में लिखें :",
-      "question": "देवयानः पन्थाः केन विततः अस्ति ?",
-      "prashna": "देवयानः पन्थाः केन विततः अस्ति ?"
-    },
-    {
-      "id": "short_answer_38",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.23,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "instructions": "संस्कृत में निम्नलिखित प्रश्नों के उत्तर एकपद में दें :",
-      "question": "बालकः कस्य शिक्षणशैल्ययाकृष्टः ?",
-      "prashna": "बालकः कस्य शिक्षणशैल्ययाकृष्टः ?"
-    }
-  ],
-  "2017": [
-    {
-      "id": "short_29",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.17,
-      "raw_choice": "Piyusham - 5. Bharat-mahima (भारतमहिमा)",
-      "instructions": "अधोलिखित प्रश्नों के उत्तर संस्कृत में लिखें-",
-      "question": "18. (घ) जगद् गौरवं किं वर्तते?",
-      "prashna": "18. (घ) जगद् गौरवं किं वर्तते?"
-    },
-    {
-      "id": "short_35",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.15,
-      "raw_choice": "Vyakaran - 6. Karak and Vibhakti (कारक एवं विभक्ति)",
-      "instructions": "अधोलिखित प्रश्नों के उत्तर संस्कृत में लिखें-",
-      "question": "22. (ग) कालसर्पात् का क्षयं गच्छति?",
-      "prashna": "22. (ग) कालसर्पात् का क्षयं गच्छति?"
-    },
-    {
-      "id": "short_36",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.32,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "instructions": "अधोलिखित प्रश्नों के उत्तर संस्कृत में लिखें-",
-      "question": "22. (घ) कस्य पुत्राः दाराश्च मृताः?",
-      "prashna": "22. (घ) कस्य पुत्राः दाराश्च मृताः?"
-    }
-  ],
-  "2018": [
-    {
-      "id": "obj_11",
+      "id": "obj_32",
       "type": "objective",
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.39,
-      "raw_choice": "Piyusham - 4. Sanskrit-sahitye Lekhika: (संस्कृतसाहित्ये लेखिकाः)",
-      "question": "'सर्वशुक्ला सरस्वती' किसने कहा है?",
-      "prashna": "'सर्वशुक्ला सरस्वती' किसने कहा है?",
-      "instructions": "प्रश्न- संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिये गये हैं, जिनमें से एक सही है। अपनी द्वारा चुने गये सही विकल्प को OMR शीट पर चिन्हित करें।",
+      "confidence": 0.38,
+      "raw_choice": "Vyakaran - 9. Upasarga and Avyaya (उपसर्ग एवं अव्यय)",
+      "question": "परपीडन किस लिए होता है?",
+      "prashna": "परपीडन किस लिए होता है?",
+      "instructions": "प्रश्न संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से एक सही है। अपने द्वारा चुने गए सही विकल्प को OMR - शीट पर चिन्हित करें।",
       "options": {
-        "A": "याज्ञवल्क्य ने",
-        "B": "बाणभट्ट ने",
-        "C": "जनक ने",
-        "D": "दण्डी ने"
+        "A": "पुण्य के लिए",
+        "B": "पाप के लिए",
+        "C": "नाश के लिए",
+        "D": "धर्म के लिए"
       },
       "vikalpa": {
-        "A": "याज्ञवल्क्य ने",
-        "B": "बाणभट्ट ने",
-        "C": "जनक ने",
-        "D": "दण्डी ने"
+        "A": "पुण्य के लिए",
+        "B": "पाप के लिए",
+        "C": "नाश के लिए",
+        "D": "धर्म के लिए"
       }
     },
     {
-      "id": "obj_12",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.39,
-      "raw_choice": "Piyusham - 4. Sanskrit-sahitye Lekhika: (संस्कृतसाहित्ये लेखिकाः)",
-      "question": "गङ्गा देवी का समय क्या है ?",
-      "prashna": "गङ्गा देवी का समय क्या है ?",
-      "instructions": "प्रश्न- संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिये गये हैं, जिनमें से एक सही है। अपनी द्वारा चुने गये सही विकल्प को OMR शीट पर चिन्हित करें।",
-      "options": {
-        "A": "चौदहवीं सदी",
-        "B": "आठवीं सदी",
-        "C": "नवमीं सदी",
-        "D": "बारहवीं सदी"
-      },
-      "vikalpa": {
-        "A": "चौदहवीं सदी",
-        "B": "आठवीं सदी",
-        "C": "नवमीं सदी",
-        "D": "बारहवीं सदी"
-      }
-    },
-    {
-      "id": "obj_15",
+      "id": "obj_42",
       "type": "objective",
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
       "confidence": 0.48,
-      "raw_choice": "Piyusham - 6. Bharatiya-samskarah (भारतीयसंस्काराः)",
-      "question": "प्राचीन संस्कृति की पहचान किससे होती है?",
-      "prashna": "प्राचीन संस्कृति की पहचान किससे होती है?",
-      "instructions": "प्रश्न- संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिये गये हैं, जिनमें से एक सही है। अपनी द्वारा चुने गये सही विकल्प को OMR शीट पर चिन्हित करें।",
+      "raw_choice": "Piyusham - 2. Patliputra-vaibhavam (पाटलिपुत्रवैभवम्)",
+      "question": "सरस्वती का कुलगृह कौन सा महानगर था?",
+      "prashna": "सरस्वती का कुलगृह कौन सा महानगर था?",
+      "instructions": "प्रश्न संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से एक सही है। अपने द्वारा चुने गए सही विकल्प को OMR - शीट पर चिन्हित करें।",
       "options": {
-        "A": "धर्मों से",
-        "B": "संस्कारों से",
-        "C": "कर्मों से",
-        "D": "धन से"
+        "A": "भागलपुर",
+        "B": "नालन्दा",
+        "C": "पाटलिपुत्र",
+        "D": "दरभंगा"
       },
       "vikalpa": {
-        "A": "धर्मों से",
-        "B": "संस्कारों से",
-        "C": "कर्मों से",
-        "D": "धन से"
+        "A": "भागलपुर",
+        "B": "नालन्दा",
+        "C": "पाटलिपुत्र",
+        "D": "दरभंगा"
       }
     },
     {
-      "id": "obj_17",
+      "id": "obj_43",
       "type": "objective",
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.43,
-      "raw_choice": "Piyusham - 6. Bharatiya-samskarah (भारतीयसंस्काराः)",
-      "question": "प्राचीन काल में शिष्यों को क्या कहा जाता था ?",
-      "prashna": "प्राचीन काल में शिष्यों को क्या कहा जाता था ?",
-      "instructions": "प्रश्न- संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिये गये हैं, जिनमें से एक सही है। अपनी द्वारा चुने गये सही विकल्प को OMR शीट पर चिन्हित करें।",
+      "confidence": 0.35,
+      "raw_choice": "Vyakaran - 9. Upasarga and Avyaya (उपसर्ग एवं अव्यय)",
+      "question": "एक देश दूसरे देश को क्या देखकर जलता है?",
+      "prashna": "एक देश दूसरे देश को क्या देखकर जलता है?",
+      "instructions": "प्रश्न संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से एक सही है। अपने द्वारा चुने गए सही विकल्प को OMR - शीट पर चिन्हित करें।",
       "options": {
-        "A": "छात्र",
-        "B": "ब्रह्मचारी",
-        "C": "धनुर्धारी",
-        "D": "अन्तेवासी"
+        "A": "अपकर्ष",
+        "B": "उत्कर्ष",
+        "C": "आकर्ष",
+        "D": "परापकर्ष"
       },
       "vikalpa": {
-        "A": "छात्र",
-        "B": "ब्रह्मचारी",
-        "C": "धनुर्धारी",
-        "D": "अन्तेवासी"
+        "A": "अपकर्ष",
+        "B": "उत्कर्ष",
+        "C": "आकर्ष",
+        "D": "परापकर्ष"
       }
     },
     {
-      "id": "obj_7",
+      "id": "obj_45",
       "type": "objective",
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.3,
+      "confidence": 0.21,
       "raw_choice": "Piyusham - 14. Shastrakarah (शास्त्रकाराः)",
-      "instructions": "प्रश्न-संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिये गये हैं, जिनमें से एक सही है। अपनी द्वारा चुने गये सही विकल्प को OMR शीट पर चिन्हित करें।",
-      "question": "'कुट्टनीमतम्' काव्य के कवि कौन हैं?",
-      "prashna": "'कुट्टनीमतम्' काव्य के कवि कौन हैं?",
+      "question": "दुःख का विषय क्या है?",
+      "prashna": "दुःख का विषय क्या है?",
+      "instructions": "प्रश्न संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से एक सही है। अपने द्वारा चुने गए सही विकल्प को OMR - शीट पर चिन्हित करें।",
       "options": {
-        "A": "राजशेखर:",
-        "B": "दामोदर गुप्त:",
-        "C": "विशाखदत्तः",
-        "D": "कालिदासः"
+        "A": "भ्रान्ति",
+        "B": "शान्ति",
+        "C": "अशान्ति",
+        "D": "क्रान्ति"
       },
       "vikalpa": {
-        "A": "राजशेखर:",
-        "B": "दामोदर गुप्त:",
-        "C": "विशाखदत्तः",
-        "D": "कालिदासः"
-      }
-    },
-    {
-      "id": "obj_14",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.17,
-      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
-      "instructions": "प्रश्न-संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिये गये हैं, जिनमें से एक सही है। अपनी द्वारा चुने गये सही विकल्प को OMR शीट पर चिन्हित करें।",
-      "question": "संसार में बच्चों का सच्चा रक्षक कौन है?",
-      "prashna": "संसार में बच्चों का सच्चा रक्षक कौन है?",
-      "options": {
-        "A": "माता",
-        "B": "पिता",
-        "C": "भाई",
-        "D": "बहन"
-      },
-      "vikalpa": {
-        "A": "माता",
-        "B": "पिता",
-        "C": "भाई",
-        "D": "बहन"
-      }
-    },
-    {
-      "id": "obj_23",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.47,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "instructions": "प्रश्न-संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिये गये हैं, जिनमें से एक सही है। अपनी द्वारा चुने गये सही विकल्प को OMR शीट पर चिन्हित करें।",
-      "question": "धर्म की रक्षा किससे होती है ?",
-      "prashna": "धर्म की रक्षा किससे होती है ?",
-      "options": {
-        "A": "सत्य से",
-        "B": "विद्या से",
-        "C": "वृत्ति से",
-        "D": "इनमें से कोई नहीं"
-      },
-      "vikalpa": {
-        "A": "सत्य से",
-        "B": "विद्या से",
-        "C": "वृत्ति से",
-        "D": "इनमें से कोई नहीं"
+        "A": "भ्रान्ति",
+        "B": "शान्ति",
+        "C": "अशान्ति",
+        "D": "क्रान्ति"
       }
     },
     {
@@ -324,23 +140,11 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.46,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "instructions": "लघुउत्तरीय प्रश्ना (16 अङ्काः) निम्नलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें-",
-      "question": "(च) अपनी प्रगति चाहने वाले को क्या करना चाहिए?",
-      "prashna": "(च) अपनी प्रगति चाहने वाले को क्या करना चाहिए?"
-    },
-    {
-      "id": "short_8",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.31,
-      "raw_choice": "Piyusham - 9. Swami-Dayanandah (स्वामी दयानन्दः)",
-      "instructions": "लघुउत्तरीय प्रश्ना (16 अङ्काः) निम्नलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें-",
-      "question": "(ज) मध्यकाल में भारतीय समाज में फैली कुरीतियों का वर्णन अपने शब्दों में करें।",
-      "prashna": "(ज) मध्यकाल में भारतीय समाज में फैली कुरीतियों का वर्णन अपने शब्दों में करें।"
+      "confidence": 0.26,
+      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
+      "question": "मध्यकाल में भारतीय समाज क्यों दूषित हो गया था?",
+      "prashna": "मध्यकाल में भारतीय समाज क्यों दूषित हो गया था?",
+      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें—"
     },
     {
       "id": "short_9",
@@ -348,444 +152,36 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.31,
-      "raw_choice": "Piyusham - 12. Karnasya-danavirata (कर्णस्य दानवीरता)",
-      "instructions": "लघुउत्तरीय प्रश्ना (16 अङ्काः) निम्नलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें-",
-      "question": "(झ) सात्विक दान क्या है? पठित पाठ के आधार पर उत्तर दें।",
-      "prashna": "(झ) सात्विक दान क्या है? पठित पाठ के आधार पर उत्तर दें।"
+      "confidence": 0.14,
+      "raw_choice": "Vyakaran - 8. Vachya Parivartan (Voice Change) (वाच्य परिवर्तनम्)",
+      "question": "कुल की रक्षा कैसे होती है?",
+      "prashna": "कुल की रक्षा कैसे होती है?",
+      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें—"
     }
   ],
-  "2019": [
-    {
-      "id": "obj_1",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.42,
-      "raw_choice": "Piyusham - 10. Mandakini-varnanam (मन्दाकिनीवर्णनम्)",
-      "question": "The 'Koel', is hidden in -",
-      "prashna": "The 'Koel', is hidden in -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "Forests",
-        "B": "Mango - leaves",
-        "C": "Fields",
-        "D": "Mountains"
-      },
-      "vikalpa": {
-        "A": "Forests",
-        "B": "Mango - leaves",
-        "C": "Fields",
-        "D": "Mountains"
-      }
-    },
+  "2025": [
     {
       "id": "obj_2",
       "type": "objective",
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.33,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "'Martha', had clear and .........eyes.",
-      "prashna": "'Martha', had clear and .........eyes.",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "blue",
-        "B": "grey",
-        "C": "white",
-        "D": "red"
-      },
-      "vikalpa": {
-        "A": "blue",
-        "B": "grey",
-        "C": "white",
-        "D": "red"
-      }
-    },
-    {
-      "id": "obj_3",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.44,
-      "raw_choice": "Piyusham - 3. Alasa-katha (अलसकथा)",
-      "question": "'The Sleeping Porter', was wearing a ............cap.",
-      "prashna": "'The Sleeping Porter', was wearing a ............cap.",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "black",
-        "B": "blue",
-        "C": "brown",
-        "D": "white"
-      },
-      "vikalpa": {
-        "A": "black",
-        "B": "blue",
-        "C": "brown",
-        "D": "white"
-      }
-    },
-    {
-      "id": "obj_4",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.4,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "Pope, in the poem 'Ode on Solitude', says that village people get everything except -",
-      "prashna": "Pope, in the poem 'Ode on Solitude', says that village people get everything except -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "Milk from herds",
-        "B": "Bread from fields",
-        "C": "Attire from flocks",
-        "D": "Money from trees"
-      },
-      "vikalpa": {
-        "A": "Milk from herds",
-        "B": "Bread from fields",
-        "C": "Attire from flocks",
-        "D": "Money from trees"
-      }
-    },
-    {
-      "id": "obj_7",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.44,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "The only companion of the mother in the story 'Two Horizons', is -",
-      "prashna": "The only companion of the mother in the story 'Two Horizons', is -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "her husband",
-        "B": "her son",
-        "C": "her daughter",
-        "D": "her dog"
-      },
-      "vikalpa": {
-        "A": "her husband",
-        "B": "her son",
-        "C": "her daughter",
-        "D": "her dog"
-      }
-    },
-    {
-      "id": "obj_8",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.4,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "'What is Wrong with Indian Films', has been written by -",
-      "prashna": "'What is Wrong with Indian Films', has been written by -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "Mahadevi Verma",
-        "B": "Premchand",
-        "C": "Humayun Kabir",
-        "D": "Satyajit Ray"
-      },
-      "vikalpa": {
-        "A": "Mahadevi Verma",
-        "B": "Premchand",
-        "C": "Humayun Kabir",
-        "D": "Satyajit Ray"
-      }
-    },
-    {
-      "id": "obj_10",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.28,
-      "raw_choice": "Piyusham - 8. Karmaveer-katha (कर्मवीर कथाः)",
-      "question": "'Quality', is a story about a -",
-      "prashna": "'Quality', is a story about a -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "Sweet maker",
-        "B": "Shoe maker",
-        "C": "Bread maker",
-        "D": "Cake maker"
-      },
-      "vikalpa": {
-        "A": "Sweet maker",
-        "B": "Shoe maker",
-        "C": "Bread maker",
-        "D": "Cake maker"
-      }
-    },
-    {
-      "id": "obj_11",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
       "confidence": 0.39,
-      "raw_choice": "Piyusham - 6. Bharatiya-samskarah (भारतीयसंस्काराः)",
-      "question": "What is one of the most remarkable features of Indian culture, according to Humayun Kabir?",
-      "prashna": "What is one of the most remarkable features of Indian culture, according to Humayun Kabir?",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "Underlying Unity",
-        "B": "Lots of festivals",
-        "C": "Diversity of people",
-        "D": "So many religions"
-      },
-      "vikalpa": {
-        "A": "Underlying Unity",
-        "B": "Lots of festivals",
-        "C": "Diversity of people",
-        "D": "So many religions"
-      }
-    },
-    {
-      "id": "obj_12",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.42,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "In the story 'Once Upon a Time', the woman was visited by -",
-      "prashna": "In the story 'Once Upon a Time', the woman was visited by -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "Some young people",
-        "B": "Some old people",
-        "C": "Some rich people",
-        "D": "Some sick people"
-      },
-      "vikalpa": {
-        "A": "Some young people",
-        "B": "Some old people",
-        "C": "Some rich people",
-        "D": "Some sick people"
-      }
-    },
-    {
-      "id": "obj_13",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.33,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "In 'The pace for Living,' the author saw a play in -",
-      "prashna": "In 'The pace for Living,' the author saw a play in -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "Denmark",
-        "B": "Dublin",
-        "C": "Denver",
-        "D": "Delhi"
-      },
-      "vikalpa": {
-        "A": "Denmark",
-        "B": "Dublin",
-        "C": "Denver",
-        "D": "Delhi"
-      }
-    },
-    {
-      "id": "obj_14",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.2,
       "raw_choice": "Piyusham - 1. Mangalam (मङ्गलम्)",
-      "question": "In the poem 'The Empty Heart,' the prayer was granted -",
-      "prashna": "In the poem 'The Empty Heart,' the prayer was granted -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
+      "question": "गायन्ति देवा: ............ पुरुषा: सुरत्वात् ॥ यह पद्य किस पाठ से लिया गया है ?",
+      "prashna": "गायन्ति देवा: ............ पुरुषा: सुरत्वात् ॥ यह पद्य किस पाठ से लिया गया है ?",
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
       "options": {
-        "A": "three fold",
-        "B": "seven fold",
-        "C": "five fold",
-        "D": "nine fold"
+        "A": "भारतीय संस्कारा:",
+        "B": "मङ्गलम्",
+        "C": "भारतमहिमा",
+        "D": "स्वामी दयानन्द:"
       },
       "vikalpa": {
-        "A": "three fold",
-        "B": "seven fold",
-        "C": "five fold",
-        "D": "nine fold"
-      }
-    },
-    {
-      "id": "obj_15",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.28,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "In the story written by Mahadevi Verma, Gillu was injured by -",
-      "prashna": "In the story written by Mahadevi Verma, Gillu was injured by -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "Crows",
-        "B": "Squirrels",
-        "C": "Parrots",
-        "D": "Mongooses"
-      },
-      "vikalpa": {
-        "A": "Crows",
-        "B": "Squirrels",
-        "C": "Parrots",
-        "D": "Mongooses"
-      }
-    },
-    {
-      "id": "obj_17",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.22,
-      "raw_choice": "Piyusham - 1. Mangalam (मङ्गलम्)",
-      "question": "According to poem 'God Made the Country', our life could be sweet if we possess -",
-      "prashna": "According to poem 'God Made the Country', our life could be sweet if we possess -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "A lot of money and wealth",
-        "B": "Good health and virtue",
-        "C": "Good house and car",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "A lot of money and wealth",
-        "B": "Good health and virtue",
-        "C": "Good house and car",
-        "D": "None of these"
-      }
-    },
-    {
-      "id": "obj_18",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.32,
-      "raw_choice": "Piyusham - 13. Vishwa-shantih (विश्वशांतिः)",
-      "question": "Aung San Suu Kyi's struggle was for -",
-      "prashna": "Aung San Suu Kyi's struggle was for -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "an autocratic - Burma",
-        "B": "a communist - Burma",
-        "C": "a democratic - Burma",
-        "D": "a socialist - Burma"
-      },
-      "vikalpa": {
-        "A": "an autocratic - Burma",
-        "B": "a communist - Burma",
-        "C": "a democratic - Burma",
-        "D": "a socialist - Burma"
-      }
-    },
-    {
-      "id": "obj_19",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.28,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "'Me and the Ecology Bit' is all about -",
-      "prashna": "'Me and the Ecology Bit' is all about -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "Preserving water resources",
-        "B": "Preserving environment and ecology",
-        "C": "Preserving forest resources",
-        "D": "Preserving human resources"
-      },
-      "vikalpa": {
-        "A": "Preserving water resources",
-        "B": "Preserving environment and ecology",
-        "C": "Preserving forest resources",
-        "D": "Preserving human resources"
-      }
-    },
-    {
-      "id": "obj_20",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.45,
-      "raw_choice": "Piyusham - 4. Sanskrit-sahitye Lekhika: (संस्कृतसाहित्ये लेखिकाः)",
-      "question": "Katherine Mansfield is basically a -",
-      "prashna": "Katherine Mansfield is basically a -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "Novelist",
-        "B": "Story writer",
-        "C": "Dramatist",
-        "D": "Poet"
-      },
-      "vikalpa": {
-        "A": "Novelist",
-        "B": "Story writer",
-        "C": "Dramatist",
-        "D": "Poet"
-      }
-    },
-    {
-      "id": "obj_21",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.34,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "The first feature film in India was produced in -",
-      "prashna": "The first feature film in India was produced in -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "1907",
-        "B": "1909",
-        "C": "1913",
-        "D": "1915"
-      },
-      "vikalpa": {
-        "A": "1907",
-        "B": "1909",
-        "C": "1913",
-        "D": "1915"
-      }
-    },
-    {
-      "id": "obj_22",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.23,
-      "raw_choice": "Piyusham - 4. Sanskrit-sahitye Lekhika: (संस्कृतसाहित्ये लेखिकाः)",
-      "question": "Both the girls in the story 'Little Girls wiser than Men,' had -",
-      "prashna": "Both the girls in the story 'Little Girls wiser than Men,' had -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "red handkerchiefs",
-        "B": "blue handkerchiefs",
-        "C": "yellow handkerchiefs",
-        "D": "white handkerchiefs"
-      },
-      "vikalpa": {
-        "A": "red handkerchiefs",
-        "B": "blue handkerchiefs",
-        "C": "yellow handkerchiefs",
-        "D": "white handkerchiefs"
+        "A": "भारतीय संस्कारा:",
+        "B": "मङ्गलम्",
+        "C": "भारतमहिमा",
+        "D": "स्वामी दयानन्द:"
       }
     },
     {
@@ -795,346 +191,9 @@
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
       "confidence": 0.39,
-      "raw_choice": "Piyusham - 3. Alasa-katha (अलसकथा)",
-      "question": "'Thinner than a Crescent', has been composed by -",
-      "prashna": "'Thinner than a Crescent', has been composed by -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "Vidhyadhar Pandit",
-        "B": "Kalidas",
-        "C": "Vidhyapati",
-        "D": "Tulsidas"
-      },
-      "vikalpa": {
-        "A": "Vidhyadhar Pandit",
-        "B": "Kalidas",
-        "C": "Vidhyapati",
-        "D": "Tulsidas"
-      }
-    },
-    {
-      "id": "obj_25",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.37,
-      "raw_choice": "Piyusham - 8. Karmaveer-katha (कर्मवीर कथाः)",
-      "question": "Prem Shankar is mentioned in -",
-      "prashna": "Prem Shankar is mentioned in -",
-      "instructions": "Instruction:- Q. No. 1 to 30 are based on prescribed texts. Choose the correct answers from the option.",
-      "options": {
-        "A": "January Night",
-        "B": "The Bet",
-        "C": "Allergy",
-        "D": "Quality"
-      },
-      "vikalpa": {
-        "A": "January Night",
-        "B": "The Bet",
-        "C": "Allergy",
-        "D": "Quality"
-      }
-    },
-    {
-      "id": "obj_29",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.39,
-      "raw_choice": "Vyakaran - 10. Sentence Correction and Transformation (वाक्य-शुद्धि एवं परिवर्तन)",
-      "question": "Saunak said, \"The sun rises in the east.\"",
-      "prashna": "Saunak said, \"The sun rises in the east.\"",
-      "instructions": "Direction (34 - 36) - Choose the indirect speech of the given sentences :",
-      "options": {
-        "A": "Saunak said that the sun rises in the East",
-        "B": "Saunak said that the sun rose in the East",
-        "C": "Saunak said that the sun is rising in the East",
-        "D": "Saunak said that the sun was rising in the East"
-      },
-      "vikalpa": {
-        "A": "Saunak said that the sun rises in the East",
-        "B": "Saunak said that the sun rose in the East",
-        "C": "Saunak said that the sun is rising in the East",
-        "D": "Saunak said that the sun was rising in the East"
-      }
-    },
-    {
-      "id": "obj_35",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.22,
-      "raw_choice": "Vyakaran - 6. Karak and Vibhakti (कारक एवं विभक्ति)",
-      "question": "He complemented her .............new dress.",
-      "prashna": "He complemented her .............new dress.",
-      "instructions": "Direction (40 - 42) - Choose the most suitable preposition:",
-      "options": {
-        "A": "for",
-        "B": "to",
-        "C": "on",
-        "D": "about"
-      },
-      "vikalpa": {
-        "A": "for",
-        "B": "to",
-        "C": "on",
-        "D": "about"
-      }
-    },
-    {
-      "id": "obj_36",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.23,
-      "raw_choice": "Vyakaran - 9. Upasarga and Avyaya (उपसर्ग एवं अव्यय)",
-      "question": "A frog was found ...........the well.",
-      "prashna": "A frog was found ...........the well.",
-      "instructions": "Direction (40 - 42) - Choose the most suitable preposition:",
-      "options": {
-        "A": "in",
-        "B": "into",
-        "C": "from",
-        "D": "with"
-      },
-      "vikalpa": {
-        "A": "in",
-        "B": "into",
-        "C": "from",
-        "D": "with"
-      }
-    },
-    {
-      "id": "obj_37",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.29,
-      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
-      "question": "I am always ..........your service.",
-      "prashna": "I am always ..........your service.",
-      "instructions": "Direction (40 - 42) - Choose the most suitable preposition:",
-      "options": {
-        "A": "for",
-        "B": "to",
-        "C": "at",
-        "D": "by"
-      },
-      "vikalpa": {
-        "A": "for",
-        "B": "to",
-        "C": "at",
-        "D": "by"
-      }
-    },
-    {
-      "id": "obj_38",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.32,
-      "raw_choice": "Vyakaran - 1. Letters and Pronunciation (वर्ण-विचार एवं उच्चारण)",
-      "question": "Choose the correct spelling :",
-      "prashna": "Choose the correct spelling :",
-      "instructions": "Direction (43 - 45) - Choose the correct spelling :",
-      "options": {
-        "A": "Polution",
-        "B": "Pollusion",
-        "C": "Polusion",
-        "D": "Pollution"
-      },
-      "vikalpa": {
-        "A": "Polution",
-        "B": "Pollusion",
-        "C": "Polusion",
-        "D": "Pollution"
-      }
-    },
-    {
-      "id": "obj_39",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.36,
-      "raw_choice": "Vyakaran - 10. Sentence Correction and Transformation (वाक्य-शुद्धि एवं परिवर्तन)",
-      "question": "Choose the correct spelling :",
-      "prashna": "Choose the correct spelling :",
-      "instructions": "Direction (43 - 45) - Choose the correct spelling :",
-      "options": {
-        "A": "Asistance",
-        "B": "Assisstance",
-        "C": "Assistance",
-        "D": "Assisteance"
-      },
-      "vikalpa": {
-        "A": "Asistance",
-        "B": "Assisstance",
-        "C": "Assistance",
-        "D": "Assisteance"
-      }
-    },
-    {
-      "id": "obj_40",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.31,
-      "raw_choice": "Vyakaran - 10. Sentence Correction and Transformation (वाक्य-शुद्धि एवं परिवर्तन)",
-      "question": "Choose the correct spelling :",
-      "prashna": "Choose the correct spelling :",
-      "instructions": "Direction (43 - 45) - Choose the correct spelling :",
-      "options": {
-        "A": "Ilustration",
-        "B": "Illustrason",
-        "C": "Illustration",
-        "D": "Ilustreison"
-      },
-      "vikalpa": {
-        "A": "Ilustration",
-        "B": "Illustrason",
-        "C": "Illustration",
-        "D": "Ilustreison"
-      }
-    },
-    {
-      "id": "short_1",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.28,
-      "raw_choice": "Vyakaran - 14. Paragraph and Picture Description (अनुच्छेद एवं चित्र-वर्णनम्)",
-      "question": "What does Indian Cinema need today?",
-      "prashna": "What does Indian Cinema need today?",
-      "instructions": "Direction. Answer any five of the following questions [5x2=10]"
-    },
-    {
-      "id": "short_2",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.29,
-      "raw_choice": "Piyusham - 13. Vishwa-shantih (विश्वशांतिः)",
-      "question": "Who delivered the 'Acceptance Speech' on behalf of Aung San Suu Kyi?",
-      "prashna": "Who delivered the 'Acceptance Speech' on behalf of Aung San Suu Kyi?",
-      "instructions": "Direction. Answer any five of the following questions [5x2=10]"
-    },
-    {
-      "id": "short_3",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.38,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "Where do the two little girls meet in the story of Leo Tolstoy?",
-      "prashna": "Where do the two little girls meet in the story of Leo Tolstoy?",
-      "instructions": "Direction. Answer any five of the following questions [5x2=10]"
-    },
-    {
-      "id": "short_4",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.35,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "What is the source of light in villages in the evening according to the poem 'God Made the Country'?",
-      "prashna": "What is the source of light in villages in the evening according to the poem 'God Made the Country'?",
-      "instructions": "Direction. Answer any five of the following questions [5x2=10]"
-    },
-    {
-      "id": "short_5",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.36,
-      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
-      "question": "What is Pope's idea of a happy man in the poem 'Ode on Solitude'?",
-      "prashna": "What is Pope's idea of a happy man in the poem 'Ode on Solitude'?",
-      "instructions": "Direction. Answer any five of the following questions [5x2=10]"
-    },
-    {
-      "id": "short_6",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.33,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "What distance is covered by the 'Porter'?",
-      "prashna": "What distance is covered by the 'Porter'?",
-      "instructions": "Direction. Answer any five of the following questions [5x2=10]"
-    },
-    {
-      "id": "short_7",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.47,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "What did Halku do to save himself from shivering cold in 'January Night'?",
-      "prashna": "What did Halku do to save himself from shivering cold in 'January Night'?",
-      "instructions": "Direction. Answer any five of the following questions [5x2=10]"
-    },
-    {
-      "id": "short_8",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.45,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "Describe the relation between the mother and the daughter in 'Two Horizons'.",
-      "prashna": "Describe the relation between the mother and the daughter in 'Two Horizons'.",
-      "instructions": "Direction. Answer any five of the following questions [5x2=10]"
-    },
-    {
-      "id": "obj_6",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.3,
-      "raw_choice": "Piyusham - 11. Vyaghra-pathika-katha (व्याघ्रपथिककथाः)",
-      "question": "6. \"स्थिति: सौकर्यमूला हि ..... के न धावन्ति जन्तव: ।।\" यह उक्ति किस पाठ से संकलित है?",
-      "prashna": "6. \"स्थिति: सौकर्यमूला हि ..... के न धावन्ति जन्तव: ।।\" यह उक्ति किस पाठ से संकलित है?",
-      "instructions": "प्रश्न-संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिये गये हैं, जिनमें से एक सही है। अपनी द्वारा चुने गये सही विकल्प को OMR शीट पर चिन्हित करें।",
-      "options": {
-        "A": "अलसकथा",
-        "B": "संस्कृत साहित्ये लेखिका:",
-        "C": "व्याघ्र पथिक कथा",
-        "D": "पाटलिपुत्रवैभवम्"
-      },
-      "vikalpa": {
-        "A": "अलसकथा",
-        "B": "संस्कृत साहित्ये लेखिका:",
-        "C": "व्याघ्र पथिक कथा",
-        "D": "पाटलिपुत्रवैभवम्"
-      }
-    },
-    {
-      "id": "obj_12",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.32,
       "raw_choice": "Piyusham - 6. Bharatiya-samskarah (भारतीयसंस्काराः)",
-      "question": "12. प्राचीनकाल में शिष्य को क्या कहते थे ?",
-      "prashna": "12. प्राचीनकाल में शिष्य को क्या कहते थे ?",
-      "instructions": "प्रश्न-संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिये गये हैं, जिनमें से एक सही है। अपनी द्वारा चुने गये सही विकल्प को OMR शीट पर चिन्हित करें।",
+      "question": "प्राचीनकाल में शिष्य को क्या कहते थे ?",
+      "prashna": "प्राचीनकाल में शिष्य को क्या कहते थे ?",
       "options": {
         "A": "अन्तेवासी",
         "B": "ब्रह्मचारी",
@@ -1146,1609 +205,56 @@
         "B": "ब्रह्मचारी",
         "C": "छात्र",
         "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_14",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.32,
-      "raw_choice": "Vyakaran - 9. Upasarga and Avyaya (उपसर्ग एवं अव्यय)",
-      "question": "14. विना बुलाए कौन आता है ?",
-      "prashna": "14. विना बुलाए कौन आता है ?",
-      "instructions": "प्रश्न-संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिये गये हैं, जिनमें से एक सही है। अपनी द्वारा चुने गये सही विकल्प को OMR शीट पर चिन्हित करें।",
-      "options": {
-        "A": "सज्जन",
-        "B": "दुर्जन",
-        "C": "मूर्ख",
-        "D": "इनमें से कोई नहीं"
       },
-      "vikalpa": {
-        "A": "सज्जन",
-        "B": "दुर्जन",
-        "C": "मूर्ख",
-        "D": "इनमें से कोई नहीं"
-      }
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।"
     },
     {
-      "id": "obj_19",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.41,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "19. 'दरिद्रान्भर कौन्तेय! मा ....... नीरुजस्य किमौषधै:\" पद्य किस पाठ से संकलित है?",
-      "prashna": "19. 'दरिद्रान्भर कौन्तेय! मा ....... नीरुजस्य किमौषधै:\" पद्य किस पाठ से संकलित है?",
-      "instructions": "प्रश्न-संख्या 1 से 50 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिये गये हैं, जिनमें से एक सही है। अपनी द्वारा चुने गये सही विकल्प को OMR शीट पर चिन्हित करें।",
-      "options": {
-        "A": "व्याघ्र पथिक कथा",
-        "B": "कर्मवीर कथा",
-        "C": "शास्त्रकारा:",
-        "D": "विश्वशांति:"
-      },
-      "vikalpa": {
-        "A": "व्याघ्र पथिक कथा",
-        "B": "कर्मवीर कथा",
-        "C": "शास्त्रकारा:",
-        "D": "विश्वशांति:"
-      }
-    },
-    {
-      "id": "short_7",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.19,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "(छ) मध्यकाल में भारतीय समाज में वर्तमान कुरीतियों पर प्रकाश डालें।",
-      "prashna": "(छ) मध्यकाल में भारतीय समाज में वर्तमान कुरीतियों पर प्रकाश डालें।",
-      "instructions": "लघुउत्तरीय प्रश्ना: (16 अङ्का:)। निम्नलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें-"
-    }
-  ],
-  "2020": [
-    {
-      "id": "obj_32",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.38,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "लक्ष्मी किसका वरण करती है ?",
-      "prashna": "लक्ष्मी किसका वरण करती है ?",
-      "instructions": "प्रश्न संख्या 1 से 60 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "मूर्ख",
-        "B": "उद्योगी पुरुष",
-        "C": "लोभी",
-        "D": "क्रोधी"
-      },
-      "vikalpa": {
-        "A": "मूर्ख",
-        "B": "उद्योगी पुरुष",
-        "C": "लोभी",
-        "D": "क्रोधी"
-      }
-    },
-    {
-      "id": "short_1",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.23,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "नदी और विद्वान् में क्या समानता है ?",
-      "prashna": "नदी और विद्वान् में क्या समानता है ?",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
-    },
-    {
-      "id": "short_5",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.34,
-      "raw_choice": "Piyusham - 6. Bharatiya-samskarah (भारतीयसंस्काराः)",
-      "question": "भारतीय लोगों की सर्वाधिक महत्वपूर्ण विशेषता क्या है ?",
-      "prashna": "भारतीय लोगों की सर्वाधिक महत्वपूर्ण विशेषता क्या है ?",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
-    },
-    {
-      "id": "short_11",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.27,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "धन और दवा किसे देना उचित है ?",
-      "prashna": "धन और दवा किसे देना उचित है ?",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
-    },
-    {
-      "id": "obj_4",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.39,
-      "raw_choice": "Vyakaran - 9. Upasarga and Avyaya (उपसर्ग एवं अव्यय)",
-      "question": "'वृथैव' का विच्छेद क्या होगा ?",
-      "prashna": "'वृथैव' का विच्छेद क्या होगा ?",
-      "instructions": "प्रश्न संख्या 1 से 60 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "वृथा + एव",
-        "B": "वृथ + एव",
-        "C": "वृथा + इव",
-        "D": "वृथा + ऐव"
-      },
-      "vikalpa": {
-        "A": "वृथा + एव",
-        "B": "वृथ + एव",
-        "C": "वृथा + इव",
-        "D": "वृथा + ऐव"
-      }
-    },
-    {
-      "id": "obj_14",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.33,
-      "raw_choice": "Piyusham - 4. Sanskrit-sahitye Lekhika: (संस्कृतसाहित्ये लेखिकाः)",
-      "question": "'सर्वशुक्ला सरस्वती' किसकी उक्ति है ?",
-      "prashna": "'सर्वशुक्ला सरस्वती' किसकी उक्ति है ?",
-      "instructions": "प्रश्न संख्या 1 से 60 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "याज्ञवल्क्य",
-        "B": "जनक",
-        "C": "वाणभट्ट",
-        "D": "दण्डी"
-      },
-      "vikalpa": {
-        "A": "याज्ञवल्क्य",
-        "B": "जनक",
-        "C": "वाणभट्ट",
-        "D": "दण्डी"
-      }
-    },
-    {
-      "id": "obj_59",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.24,
-      "raw_choice": "Piyusham - 12. Karnasya-danavirata (कर्णस्य दानवीरता)",
-      "question": "रूप की रक्षा किससे होती है ?",
-      "prashna": "रूप की रक्षा किससे होती है ?",
-      "instructions": "प्रश्न संख्या 1 से 60 तक के प्रत्येक प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "सत्य से",
-        "B": "योग से",
-        "C": "मृजया से",
-        "D": "वृत्ति से"
-      },
-      "vikalpa": {
-        "A": "सत्य से",
-        "B": "योग से",
-        "C": "मृजया से",
-        "D": "वृत्ति से"
-      }
-    }
-  ],
-  "2021": [
-    {
-      "id": "obj_15",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.46,
-      "raw_choice": "Piyusham - 12. Karnasya-danavirata (कर्णस्य दानवीरता)",
-      "question": "दान किसको देना चाहिए?",
-      "prashna": "दान किसको देना चाहिए?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "धनी को",
-        "B": "दरिद्र को",
-        "C": "बूढे को",
-        "D": "लाचार को"
-      },
-      "vikalpa": {
-        "A": "धनी को",
-        "B": "दरिद्र को",
-        "C": "बूढे को",
-        "D": "लाचार को"
-      }
-    },
-    {
-      "id": "obj_40",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.31,
-      "raw_choice": "Piyusham - 5. Bharat-mahima (भारतमहिमा)",
-      "question": "'भवन्ति ... 'पुरुषा: सुरत्वात्।'",
-      "prashna": "'भवन्ति ... 'पुरुषा: सुरत्वात्।'",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "ते",
-        "B": "भूय:",
-        "C": "देवा:",
-        "D": "गायन्ति"
-      },
-      "vikalpa": {
-        "A": "ते",
-        "B": "भूय:",
-        "C": "देवा:",
-        "D": "गायन्ति"
-      }
-    },
-    {
-      "id": "obj_43",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.37,
-      "raw_choice": "Piyusham - 12. Karnasya-danavirata (कर्णस्य दानवीरता)",
-      "question": "'अङ्गराज' किसे कहा गया है ?",
-      "prashna": "'अङ्गराज' किसे कहा गया है ?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "कर्ण",
-        "B": "शल्य",
-        "C": "अर्जुन",
-        "D": "दुर्योधन"
-      },
-      "vikalpa": {
-        "A": "कर्ण",
-        "B": "शल्य",
-        "C": "अर्जुन",
-        "D": "दुर्योधन"
-      }
-    },
-    {
-      "id": "obj_45",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.47,
-      "raw_choice": "Piyusham - 13. Vishwa-shantih (विश्वशांतिः)",
-      "question": "शत्रुता को कौन बढ़ाता है ?",
-      "prashna": "शत्रुता को कौन बढ़ाता है ?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "स्वार्थ",
-        "B": "परमार्थ",
-        "C": "परोपकार",
-        "D": "अहिंसा"
-      },
-      "vikalpa": {
-        "A": "स्वार्थ",
-        "B": "परमार्थ",
-        "C": "परोपकार",
-        "D": "अहिंसा"
-      }
-    },
-    {
-      "id": "obj_58",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.38,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "लक्ष्मी किसके पास जाती है ?",
-      "prashna": "लक्ष्मी किसके पास जाती है ?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "परिश्रमी",
-        "B": "आलसी",
-        "C": "अकर्मण्य",
-        "D": "भिखारी"
-      },
-      "vikalpa": {
-        "A": "परिश्रमी",
-        "B": "आलसी",
-        "C": "अकर्मण्य",
-        "D": "भिखारी"
-      }
-    },
-    {
-      "id": "obj_77",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.49,
-      "raw_choice": "Vyakaran - 2. Sandhi (Joining of Sounds) (संधि)",
-      "question": "'उ + अ' के मेल से कौन-सा वर्ण बनेगा?",
-      "prashna": "'उ + अ' के मेल से कौन-सा वर्ण बनेगा?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "व",
-        "B": "ओ",
-        "C": "अव",
-        "D": "य"
-      },
-      "vikalpa": {
-        "A": "व",
-        "B": "ओ",
-        "C": "अव",
-        "D": "य"
-      }
-    },
-    {
-      "id": "obj_82",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.38,
-      "raw_choice": "Piyusham - 13. Vishwa-shantih (विश्वशांतिः)",
-      "question": "विभिन्न जाति और धर्म के लोग भारत में कैसे रहते हैं ?",
-      "prashna": "विभिन्न जाति और धर्म के लोग भारत में कैसे रहते हैं ?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "एकत्व भाव से",
-        "B": "वैमनस्य भाव से",
-        "C": "शत्रुत्व भाव से",
-        "D": "कपट भाव से"
-      },
-      "vikalpa": {
-        "A": "एकत्व भाव से",
-        "B": "वैमनस्य भाव से",
-        "C": "शत्रुत्व भाव से",
-        "D": "कपट भाव से"
-      }
-    },
-    {
-      "id": "obj_86",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.44,
-      "raw_choice": "Piyusham - 13. Vishwa-shantih (विश्वशांतिः)",
-      "question": "उत्तम शांति क्या है ?",
-      "prashna": "उत्तम शांति क्या है ?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "क्षमा",
-        "B": "धर्म",
-        "C": "अहिंसा",
-        "D": "विद्या"
-      },
-      "vikalpa": {
-        "A": "क्षमा",
-        "B": "धर्म",
-        "C": "अहिंसा",
-        "D": "विद्या"
-      }
-    },
-    {
-      "id": "obj_94",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.33,
-      "raw_choice": "Piyusham - 5. Bharat-mahima (भारतमहिमा)",
-      "question": "नदियाँ समुद्र में कैसे मिलती हैं ?",
-      "prashna": "नदियाँ समुद्र में कैसे मिलती हैं ?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "नाम को छोड़कर",
-        "B": "रूप को छोड़कर",
-        "C": "नाम और रूप के साथ",
-        "D": "नाम और रूप को छोड़कर"
-      },
-      "vikalpa": {
-        "A": "नाम को छोड़कर",
-        "B": "रूप को छोड़कर",
-        "C": "नाम और रूप के साथ",
-        "D": "नाम और रूप को छोड़कर"
-      }
-    },
-    {
-      "id": "obj_98",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.38,
-      "raw_choice": "Vyakaran - 3. Shabda Rupa (Noun Forms) (शब्द-रूपाणि)",
-      "question": "'कर्तु:' किस शब्द का रूप है ?",
-      "prashna": "'कर्तु:' किस शब्द का रूप है ?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "कर्तरि",
-        "B": "कर्ता",
-        "C": "कर्तृ",
-        "D": "कर्तारम्"
-      },
-      "vikalpa": {
-        "A": "कर्तरि",
-        "B": "कर्ता",
-        "C": "कर्तृ",
-        "D": "कर्तारम्"
-      }
-    },
-    {
-      "id": "short_2",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.22,
-      "raw_choice": "Piyusham - 1. Mangalam (मङ्गलम्)",
-      "question": "विद्वान् परमात्मा के पास क्या छोड़कर जाते हैं?",
-      "prashna": "विद्वान् परमात्मा के पास क्या छोड़कर जाते हैं?",
-      "instructions": "निम्नलिखित में किन्हीं आठ प्रश्नों के उत्तर दें-"
-    },
-    {
-      "id": "short_8",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.46,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "मूर्ख किसे कहा गया है ?",
-      "prashna": "मूर्ख किसे कहा गया है ?",
-      "instructions": "निम्नलिखित में किन्हीं आठ प्रश्नों के उत्तर दें-"
-    },
-    {
-      "id": "short_14",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.38,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "'ज्ञानं भार: क्रियां बिना का अर्थ स्पष्ट करें।",
-      "prashna": "'ज्ञानं भार: क्रियां बिना का अर्थ स्पष्ट करें।",
-      "instructions": "निम्नलिखित में किन्हीं आठ प्रश्नों के उत्तर दें-"
-    },
-    {
-      "id": "obj_40",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.19,
-      "raw_choice": "Piyusham - 5. Bharat-mahima (भारतमहिमा)",
-      "question": "'भवन्ति ... 'पुरुषा: सुरत्वात्।'",
-      "prashna": "'भवन्ति ... 'पुरुषा: सुरत्वात्।'",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "ते",
-        "B": "भूय:",
-        "C": "देवा:",
-        "D": "गायन्ति"
-      },
-      "vikalpa": {
-        "A": "ते",
-        "B": "भूय:",
-        "C": "देवा:",
-        "D": "गायन्ति"
-      }
-    },
-    {
-      "id": "obj_43",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.35,
-      "raw_choice": "Piyusham - 12. Karnasya-danavirata (कर्णस्य दानवीरता)",
-      "question": "'अङ्गराज' किसे कहा गया है ?",
-      "prashna": "'अङ्गराज' किसे कहा गया है ?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "कर्ण",
-        "B": "शल्य",
-        "C": "अर्जुन",
-        "D": "दुर्योधन"
-      },
-      "vikalpa": {
-        "A": "कर्ण",
-        "B": "शल्य",
-        "C": "अर्जुन",
-        "D": "दुर्योधन"
-      }
-    },
-    {
-      "id": "obj_45",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.45,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "शत्रुता को कौन बढ़ाता है ?",
-      "prashna": "शत्रुता को कौन बढ़ाता है ?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "स्वार्थ",
-        "B": "परमार्थ",
-        "C": "परोपकार",
-        "D": "अहिंसा"
-      },
-      "vikalpa": {
-        "A": "स्वार्थ",
-        "B": "परमार्थ",
-        "C": "परोपकार",
-        "D": "अहिंसा"
-      }
-    },
-    {
-      "id": "obj_58",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.35,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "लक्ष्मी किसके पास जाती है ?",
-      "prashna": "लक्ष्मी किसके पास जाती है ?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "परिश्रमी",
-        "B": "आलसी",
-        "C": "अकर्मण्य",
-        "D": "भिखारी"
-      },
-      "vikalpa": {
-        "A": "परिश्रमी",
-        "B": "आलसी",
-        "C": "अकर्मण्य",
-        "D": "भिखारी"
-      }
-    },
-    {
-      "id": "obj_82",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.33,
-      "raw_choice": "Piyusham - 5. Bharat-mahima (भारतमहिमा)",
-      "question": "विभिन्न जाति और धर्म के लोग भारत में कैसे रहते हैं?",
-      "prashna": "विभिन्न जाति और धर्म के लोग भारत में कैसे रहते हैं?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "एकत्व भाव से",
-        "B": "वैमनस्य भाव से",
-        "C": "शत्रुत्व भाव से",
-        "D": "कपट भाव से"
-      },
-      "vikalpa": {
-        "A": "एकत्व भाव से",
-        "B": "वैमनस्य भाव से",
-        "C": "शत्रुत्व भाव से",
-        "D": "कपट भाव से"
-      }
-    },
-    {
-      "id": "obj_86",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.41,
-      "raw_choice": "Piyusham - 13. Vishwa-shantih (विश्वशांतिः)",
-      "question": "उत्तम शांति क्या है ?",
-      "prashna": "उत्तम शांति क्या है ?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "क्षमा",
-        "B": "धर्म",
-        "C": "अहिंसा",
-        "D": "विद्या"
-      },
-      "vikalpa": {
-        "A": "क्षमा",
-        "B": "धर्म",
-        "C": "अहिंसा",
-        "D": "विद्या"
-      }
-    },
-    {
-      "id": "obj_94",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.28,
-      "raw_choice": "Piyusham - 5. Bharat-mahima (भारतमहिमा)",
-      "question": "नदियाँ समुद्र में कैसे मिलती हैं?",
-      "prashna": "नदियाँ समुद्र में कैसे मिलती हैं?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "नाम को छोड़कर",
-        "B": "रूप को छोड़कर",
-        "C": "नाम और रूप के साथ",
-        "D": "नाम और रूप को छोड़कर"
-      },
-      "vikalpa": {
-        "A": "नाम को छोड़कर",
-        "B": "रूप को छोड़कर",
-        "C": "नाम और रूप के साथ",
-        "D": "नाम और रूप को छोड़कर"
-      }
-    },
-    {
-      "id": "obj_98",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.43,
-      "raw_choice": "Vyakaran - 3. Shabda Rupa (Noun Forms) (शब्द-रूपाणि)",
-      "question": "'कर्तु:' किस शब्द का रूप है ?",
-      "prashna": "'कर्तु:' किस शब्द का रूप है ?",
-      "instructions": "प्रश्न-संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "कर्तरि",
-        "B": "कर्ता",
-        "C": "कर्तृ",
-        "D": "कर्तारम्"
-      },
-      "vikalpa": {
-        "A": "कर्तरि",
-        "B": "कर्ता",
-        "C": "कर्तृ",
-        "D": "कर्तारम्"
-      }
-    },
-    {
-      "id": "short_2",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.26,
-      "raw_choice": "Piyusham - 1. Mangalam (मङ्गलम्)",
-      "question": "विद्वान् परमात्मा के पास क्या छोड़कर जाते हैं?",
-      "prashna": "विद्वान् परमात्मा के पास क्या छोड़कर जाते हैं?",
-      "instructions": "निम्नलिखित में किन्हीं आठ प्रश्नों के उत्तर दें-"
-    },
-    {
-      "id": "short_8",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.43,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "मूर्ख किसे कहा गया है ?",
-      "prashna": "मूर्ख किसे कहा गया है ?",
-      "instructions": "निम्नलिखित में किन्हीं आठ प्रश्नों के उत्तर दें-"
-    },
-    {
-      "id": "short_14",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.38,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "'ज्ञानं भार: क्रियां बिना का अर्थ स्पष्ट करें।",
-      "prashna": "'ज्ञानं भार: क्रियां बिना का अर्थ स्पष्ट करें।",
-      "instructions": "निम्नलिखित में किन्हीं आठ प्रश्नों के उत्तर दें-"
-    }
-  ],
-  "2022": [
-    {
-      "id": "obj_28",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.46,
-      "raw_choice": "Vyakaran - 6. Karak and Vibhakti (कारक एवं विभक्ति)",
-      "question": "'बहिः' अव्यय के योग में कौन-सी विभक्ति होती है ?",
-      "prashna": "'बहिः' अव्यय के योग में कौन-सी विभक्ति होती है ?",
-      "instructions": "सही विकल्प चुनें।",
-      "options": {
-        "A": "पञ्चमी",
-        "B": "षष्ठी",
-        "C": "सप्तमी",
-        "D": "षष्ठी और सप्तमी"
-      },
-      "vikalpa": {
-        "A": "पञ्चमी",
-        "B": "षष्ठी",
-        "C": "सप्तमी",
-        "D": "षष्ठी और सप्तमी"
-      }
-    },
-    {
-      "id": "obj_36",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.38,
-      "raw_choice": "Piyusham - 1. Mangalam (मङ्गलम्)",
-      "question": "विद्या की रक्षा किससे होती है ?",
-      "prashna": "विद्या की रक्षा किससे होती है ?",
-      "instructions": "सही विकल्प चुनें।",
-      "options": {
-        "A": "सत्य से",
-        "B": "मृजया से",
-        "C": "योग से",
-        "D": "वृत्ति से"
-      },
-      "vikalpa": {
-        "A": "सत्य से",
-        "B": "मृजया से",
-        "C": "योग से",
-        "D": "वृत्ति से"
-      }
-    },
-    {
-      "id": "obj_56",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.33,
-      "raw_choice": "Vyakaran - 6. Karak and Vibhakti (कारक एवं विभक्ति)",
-      "question": "'यस्य च भावेन भावलक्षणम्' सूत्र का उदाहरण वाक्य है",
-      "prashna": "'यस्य च भावेन भावलक्षणम्' सूत्र का उदाहरण वाक्य है",
-      "instructions": "सही विकल्प चुनें।",
-      "options": {
-        "A": "गोषु कृष्णा बहुक्षीरा ।",
-        "B": "रुदिते पुत्रे पिता आपणं गतः ।",
-        "C": "उदिते सूर्ये सः गृहं गतः ।",
-        "D": "मोक्षे इच्छा अस्ति ।"
-      },
-      "vikalpa": {
-        "A": "गोषु कृष्णा बहुक्षीरा ।",
-        "B": "रुदिते पुत्रे पिता आपणं गतः ।",
-        "C": "उदिते सूर्ये सः गृहं गतः ।",
-        "D": "मोक्षे इच्छा अस्ति ।"
-      }
-    },
-    {
-      "id": "obj_80",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.3,
-      "raw_choice": "Piyusham - 2. Patliputra-vaibhavam (पाटलिपुत्रवैभवम्)",
-      "question": "'अच्युतराय' कहाँ के राजा थे ?",
-      "prashna": "'अच्युतराय' कहाँ के राजा थे ?",
-      "instructions": "सही विकल्प चुनें।",
-      "options": {
-        "A": "विजयनगर",
-        "B": "राजनगर",
-        "C": "तिरुविदांकुर",
-        "D": "हस्तिनापुर"
-      },
-      "vikalpa": {
-        "A": "विजयनगर",
-        "B": "राजनगर",
-        "C": "तिरुविदांकुर",
-        "D": "हस्तिनापुर"
-      }
-    },
-    {
-      "id": "obj_99",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.27,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "किसके बिना ज्ञान भार है ?",
-      "prashna": "किसके बिना ज्ञान भार है ?",
-      "instructions": "सही विकल्प चुनें।",
-      "options": {
-        "A": "क्रिया",
-        "B": "ध्यान",
-        "C": "सम्मान",
-        "D": "धन"
-      },
-      "vikalpa": {
-        "A": "क्रिया",
-        "B": "ध्यान",
-        "C": "सम्मान",
-        "D": "धन"
-      }
-    },
-    {
-      "id": "short_8",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.47,
-      "raw_choice": "Piyusham - 4. Sanskrit-sahitye Lekhika: (संस्कृतसाहित्ये लेखिकाः)",
-      "question": "'मधुराविजयम्' महाकाव्य का वर्ण्य विषय क्या है ?",
-      "prashna": "'मधुराविजयम्' महाकाव्य का वर्ण्य विषय क्या है ?",
-      "instructions": "हिन्दी में उत्तर दें"
-    },
-    {
-      "id": "short_10",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.38,
-      "raw_choice": "Piyusham - 5. Bharat-mahima (भारतमहिमा)",
-      "question": "देवगण किसका गीत गाते हैं और क्यों ?",
-      "prashna": "देवगण किसका गीत गाते हैं और क्यों ?",
-      "instructions": "हिन्दी में उत्तर दें"
-    },
-    {
-      "id": "short_15",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.35,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "अनिष्ट से इष्ट की प्राप्ति का परिणाम कैसे बुरा होता है ?",
-      "prashna": "अनिष्ट से इष्ट की प्राप्ति का परिणाम कैसे बुरा होता है ?",
-      "instructions": "हिन्दी में उत्तर दें"
-    },
-    {
-      "id": "obj_1",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.15,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "सतत प्रियवादी लोग होते हैं",
-      "prashna": "सतत प्रियवादी लोग होते हैं",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें ।",
-      "options": {
-        "A": "दुर्लभ",
-        "B": "अलभ्य",
-        "C": "सुलभ",
-        "D": "अत्यलभ्य"
-      },
-      "vikalpa": {
-        "A": "दुर्लभ",
-        "B": "अलभ्य",
-        "C": "सुलभ",
-        "D": "अत्यलभ्य"
-      }
-    },
-    {
-      "id": "obj_9",
+      "id": "obj_26",
       "type": "objective",
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
       "confidence": 0.29,
-      "raw_choice": "Piyusham - 4. Sanskrit-sahitye Lekhika: (संस्कृतसाहित्ये लेखिकाः)",
-      "question": "गाँधी दर्शन से प्रभावित रचना कौन-सी है ?",
-      "prashna": "गाँधी दर्शन से प्रभावित रचना कौन-सी है ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है ।",
-      "options": {
-        "A": "शङ्करचरितम्",
-        "B": "मधुरावियजयम्",
-        "C": "सत्याग्रहगीता",
-        "D": "वरदाम्बिका परिणय"
-      },
-      "vikalpa": {
-        "A": "शङ्करचरितम्",
-        "B": "मधुरावियजयम्",
-        "C": "सत्याग्रहगीता",
-        "D": "वरदाम्बिका परिणय"
-      }
-    },
-    {
-      "id": "obj_10",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.33,
-      "raw_choice": "Piyusham - 14. Shastrakarah (शास्त्रकाराः)",
-      "question": "कम्पणराय का समय क्या है ?",
-      "prashna": "कम्पणराय का समय क्या है ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है ।",
-      "options": {
-        "A": "बारहवीं शताब्दी",
-        "B": "चौदहवीं शताब्दी",
-        "C": "दसवीं शताब्दी",
-        "D": "छठी शताब्दी"
-      },
-      "vikalpa": {
-        "A": "बारहवीं शताब्दी",
-        "B": "चौदहवीं शताब्दी",
-        "C": "दसवीं शताब्दी",
-        "D": "छठी शताब्दी"
-      }
-    },
-    {
-      "id": "obj_28",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.16,
-      "raw_choice": "Vyakaran - 9. Upasarga and Avyaya (उपसर्ग एवं अव्यय)",
-      "question": "परपीड़न से क्या होता है ?",
-      "prashna": "परपीड़न से क्या होता है ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है ।",
-      "options": {
-        "A": "आत्मनाश",
-        "B": "आत्मसम्मान",
-        "C": "आत्मोन्नति",
-        "D": "आत्मोद्धार"
-      },
-      "vikalpa": {
-        "A": "आत्मनाश",
-        "B": "आत्मसम्मान",
-        "C": "आत्मोन्नति",
-        "D": "आत्मोद्धार"
-      }
-    },
-    {
-      "id": "obj_31",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.36,
-      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
-      "question": "‘वह्निः’ का अर्थ क्या होता है ?",
-      "prashna": "‘वह्निः’ का अर्थ क्या होता है ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है ।",
-      "options": {
-        "A": "आग",
-        "B": "हवा",
-        "C": "पानी",
-        "D": "आकाश"
-      },
-      "vikalpa": {
-        "A": "आग",
-        "B": "हवा",
-        "C": "पानी",
-        "D": "आकाश"
-      }
-    },
-    {
-      "id": "obj_50",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.26,
-      "raw_choice": "Piyusham - 3. Alasa-katha (अलसकथा)",
-      "question": "‘उद्योगिनं पुरुषसिंहमुपैति लक्ष्मीः ।’ उक्ति चरितार्थ किस पाठ में हुई है ?",
-      "prashna": "‘ उद्योगिनं पुरुषसिंहमुपैति लक्ष्मीः ।’ उक्ति चरितार्थ किस पाठ में हुई है ?",
-      "options": {
-        "A": "मङ्गलम्",
-        "B": "कर्मवीरकथा",
-        "C": "अलसकथा",
-        "D": "पाटलिपुत्रवैभवम्"
-      },
-      "vikalpa": {
-        "A": "मङ्गलम्",
-        "B": "कर्मवीरकथा",
-        "C": "अलसकथा",
-        "D": "पाटलिपुत्रवैभवम्"
-      }
-    },
-    {
-      "id": "obj_80",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.23,
-      "raw_choice": "Piyusham - 1. Mangalam (मङ्गलम्)",
-      "question": "रूप की रक्षा किससे होती है ?",
-      "prashna": "रूप की रक्षा किससे होती है ?",
-      "options": {
-        "A": "वृत्ति से",
-        "B": "मृजया से",
-        "C": "सत्य से",
-        "D": "योग से"
-      },
-      "vikalpa": {
-        "A": "वृत्ति से",
-        "B": "मृजया से",
-        "C": "सत्य से",
-        "D": "योग से"
-      }
-    },
-    {
-      "id": "short_15",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.27,
       "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "सात्त्विक दान क्या है ?",
-      "prashna": "सात्त्विक दान क्या है ?",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
-    }
-  ],
-  "2023": [
-    {
-      "id": "obj_1",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.45,
-      "raw_choice": "Vyakaran - 3. Shabda Rupa (Noun Forms) (शब्द-रूपाणि)",
-      "question": "एतत् भारतम्…………… सदा पूजनीयम्। रिक्त स्थान को उचित पद से भरें।",
-      "prashna": "एतत् भारतम्…………… सदा पूजनीयम्। रिक्त स्थान को उचित पद से भरें।",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
+      "question": "लक्ष्मी किसके पास जाती है ?",
+      "prashna": "लक्ष्मी किसके पास जाती है ?",
       "options": {
-        "A": "माम्",
-        "B": "अहम्",
-        "C": "अस्माभिः",
-        "D": "मयि"
+        "A": "परिश्रमी",
+        "B": "आलसी",
+        "C": "अकर्मण्य",
+        "D": "भिखारी"
       },
       "vikalpa": {
-        "A": "माम्",
-        "B": "अहम्",
-        "C": "अस्माभिः",
-        "D": "मयि"
-      }
-    },
-    {
-      "id": "obj_2",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.28,
-      "raw_choice": "Piyusham - 6. Bharatiya-samskarah (भारतीयसंस्काराः)",
-      "question": "'प्राचीनकाले शिष्यः……………..इति कथ्यते स्म।' रिक्त स्थान की पूर्ति उचित विकल्प से करें।",
-      "prashna": "'प्राचीनकाले शिष्यः……………..इति कथ्यते स्म।' रिक्त स्थान की पूर्ति उचित विकल्प से करें।",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "छात्रः",
-        "B": "अन्तेवासी",
-        "C": "ब्रह्मचारी",
-        "D": "विद्यार्थी"
+        "A": "परिश्रमी",
+        "B": "आलसी",
+        "C": "अकर्मण्य",
+        "D": "भिखारी"
       },
-      "vikalpa": {
-        "A": "छात्रः",
-        "B": "अन्तेवासी",
-        "C": "ब्रह्मचारी",
-        "D": "विद्यार्थी"
-      }
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।"
     },
     {
-      "id": "obj_6",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.2,
-      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
-      "question": "'कनीयसी' पद का अर्थ है",
-      "prashna": "'कनीयसी' पद का अर्थ है",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "बड़ी",
-        "B": "छोटी",
-        "C": "पत्नी",
-        "D": "पुत्री"
-      },
-      "vikalpa": {
-        "A": "बड़ी",
-        "B": "छोटी",
-        "C": "पत्नी",
-        "D": "पुत्री"
-      }
-    },
-    {
-      "id": "obj_10",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.27,
-      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
-      "question": "'भुजङ्गः' पद का अर्थ है",
-      "prashna": "'भुजङ्गः' पद का अर्थ है",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "पक्षी",
-        "B": "सर्पः",
-        "C": "मिथः",
-        "D": "अत्र"
-      },
-      "vikalpa": {
-        "A": "पक्षी",
-        "B": "सर्पः",
-        "C": "मिथः",
-        "D": "अत्र"
-      }
-    },
-    {
-      "id": "obj_45",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.48,
-      "raw_choice": "Piyusham - 14. Shastrakarah (शास्त्रकाराः)",
-      "question": "संस्कृत साहित्य कैसा है ?",
-      "prashna": "संस्कृत साहित्य कैसा है ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "अल्प",
-        "B": "विपुल",
-        "C": "अर्थहीन",
-        "D": "अत्यल्प"
-      },
-      "vikalpa": {
-        "A": "अल्प",
-        "B": "विपुल",
-        "C": "अर्थहीन",
-        "D": "अत्यल्प"
-      }
-    },
-    {
-      "id": "obj_97",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.26,
-      "raw_choice": "Vyakaran - 9. Upasarga and Avyaya (उपसर्ग एवं अव्यय)",
-      "question": "मध्यकाले पाटलिपुत्रं वर्षसहस्रपरिमितं जीर्णतामन्वभूत्। रेखांकित पद का प्रश्न निर्माण निम्न में कौन-सा है ?",
-      "prashna": "मध्यकाले पाटलिपुत्रं वर्षसहस्रपरिमितं जीर्णतामन्वभूत्। रेखांकित पद का प्रश्न निर्माण निम्न में कौन-सा है ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "कुत्र",
-        "B": "कदा",
-        "C": "कीदृशी",
-        "D": "किम्"
-      },
-      "vikalpa": {
-        "A": "कुत्र",
-        "B": "कदा",
-        "C": "कीदृशी",
-        "D": "किम्"
-      }
-    },
-    {
-      "id": "obj_99",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.4,
-      "raw_choice": "Vyakaran - 6. Karak and Vibhakti (कारक एवं विभक्ति)",
-      "question": "धूूर्ताः कृत्रिमालस्यं दर्शयित्वा भोजनं प्राप्नुवन्ति। रेखांकित पद का प्रश्ननिर्माण क्या होगा ?",
-      "prashna": "धूूर्ताः कृत्रिमालस्यं दर्शयित्वा भोजनं प्राप्नुवन्ति। रेखांकित पद का प्रश्ननिर्माण क्या होगा ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "कम्",
-        "B": "किम्",
-        "C": "कुत्र",
-        "D": "के"
-      },
-      "vikalpa": {
-        "A": "कम्",
-        "B": "किम्",
-        "C": "कुत्र",
-        "D": "के"
-      }
-    },
-    {
-      "id": "short_11",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.28,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "अनिष्ट से इष्ट की प्राप्ति का परिणाम क्या होता है ?",
-      "prashna": "अनिष्ट से इष्ट की प्राप्ति का परिणाम क्या होता है ?",
-      "instructions": "लघु उत्तरीय प्रश्न (16 अंक)। निम्नलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
-    }
-  ],
-  "2024": [
-    {
-      "id": "obj_19",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.28,
-      "raw_choice": "Vyakaran - 3. Shabda Rupa (Noun Forms) (शब्द-रूपाणि)",
-      "question": "'बालानां ......... गतिः ।' रिक्त स्थान की पूर्ति उचित विकल्प से करें।",
-      "prashna": "'बालानां ......... गतिः ।' रिक्त स्थान की पूर्ति उचित विकल्प से करें।",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
-      "options": {
-        "A": "पिता",
-        "B": "जननी",
-        "C": "राजा",
-        "D": "भ्राता"
-      },
-      "vikalpa": {
-        "A": "पिता",
-        "B": "जननी",
-        "C": "राजा",
-        "D": "भ्राता"
-      }
-    },
-    {
-      "id": "obj_31",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.26,
-      "raw_choice": "Vyakaran - 6. Karak and Vibhakti (कारक एवं विभक्ति)",
-      "question": "'छात्राणाम् ......... तपः ।' रिक्त स्थान की पूर्ति उचित विकल्प से करें।",
-      "prashna": "'छात्राणाम् ......... तपः ।' रिक्त स्थान की पूर्ति उचित विकल्प से करें।",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
-      "options": {
-        "A": "भ्रमणम्",
-        "B": "क्रीडनम्",
-        "C": "अध्ययनम्",
-        "D": "पालनम्"
-      },
-      "vikalpa": {
-        "A": "भ्रमणम्",
-        "B": "क्रीडनम्",
-        "C": "अध्ययनम्",
-        "D": "पालनम्"
-      }
-    },
-    {
-      "id": "obj_36",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.24,
-      "raw_choice": "Piyusham - 10. Mandakini-varnanam (मन्दाकिनीवर्णनम्)",
-      "question": "'नलिनीम्' पद का अर्थ है",
-      "prashna": "'नलिनीम्' पद का अर्थ है",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
-      "options": {
-        "A": "गाँव को",
-        "B": "तालाब को",
-        "C": "नगर को",
-        "D": "उद्यान को"
-      },
-      "vikalpa": {
-        "A": "गाँव को",
-        "B": "तालाब को",
-        "C": "नगर को",
-        "D": "उद्यान को"
-      }
-    },
-    {
-      "id": "obj_40",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.28,
-      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
-      "question": "रोगियों के लिए पथ्य क्या है ?",
-      "prashna": "रोगियों के लिए पथ्य क्या है ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
-      "options": {
-        "A": "दवा",
-        "B": "भोजन",
-        "C": "हवा",
-        "D": "पानी"
-      },
-      "vikalpa": {
-        "A": "दवा",
-        "B": "भोजन",
-        "C": "हवा",
-        "D": "पानी"
-      }
-    },
-    {
-      "id": "obj_53",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.48,
-      "raw_choice": "Vyakaran - 8. Vachya Parivartan (Voice Change) (वाच्य परिवर्तनम्)",
-      "question": "'त्वया पाठः .........' - रिक्त स्थान को सही विकल्प से भरें।",
-      "prashna": "'त्वया पाठः .........' - रिक्त स्थान को सही विकल्प से भरें।",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
-      "options": {
-        "A": "स्मर्तव्यः",
-        "B": "स्मर्तव्यम्",
-        "C": "स्मर्तव्या",
-        "D": "स्मर्तव्यौ"
-      },
-      "vikalpa": {
-        "A": "स्मर्तव्यः",
-        "B": "स्मर्तव्यम्",
-        "C": "स्मर्तव्या",
-        "D": "स्मर्तव्यौ"
-      }
-    },
-    {
-      "id": "obj_54",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.35,
-      "raw_choice": "Piyusham - 14. Shastrakarah (शास्त्रकाराः)",
-      "question": "कम्पणराय का समय क्या था ?",
-      "prashna": "कम्पणराय का समय क्या था ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
-      "options": {
-        "A": "सोलहवीं शताब्दी",
-        "B": "चौदहवीं शताब्दी",
-        "C": "बारहवीं शताब्दी",
-        "D": "आठवीं शताब्दी"
-      },
-      "vikalpa": {
-        "A": "सोलहवीं शताब्दी",
-        "B": "चौदहवीं शताब्दी",
-        "C": "बारहवीं शताब्दी",
-        "D": "आठवीं शताब्दी"
-      }
-    },
-    {
-      "id": "obj_55",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.21,
-      "raw_choice": "Vyakaran - 6. Karak and Vibhakti (कारक एवं विभक्ति)",
-      "question": "'समाजस्य यानं पुरुषैः ......... च चलति' - रिक्त स्थान की पूर्ति सही विकल्प से करें।",
-      "prashna": "'समाजस्य यानं पुरुषैः ......... च चलति' - रिक्त स्थान की पूर्ति सही विकल्प से करें।",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
-      "options": {
-        "A": "बालकैः",
-        "B": "मित्रैः",
-        "C": "वृद्धैः",
-        "D": "नारीभिः"
-      },
-      "vikalpa": {
-        "A": "बालकैः",
-        "B": "मित्रैः",
-        "C": "वृद्धैः",
-        "D": "नारीभिः"
-      }
-    },
-    {
-      "id": "obj_67",
+      "id": "obj_27",
       "type": "objective",
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
       "confidence": 0.42,
-      "raw_choice": "Vyakaran - 8. Vachya Parivartan (Voice Change) (वाच्य परिवर्तनम्)",
-      "question": "'उच्चते' पद का अर्थ है",
-      "prashna": "'उच्चते' पद का अर्थ है",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
+      "raw_choice": "Piyusham - 1. Mangalam (मङ्गलम्)",
+      "question": "विद्या की रक्षा किससे होती है ?",
+      "prashna": "विद्या की रक्षा किससे होती है ?",
       "options": {
-        "A": "कहा जाता है",
-        "B": "पढ़ा जाता है",
-        "C": "गाया जाता है",
-        "D": "लिखा जाता है"
+        "A": "सत्य से",
+        "B": "मृजया से",
+        "C": "योग से",
+        "D": "वृत्ति से"
       },
       "vikalpa": {
-        "A": "कहा जाता है",
-        "B": "पढ़ा जाता है",
-        "C": "गाया जाता है",
-        "D": "लिखा जाता है"
-      }
-    },
-    {
-      "id": "obj_75",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.41,
-      "raw_choice": "Vyakaran - 6. Karak and Vibhakti (कारक एवं विभक्ति)",
-      "question": "'......... नमः ।' - रिक्त स्थान की पूर्ति उचित विकल्प से करें।",
-      "prashna": "'......... नमः ।' - रिक्त स्थान की पूर्ति उचित विकल्प से करें।",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
-      "options": {
-        "A": "सरस्वतीम्",
-        "B": "सरस्वत्यै",
-        "C": "सरस्वती",
-        "D": "सरस्वत्याः"
+        "A": "सत्य से",
+        "B": "मृजया से",
+        "C": "योग से",
+        "D": "वृत्ति से"
       },
-      "vikalpa": {
-        "A": "सरस्वतीम्",
-        "B": "सरस्वत्यै",
-        "C": "सरस्वती",
-        "D": "सरस्वत्याः"
-      }
-    },
-    {
-      "id": "obj_79",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.21,
-      "raw_choice": "Vyakaran - 5. Samas (Compound Words) (समास)",
-      "question": "'पुरन्दर:' पद का अर्थ है",
-      "prashna": "'पुरन्दर:' पद का अर्थ है",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
-      "options": {
-        "A": "पृथ्वी",
-        "B": "नदी",
-        "C": "इन्द्र",
-        "D": "समुद्र"
-      },
-      "vikalpa": {
-        "A": "पृथ्वी",
-        "B": "नदी",
-        "C": "इन्द्र",
-        "D": "समुद्र"
-      }
-    },
-    {
-      "id": "obj_84",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.43,
-      "raw_choice": "Piyusham - 2. Patliputra-vaibhavam (पाटलिपुत्रवैभवम्)",
-      "question": "सरस्वती का कुलगृह किस नगर को कहा गया है ?",
-      "prashna": "सरस्वती का कुलगृह किस नगर को कहा गया है ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
-      "options": {
-        "A": "पटना",
-        "B": "गया",
-        "C": "राजगीर",
-        "D": "पूर्णियाँ"
-      },
-      "vikalpa": {
-        "A": "पटना",
-        "B": "गया",
-        "C": "राजगीर",
-        "D": "पूर्णियाँ"
-      }
-    },
-    {
-      "id": "obj_89",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.28,
-      "raw_choice": "Piyusham - 14. Shastrakarah (शास्त्रकाराः)",
-      "question": "'कुट्टनीमत काव्य' के कवि कौन हैं ?",
-      "prashna": "'कुट्टनीमत काव्य' के कवि कौन हैं ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
-      "options": {
-        "A": "राजशेखर",
-        "B": "दामोदरगुप्त",
-        "C": "वररुचि",
-        "D": "व्याडि"
-      },
-      "vikalpa": {
-        "A": "राजशेखर",
-        "B": "दामोदरगुप्त",
-        "C": "वररुचि",
-        "D": "व्याडि"
-      }
-    }
-  ],
-  "2025": [
-    {
-      "id": "obj_8",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.49,
-      "raw_choice": "Vyakaran - 3. Shabda Rupa (Noun Forms) (शब्द-रूपाणि)",
-      "question": "'दातृणाम्' का मूल शब्द क्या होगा ?",
-      "prashna": "'दातृणाम्' का मूल शब्द क्या होगा ?",
-      "options": {
-        "A": "दाता",
-        "B": "दातु",
-        "C": "दातृ",
-        "D": "दात्री"
-      },
-      "vikalpa": {
-        "A": "दाता",
-        "B": "दातु",
-        "C": "दातृ",
-        "D": "दात्री"
-      }
-    },
-    {
-      "id": "obj_14",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.48,
-      "raw_choice": "Piyusham - 6. Bharatiya-samskarah (भारतीयसंस्काराः)",
-      "question": "प्राचीन संस्कृति की पहचान किससे होती है ?",
-      "prashna": "प्राचीन संस्कृति की पहचान किससे होती है ?",
-      "options": {
-        "A": "धर्मों से",
-        "B": "संस्कारों से",
-        "C": "कर्मों से",
-        "D": "आचारों से"
-      },
-      "vikalpa": {
-        "A": "धर्मों से",
-        "B": "संस्कारों से",
-        "C": "कर्मों से",
-        "D": "आचारों से"
-      }
-    },
-    {
-      "id": "obj_20",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.34,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "“वैरेण वैरस्य शमनम् असम्भवम्” यह किसकी उक्ति है ?",
-      "prashna": "“वैरेण वैरस्य शमनम् असम्भवम्” यह किसकी उक्ति है ?",
-      "options": {
-        "A": "महात्मा बुद्ध",
-        "B": "भगवान् महावीर",
-        "C": "दयानन्द",
-        "D": "चन्द्रगुप्त"
-      },
-      "vikalpa": {
-        "A": "महात्मा बुद्ध",
-        "B": "भगवान् महावीर",
-        "C": "दयानन्द",
-        "D": "चन्द्रगुप्त"
-      }
-    },
-    {
-      "id": "obj_40",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.26,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "कौन नृत्य कर रहा है ?",
-      "prashna": "कौन नृत्य कर रहा है ?",
-      "options": {
-        "A": "भक्त",
-        "B": "पर्वत",
-        "C": "वृक्ष",
-        "D": "मुनि"
-      },
-      "vikalpa": {
-        "A": "भक्त",
-        "B": "पर्वत",
-        "C": "वृक्ष",
-        "D": "मुनि"
-      }
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।"
     },
     {
       "id": "obj_43",
@@ -2756,114 +262,71 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.4,
-      "raw_choice": "Vyakaran - 9. Upasarga and Avyaya (उपसर्ग एवं अव्यय)",
-      "question": "'अपावृणु' पद का क्या अर्थ है ?",
-      "prashna": "'अपावृणु' पद का क्या अर्थ है ?",
+      "confidence": 0.49,
+      "raw_choice": "Piyusham - 12. Karnasya-danavirata (कर्णस्य दानवीरता)",
+      "question": "'अङ्गराज' किसे कहा गया है ?",
+      "prashna": "'अङ्गराज' किसे कहा गया है ?",
       "options": {
-        "A": "ढका हुआ",
-        "B": "छोड़ दें",
-        "C": "हटा दें",
-        "D": "विस्तार होता है"
+        "A": "शल्य",
+        "B": "कर्ण",
+        "C": "अर्जुन",
+        "D": "दुर्योधन"
       },
       "vikalpa": {
-        "A": "ढका हुआ",
-        "B": "छोड़ दें",
-        "C": "हटा दें",
-        "D": "विस्तार होता है"
-      }
+        "A": "शल्य",
+        "B": "कर्ण",
+        "C": "अर्जुन",
+        "D": "दुर्योधन"
+      },
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।"
     },
     {
-      "id": "obj_44",
+      "id": "obj_51",
+      "type": "objective",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.27,
+      "raw_choice": "Vyakaran - 6. Karak and Vibhakti (कारक एवं विभक्ति)",
+      "question": "'यस्य च भावेन भावलक्षणम्' सूत्र का उदाहरण वाक्य निम्न में कौन-सा है ?",
+      "prashna": "'यस्य च भावेन भावलक्षणम्' सूत्र का उदाहरण वाक्य निम्न में कौन-सा है ?",
+      "options": {
+        "A": "गोषु कृष्णा बहुक्षीरा ।",
+        "B": "रुदिते पुत्रे पिता आपणं गत: ।",
+        "C": "उदिते सूर्ये स: गृहं गत: ।",
+        "D": "मोक्षे इच्छा अस्ति ।"
+      },
+      "vikalpa": {
+        "A": "गोषु कृष्णा बहुक्षीरा ।",
+        "B": "रुदिते पुत्रे पिता आपणं गत: ।",
+        "C": "उदिते सूर्ये स: गृहं गत: ।",
+        "D": "मोक्षे इच्छा अस्ति ।"
+      },
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।"
+    },
+    {
+      "id": "obj_65",
       "type": "objective",
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
       "confidence": 0.21,
-      "raw_choice": "Vyakaran - 10. Sentence Correction and Transformation (वाक्य-शुद्धि एवं परिवर्तन)",
-      "question": "'अरे वाचाल ! कितना बोलते हो ?' किस पुरुष का कथन है ?",
-      "prashna": "'अरे वाचाल ! कितना बोलते हो ?' किस पुरुष का कथन है ?",
+      "raw_choice": "Vyakaran - 11. Translation (Sanskrit to Hindi/English) (अनुवाद)",
+      "question": "नदियाँ समुद्र में कैसे मिलती हैं ?",
+      "prashna": "नदियाँ समुद्र में कैसे मिलती हैं ?",
       "options": {
-        "A": "चतुर्थ पुरुष",
-        "B": "द्वितीय पुरुष",
-        "C": "तृतीय पुरुष",
-        "D": "प्रथम पुरुष"
+        "A": "नाम को छोड़कर",
+        "B": "रूप को छोड़कर",
+        "C": "नाम और रूप को छोड़कर",
+        "D": "नाम और रूप के साथ"
       },
       "vikalpa": {
-        "A": "चतुर्थ पुरुष",
-        "B": "द्वितीय पुरुष",
-        "C": "तृतीय पुरुष",
-        "D": "प्रथम पुरुष"
-      }
-    },
-    {
-      "id": "obj_54",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.26,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "“............ भारः क्रियां विना |” रिक्त स्थान में उचित विकल्प क्या होगा ?",
-      "prashna": "“............ भारः क्रियां विना |” रिक्त स्थान में उचित विकल्प क्या होगा ?",
-      "options": {
-        "A": "दानम्",
-        "B": "मानम्",
-        "C": "ज्ञानम्",
-        "D": "नृत्यम्"
+        "A": "नाम को छोड़कर",
+        "B": "रूप को छोड़कर",
+        "C": "नाम और रूप को छोड़कर",
+        "D": "नाम और रूप के साथ"
       },
-      "vikalpa": {
-        "A": "दानम्",
-        "B": "मानम्",
-        "C": "ज्ञानम्",
-        "D": "नृत्यम्"
-      }
-    },
-    {
-      "id": "obj_56",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.45,
-      "raw_choice": "Vyakaran - 5. Samas (Compound Words) (समास)",
-      "question": "'सत्येषा' का सही विच्छेद क्या होगा ?",
-      "prashna": "'सत्येषा' का सही विच्छेद क्या होगा ?",
-      "options": {
-        "A": "सति + इषा",
-        "B": "सत्य + इषा",
-        "C": "सती + एषा",
-        "D": "सत्य + एषा"
-      },
-      "vikalpa": {
-        "A": "सति + इषा",
-        "B": "सत्य + इषा",
-        "C": "सती + एषा",
-        "D": "सत्य + एषा"
-      }
-    },
-    {
-      "id": "obj_63",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.28,
-      "raw_choice": "Piyusham - 13. Vishwa-shantih (विश्वशांतिः)",
-      "question": "'वसुधा' किसका पर्याय है ?",
-      "prashna": "'वसुधा' किसका पर्याय है ?",
-      "options": {
-        "A": "नभ",
-        "B": "पृथ्वी",
-        "C": "वायु",
-        "D": "जल"
-      },
-      "vikalpa": {
-        "A": "नभ",
-        "B": "पृथ्वी",
-        "C": "वायु",
-        "D": "जल"
-      }
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।"
     },
     {
       "id": "obj_73",
@@ -2871,600 +334,155 @@
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.28,
-      "raw_choice": "Piyusham - 5. Bharat-mahima (भारतमहिमा)",
-      "question": "देवगण क्या गाते हैं ?",
-      "prashna": "देवगण क्या गाते हैं ?",
-      "options": {
-        "A": "रामायण",
-        "B": "गीत",
-        "C": "महाभारत",
-        "D": "कविता"
-      },
-      "vikalpa": {
-        "A": "रामायण",
-        "B": "गीत",
-        "C": "महाभारत",
-        "D": "कविता"
-      }
-    },
-    {
-      "id": "obj_76",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.28,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "'सुखावहा' क्या है ?",
-      "prashna": "'सुखावहा' क्या है ?",
-      "options": {
-        "A": "धर्मः",
-        "B": "अहिंसा",
-        "C": "विद्या",
-        "D": "क्षमा"
-      },
-      "vikalpa": {
-        "A": "धर्मः",
-        "B": "अहिंसा",
-        "C": "विद्या",
-        "D": "क्षमा"
-      }
-    },
-    {
-      "id": "obj_100",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.44,
+      "confidence": 0.48,
       "raw_choice": "Vyakaran - 3. Shabda Rupa (Noun Forms) (शब्द-रूपाणि)",
-      "question": "'गङ्गायाम्' इस पद का मूल है",
-      "prashna": "'गङ्गायाम्' इस पद का मूल है",
+      "question": "'कर्तु:' किस शब्द का रूप है ?",
+      "prashna": "'कर्तु:' किस शब्द का रूप है ?",
       "options": {
-        "A": "गंगा",
-        "B": "गंगम्",
-        "C": "गौ",
-        "D": "गंगाम्"
+        "A": "कर्त्तरि",
+        "B": "कर्त्ता",
+        "C": "कर्तृ",
+        "D": "कर्त्तारम्"
       },
       "vikalpa": {
-        "A": "गंगा",
-        "B": "गंगम्",
-        "C": "गौ",
-        "D": "गंगाम्"
-      }
+        "A": "कर्त्तरि",
+        "B": "कर्त्ता",
+        "C": "कर्तृ",
+        "D": "कर्त्तारम्"
+      },
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।"
     },
     {
-      "id": "short_2",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.39,
-      "raw_choice": "Piyusham - 1. Mangalam (मङ्गलम्)",
-      "question": "महान लोग संसाररूपी सागर को कैसे पार करते हैं ?",
-      "prashna": "(ख) महान लोग संसाररूपी सागर को कैसे पार करते हैं ?",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
-    },
-    {
-      "id": "short_5",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.39,
-      "raw_choice": "Piyusham - 5. Bharat-mahima (भारतमहिमा)",
-      "question": "देवगण किसका गुणगान करते हैं और क्यों ?",
-      "prashna": "(ङ) देवगण किसका गुणगान करते हैं और क्यों ?",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
-    },
-    {
-      "id": "short_10",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.32,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "अनिष्ट से इष्टप्राप्ति का परिणाम कैसे बुरा होता है ?",
-      "prashna": "(ञ) अनिष्ट से इष्टप्राप्ति का परिणाम कैसे बुरा होता है ?",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
-    },
-    {
-      "id": "short_16",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.18,
-      "raw_choice": "Vyakaran - 14. Paragraph and Picture Description (अनुच्छेद एवं चित्र-वर्णनम्)",
-      "question": "मध्यकाल में भारतीय समाज में व्याप्त कुरीतियों के विषय में लिखें ।",
-      "prashna": "(त) मध्यकाल में भारतीय समाज में व्याप्त कुरीतियों के विषय में लिखें ।",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
-    },
-    {
-      "id": "obj_4",
+      "id": "obj_92",
       "type": "objective",
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.17,
-      "raw_choice": "Vyakaran - 6. Karak and Vibhakti (कारक एवं विभक्ति)",
-      "question": "“........... भारः क्रिया बिना |” रिक्त स्थान में उचित विकल्प क्या होगा ?",
-      "prashna": "“........... भारः क्रिया बिना |” रिक्त स्थान में उचित विकल्प क्या होगा ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है |",
+      "confidence": 0.45,
+      "raw_choice": "Piyusham - 12. Karnasya-danavirata (कर्णस्य दानवीरता)",
+      "question": "'दान' किसको देना चाहिए ?",
+      "prashna": "'दान' किसको देना चाहिए ?",
       "options": {
-        "A": "दानम्",
-        "B": "मानम्",
-        "C": "ज्ञानम्",
-        "D": "नृत्यम्"
+        "A": "धनी को",
+        "B": "दरिद्र को",
+        "C": "बूढ़े को",
+        "D": "लाचार को"
       },
       "vikalpa": {
-        "A": "दानम्",
-        "B": "मानम्",
-        "C": "ज्ञानम्",
-        "D": "नृत्यम्"
-      }
-    },
-    {
-      "id": "obj_6",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.41,
-      "raw_choice": "Vyakaran - 5. Samas (Compound Words) (समास)",
-      "question": "‘सत्येषा’ का सही विच्छेद क्या होगा ?",
-      "prashna": "‘सत्येषा’ का सही विच्छेद क्या होगा ?",
-      "options": {
-        "A": "सति + इषा",
-        "B": "सत्य + इपा",
-        "C": "सती + एषा",
-        "D": "सत्य + एषा"
+        "A": "धनी को",
+        "B": "दरिद्र को",
+        "C": "बूढ़े को",
+        "D": "लाचार को"
       },
-      "vikalpa": {
-        "A": "सति + इषा",
-        "B": "सत्य + इपा",
-        "C": "सती + एषा",
-        "D": "सत्य + एषा"
-      }
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।"
     },
     {
-      "id": "obj_23",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.21,
-      "raw_choice": "Vyakaran - 3. Shabda Rupa (Noun Forms) (शब्द-रूपाणि)",
-      "question": "‘नसुधा’ किसका पर्याय है ?",
-      "prashna": "‘नसुधा’ किसका पर्याय है ?",
-      "options": {
-        "A": "नभ",
-        "B": "पृथ्वी",
-        "C": "वायु",
-        "D": "जल"
-      },
-      "vikalpa": {
-        "A": "नभ",
-        "B": "पृथ्वी",
-        "C": "वायु",
-        "D": "जल"
-      }
-    },
-    {
-      "id": "obj_50",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.25,
-      "raw_choice": "Vyakaran - 13. Unseen Passage (अपठित-अवबोधनम्)",
-      "question": "कौन नृत्य कर रहा है ?",
-      "prashna": "कौन नृत्य कर रहा है ?",
-      "options": {
-        "A": "भक्त",
-        "B": "पर्वत",
-        "C": "वृक्ष",
-        "D": "मुनि"
-      },
-      "vikalpa": {
-        "A": "भक्त",
-        "B": "पर्वत",
-        "C": "वृक्ष",
-        "D": "मुनि"
-      }
-    },
-    {
-      "id": "obj_52",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.44,
-      "raw_choice": "Piyusham - 5. Bharat-mahima (भारतमहिमा)",
-      "question": "अयं निर्मला ............ वहन्तो वसन्ति || श्लोकांश किस पाठ से उद्धृत है ?",
-      "prashna": "अयं निर्मला ............ वहन्तो वसन्ति || श्लोकांश किस पाठ से उद्धृत है ?",
-      "options": {
-        "A": "भारतमहिमा",
-        "B": "नीतिश्लोकाः",
-        "C": "शास्त्रकाराः",
-        "D": "मङ्गलम्"
-      },
-      "vikalpa": {
-        "A": "भारतमहिमा",
-        "B": "नीतिश्लोकाः",
-        "C": "शास्त्रकाराः",
-        "D": "मङ्गलम्"
-      }
-    },
-    {
-      "id": "obj_53",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.27,
-      "raw_choice": "Piyusham - 5. Bharat-mahima (भारतमहिमा)",
-      "question": "देवगण क्या गाते हैं ?",
-      "prashna": "देवगण क्या गाते हैं ?",
-      "options": {
-        "A": "रामायण",
-        "B": "गीत",
-        "C": "महाभारत",
-        "D": "कविता"
-      },
-      "vikalpa": {
-        "A": "रामायण",
-        "B": "गीत",
-        "C": "महाभारत",
-        "D": "कविता"
-      }
-    },
-    {
-      "id": "obj_56",
+      "id": "obj_98",
       "type": "objective",
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
       "confidence": 0.35,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "‘सुखावहा’ क्या है ?",
-      "prashna": "‘सुखावहा’ क्या है ?",
-      "options": {
-        "A": "धर्मः",
-        "B": "अहिंसा",
-        "C": "विद्या",
-        "D": "क्षमा"
-      },
-      "vikalpa": {
-        "A": "धर्मः",
-        "B": "अहिंसा",
-        "C": "विद्या",
-        "D": "क्षमा"
-      }
-    },
-    {
-      "id": "obj_80",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.34,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "“वैरेण वैरस्य शमनम् असम्भवम्” यह किसकी उक्ति है ?",
-      "prashna": "“वैरेण वैरस्य शमनम् असम्भवम्” यह किसकी उक्ति है ?",
-      "options": {
-        "A": "महात्मा बुद्ध",
-        "B": "भगवान् महावीर",
-        "C": "दयानन्द",
-        "D": "चन्द्रगुप्त"
-      },
-      "vikalpa": {
-        "A": "महात्मा बुद्ध",
-        "B": "भगवान् महावीर",
-        "C": "दयानन्द",
-        "D": "चन्द्रगुप्त"
-      }
-    },
-    {
-      "id": "obj_90",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.43,
-      "raw_choice": "Vyakaran - 3. Shabda Rupa (Noun Forms) (शब्द-रूपाणि)",
-      "question": "‘गङ्गायाम्’ इस पद का मूल है",
-      "prashna": "‘गङ्गायाम्’ इस पद का मूल है",
-      "options": {
-        "A": "गंगा",
-        "B": "गङ्गम्",
-        "C": "गौ",
-        "D": "गंगाम्"
-      },
-      "vikalpa": {
-        "A": "गंगा",
-        "B": "गङ्गम्",
-        "C": "गौ",
-        "D": "गंगाम्"
-      }
-    },
-    {
-      "id": "obj_93",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.35,
-      "raw_choice": "Vyakaran - 9. Upasarga and Avyaya (उपसर्ग एवं अव्यय)",
-      "question": "‘अपावृणु’ पद का क्या अर्थ है ?",
-      "prashna": "‘अपावृणु’ पद का क्या अर्थ है ?",
-      "options": {
-        "A": "ढका हुआ",
-        "B": "छोड़ दें",
-        "C": "हटा दें",
-        "D": "विस्तार होता है"
-      },
-      "vikalpa": {
-        "A": "ढका हुआ",
-        "B": "छोड़ दें",
-        "C": "हटा दें",
-        "D": "विस्तार होता है"
-      }
-    },
-    {
-      "id": "obj_94",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.19,
-      "raw_choice": "Vyakaran - 10. Sentence Correction and Transformation (वाक्य-शुद्धि एवं परिवर्तन)",
-      "question": "‘अरे वाचाल ! कितना बोलते हो ?’ किस पुरुष का कथन है ?",
-      "prashna": "‘अरे वाचाल ! कितना बोलते हो ?’ किस पुरुष का कथन है ?",
-      "options": {
-        "A": "चतुर्थ पुरुष",
-        "B": "द्वितीय पुरुष",
-        "C": "तृतीय पुरुष",
-        "D": "प्रथम पुरुष"
-      },
-      "vikalpa": {
-        "A": "चतुर्थ पुरुष",
-        "B": "द्वितीय पुरुष",
-        "C": "तृतीय पुरुष",
-        "D": "प्रथम पुरुष"
-      }
-    },
-    {
-      "id": "short_2",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.44,
-      "raw_choice": "Piyusham - 1. Mangalam (मङ्गलम्)",
-      "question": "महान लोग संसाररूपी सागर को कैसे पार करते हैं ?",
-      "prashna": "महान लोग संसाररूपी सागर को कैसे पार करते हैं ?",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
-    },
-    {
-      "id": "short_5",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.33,
-      "raw_choice": "Piyusham - 5. Bharat-mahima (भारतमहिमा)",
-      "question": "देवगण किसका गुणगान करते हैं और क्यों ?",
-      "prashna": "देवगण किसका गुणगान करते हैं और क्यों ?",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
-    },
-    {
-      "id": "short_10",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.33,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "अनिष्ट से इष्टप्राप्ति का परिणाम कैसे बुरा होता है ?",
-      "prashna": "अनिष्ट से इष्टप्राप्ति का परिणाम कैसे बुरा होता है ?",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
-    },
-    {
-      "id": "short_16",
-      "type": "short_answer",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.24,
-      "raw_choice": "Vyakaran - 14. Paragraph and Picture Description (अनुच्छेद एवं चित्र-वर्णनम्)",
-      "question": "मध्यकाल में भारतीय समाज में व्याप्त कुरीतियों के विषय में लिखें |",
-      "prashna": "मध्यकाल में भारतीय समाज में व्याप्त कुरीतियों के विषय में लिखें |",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
-    }
-  ],
-  "2026": [
-    {
-      "id": "obj_39",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.47,
       "raw_choice": "Vyakaran - 6. Karak and Vibhakti (कारक एवं विभक्ति)",
-      "question": "'आपगाभिः' का अर्थ क्या है ?",
-      "prashna": "'आपगाभिः' का अर्थ क्या है ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।",
+      "question": "'शिक्षा क्षयं गच्छति ............' - रिक्त स्थान में उचित पद क्या होगा ?",
+      "prashna": "'शिक्षा क्षयं गच्छति ............' - रिक्त स्थान में उचित पद क्या होगा ?",
       "options": {
-        "A": "नदियों के द्वारा",
-        "B": "झरनों के द्वारा",
-        "C": "तालाबों के द्वारा",
-        "D": "जलों के द्वारा"
+        "A": "अधीतात्",
+        "B": "कालपर्ययात्",
+        "C": "ज्ञातात्",
+        "D": "दानात्"
       },
       "vikalpa": {
-        "A": "नदियों के द्वारा",
-        "B": "झरनों के द्वारा",
-        "C": "तालाबों के द्वारा",
-        "D": "जलों के द्वारा"
-      }
+        "A": "अधीतात्",
+        "B": "कालपर्ययात्",
+        "C": "ज्ञातात्",
+        "D": "दानात्"
+      },
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।"
     },
     {
-      "id": "obj_52",
+      "id": "obj_99",
       "type": "objective",
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
       "confidence": 0.31,
-      "raw_choice": "Piyusham - 14. Shastrakarah (शास्त्रकाराः)",
-      "question": "'कुट्टनीमत काव्य' के कवि निम्न में कौन हैं ?",
-      "prashna": "'कुट्टनीमत काव्य' के कवि निम्न में कौन हैं ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।",
+      "raw_choice": "Piyusham - 3. Alasa-katha (अलसकथा)",
+      "question": "'“स्थिति: सौकर्यमूला हि ........................ के न धावन्ति जन्तव: ॥”' यह उक्ति किस पाठ से संकलित है ?",
+      "prashna": "'“स्थिति: सौकर्यमूला हि ........................ के न धावन्ति जन्तव: ॥”' यह उक्ति किस पाठ से संकलित है ?",
       "options": {
-        "A": "राजशेखर",
-        "B": "दामोदरगुप्त",
-        "C": "वररुचि",
-        "D": "व्याडि"
+        "A": "अलसकथा",
+        "B": "संस्कृतसाहित्ये लेखिका:",
+        "C": "व्याघ्रपथिक कथा",
+        "D": "पाटलिपुत्रवैभवम्"
       },
       "vikalpa": {
-        "A": "राजशेखर",
-        "B": "दामोदरगुप्त",
-        "C": "वररुचि",
-        "D": "व्याडि"
-      }
-    },
-    {
-      "id": "obj_57",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.47,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "उत्तम शान्ति क्या है ?",
-      "prashna": "उत्तम शान्ति क्या है ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "धर्म",
-        "B": "अहिंसा",
-        "C": "विद्या",
-        "D": "सभा"
+        "A": "अलसकथा",
+        "B": "संस्कृतसाहित्ये लेखिका:",
+        "C": "व्याघ्रपथिक कथा",
+        "D": "पाटलिपुत्रवैभवम्"
       },
-      "vikalpa": {
-        "A": "धर्म",
-        "B": "अहिंसा",
-        "C": "विद्या",
-        "D": "सभा"
-      }
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।"
     },
     {
-      "id": "obj_72",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.26,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "'क्रिया विना भारः किम् ?' क्रिया के बिना भार क्या है ?",
-      "prashna": "'क्रिया विना भारः किम् ?' क्रिया के बिना भार क्या है ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "ध्यान",
-        "B": "ज्ञान",
-        "C": "दान",
-        "D": "मान"
-      },
-      "vikalpa": {
-        "A": "ध्यान",
-        "B": "ज्ञान",
-        "C": "दान",
-        "D": "मान"
-      }
-    },
-    {
-      "id": "obj_74",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.33,
-      "raw_choice": "Vyakaran - 3. Shabda Rupa (Noun Forms) (शब्द-रूपाणि)",
-      "question": "बालकों की गति है",
-      "prashna": "बालकों की गति है",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "पिता",
-        "B": "माता",
-        "C": "भाई",
-        "D": "बहन"
-      },
-      "vikalpa": {
-        "A": "पिता",
-        "B": "माता",
-        "C": "भाई",
-        "D": "बहन"
-      }
-    },
-    {
-      "id": "obj_76",
-      "type": "objective",
-      "section": "UNCLASSIFIED",
-      "chapter": "UNCLASSIFIED",
-      "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.48,
-      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
-      "question": "'परम तृप्ति' क्या है ?",
-      "prashna": "'परम तृप्ति' क्या है ?",
-      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।",
-      "options": {
-        "A": "विद्या",
-        "B": "धर्म",
-        "C": "अहिंसा",
-        "D": "क्षमा"
-      },
-      "vikalpa": {
-        "A": "विद्या",
-        "B": "धर्म",
-        "C": "अहिंसा",
-        "D": "क्षमा"
-      }
-    },
-    {
-      "id": "short_12",
+      "id": "short_2",
       "type": "short_answer",
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
-      "confidence": 0.44,
-      "raw_choice": "Piyusham - 10. Mandakini-varnanam (मन्दाकिनीवर्णनम्)",
-      "question": "पंचवटी के धार्मिक महत्त्व का उल्लेख करें।",
-      "prashna": "पंचवटी के धार्मिक महत्त्व का उल्लेख करें।",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
+      "confidence": 0.29,
+      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
+      "question": "मूर्ख किसे कहा गया है ?",
+      "prashna": "मूर्ख किसे कहा गया है ?",
+      "instructions": "लघु-उत्तरीय प्रश्न (16 अंक), अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
     },
     {
-      "id": "obj_74",
-      "type": "objective",
+      "id": "short_4",
+      "type": "short_answer",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.18,
+      "raw_choice": "Vyakaran - 3. Shabda Rupa (Noun Forms) (शब्द-रूपाणि)",
+      "question": "नदी और विद्वान में क्या समानता है ?",
+      "prashna": "नदी और विद्वान में क्या समानता है ?",
+      "instructions": "लघु-उत्तरीय प्रश्न (16 अंक), अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
+    },
+    {
+      "id": "short_5",
+      "type": "short_answer",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.21,
+      "raw_choice": "Piyusham - 14. Shastrakarah (शास्त्रकाराः)",
+      "question": "विद्वान मृत्यु को कैसे पराजित करते हैं ?",
+      "prashna": "विद्वान मृत्यु को कैसे पराजित करते हैं ?",
+      "instructions": "लघु-उत्तरीय प्रश्न (16 अंक), अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
+    },
+    {
+      "id": "short_8",
+      "type": "short_answer",
       "section": "UNCLASSIFIED",
       "chapter": "UNCLASSIFIED",
       "chapter_name": "UNCLASSIFIED",
       "confidence": 0.41,
-      "raw_choice": "Piyusham - 6. Bharatiya-samskarah (भारतीयसंस्काराः)",
-      "question": "प्राचीनकाल में शिष्य को क्या कहा जाता था ?",
-      "prashna": "प्राचीनकाल में शिष्य को क्या कहा जाता था ?",
-      "options": {
-        "A": "अन्तेवासी",
-        "B": "छात्र",
-        "C": "ब्रह्मचारी",
-        "D": "विद्यार्थी"
-      },
-      "vikalpa": {
-        "A": "अन्तेवासी",
-        "B": "छात्र",
-        "C": "ब्रह्मचारी",
-        "D": "विद्यार्थी"
-      },
-      "instructions": "वस्तुनिष्ठ प्रश्न"
+      "raw_choice": "Piyusham - 7. Niti-shlokaha (नीतिश्लोकाः)",
+      "question": "धन और दवा किसे देना उचित कहा गया है ?",
+      "prashna": "धन और दवा किसे देना उचित कहा गया है ?",
+      "instructions": "लघु-उत्तरीय प्रश्न (16 अंक), अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
+    },
+    {
+      "id": "short_14",
+      "type": "short_answer",
+      "section": "UNCLASSIFIED",
+      "chapter": "UNCLASSIFIED",
+      "chapter_name": "UNCLASSIFIED",
+      "confidence": 0.15,
+      "raw_choice": "Piyusham - 11. Vyaghra-pathika-katha (व्याघ्रपथिककथाः)",
+      "question": "अनिष्ट से इष्ट की प्राप्ति का परिणाम क्या होता है ?",
+      "prashna": "अनिष्ट से इष्ट की प्राप्ति का परिणाम क्या होता है ?",
+      "instructions": "लघु-उत्तरीय प्रश्न (16 अंक), अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
     }
   ]
 }

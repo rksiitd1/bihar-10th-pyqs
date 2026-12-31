@@ -477,50 +477,28 @@
       }
     },
     {
-      "id": "obj_48",
+      "id": "obj_63",
       "type": "objective",
       "section": "Economics",
       "chapter": "7",
       "chapter_name": "Consumer Awareness and Protection",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Where can a consumer complain if the value of the goods or service or the compensation amount exceeds Rs. 1 crore?",
-      "prashna": "वस्तु या सेवा का मूल्य या क्षतिपूर्ति राशि 1 करोड़ से अधिक होने पर उपभोक्ता कहाँ शिकायत कर सकता है?",
+      "confidence": 1.0,
+      "raw_choice": "Economics - 7. Consumer Awareness and Protection (उपभोक्ता जागरण एवं संरक्षण)",
+      "question": "What is the time limit for filing complaint under Consumer Protection Act ?",
+      "prashna": "उपभोक्ता संरक्षण अधिनियम के अंतर्गत शिकायत दर्ज करने की समय सीमा क्या है ?",
       "options": {
-        "A": "District Forum",
-        "B": "State Commission",
-        "C": "National Commission",
-        "D": "All of these"
+        "A": "One year",
+        "B": "Two years",
+        "C": "One month",
+        "D": "Two months"
       },
       "vikalpa": {
-        "A": "जिला फोरम",
-        "B": "राज्य आयोग",
-        "C": "राष्ट्रीय आयोग",
-        "D": "इनमें से सभी"
-      }
-    },
-    {
-      "id": "obj_50",
-      "type": "objective",
-      "section": "Economics",
-      "chapter": "7",
-      "chapter_name": "Consumer Awareness and Protection",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following has a three-tier structure?",
-      "prashna": "निम्न में किसका त्रिस्तरीय ढाँचा है?",
-      "options": {
-        "A": "Co-operative credit society",
-        "B": "Consumer Protection Act",
-        "C": "Panchayati Raj",
-        "D": "All of these"
+        "A": "एक वर्ष",
+        "B": "दो वर्ष",
+        "C": "एक माह",
+        "D": "दो माह"
       },
-      "vikalpa": {
-        "A": "सहकारी साख समिति",
-        "B": "उपभोक्ता संरक्षण अधिनियम",
-        "C": "पंचायती राज",
-        "D": "इनमें से सभी"
-      }
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     }
   ],
   "2026": [

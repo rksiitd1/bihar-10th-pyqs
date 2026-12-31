@@ -53,16 +53,16 @@
         "question": "Mirror's formula is",
         "prashna": "दर्पण का सूत्र है",
         "options": {
-            "A": "$\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}$",
-            "B": "$\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$",
-            "C": "$\\frac{1}{f} + \\frac{1}{u} = \\frac{1}{v}$",
-            "D": "$\\frac{1}{f} + \\frac{1}{v} = \\frac{1}{u}$"
+            "A": "$\\frac{1}{v} + \frac{1}{u} = \frac{1}{f}$",
+            "B": "$\\frac{1}{v} - \frac{1}{u} = \frac{1}{f}$",
+            "C": "$\\frac{1}{f} + \frac{1}{u} = \frac{1}{v}$",
+            "D": "$\\frac{1}{f} + \frac{1}{v} = \frac{1}{u}$"
         },
         "vikalpa": {
-            "A": "$\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}$",
-            "B": "$\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$",
-            "C": "$\\frac{1}{f} + \\frac{1}{u} = \\frac{1}{v}$",
-            "D": "$\\frac{1}{f} + \\frac{1}{v} = \\frac{1}{u}$"
+            "A": "$\\frac{1}{v} + \frac{1}{u} = \frac{1}{f}$",
+            "B": "$\\frac{1}{v} - \frac{1}{u} = \frac{1}{f}$",
+            "C": "$\\frac{1}{f} + \frac{1}{u} = \frac{1}{v}$",
+            "D": "$\\frac{1}{f} + \frac{1}{v} = \frac{1}{u}$"
         }
     },
     {
@@ -163,16 +163,16 @@
         "question": "Which of the following is a carboxyl group ?",
         "prashna": "निम्नलिखित में कौन कार्बोक्सिल समूह है ?",
         "options": {
-            "A": "$-\text{CHO}$",
-            "B": "$>\text{CO}$",
-            "C": "$-\text{COOH}$",
-            "D": "$-\text{O}-$"
+            "A": "$-\\text{CHO}$",
+            "B": "$>\\text{CO}$",
+            "C": "$-\\text{COOH}$",
+            "D": "$-\\text{O}-$"
         },
         "vikalpa": {
-            "A": "$-\text{CHO}$",
-            "B": "$>\text{CO}$",
-            "C": "$-\text{COOH}$",
-            "D": "$-\text{O}-$"
+            "A": "$-\\text{CHO}$",
+            "B": "$>\\text{CO}$",
+            "C": "$-\\text{COOH}$",
+            "D": "$-\\text{O}-$"
         }
     },
     {
@@ -444,7 +444,7 @@
         "type": "objective",
         "chapter": "14",
         "chapter_name": "Sources of Energy",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "manual_review::Sources of Energy",
         "question": "Ultimate source of energy for all living organisms is",
         "prashna": "सभी जीव-जन्तुओं के लिए ऊर्जा का अंतिम स्रोत है",
@@ -1150,7 +1150,7 @@
         "type": "long_answer",
         "chapter": "10",
         "chapter_name": "Light – Reflection and Refraction",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "manual_review::Light – Reflection and Refraction",
         "question": "Explain the reasons of the following :",
         "prashna": "निम्न का कारण बतायें :",
@@ -1175,12 +1175,12 @@
         "question": "Write the balanced chemical equation for the following reactions :",
         "prashna": "निम्न अभिक्रियाओं के लिए संतुलित रासायनिक समीकरण लिखिए :",
         "sub_questions": {
-            "a": "Zinc + Silver nitrate $\to$ Zinc nitrate + Silver",
-            "b": "Sodium + Water $\to$ Sodium hydroxide + Hydrogen"
+            "a": "Zinc + Silver nitrate $\\to$ Zinc nitrate + Silver",
+            "b": "Sodium + Water $\\to$ Sodium hydroxide + Hydrogen"
         },
         "anuprashna": {
-            "a": "जिंक + सिल्वर नाइट्रेट $\to$ जिंक नाइट्रेट + सिल्वर",
-            "b": "सोडियम + जल $\to$ सोडियम हाइड्रोक्साइड + हाइड्रोजन"
+            "a": "जिंक + सिल्वर नाइट्रेट $\\to$ जिंक नाइट्रेट + सिल्वर",
+            "b": "सोडियम + जल $\\to$ सोडियम हाइड्रोक्साइड + हाइड्रोजन"
         }
     },
     {

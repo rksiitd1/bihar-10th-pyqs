@@ -143,7 +143,7 @@
         "section": "UNCLASSIFIED",
         "chapter": "UNCLASSIFIED",
         "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.47,
+        "confidence": 0.41,
         "raw_choice": "Grammar - 18. Translation (अनुवाद)",
         "question": "... causes pain.",
         "options": {
@@ -534,7 +534,7 @@
         "section": "UNCLASSIFIED",
         "chapter": "UNCLASSIFIED",
         "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.45,
+        "confidence": 0.47,
         "raw_choice": "Panorama - 9. God Made the Country (ईश्वर ने देहात बनाया)",
         "question": "The house of the old woman is situated outside of the",
         "options": {
@@ -577,11 +577,11 @@
     {
         "id": "obj_26",
         "type": "objective",
-        "section": "UNCLASSIFIED",
-        "chapter": "UNCLASSIFIED",
-        "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.39,
-        "raw_choice": "Grammar - 15. Idioms and Phrases (मुहावरे और वाक्यांश)",
+        "section": "Panorama_Reader",
+        "chapter": "5",
+        "chapter_name": "Sun and Moon",
+        "confidence": 0.56,
+        "raw_choice": "Panorama_Reader - 5. Sun and Moon (सन एंड मून)",
         "question": "Who was 'a perfect little ton of bricks'?",
         "options": {
             "A": "Moon",
@@ -669,10 +669,10 @@
     {
         "id": "obj_30",
         "type": "objective",
-        "section": "UNCLASSIFIED",
-        "chapter": "UNCLASSIFIED",
-        "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.46,
+        "section": "Grammar",
+        "chapter": "18",
+        "chapter_name": "Translation",
+        "confidence": 0.62,
         "raw_choice": "Grammar - 18. Translation (अनुवाद)",
         "question": "The beauty of genuine brotherhood and peace is more precious than",
         "options": {
@@ -819,7 +819,7 @@
             "C": "live",
             "D": "poison"
         },
-        "prashna": "वकिल के अनुसार, बिल्कुल भी नहीं रहने से बेहतर है ... somehow।",
+        "prashna": "वकील के अनुसार, बिल्कुल भी नहीं रहने से बेहतर है ... somehow।",
         "vikalpa": {
             "A": "मरना",
             "B": "मारना",
@@ -1063,8 +1063,8 @@
         "section": "UNCLASSIFIED",
         "chapter": "UNCLASSIFIED",
         "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.32,
-        "raw_choice": "Grammar - 14. Synonyms and Antonyms (पर्यायवाची और विलोम)",
+        "confidence": 0.49,
+        "raw_choice": "Grammar - 18. Translation (अनुवाद)",
         "question": "The daughter performed her duties without a word of",
         "options": {
             "A": "anger",
@@ -1132,7 +1132,7 @@
         "section": "UNCLASSIFIED",
         "chapter": "UNCLASSIFIED",
         "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.37,
+        "confidence": 0.28,
         "raw_choice": "Panorama - 6. Once Upon a Time (एक समय की बात है)",
         "question": "The old woman is considered to be a",
         "options": {
@@ -1293,7 +1293,7 @@
         "section": "UNCLASSIFIED",
         "chapter": "UNCLASSIFIED",
         "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.25,
+        "confidence": 0.33,
         "raw_choice": "Panorama - 11. Polythene Bag (पॉलिथीन बैग)",
         "question": "'Sawarani' and 'Rays' have been written by",
         "options": {
@@ -2305,7 +2305,7 @@
         "section": "Grammar",
         "chapter": "21",
         "chapter_name": "Unseen Passage",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "Grammar - 21. Unseen Passage",
         "context": "I like to collect stamps of various countries. This is my hobby. I have been doing it since my school days. My friends send me stamps and some I take out from the envelopes that I receive from them. When new stamps are released I go and buy them from the General Post Office. I arrange the stamps in three books according to the country and the denominations. Old stamps are precious. The term for stamp collection is ‘philately’.",
         "sub_questions": {
@@ -2328,7 +2328,7 @@
         "section": "Grammar",
         "chapter": "21",
         "chapter_name": "Unseen Passage",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "Grammar - 21. Unseen Passage",
         "context": "There are, it must be admitted, some matters in regard to which the memory works with less than its usual perfection. It is only a very methodical man, I imagine, who can always remember to take the medicine his doctor has prescribed for him. This is more surprising because medicine should be one of the easiest things to remember. Certain psychologists tell us that we forget things because we wish to forget them.",
         "sub_questions": {
@@ -2351,7 +2351,7 @@
         "section": "Grammar",
         "chapter": "21",
         "chapter_name": "Unseen Passage",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "Grammar - 21. Unseen Passage",
         "context": "Earlier, lamps, lights and candles were seen at every house. But with the progress of technologies, even small children are seen playing and experimenting with laptops, mobiles and many more equipment. Nowadays children are seen clicking photos at the time when prayers are going on. It is obvious that handling these modern gadgets most of the time can have worse effects on health.",
         "sub_questions": {
@@ -2372,7 +2372,7 @@
         "section": "Grammar",
         "chapter": "21",
         "chapter_name": "Unseen Passage",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "Grammar - 21. Unseen Passage",
         "context": "Even in the modern society, girls are brought up to believe that the main responsibility of women is housework and bringing up children. This is reflected in the gender division of labour in most families. Women do all the work inside the home such as cooking, cleaning, washing clothes, looking after children etc. And men do all the work outside the home. It is the mindset that men are not going to do the household work. The result of this is that although women constitute roughly half of the population, their role in public life is minimal in most societies.",
         "sub_questions": {
@@ -2392,11 +2392,11 @@
     {
         "id": "poem_1",
         "type": "poem",
-        "section": "UNCLASSIFIED",
-        "chapter": "UNCLASSIFIED",
-        "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.3,
-        "raw_choice": "Panorama - 9. God Made the Country (ईश्वर ने देहात बनाया)",
+        "section": "Grammar",
+        "chapter": "21",
+        "chapter_name": "Unseen Passage",
+        "confidence": 0.76,
+        "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
         "context": "I wander'd lonely as a cloud That floats on high o'er vales and hills, When all at once I saw a crowd, A host of golden daffodils, Beside the lake, beneath the trees Fluttering and dancing in the breeze.",
         "sub_questions": {
             "i": "What was the poet doing?",
@@ -2413,11 +2413,11 @@
     {
         "id": "poem_1_1",
         "type": "poem",
-        "section": "UNCLASSIFIED",
-        "chapter": "UNCLASSIFIED",
-        "chapter_name": "UNCLASSIFIED",
-        "confidence": 0.3,
-        "raw_choice": "Panorama - 10. Ode on Solitude (एकांत पर एक गीत)",
+        "section": "Grammar",
+        "chapter": "21",
+        "chapter_name": "Unseen Passage",
+        "confidence": 0.79,
+        "raw_choice": "Grammar - 21. Unseen Passage (अपठित गद्यांश)",
         "context": "Whose woods these are I think I know, His house is in the village though ; He will not see me stopping here, To watch his woods fill up with snow. My little horse must think it queer To stop without a farmhouse near Between the woods and frozen lake, The darkest evening of the year.",
         "sub_questions": {
             "i": "Who is the speaker and where has he stopped?",
@@ -2547,7 +2547,7 @@
         "section": "Grammar",
         "chapter": "20",
         "chapter_name": "Paragraph and Essay Writing",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "Grammar - 20. Paragraph and Essay Writing",
         "question": "Write a paragraph on any one of the following in about 60-70 words: i) My favourite game ii) My garden iii) Winter vacation iv) A stitch in time saves nine v) Health is wealth.",
         "prashna": "निम्नलिखित में से किसी एक विषय पर 60-70 शब्दों में एक अनुच्छेद लिखें: i) मेरा पसंदीदा खेल ii) मेरा बगीचा iii) सर्दियों की छुट्टी iv) समय पर टाँका समय बचाता है v) स्वास्थ्य ही धन है।"
@@ -2558,7 +2558,7 @@
         "section": "Grammar",
         "chapter": "19",
         "chapter_name": "Letter and Application Writing",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "Grammar - 19. Letter and Application Writing",
         "question": "You are Mahesh, the Secretary of the Drama Society of your school. Draft a notice in about 60-70 words about a drama competition with all the necessary details.",
         "prashna": "आप महेश हैं, अपने स्कूल के ड्रामा सोसायटी के सचिव। ड्रामा प्रतियोगिता के बारे में सभी आवश्यक विवरणों के साथ 60-70 शब्दों में एक नोटिस का मसौदा तैयार करें।"
@@ -2569,7 +2569,7 @@
         "section": "Grammar",
         "chapter": "19",
         "chapter_name": "Letter and Application Writing",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "Grammar - 19. Letter and Application Writing",
         "question": "Write a report on your visit to Rajgir, a tourist place in Bihar.",
         "prashna": "बिहार के एक पर्यटन स्थल राजगीर की अपनी यात्रा पर एक रिपोर्ट लिखें।"
@@ -2580,7 +2580,7 @@
         "section": "Grammar",
         "chapter": "19",
         "chapter_name": "Letter and Application Writing",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "Grammar - 19. Letter and Application Writing",
         "question": "Write an application to the Headmistress of your school asking her for leave to attend to your ailing grandfather.",
         "prashna": "अपने स्कूल की प्रधानाध्यापिका को अपने बीमार दादा जी की देखभाल के लिए छुट्टी देने का अनुरोध करते हुए एक आवेदन लिखें।"
@@ -2591,7 +2591,7 @@
         "section": "Grammar",
         "chapter": "19",
         "chapter_name": "Letter and Application Writing",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "Grammar - 19. Letter and Application Writing",
         "question": "Write a letter to your cousin to visit your village after the Board Examinations.",
         "prashna": "अपने चचेरे भाई को बोर्ड परीक्षाओं के बाद अपने गाँव आने के लिए एक पत्र लिखें।"
@@ -2602,7 +2602,7 @@
         "section": "Grammar",
         "chapter": "19",
         "chapter_name": "Letter and Application Writing",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "Grammar - 19. Letter and Application Writing",
         "question": "You are Vishal. Write a speech in about 60-70 words on ‘Stay Safe, Stay Healthy during Covid Times’.",
         "prashna": "आप विशाल हैं। कोविड समय के दौरान 'सुरक्षित रहें, स्वस्थ रहें' पर 60-70 शब्दों में एक भाषण लिखें।"
@@ -2613,7 +2613,7 @@
         "section": "Grammar",
         "chapter": "19",
         "chapter_name": "Letter and Application Writing",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "Grammar - 19. Letter and Application Writing",
         "question": "You are Dharamvir. Write a message in about 30-40 words to your mother about your going to your friend’s house in order to complete your project work.",
         "prashna": "आप धर्मवीर हैं। अपने प्रोजेक्ट कार्य को पूरा करने के लिए अपने दोस्त के घर जाने के बारे में अपनी माँ को 30-40 शब्दों में एक संदेश लिखें।"

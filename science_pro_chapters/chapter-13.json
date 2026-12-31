@@ -93,14 +93,24 @@
   ],
   "2014": [
     {
-      "id": "obj_17",
+      "id": "short_9",
+      "type": "short_answer",
+      "chapter": "13",
+      "chapter_name": "Magnetic Effects of Electric Current",
+      "confidence": 1.0,
+      "raw_choice": "13. Magnetic Effects of Electric Current (विद्युत धारा के चुंबकीय प्रभाव)",
+      "question": "Write the Right-Hand Thumb Rule related to the magnetic effect of electric current.",
+      "prashna": "विद्युत धारा के चुम्बकीय प्रभाव से सम्बन्धित दक्षिण-हस्त अंगूठा का नियम लिखें।"
+    },
+    {
+      "id": "obj_1",
       "type": "objective",
       "chapter": "13",
       "chapter_name": "Magnetic Effects of Electric Current",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which material rod is used to make electromagnets?",
-      "prashna": "विद्युत चुंबक बनाने के लिए किस पदार्थ के छड़ का उपयोग होता है",
+      "confidence": 1.0,
+      "raw_choice": "13. Magnetic Effects of Electric Current (विद्युत धारा के चुंबकीय प्रभाव)",
+      "question": "Which material's rod is usually used to make an electromagnet?",
+      "prashna": "विद्युत चुम्बक बनाने के लिए प्राय: किस पदार्थ के छड़ का उपयोग होता है ?",
       "options": {
         "A": "Steel",
         "B": "Brass",
@@ -115,54 +125,68 @@
       }
     },
     {
-      "id": "short_5",
+      "id": "obj_2",
+      "type": "objective",
+      "chapter": "13",
+      "chapter_name": "Magnetic Effects of Electric Current",
+      "confidence": 0.69,
+      "raw_choice": "13. Magnetic Effects of Electric Current (विद्युत धारा के चुंबकीय प्रभाव)",
+      "question": "The electricity supplied to our homes is -",
+      "prashna": "हमारे घरों में जो विद्युत आपूर्ति की जाती है, वह-",
+      "options": {
+        "A": "Direct current at $220 V$",
+        "B": "Direct current at $12 V$",
+        "C": "Alternating current at $220 V$",
+        "D": "Alternating current at $12 V$"
+      },
+      "vikalpa": {
+        "A": "$220 V$ पर दिष्ट धारा होती है",
+        "B": "$12 V$ पर दिष्ट धारा होती है",
+        "C": "$220 V$ पर प्रत्यावर्ती धारा होती है",
+        "D": "$12 V$ पर प्रत्यावर्ती धारा होती है"
+      }
+    },
+    {
+      "id": "obj_6",
+      "type": "objective",
+      "chapter": "13",
+      "chapter_name": "Magnetic Effects of Electric Current",
+      "confidence": 1.0,
+      "raw_choice": "13. Magnetic Effects of Electric Current (विद्युत धारा के चुंबकीय प्रभाव)",
+      "question": "Who discovered electromagnetic induction?",
+      "prashna": "विद्युत चुम्बकीय प्रेरण की खोज किसने की थी ?",
+      "options": {
+        "A": "Faraday",
+        "B": "Maxwell",
+        "C": "Ampere",
+        "D": "Fleming"
+      },
+      "vikalpa": {
+        "A": "फैराडे ने",
+        "B": "मैक्सवेल ने",
+        "C": "एम्पियर ने",
+        "D": "फ्लेमिंग ने"
+      }
+    },
+    {
+      "id": "short_10",
       "type": "short_answer",
       "chapter": "13",
       "chapter_name": "Magnetic Effects of Electric Current",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Write the 'Right-hand thumb rule' related to the magnetic effect of electric current.",
-      "prashna": "विद्युत धारा के चुंबकीय प्रभाव से संबंधित 'दक्षिण हस्त-अंगूठा' के नियम को लिखें।"
-    },
-    {
-      "id": "short_6",
-      "type": "short_answer",
-      "chapter": "13",
-      "chapter_name": "Magnetic Effects of Electric Current",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What are two disadvantages/drawbacks in alternating current?",
-      "prashna": "प्रत्यावर्ती धारा में कौन-सी दो कमियाँ होती हैं ?"
-    },
-    {
-      "id": "short_8",
-      "type": "short_answer",
-      "chapter": "13",
-      "chapter_name": "Magnetic Effects of Electric Current",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Write three main characteristics of a fuse wire.",
-      "prashna": "फ्यूज के तार की तीन प्रमुख विशेषताएँ लिखें।"
-    },
-    {
-      "id": "long_1",
-      "type": "long_answer",
-      "chapter": "13",
-      "chapter_name": "Magnetic Effects of Electric Current",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "A magnetic field is produced around a current-carrying conducting wire. Describe Oersted's experiment to show this.",
-      "prashna": "धारावाही चालक तार के इर्द-गिर्द चुंबकीय क्षेत्र उत्पन्न होता है। उसे दिखाने के लिए ओस्टैड के प्रयोग का वर्णन करें।"
+      "confidence": 1.0,
+      "raw_choice": "13. Magnetic Effects of Electric Current (विद्युत धारा के चुंबकीय प्रभाव)",
+      "question": "A magnetic field is produced around a current-carrying conductor. Describe Oersted's experiment to show this.",
+      "prashna": "धारावाही चालक तार के इर्द-गिर्द चुम्बकीय क्षेत्र उत्पन्न होता है। उसे दिखाने के लिए ऑर्स्टेड के प्रयोग का वर्णन करें।"
     },
     {
       "id": "obj_4",
       "type": "objective",
       "chapter": "13",
       "chapter_name": "Magnetic Effects of Electric Current",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The device used for producing electric current is called",
-      "prashna": "विद्युत धारा उत्पन्न करने की युक्ति को कहते हैं",
+      "confidence": 0.98,
+      "raw_choice": "13. Magnetic Effects of Electric Current (विद्युत धारा के चुंबकीय प्रभाव)",
+      "question": "The device used for producing electric current is called-",
+      "prashna": "विद्युत धारा उत्पन्न करने की युक्ति को कहते हैं-",
       "options": {
         "A": "Generator",
         "B": "Galvanometer",
@@ -200,8 +224,8 @@
       "options": {
         "A": "very high",
         "B": "very low",
-        "C": "$3\text{ A}$",
-        "D": "$4\text{ A}$"
+        "C": "$3\\text{ A}$",
+        "D": "$4\\text{ A}$"
       },
       "vikalpa": {
         "A": "बहुत अधिक",
@@ -530,16 +554,16 @@
       "question": "In India, the frequency of produced alternating current is -",
       "prashna": "भारत में उत्पादित प्रत्यावर्ती विद्युत धारा की आवृत्ति है -",
       "options": {
-        "A": "$50\text{ Hz}$",
-        "B": "$60\text{ Hz}$",
-        "C": "$70\text{ Hz}$",
-        "D": "$80\text{ Hz}$"
+        "A": "$50\\text{ Hz}$",
+        "B": "$60\\text{ Hz}$",
+        "C": "$70\\text{ Hz}$",
+        "D": "$80\\text{ Hz}$"
       },
       "vikalpa": {
-        "A": "$50\text{ Hz}$",
-        "B": "$60\text{ Hz}$",
-        "C": "$70\text{ Hz}$",
-        "D": "$80\text{ Hz}$"
+        "A": "$50\\text{ Hz}$",
+        "B": "$60\\text{ Hz}$",
+        "C": "$70\\text{ Hz}$",
+        "D": "$80\\text{ Hz}$"
       }
     },
     {
@@ -804,7 +828,7 @@
       "question": "When positively charged particle (alpha-particle) is projected towards west and deflected towards north by a magnetic field, the direction of magnetic field will be",
       "prashna": "जब पश्चिम की ओर प्रक्षेपित कोई धनावेशित कण (अल्फा-कण) किसी चुंबकीय क्षेत्र द्वारा उत्तर की ओर विक्षेपित हो जाता है तो चुंबकीय क्षेत्र की दिशा होगी",
       "options": {
-        "A": "towards south",
+        "A": "toward south",
         "B": "towards east",
         "C": "downward",
         "D": "upward"
@@ -826,16 +850,16 @@
       "question": "The domestic supply of electric current is",
       "prashna": "हमारे घरों में जो विद्युत् आपूर्ति की जाती है, वह",
       "options": {
-        "A": "direct current at $220\text{ V}$",
-        "B": "direct current at $12\text{ V}$",
-        "C": "alternating current at $220\text{ V}$",
-        "D": "alternating current at $12\text{ V}$"
+        "A": "direct current at $220\\text{ V}$",
+        "B": "direct current at $12\\text{ V}$",
+        "C": "alternating current at $220\\text{ V}$",
+        "D": "alternating current at $12\\text{ V}$"
       },
       "vikalpa": {
-        "A": "$220\text{ V}$ पर दिष्ट धारा होती है",
-        "B": "$12\text{ V}$ पर दिष्ट धारा होती है",
-        "C": "$220\text{ V}$ पर प्रत्यावर्ती धारा होती है",
-        "D": "$12\text{ V}$ पर प्रत्यावर्ती धारा होती है"
+        "A": "$220\\text{ V}$ पर दिष्ट धारा होती है",
+        "B": "$12\\text{ V}$ पर दिष्ट धारा होती है",
+        "C": "$220\\text{ V}$ पर प्रत्यावर्ती धारा होती है",
+        "D": "$12\\text{ V}$ पर प्रत्यावर्ती धारा होती है"
       }
     },
     {
@@ -1198,16 +1222,16 @@
       "question": "The frequency of alternating current in household electric circuit is",
       "prashna": "घरेलू विद्युत परिपथ में प्रत्यावर्ती धारा की आवृत्ति होती है",
       "options": {
-        "A": "$50\text{ Hz}$",
-        "B": "$60\text{ Hz}$",
-        "C": "$100\text{ Hz}$",
-        "D": "$220\text{ Hz}$"
+        "A": "$50\\text{ Hz}$",
+        "B": "$60\\text{ Hz}$",
+        "C": "$100\\text{ Hz}$",
+        "D": "$220\\text{ Hz}$"
       },
       "vikalpa": {
-        "A": "$50\text{ Hz}$",
-        "B": "$60\text{ Hz}$",
-        "C": "$100\text{ Hz}$",
-        "D": "$220\text{ Hz}$"
+        "A": "$50\\text{ Hz}$",
+        "B": "$60\\text{ Hz}$",
+        "C": "$100\\text{ Hz}$",
+        "D": "$220\\text{ Hz}$"
       }
     },
     {

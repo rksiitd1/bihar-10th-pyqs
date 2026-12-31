@@ -76,7 +76,7 @@
         "type": "objective",
         "section": "Vyakaran",
         "chapter": "2",
-        "chapter_name": "UNCLASSIFIED",
+        "chapter_name": "Sandhi (Joining of Sounds)",
         "confidence": 0.98,
         "raw_choice": "Gemini model classification",
         "question": "'वृथैव' का विच्छेद क्या होगा ?",
@@ -316,7 +316,7 @@
         "type": "objective",
         "section": "Piyusham",
         "chapter": "4",
-        "chapter_name": "UNCLASSIFIED",
+        "chapter_name": "Sanskrit-sahitye Lekhika:",
         "confidence": 0.98,
         "raw_choice": "Gemini model classification",
         "question": "'सर्वशुक्ला सरस्वती' किसकी उक्ति है ?",
@@ -1396,7 +1396,7 @@
         "type": "objective",
         "section": "Piyusham",
         "chapter": "7",
-        "chapter_name": "UNCLASSIFIED",
+        "chapter_name": "Niti-shlokaha",
         "confidence": 0.98,
         "raw_choice": "Gemini model classification",
         "question": "रूप की रक्षा किससे होती है ?",
@@ -1689,7 +1689,7 @@
         "raw_choice": "",
         "question": "व्यायाम:",
         "prashna": "व्यायाम:",
-        "instructions": "अधोलिखित किसी एक विषय पर सात वाक्याें में एक अनुच्छेद लिखें :"
+        "instructions": "अधोलिखित किसी एक विषय पर सात वाक्यों में एक अनुच्छेद लिखें :"
     },
     {
         "id": "essay_2",
@@ -1716,7 +1716,7 @@
         "instructions": "अधोलिखित किसी एक विषय पर सात वाक्यों में एक अनुच्छेद लिखें :"
     },
     {
-        "id": " essay_4",
+        "id": "essay_4",
         "type": "essay",
         "section": "Vyakaran",
         "chapter": "14",
@@ -1953,7 +1953,7 @@
         "raw_choice": "",
         "question": "'भारत महिमा' पाठ में किन-किन पुराणों से पद्य संकलित हैं ?",
         "prashna": "'भारत महिमा' पाठ में किन-किन पुराणों से पद्य संकलित हैं ?",
-        "instructions": "निम्नलिखित में से किन्हीं eight प्रश्नों के उत्तर दें :"
+        "instructions": "निम्नलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
     },
     {
         "id": "short_9",

@@ -446,8 +446,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\frac{\\cos 60^{\\circ} + 1}, {\\cos 60^{\\circ} - 1} =$",
-        "prashna": "$\\frac{\\cos 60^{\\circ} + 1}, {\\cos 60^{\\circ} - 1} =$",
+        "question": "$\\frac{\\cos 60^{\\circ} + 1}{\\cos 60^{\\circ} - 1} =$",
+        "prashna": "$\\frac{\\cos 60^{\\circ} + 1}{\\cos 60^{\\circ} - 1} =$",
         "options": {
             "A": "2",
             "B": "-2",
@@ -534,8 +534,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The value of $\\frac{\\cos 37^{\\circ}}, {\\sin 53^{\\circ}} + \\frac{\\cot 34^{\\circ}}, {\tan 56^{\\circ}}$ is",
-        "prashna": "$\\frac{\\cos 37^{\\circ}}, {\\sin 53^{\\circ}} + \\frac{\\cot 34^{\\circ}}, {\tan 56^{\\circ}}$ का मान है",
+        "question": "The value of $\\frac{\\cos 37^{\\circ}}{\\sin 53^{\\circ}} + \\frac{\\cot 34^{\\circ}}{\\tan 56^{\\circ}}$ is",
+        "prashna": "$\\frac{\\cos 37^{\\circ}}{\\sin 53^{\\circ}} + \\frac{\\cot 34^{\\circ}}{\\tan 56^{\\circ}}$ का मान है",
         "options": {
             "A": "0",
             "B": "1",
@@ -578,8 +578,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The value of $7 \\operatorname{cosec}^2 \theta - 7 \\cot^2 \theta$ is",
-        "prashna": "$7 \\operatorname{cosec}^2 \theta - 7 \\cot^2 \theta$ का मान है",
+        "question": "The value of $7 \\operatorname{cosec}^2 \\theta - 7 \\cot^2 \\theta$ is",
+        "prashna": "$7 \\operatorname{cosec}^2 \\theta - 7 \\cot^2 \\theta$ का मान है",
         "options": {
             "A": "1",
             "B": "7",
@@ -600,19 +600,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sin 48^{\\circ} = p$, then the value of $\tan 48^{\\circ}$ is",
-        "prashna": "यदि $\\sin 48^{\\circ} = p$, तो $\tan 48^{\\circ}$ का मान है",
+        "question": "If $\\sin 48^{\\circ} = p$, then the value of $\\tan 48^{\\circ}$ is",
+        "prashna": "यदि $\\sin 48^{\\circ} = p$, तो $\\tan 48^{\\circ}$ का मान है",
         "options": {
             "A": "$\\frac{p}{\\sqrt{1-p^2}}$",
-            "B": "$\\frac{\\sqrt{1-p^2}}, {p}$",
+            "B": "$\\frac{\\sqrt{1-p^2}}{p}$",
             "C": "$\\frac{p}{\\sqrt{1+p^2}}$",
-            "D": "$\\frac{\\sqrt{1+p^2}}, {p}$"
+            "D": "$\\frac{\\sqrt{1+p^2}}{p}$"
         },
         "vikalpa": {
             "A": "$\\frac{p}{\\sqrt{1-p^2}}$",
-            "B": "$\\frac{\\sqrt{1-p^2}}, {p}$",
+            "B": "$\\frac{\\sqrt{1-p^2}}{p}$",
             "C": "$\\frac{p}{\\sqrt{1+p^2}}$",
-            "D": "$\\frac{\\sqrt{1+p^2}}, {p}$"
+            "D": "$\\frac{\\sqrt{1+p^2}}{p}$"
         }
     },
     {
@@ -622,8 +622,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan 27^{\\circ} \tan 63^{\\circ} = \\sin A$, then the value of $A$ is",
-        "prashna": "यदि $\tan 27^{\\circ} \tan 63^{\\circ} = \\sin A$, तो $A$ का मान है",
+        "question": "If $\\tan 27^{\\circ} \\tan 63^{\\circ} = \\sin A$, then the value of $A$ is",
+        "prashna": "यदि $\\tan 27^{\\circ} \\tan 63^{\\circ} = \\sin A$, तो $A$ का मान है",
         "options": {
             "A": "27^{\\circ}",
             "B": "63^{\\circ}",
@@ -644,8 +644,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\frac{\\sin^2(90^{\\circ} - \theta) + \\sin^2 \theta}, {\\operatorname{cosec}^2(90^{\\circ} - \theta) - \tan^2 \theta} =$",
-        "prashna": "$\\frac{\\sin^2(90^{\\circ} - \theta) + \\sin^2 \theta}, {\\operatorname{cosec}^2(90^{\\circ} - \theta) - \tan^2 \theta} =$",
+        "question": "$\\frac{\\sin^2(90^{\\circ} - \\theta) + \\sin^2 \\theta}{\\operatorname{cosec}^2(90^{\\circ} - \\theta) - \\tan^2 \\theta} =$",
+        "prashna": "$\\frac{\\sin^2(90^{\\circ} - \\theta) + \\sin^2 \\theta}{\\operatorname{cosec}^2(90^{\\circ} - \\theta) - \\tan^2 \\theta} =$",
         "options": {
             "A": "1",
             "B": "0",
@@ -688,19 +688,19 @@
         "chapter_name": "Areas Related to Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $O$ is the centre and $r$ is the radius of a circle and $\\angle AOB = \theta$, then the length of arc $AB$ is equal to",
-        "prashna": "यदि केन्द्र $O$ और त्रिज्या $r$ वाले वृत्त में $\\angle AOB = \theta$, तो चाप $AB$ की लंबाई बराबर है",
+        "question": "If $O$ is the centre and $r$ is the radius of a circle and $\\angle AOB = \\theta$, then the length of arc $AB$ is equal to",
+        "prashna": "यदि केन्द्र $O$ और त्रिज्या $r$ वाले वृत्त में $\\angle AOB = \\theta$, तो चाप $AB$ की लंबाई बराबर है",
         "options": {
-            "A": "$\\frac{\\pi r^2 \theta}{180}$",
-            "B": "$\\frac{\\pi r \theta}{360}$",
-            "C": "$\\frac{\\pi r \theta}{180}$",
-            "D": "$\\frac{\\pi r^2 \theta}{360}$"
+            "A": "$\\frac{\\pi r^2 \\theta}{180}$",
+            "B": "$\\frac{\\pi r \\theta}{360}$",
+            "C": "$\\frac{\\pi r \\theta}{180}$",
+            "D": "$\\frac{\\pi r^2 \\theta}{360}$"
         },
         "vikalpa": {
-            "A": "$\\frac{\\pi r^2 \theta}{180}$",
-            "B": "$\\frac{\\pi r \theta}{360}$",
-            "C": "$\\frac{\\pi r \theta}{180}$",
-            "D": "$\\frac{\\pi r^2 \theta}{360}$"
+            "A": "$\\frac{\\pi r^2 \\theta}{180}$",
+            "B": "$\\frac{\\pi r \\theta}{360}$",
+            "C": "$\\frac{\\pi r \\theta}{180}$",
+            "D": "$\\frac{\\pi r^2 \\theta}{360}$"
         }
     },
     {
@@ -735,16 +735,16 @@
         "question": "The base diameter of a cone is 10 cm and its height is 12 cm. Then the volume of cone is",
         "prashna": "एक शंकु के आधार का व्यास 10 cm और इसकी ऊँचाई 12 cm है, तो शंकु का आयतन है",
         "options": {
-            "A": "$400 \\pi \text{ cm}^3$",
-            "B": "$300 \\pi \text{ cm}^3$",
-            "C": "$100 \\pi \text{ cm}^3$",
-            "D": "$200 \\pi \text{ cm}^3$"
+            "A": "$400 \\pi \\text{ cm}^3$",
+            "B": "$300 \\pi \\text{ cm}^3$",
+            "C": "$100 \\pi \\text{ cm}^3$",
+            "D": "$200 \\pi \\text{ cm}^3$"
         },
         "vikalpa": {
-            "A": "$400 \\pi \text{ cm}^3$",
-            "B": "$300 \\pi \text{ cm}^3$",
-            "C": "$100 \\pi \text{ cm}^3$",
-            "D": "$200 \\pi \text{ cm}^3$"
+            "A": "$400 \\pi \\text{ cm}^3$",
+            "B": "$300 \\pi \\text{ cm}^3$",
+            "C": "$100 \\pi \\text{ cm}^3$",
+            "D": "$200 \\pi \\text{ cm}^3$"
         }
     },
     {
@@ -757,16 +757,16 @@
         "question": "The external radius of a metallic pipe is 4 cm and its internal radius is 3 cm. If its length is 10 cm, then the volume of metal is",
         "prashna": "एक धातु के पाइप की बाह्य त्रिज्या 4 cm और आंतरिक त्रिज्या 3 cm है। यदि इसकी लंबाई 10 cm हो, तो धातु का आयतन होगा",
         "options": {
-            "A": "120 \text{ cm}^3",
-            "B": "220 \text{ cm}^3",
-            "C": "440 \text{ cm}^3",
-            "D": "1540 \text{ cm}^3"
+            "A": "120 \\text{ cm}^3",
+            "B": "220 \\text{ cm}^3",
+            "C": "440 \\text{ cm}^3",
+            "D": "1540 \\text{ cm}^3"
         },
         "vikalpa": {
-            "A": "120 \text{ cm}^3",
-            "B": "220 \text{ cm}^3",
-            "C": "440 \text{ cm}^3",
-            "D": "1540 \text{ cm}^3"
+            "A": "120 \\text{ cm}^3",
+            "B": "220 \\text{ cm}^3",
+            "C": "440 \\text{ cm}^3",
+            "D": "1540 \\text{ cm}^3"
         }
     },
     {
@@ -886,8 +886,8 @@
         "chapter_name": "Real Numbers",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\frac{\\sqrt{81}}, {2}$ is",
-        "prashna": "$\\frac{\\sqrt{81}}, {2}$ है एक",
+        "question": "$\\frac{\\sqrt{81}}{2}$ is",
+        "prashna": "$\\frac{\\sqrt{81}}{2}$ है एक",
         "options": {
             "A": "a rational number",
             "B": "an irrational number",
@@ -1084,8 +1084,8 @@
         "chapter_name": "Real Numbers",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $130 = 15 \times 8 + 10$ and $15 = 5 \times 3 + 0$, then HCF(130, 15) will be",
-        "prashna": "यदि $130 = 15 \times 8 + 10$ एवं $15 = 5 \times 3 + 0$, तो म० स० (130, 15) होगा",
+        "question": "If $130 = 15 \\times 8 + 10$ and $15 = 5 \\times 3 + 0$, then HCF(130, 15) will be",
+        "prashna": "यदि $130 = 15 \\times 8 + 10$ एवं $15 = 5 \\times 3 + 0$, तो म० स० (130, 15) होगा",
         "options": {
             "A": "8",
             "B": "5",
@@ -1106,19 +1106,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$1 - \\sin^4 \theta$",
-        "prashna": "$1 - \\sin^4 \theta$",
+        "question": "$1 - \\sin^4 \\theta$",
+        "prashna": "$1 - \\sin^4 \\theta$",
         "options": {
-            "A": "$\\cos^2 \theta (1 + \\sin^2 \theta)$",
-            "B": "$\\cos^2 \theta (1 - \\sin^2 \theta)$",
-            "C": "$\\cos^2 \theta (1 - \\cos^2 \theta)$",
-            "D": "$\\sin^2 \theta (1 + \\sin^2 \theta)$"
+            "A": "$\\cos^2 \\theta (1 + \\sin^2 \\theta)$",
+            "B": "$\\cos^2 \\theta (1 - \\sin^2 \\theta)$",
+            "C": "$\\cos^2 \\theta (1 - \\cos^2 \\theta)$",
+            "D": "$\\sin^2 \\theta (1 + \\sin^2 \\theta)$"
         },
         "vikalpa": {
-            "A": "$\\cos^2 \theta (1 + \\sin^2 \theta)$",
-            "B": "$\\cos^2 \theta (1 - \\sin^2 \theta)$",
-            "C": "$\\cos^2 \theta (1 - \\cos^2 \theta)$",
-            "D": "$\\sin^2 \theta (1 + \\sin^2 \theta)$"
+            "A": "$\\cos^2 \\theta (1 + \\sin^2 \\theta)$",
+            "B": "$\\cos^2 \\theta (1 - \\sin^2 \\theta)$",
+            "C": "$\\cos^2 \\theta (1 - \\cos^2 \\theta)$",
+            "D": "$\\sin^2 \\theta (1 + \\sin^2 \\theta)$"
         }
     },
     {
@@ -1194,8 +1194,8 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The area of an equilateral triangle is $36\\sqrt{3} \text{ cm}^2$. Then its side is",
-        "prashna": "एक समबाहु त्रिभुज का क्षेत्रफल $36\\sqrt{3} \text{ cm}^2$ है, तो इसकी भुजा है",
+        "question": "The area of an equilateral triangle is $36\\sqrt{3} \\text{ cm}^2$. Then its side is",
+        "prashna": "एक समबाहु त्रिभुज का क्षेत्रफल $36\\sqrt{3} \\text{ cm}^2$ है, तो इसकी भुजा है",
         "options": {
             "A": "6 cm",
             "B": "$3\\sqrt{3}$ cm",
@@ -1304,8 +1304,8 @@
         "chapter_name": "Areas Related to Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The area of a circle is $154 \text{ cm}^2$. Then its diameter is",
-        "prashna": "एक वृत्त का क्षेत्रफल $154 \text{ cm}^2$ है, तो इसका व्यास है",
+        "question": "The area of a circle is $154 \\text{ cm}^2$. Then its diameter is",
+        "prashna": "एक वृत्त का क्षेत्रफल $154 \\text{ cm}^2$ है, तो इसका व्यास है",
         "options": {
             "A": "14 cm",
             "B": "28 cm",
@@ -1524,8 +1524,8 @@
         "chapter_name": "Coordinate Geometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Distance between the points ($a \\cos \theta$, 0) and (0, $a \\sin \theta$) is",
-        "prashna": "बिन्दुओं ($a \\cos \theta$, 0) तथा (0, $a \\sin \theta$) के बीच की दूरी है।",
+        "question": "Distance between the points ($a \\cos \\theta$, 0) and (0, $a \\sin \\theta$) is",
+        "prashna": "बिन्दुओं ($a \\cos \\theta$, 0) तथा (0, $a \\sin \\theta$) के बीच की दूरी है।",
         "options": {
             "A": "a",
             "B": "2a",
@@ -2030,8 +2030,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan \theta = 15/8$, then the value of $\\sin \theta$ will be",
-        "prashna": "यदि $\tan \theta = 15/8$, तो $\\sin \theta$ का मान होगा",
+        "question": "If $\\tan \\theta = 15/8$, then the value of $\\sin \\theta$ will be",
+        "prashna": "यदि $\\tan \\theta = 15/8$, तो $\\sin \\theta$ का मान होगा",
         "options": {
             "A": "8/17",
             "B": "8/15",
@@ -2052,8 +2052,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $(\tan \theta + \\cot \theta) = 6$, then the value of $\tan^2 \theta + \\cot^2 \theta$ is",
-        "prashna": "यदि $(\tan \theta + \\cot \theta) = 6$ तो $\tan^2 \theta + \\cot^2 \theta$ का मान है",
+        "question": "If $(\\tan \\theta + \\cot \\theta) = 6$, then the value of $\\tan^2 \\theta + \\cot^2 \\theta$ is",
+        "prashna": "यदि $(\\tan \\theta + \\cot \\theta) = 6$ तो $\\tan^2 \\theta + \\cot^2 \\theta$ का मान है",
         "options": {
             "A": "25",
             "B": "27",
@@ -2074,8 +2074,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sec \theta + \tan \theta + 1 = 0$, then the value of $\\sec \theta - \tan \theta$ is",
-        "prashna": "यदि $\\sec \theta + \tan \theta + 1 = 0$, तो $\\sec \theta - \tan \theta$ का मान है",
+        "question": "If $\\sec \\theta + \\tan \\theta + 1 = 0$, then the value of $\\sec \\theta - \\tan \\theta$ is",
+        "prashna": "यदि $\\sec \\theta + \\tan \\theta + 1 = 0$, तो $\\sec \\theta - \\tan \\theta$ का मान है",
         "options": {
             "A": "1",
             "B": "-1",
@@ -2096,8 +2096,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sin \theta = \\frac{\\sqrt{3}}, {2}$, then the value of $\\operatorname{cosec} \theta + \\cot \theta$ is",
-        "prashna": "यदि $\\sin \theta = \\frac{\\sqrt{3}}, {2}$, तो $\\operatorname{cosec} \theta + \\cot \theta$ का मान है",
+        "question": "If $\\sin \\theta = \\frac{\\sqrt{3}}{2}$, then the value of $\\operatorname{cosec} \\theta + \\cot \\theta$ is",
+        "prashna": "यदि $\\sin \\theta = \\frac{\\sqrt{3}}{2}$, तो $\\operatorname{cosec} \\theta + \\cot \\theta$ का मान है",
         "options": {
             "A": "$2 + \\sqrt{3}$",
             "B": "$2\\sqrt{3}$",
@@ -2118,8 +2118,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sin \theta = \\cos \theta, 0 \\le \theta \\le 90^{\\circ}$, then value of $\theta$ is",
-        "prashna": "यदि $\\sin \theta = \\cos \theta, 0 \\le \theta \\le 90^{\\circ}$, तो $\theta$ का मान है",
+        "question": "If $\\sin \\theta = \\cos \\theta, 0 \\le \\theta \\le 90^{\\circ}$, then value of $\\theta$ is",
+        "prashna": "यदि $\\sin \\theta = \\cos \\theta, 0 \\le \\theta \\le 90^{\\circ}$, तो $\\theta$ का मान है",
         "options": {
             "A": "30^{\\circ}",
             "B": "45^{\\circ}",
@@ -2140,8 +2140,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\frac{\\sin 30^{\\circ} + \\cos 45^{\\circ} - \tan 60^{\\circ}}, {\\cot 30^{\\circ} - \\sin 45^{\\circ} - \\cos 60^{\\circ}} =$",
-        "prashna": "$\\frac{\\sin 30^{\\circ} + \\cos 45^{\\circ} - \tan 60^{\\circ}}, {\\cot 30^{\\circ} - \\sin 45^{\\circ} - \\cos 60^{\\circ}} =$",
+        "question": "$\\frac{\\sin 30^{\\circ} + \\cos 45^{\\circ} - \\tan 60^{\\circ}}{\\cot 30^{\\circ} - \\sin 45^{\\circ} - \\cos 60^{\\circ}} =$",
+        "prashna": "$\\frac{\\sin 30^{\\circ} + \\cos 45^{\\circ} - \\tan 60^{\\circ}}{\\cot 30^{\\circ} - \\sin 45^{\\circ} - \\cos 60^{\\circ}} =$",
         "options": {
             "A": "-1",
             "B": "0",
@@ -2162,8 +2162,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\tan 30^{\\circ} \\sin 30^{\\circ} \\cot 60^{\\circ} \\operatorname{cosec} 30^{\\circ} =$",
-        "prashna": "$\tan 30^{\\circ} \\sin 30^{\\circ} \\cot 60^{\\circ} \\operatorname{cosec} 30^{\\circ} =$",
+        "question": "$\\tan 30^{\\circ} \\sin 30^{\\circ} \\cot 60^{\\circ} \\operatorname{cosec} 30^{\\circ} =$",
+        "prashna": "$\\tan 30^{\\circ} \\sin 30^{\\circ} \\cot 60^{\\circ} \\operatorname{cosec} 30^{\\circ} =$",
         "options": {
             "A": "1 / \\sqrt{3}",
             "B": "\\sqrt{3}",

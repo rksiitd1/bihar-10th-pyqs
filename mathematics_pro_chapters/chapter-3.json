@@ -68,8 +68,8 @@
       "type": "short_answer",
       "chapter": "3",
       "chapter_name": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: $\\frac{x}{2} + \\frac{2y}{3} + 1 = 0$, $x - \\frac{y}{3} - 3 = 0$.",
-      "prashna": "हल करें: $\\frac{x}{2} + \\frac{2y}{3} + 1 = 0$, $x - \\frac{y}{3} - 3 = 0$."
+      "question": "Solve: $\\frac{x}, {2} + \\frac{2y}, {3} + 1 = 0$, $x - \\frac{y}, {3} - 3 = 0$.",
+      "prashna": "हल करें: $\\frac{x}, {2} + \\frac{2y}, {3} + 1 = 0$, $x - \\frac{y}, {3} - 3 = 0$."
     },
     {
       "id": "long_1",
@@ -84,8 +84,8 @@
       "type": "long_answer",
       "chapter": "3",
       "chapter_name": "Pair of Linear Equations in Two Variables",
-      "question": "A fraction becomes $\\frac{1}{3}$ when $1$ is subtracted from the numerator and it becomes $\\frac{1}{4}$ when $8$ is added to its denominator. Find the fraction.",
-      "prashna": "किसी भिन्न के अंश से $1$ घटाने पर $\\frac{1}{3}$ हो जाता है तथा इसके हर में $8$ जोड़ने पर $\\frac{1}{4}$ हो जाता है। भिन्न ज्ञात करें।"
+      "question": "A fraction becomes $\\frac{1}, {3}$ when $1$ is subtracted from the numerator and it becomes $\\frac{1}, {4}$ when $8$ is added to its denominator. Find the fraction.",
+      "prashna": "किसी भिन्न के अंश से $1$ घटाने पर $\\frac{1}, {3}$ हो जाता है तथा इसके हर में $8$ जोड़ने पर $\\frac{1}, {4}$ हो जाता है। भिन्न ज्ञात करें।"
     }
   ],
   "2018": [
@@ -182,7 +182,7 @@
       "chapter_name": "Pair of Linear Equations in Two Variables",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "A train covered a certain distance at a uniform speed. If the train would have been $10\text{km/hr}$ faster, it would have taken 2 hours less than the scheduled time, but if the train were slower by $10\text{km/hr}$, it would have taken 3 hours more than scheduled time. Find the distance covered by the train.",
+      "question": "A train covered a certain distance at a uniform speed. If the train would have been $10\\text{km/hr}$ faster, it would have taken 2 hours less than the scheduled time, but if the train were slower by $10\\text{km/hr}$, it would have taken 3 hours more than scheduled time. Find the distance covered by the train.",
       "prashna": "एक ट्रेन एक नियत दूरी को एक समान गति से तय करती है। यदि ट्रेन की गति $10$ कि.मी./घण्टा अधिक होती तो यह दूरी नियत समय से $2$ घण्टा पहले पूरी हो जाती, परन्तु यदि ट्रेन की गति $10$ कि. मी./घण्टा कम होती तो यह दूरी नियत समय से $3$ घण्टा अधिक में पूरी होती। ट्रेन द्वारा तय की गयी दूरी की गणना करें।"
     },
     {
@@ -278,7 +278,7 @@
       "chapter_name": "Pair of Linear Equations in Two Variables",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "A train covered a certain distance at a uniform speed. If the train would have been $10\text{km/hr}$ faster, it would have taken 2 hours less than the scheduled time, but if the train were slower by $10\text{km/hr}$, it would have taken 3 hours more than scheduled time. Find the distance covered by the train.",
+      "question": "A train covered a certain distance at a uniform speed. If the train would have been $10\\text{km/hr}$ faster, it would have taken 2 hours less than the scheduled time, but if the train were slower by $10\\text{km/hr}$, it would have taken 3 hours more than scheduled time. Find the distance covered by the train.",
       "prashna": "एक ट्रेन एक नियत दूरी को एक समान गति से तय करती है। यदि ट्रेन की गति 10 कि.मी./घण्टा अधिक होती तो यह दूरी नियत समय से 2 घंटा पहले पूरी हो जाती, परन्तु यदि ट्रेन की गति 10 कि.मी./घण्टा कम होती तो यह दूरी नियत समय से 3 घंटा अधिक में पूरी होती। ट्रेन द्वारा तय की गयी दूरी की गणना करें।"
     },
     {
@@ -530,14 +530,14 @@
       "prashna": "यदि समीकरण $3x - y = 5$ तथा $6x - 2y = k$ के कोई हल न हो, तो",
       "options": {
         "A": "$k = 0$",
-        "B": "$k \neq 0$",
-        "C": "$k \neq 10$",
+        "B": "$k \\neq 0$",
+        "C": "$k \\neq 10$",
         "D": "$k = -10$"
       },
       "vikalpa": {
         "A": "$k = 0$",
-        "B": "$k \neq 0$",
-        "C": "$k \neq 10$",
+        "B": "$k \\neq 0$",
+        "C": "$k \\neq 10$",
         "D": "$k = -10$"
       }
     },
@@ -624,15 +624,15 @@
       "prashna": "यदि समीकरण $x - 2y = 3$ तथा $3x + ky = 1$ का एक अद्वितीय हल हो, तो",
       "options": {
         "A": "$k = -6$",
-        "B": "$k \neq -6$",
+        "B": "$k \\neq -6$",
         "C": "$k = 0$",
-        "D": "$k \neq 0$"
+        "D": "$k \\neq 0$"
       },
       "vikalpa": {
         "A": "$k = -6$",
-        "B": "$k \neq -6$",
+        "B": "$k \\neq -6$",
         "C": "$k = 0$",
-        "D": "$k \neq 0$"
+        "D": "$k \\neq 0$"
       }
     },
     {
@@ -716,8 +716,8 @@
       "chapter_name": "Pair of Linear Equations in Two Variables",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "A motor boat covers $30 \text{ km}$ upstream and $28 \text{ km}$ downstream in $7$ hours. Also, it covers $21 \text{ km}$ upstream and come back in $5$ hours. Find the speed of the motor boat in still water and that of the stream.",
-      "prashna": "एक मोटर बोट को धारा के प्रतिकूल $30 \text{ km}$ और धारा के अनुकूल $28 \text{ km}$ जाने में $7$ घंटे का समय लगता है। वह धारा के प्रतिकूल $21 \text{ km}$ जाकर $5$ घंटे में वापस आ सकती है। शांत जल में मोटर बोट की चाल और धारा की चाल ज्ञात करें।"
+      "question": "A motor boat covers $30 \\text{ km}$ upstream and $28 \\text{ km}$ downstream in $7$ hours. Also, it covers $21 \\text{ km}$ upstream and come back in $5$ hours. Find the speed of the motor boat in still water and that of the stream.",
+      "prashna": "एक मोटर बोट को धारा के प्रतिकूल $30 \\text{ km}$ और धारा के अनुकूल $28 \\text{ km}$ जाने में $7$ घंटे का समय लगता है। वह धारा के प्रतिकूल $21 \\text{ km}$ जाकर $5$ घंटे में वापस आ सकती है। शांत जल में मोटर बोट की चाल और धारा की चाल ज्ञात करें।"
     }
   ],
   "2021": [
@@ -754,14 +754,14 @@
       "prashna": "यदि समीकरण निकायों $4x + ky + 8 = 0$ एवं $2x + 2y + 2 = 0$ का एक अद्वितीय हल हो, तो",
       "options": {
         "A": "$k = 4$",
-        "B": "$k \neq 4$",
-        "C": "$k \neq -4$",
+        "B": "$k \\neq 4$",
+        "C": "$k \\neq -4$",
         "D": "None of these"
       },
       "vikalpa": {
         "A": "$k = 4$",
-        "B": "$k \neq 4$",
-        "C": "$k \neq -4$",
+        "B": "$k \\neq 4$",
+        "C": "$k \\neq -4$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -1086,14 +1086,14 @@
       "prashna": "$k$ के किस मान के लिए समीकरण $kx + 2y = 5$ तथा $3x + y = 1$ का एक अद्वितीय हल होगा?",
       "options": {
         "A": "$k = 6$",
-        "B": "$k \neq 6$",
-        "C": "$k \neq 12$",
+        "B": "$k \\neq 6$",
+        "C": "$k \\neq 12$",
         "D": "none of these"
       },
       "vikalpa": {
         "A": "$k = 6$",
-        "B": "$k \neq 6$",
-        "C": "$k \neq 12$",
+        "B": "$k \\neq 6$",
+        "C": "$k \\neq 12$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -1151,15 +1151,15 @@
       "question": "The system of a pair of linear equations $a_1x + b_1y = c_1, a_2x + b_2y = c_2$ has infinitely many solutions if",
       "prashna": "युगपत रैखिक समीकरणों के निकाय $a_1x + b_1y = c_1, a_2x + b_2y = c_2$ के अनगिनत हल प्राप्त होते हैं यदि",
       "options": {
-        "A": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \neq \\frac{c_1}{c_2}$",
-        "B": "$\\frac{a_1}{a_2} \neq \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$",
-        "C": "$\\frac{a_1}{a_2} \neq \\frac{b_1}{b_2} \neq \\frac{c_1}{c_2}$",
+        "A": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$",
+        "B": "$\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$",
+        "C": "$\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$",
         "D": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$"
       },
       "vikalpa": {
-        "A": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \neq \\frac{c_1}{c_2}$",
-        "B": "$\\frac{a_1}{a_2} \neq \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$",
-        "C": "$\\frac{a_1}{a_2} \neq \\frac{b_1}{b_2} \neq \\frac{c_1}{c_2}$",
+        "A": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$",
+        "B": "$\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$",
+        "C": "$\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$",
         "D": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$"
       }
     },
@@ -1344,8 +1344,8 @@
       "chapter_name": "Pair of Linear Equations in Two Variables",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "By comparing the ratios $\\frac{a_1}{a_2}$, $\\frac{b_1}{b_2}$ and $\\frac{c_1}{c_2}$, find out that the following pair $3x + 12y = 5, 2x + 8y = 7$ is inconsistent.",
-      "prashna": "अनुपातों $\\frac{a_1}{a_2}, \\frac{b_1}{b_2}$ एवं $\\frac{c_1}{c_2}$ की तुलना कर ज्ञात करें कि निम्नांकित युग्म $3x + 12y = 5, 2x + 8y = 7$ असंगत है।"
+      "question": "By comparing the ratios $\\frac{a_1}, {a_2}$, $\\frac{b_1}, {b_2}$ and $\\frac{c_1}, {c_2}$, find out that the following pair $3x + 12y = 5, 2x + 8y = 7$ is inconsistent.",
+      "prashna": "अनुपातों $\\frac{a_1}, {a_2}, \\frac{b_1}, {b_2}$ एवं $\\frac{c_1}, {c_2}$ की तुलना कर ज्ञात करें कि निम्नांकित युग्म $3x + 12y = 5, 2x + 8y = 7$ असंगत है।"
     },
     {
       "id": "long_1",

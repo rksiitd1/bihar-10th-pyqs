@@ -5,7 +5,7 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Life Processes",
       "question": "How is the balance of oxygen maintained in nature?",
       "prashna": "प्रकृति में ऑक्सीजन का संतुलन कैसे बना रहता है?",
@@ -32,15 +32,15 @@
       "question": "How much energy is released from the breakdown of ADP during respiration in plants?",
       "prashna": "पौधों में श्वसन क्रिया के अन्तर्गत $ADP$ के टूटने से कितनी ऊर्जा मुक्त होती है",
       "options": {
-        "A": "$30.5\text{ kJ/mol}$",
-        "B": "$305\text{ kJ/mol}$",
-        "C": "$3.5\text{ kJ/mol}$",
+        "A": "$30.5\\text{ kJ/mol}$",
+        "B": "$305\\text{ kJ/mol}$",
+        "C": "$3.5\\text{ kJ/mol}$",
         "D": "None of these"
       },
       "vikalpa": {
-        "A": "$30.5\text{ kJ/mol}$",
-        "B": "$305\text{ kJ/mol}$",
-        "C": "$3.5\text{ kJ/mol}$",
+        "A": "$30.5\\text{ kJ/mol}$",
+        "B": "$305\\text{ kJ/mol}$",
+        "C": "$3.5\\text{ kJ/mol}$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -76,15 +76,15 @@
       "question": "The average systolic pressure of the human heart is approximately",
       "prashna": "मानव हृदय का औसत प्रकुंचन दाब है लगभग",
       "options": {
-        "A": "$120\text{ mm Hg}$",
-        "B": "$150\text{ mm Hg}$",
-        "C": "$90\text{ mm Hg}$",
+        "A": "$120\\text{ mm Hg}$",
+        "B": "$150\\text{ mm Hg}$",
+        "C": "$90\\text{ mm Hg}$",
         "D": "None of these"
       },
       "vikalpa": {
-        "A": "$120\text{ mm Hg}$",
-        "B": "$150\text{ mm Hg}$",
-        "C": "$90\text{ mm Hg}$",
+        "A": "$120\\text{ mm Hg}$",
+        "B": "$150\\text{ mm Hg}$",
+        "C": "$90\\text{ mm Hg}$",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -227,267 +227,69 @@
   ],
   "2014": [
     {
-      "id": "obj_9",
+      "id": "obj_16",
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is vascular tissue?",
-      "prashna": "निम्नलिखित में कौन-सा संवहन ऊतक",
+      "confidence": 0.96,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "Which is the mode of nutrition in fungi?",
+      "prashna": "कवक में पोषण की कौन-सी विधि है ?",
       "options": {
-        "A": "Epidermis",
-        "B": "Phloem",
-        "C": "Xylem",
-        "D": "Both (B) and (C)"
-      },
-      "vikalpa": {
-        "A": "एपिडर्मिस",
-        "B": "फलोएम",
-        "C": "जाइलम",
-        "D": "(B) एवं (C) दोनों"
-      }
-    },
-    {
-      "id": "obj_10",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "How does protozoa excrete waste products?",
-      "prashna": "प्रोटोजोआ उत्सर्जी पदार्थों का निष्कासन कैसे करता है",
-      "options": {
-        "A": "By Osmosis",
-        "B": "By Diffusion",
-        "C": "By Absorption",
-        "D": "By Excretion"
-      },
-      "vikalpa": {
-        "A": "परासरण द्वारा",
-        "B": "विसरण द्वारा",
-        "C": "अवशोषण द्वारा",
-        "D": "निष्कासन द्वारा"
-      }
-    },
-    {
-      "id": "obj_11",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The largest gland of the human body is",
-      "prashna": "मनुष्य के शरीर की सबसे बड़ी ग्रन्थि है",
-      "options": {
-        "A": "Pancreas",
-        "B": "Ovary",
-        "C": "Adrenal",
-        "D": "Liver"
-      },
-      "vikalpa": {
-        "A": "अग्न्याशय",
-        "B": "अण्डाशय",
-        "C": "एड्रीनर",
-        "D": "यकृत"
-      }
-    },
-    {
-      "id": "obj_14",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "How many chambers are there in the human heart?",
-      "prashna": "मानव हृदय में कितने कोष्ठ होते हैं",
-      "options": {
-        "A": "Three",
-        "B": "Four",
-        "C": "Eight",
-        "D": "Two"
-      },
-      "vikalpa": {
-        "A": "तीन",
-        "B": "चार",
-        "C": "आठ",
-        "D": "दो"
-      }
-    },
-    {
-      "id": "obj_15",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is blood?",
-      "prashna": "रक्त क्या है",
-      "options": {
-        "A": "Tissue",
-        "B": "Cell",
-        "C": "Substance",
+        "A": "Autotrophic",
+        "B": "Saprotrophic",
+        "C": "Holozoic",
         "D": "None of these"
       },
       "vikalpa": {
-        "A": "ऊतक",
-        "B": "कोशिका",
-        "C": "पदार्थ",
+        "A": "स्वपोषी",
+        "B": "मृतजीवी",
+        "C": "समभोजी",
         "D": "इनमें से कोई नहीं"
       }
     },
     {
-      "id": "obj_25",
+      "id": "obj_18",
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "End products of respiration are",
-      "prashna": "श्वसन के अंतिम उत्पाद हैं",
+      "confidence": 1.0,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "In humans, the dialysis bag is-",
+      "prashna": "मानव में डायलिसिस थैली है-",
       "options": {
-        "A": "$\text{CO}_2$ and $\text{H}_2\text{O}$",
-        "B": "$\text{CO}_2$ and Energy",
-        "C": "$\text{H}_2\text{O}$ and Energy",
-        "D": "$\text{CO}_2$, $\text{H}_2\text{O}$ and Energy"
+        "A": "Nephron",
+        "B": "Neuron",
+        "C": "Mitochondria",
+        "D": "None of these"
       },
       "vikalpa": {
-        "A": "$\text{CO}_2$ और $\text{H}_2\text{O}$",
-        "B": "$\text{CO}_2$ और ऊर्जा",
-        "C": "$\text{H}_2\text{O}$ और ऊर्जा",
-        "D": "$\text{CO}_2$, $\text{H}_2\text{O}$ और ऊर्जा"
+        "A": "नेफ्रॉन",
+        "B": "न्यूरॉन",
+        "C": "माइटोकॉन्ड्रिया",
+        "D": "इनमें से कोई नहीं"
       }
     },
     {
-      "id": "obj_26",
+      "id": "obj_18",
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The uppermost layer of a tooth is",
-      "prashna": "दाँत की सबसे ऊपरी परत है",
+      "confidence": 0.5,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "What type of reaction is the digestion of food?",
+      "prashna": "भोजन का पचना किस प्रकार की अभिक्रिया है?",
       "options": {
-        "A": "Dentine",
-        "B": "Enamel",
-        "C": "Bone",
-        "D": "Crown"
+        "A": "Oxidation",
+        "B": "Combination",
+        "C": "Reduction",
+        "D": "Displacement"
       },
       "vikalpa": {
-        "A": "डेटाइन",
-        "B": "इनामेल",
-        "C": "अस्थि",
-        "D": "क्राउन"
-      }
-    },
-    {
-      "id": "obj_27",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The longest part of the human alimentary canal is",
-      "prashna": "मानव आहार नाल का सबसे लम्बा भाग है",
-      "options": {
-        "A": "Stomach",
-        "B": "Small Intestine",
-        "C": "Oesophagus",
-        "D": "Large Intestine"
-      },
-      "vikalpa": {
-        "A": "आमाशय",
-        "B": "छोटा आँत",
-        "C": "ग्रासनली",
-        "D": "बड़ी आँत"
-      }
-    },
-    {
-      "id": "obj_29",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Sieve tubes are found in",
-      "prashna": "चालनी नलिकाएँ पायी जाती हैं",
-      "options": {
-        "A": "In animals",
-        "B": "In Xylem",
-        "C": "In Phloem",
-        "D": "In unicellular plants"
-      },
-      "vikalpa": {
-        "A": "जंतुओं में",
-        "B": "जाइलम में",
-        "C": "फलोएम में",
-        "D": "एककोशिकीय पौधों में"
-      }
-    },
-    {
-      "id": "obj_30",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Life-span of R.B.C. is",
-      "prashna": "R.B.C. की जीवन-अवधि होती है",
-      "options": {
-        "A": "120 days",
-        "B": "180 days",
-        "C": "80 days",
-        "D": "220 days"
-      },
-      "vikalpa": {
-        "A": "120 दिन",
-        "B": "180 दिन",
-        "C": "80 दिन",
-        "D": "220 दिन"
-      }
-    },
-    {
-      "id": "obj_55",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Essential for autotrophic nutrition is",
-      "prashna": "स्वपोषी पोषण के लिए आवश्यक है",
-      "options": {
-        "A": "Chlorophyll",
-        "B": "Carbon dioxide and water",
-        "C": "Sunlight",
-        "D": "All of these"
-      },
-      "vikalpa": {
-        "A": "क्लोरोफिल",
-        "B": "कार्बन डाइऑक्साइड तथा जल",
-        "C": "सूर्य का प्रकाश",
-        "D": "इनमें से सभी"
-      }
-    },
-    {
-      "id": "obj_56",
-      "type": "objective",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Magnesium is found in",
-      "prashna": "मैग्नीशियम पाया जाता है",
-      "options": {
-        "A": "Chlorophyll",
-        "B": "Red blood cells",
-        "C": "Chromoplast",
-        "D": "White blood cells"
-      },
-      "vikalpa": {
-        "A": "क्लोरोफिल में",
-        "B": "लाल रक्त कण में",
-        "C": "वर्णी लवक में",
-        "D": "श्वेत रक्त कण में"
+        "A": "उपचयन",
+        "B": "संयोजन",
+        "C": "अपचयन",
+        "D": "विस्थापन"
       }
     }
   ],
@@ -1097,7 +899,7 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Life Processes",
       "question": "Which disease is caused by the deficiency of iodine?",
       "prashna": "आयोडीन की कमी से कौन-सा रोग होता है ?",
@@ -1759,7 +1561,7 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Life Processes",
       "question": "The word 'nucleus' was given by whom?",
       "prashna": "'न्यूक्लियस' शब्द किनके द्वारा दी गई है ?",
@@ -2531,7 +2333,7 @@
       "type": "objective",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Life Processes",
       "question": "Latex is generally found in",
       "prashna": "रैटेक्स साभानमत् कहाॉ ऩामा जाता है ?",
@@ -3178,16 +2980,16 @@
       "question": "Systolic blood pressure of a healthy person is",
       "prashna": "स्वस्थ व्यक्ति का सिस्टोलिक रक्तचाप होता है",
       "options": {
-        "A": "$140\text{ mm Hg}$",
-        "B": "$120\text{ mm Hg}$",
-        "C": "$100\text{ mm Hg}$",
-        "D": "$80\text{ mm Hg}$"
+        "A": "$140\\text{ mm Hg}$",
+        "B": "$120\\text{ mm Hg}$",
+        "C": "$100\\text{ mm Hg}$",
+        "D": "$80\\text{ mm Hg}$"
       },
       "vikalpa": {
-        "A": "$140\text{ mm Hg}$",
-        "B": "$120\text{ mm Hg}$",
-        "C": "$100\text{ mm Hg}$",
-        "D": "$80\text{ mm Hg}$"
+        "A": "$140\\text{ mm Hg}$",
+        "B": "$120\\text{ mm Hg}$",
+        "C": "$100\\text{ mm Hg}$",
+        "D": "$80\\text{ mm Hg}$"
       }
     },
     {

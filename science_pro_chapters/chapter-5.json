@@ -105,114 +105,14 @@
   ],
   "2014": [
     {
-      "id": "obj_4",
-      "type": "objective",
+      "id": "short_13",
+      "type": "short_answer",
       "chapter": "5",
       "chapter_name": "Periodic Classification of Elements",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The atomic number of gold is",
-      "prashna": "सोना की परमाणु संख्या है",
-      "options": {
-        "A": "29",
-        "B": "89",
-        "C": "79",
-        "D": "39"
-      },
-      "vikalpa": {
-        "A": "29",
-        "B": "89",
-        "C": "79",
-        "D": "39"
-      }
-    },
-    {
-      "id": "obj_6",
-      "type": "objective",
-      "chapter": "5",
-      "chapter_name": "Periodic Classification of Elements",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The valency of Oxygen is",
-      "prashna": "आक्सीजन की संयोजकता है",
-      "options": {
-        "A": "1",
-        "B": "0",
-        "C": "2",
-        "D": "3"
-      },
-      "vikalpa": {
-        "A": "1",
-        "B": "0",
-        "C": "2",
-        "D": "3"
-      }
-    },
-    {
-      "id": "obj_45",
-      "type": "objective",
-      "chapter": "5",
-      "chapter_name": "Periodic Classification of Elements",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is a noble element?",
-      "prashna": "निम्न में कौन-सा उत्कृष्ट तत्व है।",
-      "options": {
-        "A": "Iodine",
-        "B": "Silicon",
-        "C": "Argon",
-        "D": "Bromine"
-      },
-      "vikalpa": {
-        "A": "आयोडीन",
-        "B": "सिलिकॉन",
-        "C": "आर्गन",
-        "D": "ब्रोमीन"
-      }
-    },
-    {
-      "id": "obj_52",
-      "type": "objective",
-      "chapter": "5",
-      "chapter_name": "Periodic Classification of Elements",
-      "confidence": 0.6,
+      "confidence": 1.0,
       "raw_choice": "5. Periodic Classification of Elements (तत्वों का आवर्त वर्गीकरण)",
-      "question": "Silicon is a/an",
-      "prashna": "सिलिकन है एक",
-      "options": {
-        "A": "Metal",
-        "B": "Non-metal",
-        "C": "Metalloid",
-        "D": "Alloy"
-      },
-      "vikalpa": {
-        "A": "धातु",
-        "B": "अधातु",
-        "C": "उपधातु",
-        "D": "मिश्रधातु"
-      }
-    },
-    {
-      "id": "obj_67",
-      "type": "objective",
-      "chapter": "5",
-      "chapter_name": "Periodic Classification of Elements",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is the basis of element classification in Mendeleev's periodic law?",
-      "prashna": "मेंडलीफ के आवर्त नियम में तत्व वर्गीकरण का आधार क्या है?",
-      "options": {
-        "A": "Atomic radius",
-        "B": "Atomic density",
-        "C": "Atomic number",
-        "D": "Atomic mass"
-      },
-      "vikalpa": {
-        "A": "परमाणु त्रिज्या",
-        "B": "परमाणु घनत्व",
-        "C": "परमाणु संख्या",
-        "D": "परमाणु द्रव्यमान"
-      }
+      "question": "What is the average of the atomic masses of Lithium and Potassium?",
+      "prashna": "लीथियम एवं पोटैशियम के परमाणु द्रव्यमानों का औसत क्या है ?"
     }
   ],
   "2015": [
@@ -966,16 +866,16 @@
       "question": "Which of the following is a metalloid?",
       "prashna": "निम्नाकिंत में कौन उपधातु है ?",
       "options": {
-        "A": "$\text{Cu}$",
-        "B": "$\text{Ni}$",
-        "C": "$\text{Sb}$",
-        "D": "$\text{Fe}$"
+        "A": "$\\text{Cu}$",
+        "B": "$\\text{Ni}$",
+        "C": "$\\text{Sb}$",
+        "D": "$\\text{Fe}$"
       },
       "vikalpa": {
-        "A": "$\text{Cu}$",
-        "B": "$\text{Ni}$",
-        "C": "$\text{Sb}$",
-        "D": "$\text{Fe}$"
+        "A": "$\\text{Cu}$",
+        "B": "$\\text{Ni}$",
+        "C": "$\\text{Sb}$",
+        "D": "$\\text{Fe}$"
       }
     }
   ],
@@ -1230,7 +1130,7 @@
       "confidence": 0.95,
       "raw_choice": "",
       "question": "The number of periods in the periodic table is",
-      "prashna": "आितथ सारणी भें आितों की सॊख्मा होती है।",
+      "prashna": "आितथ सायर्ी भें आितों की सॊख्मा होती है।",
       "options": {
         "A": "7",
         "B": "9",

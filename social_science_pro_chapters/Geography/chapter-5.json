@@ -211,6 +211,31 @@
       }
     }
   ],
+  "2019": [
+    {
+      "id": "obj_8",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "Bihar: Agriculture and Forest Resources",
+      "confidence": 0.54,
+      "raw_choice": "Geography - 5. Bihar: Agriculture and Forest Resources (बिहार: कृषि एवं वन संसाधन)",
+      "question": "In which city is Sanjay Gandhi Botanical Garden situated?",
+      "prashna": "संजय गाँधी जैविक उद्यान किस नगर में स्थित है?",
+      "options": {
+        "A": "Rajgir",
+        "B": "Bodh Gaya",
+        "C": "Bihar Sharif",
+        "D": "Patna"
+      },
+      "vikalpa": {
+        "A": "राजगीर",
+        "B": "बोधगया",
+        "C": "बिहार शरीफ",
+        "D": "पटना"
+      }
+    }
+  ],
   "2020": [
     {
       "id": "obj_8",
@@ -282,6 +307,29 @@
     }
   ],
   "2021": [
+    {
+      "id": "obj_34",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "Bihar: Agriculture and Forest Resources",
+      "confidence": 0.65,
+      "raw_choice": "Geography - 5. Bihar: Agriculture and Forest Resources (बिहार: कृषि एवं वन संसाधन)",
+      "question": "The main means of livelihood in Bihar is",
+      "prashna": "बिहार में जीवनयापन मुख्य साधन है",
+      "options": {
+        "A": "Agriculture",
+        "B": "Industry",
+        "C": "Trade",
+        "D": "All of these"
+      },
+      "vikalpa": {
+        "A": "कृषि",
+        "B": "उद्योग",
+        "C": "व्यापार",
+        "D": "इनमें से सभी"
+      }
+    },
     {
       "id": "obj_63",
       "type": "objective",
@@ -360,6 +408,29 @@
         "B": "$60$",
         "C": "$80$",
         "D": "$36.5$"
+      }
+    },
+    {
+      "id": "obj_38",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "Bihar: Agriculture and Forest Resources",
+      "confidence": 0.59,
+      "raw_choice": "Geography - 5. Bihar: Agriculture and Forest Resources (बिहार: कृषि एवं वन संसाधन)",
+      "question": "Bihar state is",
+      "prashna": "बिहार राज्य है",
+      "options": {
+        "A": "Industry dominant",
+        "B": "Animal husbandry dominant",
+        "C": "Mineral dominant",
+        "D": "Agriculture dominant"
+      },
+      "vikalpa": {
+        "A": "उद्योग प्रधान",
+        "B": "पशुपालन प्रधान",
+        "C": "खनिज प्रधान",
+        "D": "कृषि प्रधान"
       }
     },
     {
@@ -551,6 +622,29 @@
   ],
   "2025": [
     {
+      "id": "obj_33",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "Bihar: Agriculture and Forest Resources",
+      "confidence": 0.5,
+      "raw_choice": "Geography - 5. Bihar: Agriculture and Forest Resources (बिहार: कृषि एवं वन संसाधन)",
+      "question": "What is the main source of livelihood in Bihar ?",
+      "prashna": "बिहार में जीवनयापन का मुख्य स्रोत क्या है ?",
+      "options": {
+        "A": "Agriculture",
+        "B": "Industry",
+        "C": "Trade",
+        "D": "All of these"
+      },
+      "vikalpa": {
+        "A": "कृषि",
+        "B": "उद्योग",
+        "C": "व्यापार",
+        "D": "इनमें से सभी"
+      }
+    },
+    {
       "id": "obj_42",
       "type": "objective",
       "section": "Geography",
@@ -583,52 +677,6 @@
       "raw_choice": "Geography - 5. Bihar: Agriculture and Forest Resources (बिहार: कृषि एवं वन संसाधन)",
       "question": "What is the rank of Bihar in the production of vegetables ?",
       "prashna": "सब्जी उत्पादन में बिहार का कौन स्थान है ?",
-      "options": {
-        "A": "First",
-        "B": "Second",
-        "C": "Third",
-        "D": "Fourth"
-      },
-      "vikalpa": {
-        "A": "प्रथम",
-        "B": "द्वितीय",
-        "C": "तृतीय",
-        "D": "चतुर्थ"
-      }
-    },
-    {
-      "id": "obj_10",
-      "type": "objective",
-      "section": "Geography",
-      "chapter": "5",
-      "chapter_name": "Bihar: Agriculture and Forest Resources",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Where is Kusheshwar Sthan Sanctuary located?",
-      "prashna": "कुशेश्वर स्थान अभयारण्य कहाँ स्थित है?",
-      "options": {
-        "A": "Morena",
-        "B": "Darbhanga",
-        "C": "Bhagalpur",
-        "D": "Nandan Kanan"
-      },
-      "vikalpa": {
-        "A": "मुरैना",
-        "B": "दरभंगा",
-        "C": "भागलपुर",
-        "D": "नन्दन कानन"
-      }
-    },
-    {
-      "id": "obj_14",
-      "type": "objective",
-      "section": "Geography",
-      "chapter": "5",
-      "chapter_name": "Bihar: Agriculture and Forest Resources",
-      "confidence": 0.57,
-      "raw_choice": "Geography - 5. Bihar: Agriculture and Forest Resources (बिहार: कृषि एवं वन संसाधन)",
-      "question": "What is the rank of Bihar in the production of vegetables?",
-      "prashna": "सब्जी उत्पादन में बिहार का कौन स्थान है?",
       "options": {
         "A": "First",
         "B": "Second",
@@ -761,6 +809,29 @@
         "B": "हेमेटाइट",
         "C": "मस्कोवाइट",
         "D": "डोलोमाइट"
+      }
+    },
+    {
+      "id": "obj_35",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "5",
+      "chapter_name": "Bihar: Agriculture and Forest Resources",
+      "confidence": 0.59,
+      "raw_choice": "Geography - 5. Bihar: Agriculture and Forest Resources (बिहार: कृषि एवं वन संसाधन)",
+      "question": "Where is Kanwar lake ?",
+      "prashna": "कांवर झील कहाँ है ?",
+      "options": {
+        "A": "Samastipur",
+        "B": "Begusarai",
+        "C": "Darbhanga",
+        "D": "Sitamarhi"
+      },
+      "vikalpa": {
+        "A": "समस्तीपुर",
+        "B": "बेगूसराय",
+        "C": "दरभंगा",
+        "D": "सीतामढ़ी"
       }
     }
   ]

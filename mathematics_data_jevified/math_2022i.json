@@ -70,7 +70,7 @@
         "type": "objective",
         "chapter": "2",
         "chapter_name": "Polynomials",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "manual_review::Polynomials",
         "question": "The graph of polynomial $ax^2 + bx + c, a \neq 0$ is",
         "prashna": "बहुपद $ax^2 + bx + c, a \neq 0$ का आलेख होता है",
@@ -246,8 +246,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that $(\\frac{1 + \tan A}{1 + \\cot A})^2 = \tan^2 A$.",
-        "prashna": "सिद्ध करें कि $(\\frac{1 + \tan A}{1 + \\cot A})^2 = \tan^2 A$।"
+        "question": "Prove that $(\\frac{1 + \\tan A}{1 + \\cot A})^2 = \\tan^2 A$.",
+        "prashna": "सिद्ध करें कि $(\\frac{1 + \\tan A}{1 + \\cot A})^2 = \\tan^2 A$।"
     },
     {
         "id": "short_4",
@@ -306,8 +306,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that $\\frac{1 + \\cos \theta}{\\sin \theta} + \\frac{\\sin \theta}{1 + \\cos \theta} = 2\text{cosec }\theta$.",
-        "prashna": "सिद्ध करें कि $\\frac{1 + \\cos \theta}{\\sin \theta} + \\frac{\\sin \theta}{1 + \\cos \theta} = 2\text{cosec }\theta$।"
+        "question": "Prove that $\\frac{1 + \\cos \\theta}{\\sin \\theta} + \\frac{\\sin \\theta}{1 + \\cos \\theta} = 2\\text{cosec }\\theta$.",
+        "prashna": "सिद्ध करें कि $\\frac{1 + \\cos \\theta}{\\sin \\theta} + \\frac{\\sin \\theta}{1 + \\cos \\theta} = 2\\text{cosec }\\theta$।"
     },
     {
         "id": "short_10",
@@ -366,8 +366,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that $\\frac{\\sin \theta - \\cos \theta + 1}{\\sin \theta + \\cos \theta - 1} = \\frac{1}{\\sec \theta - \tan \theta}$.",
-        "prashna": "सिद्ध करें कि $\\frac{\\sin \theta - \\cos \theta + 1}{\\sin \theta + \\cos \theta - 1} = \\frac{1}{\\sec \theta - \tan \theta}$।"
+        "question": "Prove that $\\frac{\\sin \\theta - \\cos \\theta + 1}{\\sin \\theta + \\cos \\theta - 1} = \\frac{1}{\\sec \\theta - \\tan \\theta}$.",
+        "prashna": "सिद्ध करें कि $\\frac{\\sin \\theta - \\cos \\theta + 1}{\\sin \\theta + \\cos \\theta - 1} = \\frac{1}{\\sec \\theta - \\tan \\theta}$।"
     },
     {
         "id": "long_4",

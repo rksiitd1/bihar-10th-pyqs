@@ -13,6 +13,20 @@
       "prashna": "संस्कृत साहित्य के संवर्धन में महिलाओं के योगदान का वर्णन करें।"
     }
   ],
+  "2016": [
+    {
+      "id": "short_answer_20",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "4",
+      "chapter_name": "Sanskrit-sahitye Lekhika:",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "instructions": "निम्नलिखित प्रश्नों के उत्तर संस्कृत में दें :",
+      "question": "शास्त्रार्थ कुशला का आसीत् ?",
+      "prashna": "शास्त्रार्थ कुशला का आसीत् ?"
+    }
+  ],
   "2017": [
     {
       "id": "short_20",
@@ -100,9 +114,9 @@
       "chapter_name": "Sanskrit-sahitye Lekhika:",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "विजयांका की विशेषताओं का वर्णन करें।",
-      "prashna": "विजयांका की विशेषताओं का वर्णन करें।",
-      "instructions": "निम्नलिखित में किन्हीं आठ प्रश्नों के उत्तर दें-"
+      "question": "(ङ) विजयांका की विशेषताओं का वर्णन करें।",
+      "prashna": "(ङ) विजयांका की विशेषताओं का वर्णन करें।",
+      "instructions": "लघुउत्तरीय प्रश्ना (16 अङ्का). निम्नलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें-"
     }
   ],
   "2022": [
@@ -116,6 +130,18 @@
       "raw_choice": "Piyusham - 4. Sanskrit-sahitye Lekhika: (संस्कृतसाहित्ये लेखिकाः)",
       "question": "संस्कृत साहित्य के संवर्धन में विजयनगर राज्य के योगदान का वर्णन करें ।",
       "prashna": "संस्कृत साहित्य के संवर्धन में विजयनगर राज्य के योगदान का वर्णन करें ।",
+      "instructions": "हिन्दी में उत्तर दें"
+    },
+    {
+      "id": "short_8",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "4",
+      "chapter_name": "Sanskrit-sahitye Lekhika:",
+      "confidence": 0.98,
+      "raw_choice": "Gemini model classification",
+      "question": "'मधुराविजयम्' महाकाव्य का वर्ण्य विषय क्या है ?",
+      "prashna": "'मधुराविजयम्' महाकाव्य का वर्ण्य विषय क्या है ?",
       "instructions": "हिन्दी में उत्तर दें"
     },
     {
@@ -185,16 +211,16 @@
       "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
     },
     {
-      "id": "short_12",
+      "id": "short_11",
       "type": "short_answer",
       "section": "Piyusham",
       "chapter": "4",
       "chapter_name": "Sanskrit-sahitye Lekhika:",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "अथर्ववेद में किन पाँच ऋषिकाओं का वर्णन है ?",
-      "prashna": "अथर्ववेद में किन पाँच ऋषिकाओं का वर्णन है ?",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
+      "confidence": 1.0,
+      "raw_choice": "Piyusham - 4. Sanskrit-sahitye Lekhika: (संस्कृतसाहित्ये लेखिकाः)",
+      "question": "विजयाङ्का कौन थी ?",
+      "prashna": "विजयाङ्का कौन थी ?",
+      "instructions": "लघु-उत्तरीय प्रश्न (16 अंक), अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
     }
   ],
   "2026": [

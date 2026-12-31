@@ -190,16 +190,16 @@
       "question": "$1 + 2 + 3 + ... + n$ is equal to",
       "prashna": "$1 + 2 + 3 + ... + n$ बराबर है",
       "options": {
-        "A": "$\\frac{n+1}{2}$",
-        "B": "$\\frac{n(n+1)(n+2)}{2}$",
-        "C": "$\\frac{n(n+1)}{2}$",
-        "D": "$\\frac{n(n-1)}{2}$"
+        "A": "$\\frac{n+1}, {2}$",
+        "B": "$\\frac{n(n+1)(n+2)}, {2}$",
+        "C": "$\\frac{n(n+1)}, {2}$",
+        "D": "$\\frac{n(n-1)}, {2}$"
       },
       "vikalpa": {
-        "A": "$\\frac{n+1}{2}$",
-        "B": "$\\frac{n(n+1)(n+2)}{2}$",
-        "C": "$\\frac{n(n+1)}{2}$",
-        "D": "$\\frac{n(n-1)}{2}$"
+        "A": "$\\frac{n+1}, {2}$",
+        "B": "$\\frac{n(n+1)(n+2)}, {2}$",
+        "C": "$\\frac{n(n+1)}, {2}$",
+        "D": "$\\frac{n(n-1)}, {2}$"
       }
     },
     {
@@ -677,15 +677,15 @@
       "prashna": "यदि समांतर श्रेढ़ी का पहला पद '$a$' तथा सार्वअन्तर '$d$' हो, तो प्रथम '$n$' पदों का योगफल होगा",
       "options": {
         "A": "$\\frac{n(n+1)}{2}$",
-        "B": "$\\frac{n}{2} \\{2a + (n-1) \times d\\}$",
-        "C": "$n \\{2a + (n-1) \times d\\}$",
-        "D": "$\\frac{1}{2} \\{2a + (n-1) \times d\\}$"
+        "B": "$\\frac{n}{2} \\{2a + (n-1) \\times d\\}$",
+        "C": "$n \\{2a + (n-1) \\times d\\}$",
+        "D": "$\\frac{1}{2} \\{2a + (n-1) \\times d\\}$"
       },
       "vikalpa": {
         "A": "$\\frac{n(n+1)}{2}$",
-        "B": "$\\frac{n}{2} \\{2a + (n-1) \times d\\}$",
-        "C": "$n \\{2a + (n-1) \times d\\}$",
-        "D": "$\\frac{1}{2} \\{2a + (n-1) \times d\\}$"
+        "B": "$\\frac{n}{2} \\{2a + (n-1) \\times d\\}$",
+        "C": "$n \\{2a + (n-1) \\times d\\}$",
+        "D": "$\\frac{1}{2} \\{2a + (n-1) \\times d\\}$"
       }
     },
     {
@@ -2012,15 +2012,15 @@
       "question": "The arithmetic mean of a and b is",
       "prashna": "a और b का समांतर माध्य है",
       "options": {
-        "A": "\\frac{ab}{2}",
-        "B": "\\frac{a+b}{2}",
-        "C": "\\frac{a-b}{2}",
+        "A": "\frac{ab}, {2}",
+        "B": "\frac{a+b}, {2}",
+        "C": "\frac{a-b}, {2}",
         "D": "\\sqrt{ab}"
       },
       "vikalpa": {
-        "A": "\\frac{ab}{2}",
-        "B": "\\frac{a+b}{2}",
-        "C": "\\frac{a-b}{2}",
+        "A": "\frac{ab}, {2}",
+        "B": "\frac{a+b}, {2}",
+        "C": "\frac{a-b}, {2}",
         "D": "\\sqrt{ab}"
       }
     },
@@ -2232,13 +2232,13 @@
       "question": "The sum of the first n odd natural numbers is",
       "prashna": "प्रथम n प्राकृत विषम संख्याओं का योगफल है",
       "options": {
-        "A": "\\frac{1}{2}n(n+1)",
+        "A": "\frac{1}, {2}n(n+1)",
         "B": "n^2",
         "C": "n^3",
         "D": "n(n+1)"
       },
       "vikalpa": {
-        "A": "\\frac{1}{2}n(n+1)",
+        "A": "\frac{1}, {2}n(n+1)",
         "B": "n^2",
         "C": "n^3",
         "D": "n(n+1)"

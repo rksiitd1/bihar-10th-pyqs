@@ -314,8 +314,8 @@
         "chapter_name": "Coordinate Geometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The distance between the points $(5 \\cos \theta, 0)$ and $(0, 5 \\sin \theta)$ is",
-        "prashna": "बिन्दुओं $(5 \\cos \theta, 0)$ एवं $(0, 5 \\sin \theta)$ के बीच की दूरी है",
+        "question": "The distance between the points $(5 \\cos \\theta, 0)$ and $(0, 5 \\sin \\theta)$ is",
+        "prashna": "बिन्दुओं $(5 \\cos \\theta, 0)$ एवं $(0, 5 \\sin \\theta)$ के बीच की दूरी है",
         "options": {
             "A": "10",
             "B": "5",
@@ -666,19 +666,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "What is the reciprocal of $\\sin \theta \times \\cot \theta$ ?",
-        "prashna": "$\\sin \theta \times \\cot \theta$ का व्युत्क्रम क्या है ?",
+        "question": "What is the reciprocal of $\\sin \\theta \\times \\cot \\theta$ ?",
+        "prashna": "$\\sin \\theta \\times \\cot \\theta$ का व्युत्क्रम क्या है ?",
         "options": {
-            "A": "\tan \theta",
-            "B": "\\cos \theta",
-            "C": "\\sec \theta",
-            "D": "\\csc \theta"
+            "A": "\\tan \\theta",
+            "B": "\\cos \\theta",
+            "C": "\\sec \\theta",
+            "D": "\\csc \\theta"
         },
         "vikalpa": {
-            "A": "\tan \theta",
-            "B": "\\cos \theta",
-            "C": "\\sec \theta",
-            "D": "\\csc \theta"
+            "A": "\\tan \\theta",
+            "B": "\\cos \\theta",
+            "C": "\\sec \\theta",
+            "D": "\\csc \\theta"
         }
     },
     {
@@ -710,19 +710,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\csc (90^\\circ - \theta) \\cdot \\cos (90^\\circ - \theta) =$",
-        "prashna": "$\\csc (90^\\circ - \theta) \\cdot \\cos (90^\\circ - \theta) =$",
+        "question": "$\\csc (90^\\circ - \\theta) \\cdot \\cos (90^\\circ - \\theta) =$",
+        "prashna": "$\\csc (90^\\circ - \\theta) \\cdot \\cos (90^\\circ - \\theta) =$",
         "options": {
-            "A": "\\sec \theta",
-            "B": "\tan \theta",
-            "C": "\\sin \theta",
-            "D": "\\cot \theta"
+            "A": "\\sec \\theta",
+            "B": "\\tan \\theta",
+            "C": "\\sin \\theta",
+            "D": "\\cot \\theta"
         },
         "vikalpa": {
-            "A": "\\sec \theta",
-            "B": "\tan \theta",
-            "C": "\\sin \theta",
-            "D": "\\cot \theta"
+            "A": "\\sec \\theta",
+            "B": "\\tan \\theta",
+            "C": "\\sin \\theta",
+            "D": "\\cot \\theta"
         }
     },
     {
@@ -732,18 +732,18 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sin \theta = \\sqrt{2} \\cos \theta$ then the value of $\\sec \theta$ is",
-        "prashna": "यदि $\\sin \theta = \\sqrt{2} \\cos \theta$ तो $\\sec \theta$ का मान है",
+        "question": "If $\\sin \\theta = \\sqrt{2} \\cos \\theta$ then the value of $\\sec \\theta$ is",
+        "prashna": "यदि $\\sin \\theta = \\sqrt{2} \\cos \\theta$ तो $\\sec \\theta$ का मान है",
         "options": {
             "A": "\\frac{1}{\\sqrt{3}}",
             "B": "\\sqrt{3}",
-            "C": "\\frac{\\sqrt{3}}, {2}",
+            "C": "\\frac{\\sqrt{3}}{2}",
             "D": "\\frac{2}{\\sqrt{3}}"
         },
         "vikalpa": {
             "A": "\\frac{1}{\\sqrt{3}}",
             "B": "\\sqrt{3}",
-            "C": "\\frac{\\sqrt{3}}, {2}",
+            "C": "\\frac{\\sqrt{3}}{2}",
             "D": "\\frac{2}{\\sqrt{3}}"
         }
     },
@@ -754,8 +754,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$3 \tan^2 60^\\circ =$",
-        "prashna": "$3 \tan^2 60^\\circ =$",
+        "question": "$3 \\tan^2 60^\\circ =$",
+        "prashna": "$3 \\tan^2 60^\\circ =$",
         "options": {
             "A": "3",
             "B": "1",
@@ -776,16 +776,16 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If A, B, C are angles of a triangle ABC, then the value of $\\csc \\left(\\frac{A+B}{2}\right)$ is",
-        "prashna": "यदि A, B, C किसी त्रिभुज ABC के कोण हों तो $\\csc \\left(\\frac{A+B}{2}\right)$ का मान है",
+        "question": "If A, B, C are angles of a triangle ABC, then the value of $\\csc \\left(\\frac{A+B}{2}\\right)$ is",
+        "prashna": "यदि A, B, C किसी त्रिभुज ABC के कोण हों तो $\\csc \\left(\\frac{A+B}{2}\\right)$ का मान है",
         "options": {
-            "A": "\tan \\frac{C}{2}",
+            "A": "\\tan \\frac{C}{2}",
             "B": "\\sec \\frac{C}{2}",
             "C": "\\cot \\frac{C}{2}",
             "D": "\\sin \\frac{C}{2}"
         },
         "vikalpa": {
-            "A": "\tan \\frac{C}{2}",
+            "A": "\\tan \\frac{C}{2}",
             "B": "\\sec \\frac{C}{2}",
             "C": "\\cot \\frac{C}{2}",
             "D": "\\sin \\frac{C}{2}"
@@ -1062,19 +1062,19 @@
         "chapter_name": "Quadratic Equations",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The roots of the quadratic equation $ax^2 - bx - c = 0, a \neq 0$ are",
-        "prashna": "द्विघात समीकरण $ax^2 - bx - c = 0, a \neq 0$ के मूल हैं",
+        "question": "The roots of the quadratic equation $ax^2 - bx - c = 0, a \\neq 0$ are",
+        "prashna": "द्विघात समीकरण $ax^2 - bx - c = 0, a \\neq 0$ के मूल हैं",
         "options": {
-            "A": "\\frac{-b \\pm \\sqrt{b^2 - 4ac}}, {2a}",
-            "B": "\\frac{b \\pm \\sqrt{b^2 + 4ac}}, {2a}",
-            "C": "\\frac{-b \\pm \\sqrt{b^2 + 4ac}}, {2a}",
-            "D": "\\frac{b \\pm \\sqrt{b^2 - 4ac}}, {2a}"
+            "A": "\\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+            "B": "\\frac{b \\pm \\sqrt{b^2 + 4ac}}{2a}",
+            "C": "\\frac{-b \\pm \\sqrt{b^2 + 4ac}}{2a}",
+            "D": "\\frac{b \\pm \\sqrt{b^2 - 4ac}}{2a}"
         },
         "vikalpa": {
-            "A": "\\frac{-b \\pm \\sqrt{b^2 - 4ac}}, {2a}",
-            "B": "\\frac{b \\pm \\sqrt{b^2 + 4ac}}, {2a}",
-            "C": "\\frac{-b \\pm \\sqrt{b^2 + 4ac}}, {2a}",
-            "D": "\\frac{b \\pm \\sqrt{b^2 - 4ac}}, {2a}"
+            "A": "\\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+            "B": "\\frac{b \\pm \\sqrt{b^2 + 4ac}}{2a}",
+            "C": "\\frac{-b \\pm \\sqrt{b^2 + 4ac}}{2a}",
+            "D": "\\frac{b \\pm \\sqrt{b^2 - 4ac}}{2a}"
         }
     },
     {
@@ -1172,8 +1172,8 @@
         "chapter_name": "Real Numbers",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $140 = 2^x \times 5^y \times 7^z$ then $x + y - z =$",
-        "prashna": "यदि $140 = 2^x \times 5^y \times 7^z$ हो तो $x + y - z =$",
+        "question": "If $140 = 2^x \\times 5^y \\times 7^z$ then $x + y - z =$",
+        "prashna": "यदि $140 = 2^x \\times 5^y \\times 7^z$ हो तो $x + y - z =$",
         "options": {
             "A": "2",
             "B": "4",
@@ -1219,16 +1219,16 @@
         "question": "In $\\frac{p}{q}$ form of $0.375$, the form of $q$ is",
         "prashna": "$0.375$ के $\\frac{p}{q}$ रूप में $q$ का रूप है",
         "options": {
-            "A": "2^3 \times 5^0",
-            "B": "2^3 \times 5^2",
-            "C": "2^3 \times 5^3",
-            "D": "2^2 \times 5^3"
+            "A": "2^3 \\times 5^0",
+            "B": "2^3 \\times 5^2",
+            "C": "2^3 \\times 5^3",
+            "D": "2^2 \\times 5^3"
         },
         "vikalpa": {
-            "A": "2^3 \times 5^0",
-            "B": "2^3 \times 5^2",
-            "C": "2^3 \times 5^3",
-            "D": "2^2 \times 5^3"
+            "A": "2^3 \\times 5^0",
+            "B": "2^3 \\times 5^2",
+            "C": "2^3 \\times 5^3",
+            "D": "2^2 \\times 5^3"
         }
     },
     {
@@ -1309,14 +1309,14 @@
         "options": {
             "A": "\\frac{11}{700}",
             "B": "\\frac{91}{2100}",
-            "C": "\\frac{343}{2^3 \times 5^3 \times 7^3}",
-            "D": "\\frac{15}{2^5 \times 3^2}"
+            "C": "\\frac{343}{2^3 \\times 5^3 \\times 7^3}",
+            "D": "\\frac{15}{2^5 \\times 3^2}"
         },
         "vikalpa": {
             "A": "\\frac{11}{700}",
             "B": "\\frac{91}{2100}",
-            "C": "\\frac{343}{2^3 \times 5^3 \times 7^3}",
-            "D": "\\frac{15}{2^5 \times 3^2}"
+            "C": "\\frac{343}{2^3 \\times 5^3 \\times 7^3}",
+            "D": "\\frac{15}{2^5 \\times 3^2}"
         }
     },
     {
@@ -1502,8 +1502,8 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\Delta ABC$ and $\\Delta PQR$ are similar triangles. If AD and PS are bisectors of $\\angle A$ and $\\angle P$ respectively and AD = 6.5 cm, PS = 5.2 cm then $\\frac{\text{area }(\\Delta ABC)}, {\text{area }(\\Delta PQR)} =$",
-        "prashna": "$\\Delta ABC$ एवं $\\Delta PQR$ समरूप त्रिभुज हैं। यदि AD और PS क्रमशः $\\angle A$ एवं $\\angle P$ के अर्द्धक हैं तथा AD = 6.5 सेमी एवं PS = 5.2 सेमी तो $\\frac{\text{क्षेत्रफल }(\\Delta ABC)}, {\text{क्षेत्रफल }(\\Delta PQR)} =$",
+        "question": "$\\Delta ABC$ and $\\Delta PQR$ are similar triangles. If AD and PS are bisectors of $\\angle A$ and $\\angle P$ respectively and AD = 6.5 cm, PS = 5.2 cm then $\\frac{\\text{area }(\\Delta ABC)}{\\text{area }(\\Delta PQR)} =$",
+        "prashna": "$\\Delta ABC$ एवं $\\Delta PQR$ समरूप त्रिभुज हैं। यदि AD और PS क्रमशः $\\angle A$ एवं $\\angle P$ के अर्द्धक हैं तथा AD = 6.5 सेमी एवं PS = 5.2 सेमी तो $\\frac{\\text{क्षेत्रफल }(\\Delta ABC)}{\\text{क्षेत्रफल }(\\Delta PQR)} =$",
         "options": {
             "A": "49 : 16",
             "B": "25 : 16",
@@ -1634,8 +1634,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan 2A = \\cot (A - 18^\\circ)$ where 2A is an acute angle, then the value of A is",
-        "prashna": "यदि $\tan 2A = \\cot (A - 18^\\circ)$ जहाँ 2A न्यून कोण है तो A का मान है",
+        "question": "If $\\tan 2A = \\cot (A - 18^\\circ)$ where 2A is an acute angle, then the value of A is",
+        "prashna": "यदि $\\tan 2A = \\cot (A - 18^\\circ)$ जहाँ 2A न्यून कोण है तो A का मान है",
         "options": {
             "A": "72^\\circ",
             "B": "36^\\circ",
@@ -1656,8 +1656,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sin \theta = \\frac{\\sqrt{3}}, {2}, 0 < \theta < 90^\\circ$ then $\tan^2 \theta - 1 =$",
-        "prashna": "यदि $\\sin \theta = \\frac{\\sqrt{3}}, {2}, 0 < \theta < 90^\\circ$ तो $\tan^2 \theta - 1 =$",
+        "question": "If $\\sin \\theta = \\frac{\\sqrt{3}}{2}, 0 < \\theta < 90^\\circ$ then $\\tan^2 \\theta - 1 =$",
+        "prashna": "यदि $\\sin \\theta = \\frac{\\sqrt{3}}{2}, 0 < \\theta < 90^\\circ$ तो $\\tan^2 \\theta - 1 =$",
         "options": {
             "A": "1",
             "B": "0",
@@ -1678,7 +1678,7 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$9 \\csc^2 22^\\circ - 9 \\ cot^2 22^\\circ + 1 =$",
+        "question": "$9 \\csc^2 22^\\circ - 9 \\cot^2 22^\\circ + 1 =$",
         "prashna": "$9 \\csc^2 22^\\circ - 9 \\cot^2 22^\\circ + 1 =$",
         "options": {
             "A": "9",
@@ -1700,17 +1700,17 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sin \theta = \\frac{a}{b}$ then the value of $\\cos \theta$ is",
-        "prashna": "यदि $\\sin \theta = \\frac{a}{b}$ तो $\\cos \theta$ का मान है",
+        "question": "If $\\sin \\theta = \\frac{a}{b}$ then the value of $\\cos \\theta$ is",
+        "prashna": "यदि $\\sin \\theta = \\frac{a}{b}$ तो $\\cos \\theta$ का मान है",
         "options": {
             "A": "\\frac{b}{\\sqrt{b^2 - a^2}}",
-            "B": "\\frac{\\sqrt{b^2 - a^2}}, {b}",
+            "B": "\\frac{\\sqrt{b^2 - a^2}}{b}",
             "C": "\\frac{a}{\\sqrt{b^2 - a^2}}",
             "D": "\\frac{b}{a}"
         },
         "vikalpa": {
             "A": "\\frac{b}{\\sqrt{b^2 - a^2}}",
-            "B": "\\frac{\\sqrt{b^2 - a^2}}, {b}",
+            "B": "\\frac{\\sqrt{b^2 - a^2}}{b}",
             "C": "\\frac{a}{\\sqrt{b^2 - a^2}}",
             "D": "\\frac{b}{a}"
         }
@@ -1722,8 +1722,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sec \theta = \\frac{13}{12}$ then $\\cot \theta =$",
-        "prashna": "यदि $\\sec \theta = \\frac{13}{12}$ तो $\\cot \theta =$",
+        "question": "If $\\sec \\theta = \\frac{13}{12}$ then $\\cot \\theta =$",
+        "prashna": "यदि $\\sec \\theta = \\frac{13}{12}$ तो $\\cot \\theta =$",
         "options": {
             "A": "\\frac{5}{12}",
             "B": "\\frac{5}{13}",
@@ -1744,19 +1744,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$(\\sec \theta + \tan \theta)(1 - \\sin \theta) =$",
-        "prashna": "$(\\sec \theta + \tan \theta)(1 - \\sin \theta) =$",
+        "question": "$(\\sec \\theta + \\tan \\theta)(1 - \\sin \\theta) =$",
+        "prashna": "$(\\sec \\theta + \\tan \\theta)(1 - \\sin \\theta) =$",
         "options": {
-            "A": "\\sin \theta",
-            "B": "\\cos \theta",
-            "C": "\\sec \theta",
-            "D": "\\csc \theta"
+            "A": "\\sin \\theta",
+            "B": "\\cos \\theta",
+            "C": "\\sec \\theta",
+            "D": "\\csc \\theta"
         },
         "vikalpa": {
-            "A": "\\sin \theta",
-            "B": "\\cos \theta",
-            "C": "\\sec \theta",
-            "D": "\\csc \theta"
+            "A": "\\sin \\theta",
+            "B": "\\cos \\theta",
+            "C": "\\sec \\theta",
+            "D": "\\csc \\theta"
         }
     },
     {
@@ -2096,19 +2096,19 @@
         "chapter_name": "Areas Related to Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If O is the centre and R is the radius of a circle and $\\angle AOB = \theta$ then the length of arc AB is",
-        "prashna": "यदि केन्द्र O और त्रिज्या R वाले वृत्त में $\\angle AOB = \theta$ तो चाप AB की लम्बाई होगी",
+        "question": "If O is the centre and R is the radius of a circle and $\\angle AOB = \\theta$ then the length of arc AB is",
+        "prashna": "यदि केन्द्र O और त्रिज्या R वाले वृत्त में $\\angle AOB = \\theta$ तो चाप AB की लम्बाई होगी",
         "options": {
-            "A": "\\frac{2\\pi R \theta}{180}",
-            "B": "\\frac{2\\pi R \theta}{360}",
-            "C": "\\frac{\\pi R^2 \theta}{180}",
-            "D": "\\frac{\\pi R^2 \theta}{360}"
+            "A": "\\frac{2\\pi R \\theta}{180}",
+            "B": "\\frac{2\\pi R \\theta}{360}",
+            "C": "\\frac{\\pi R^2 \\theta}{180}",
+            "D": "\\frac{\\pi R^2 \\theta}{360}"
         },
         "vikalpa": {
-            "A": "\\frac{2\\pi R \theta}{180}",
-            "B": "\\frac{2\\pi R \theta}{360}",
-            "C": "\\frac{\\pi R^2 \theta}{180}",
-            "D": "\\frac{\\pi R^2 \theta}{360}"
+            "A": "\\frac{2\\pi R \\theta}{180}",
+            "B": "\\frac{2\\pi R \\theta}{360}",
+            "C": "\\frac{\\pi R^2 \\theta}{180}",
+            "D": "\\frac{\\pi R^2 \\theta}{360}"
         }
     },
     {
@@ -2256,8 +2256,8 @@
         "chapter_name": "Quadratic Equations",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Find the roots of the equation $\\frac{1}{x} - \\frac{1}{x-2} = 3, x \neq 0, 2$.",
-        "prashna": "समीकरण $\\frac{1}{x} - \\frac{1}{x-2} = 3, x \neq 0, 2$ के मूलों को ज्ञात करें।"
+        "question": "Find the roots of the equation $\\frac{1}{x} - \\frac{1}{x-2} = 3, x \\neq 0, 2$.",
+        "prashna": "समीकरण $\\frac{1}{x} - \\frac{1}{x-2} = 3, x \\neq 0, 2$ के मूलों को ज्ञात करें।"
     },
     {
         "id": "short_7",
@@ -2306,8 +2306,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Evaluate :\n$\\frac{\\sec(90^\\circ - \theta) \\csc \theta - \tan(90^\\circ - \theta) \\ cot \theta + \\cos^2 25^\\circ + \\cos^2 65^\\circ}{3 \tan 27^\\circ \tan 63^\\circ}$",
-        "prashna": "मान निकालें :\n$\\frac{\\sec(90^\\circ - \theta) \\csc \theta - \tan(90^\\circ - \theta) \\cot \theta + \\cos^2 25^\\circ + \\cos^2 65^\\circ}{3 \tan 27^\\circ \tan 63^\\circ}$"
+        "question": "Evaluate :\n$\\frac{\\sec(90^\\circ - \\theta) \\csc \\theta - \\tan(90^\\circ - \\theta) \\cot \\theta + \\cos^2 25^\\circ + \\cos^2 65^\\circ}{3 \\tan 27^\\circ \\tan 63^\\circ}$",
+        "prashna": "मान निकालें :\n$\\frac{\\sec(90^\\circ - \\theta) \\csc \\theta - \\tan(90^\\circ - \\theta) \\cot \\theta + \\cos^2 25^\\circ + \\cos^2 65^\\circ}{3 \\tan 27^\\circ \\tan 63^\\circ}$"
     },
     {
         "id": "short_12",
@@ -2316,8 +2316,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that $\\frac{\\sec \theta + \tan \theta}{\\sec \theta - \tan \theta} = \\left(\\frac{1 + \\sin \theta}{\\cos \theta}\right)^2$.",
-        "prashna": "सिद्ध करें कि $\\frac{\\sec \theta + \tan \theta}{\\sec \theta - \tan \theta} = \\left(\\frac{1 + \\sin \theta}{\\cos \theta}\right)^2$."
+        "question": "Prove that $\\frac{\\sec \\theta + \\tan \\theta}{\\sec \\theta - \\tan \\theta} = \\left(\\frac{1 + \\sin \\theta}{\\cos \\theta}\\right)^2$.",
+        "prashna": "सिद्ध करें कि $\\frac{\\sec \\theta + \\tan \\theta}{\\sec \\theta - \\tan \\theta} = \\left(\\frac{1 + \\sin \\theta}{\\cos \\theta}\\right)^2$."
     },
     {
         "id": "short_13",
@@ -2446,8 +2446,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that $\\left(\\frac{\\sin A}{1 + \\cos A} + \\frac{1 + \\cos A}{\\sin A}\right)\\left(\\frac{\\sin A}{1 - \\cos A} - \\frac{1 - \\cos A}{\\sin A}\right) = 4 \\csc A \\cot A$.",
-        "prashna": "सिद्ध करें कि $\\left(\\frac{\\sin A}{1 + \\cos A} + \\frac{1 + \\cos A}{\\sin A}\right)\\left(\\frac{\\sin A}{1 - \\cos A} - \\frac{1 - \\cos A}{\\sin A}\right) = 4 \\csc A \\cot A$."
+        "question": "Prove that $\\left(\\frac{\\sin A}{1 + \\cos A} + \\frac{1 + \\cos A}{\\sin A}\\right)\\left(\\frac{\\sin A}{1 - \\cos A} - \\frac{1 - \\cos A}{\\sin A}\\right) = 4 \\csc A \\cot A$.",
+        "prashna": "सिद्ध करें कि $\\left(\\frac{\\sin A}{1 + \\cos A} + \\frac{1 + \\cos A}{\\sin A}\\right)\\left(\\frac{\\sin A}{1 - \\cos A} - \\frac{1 - \\cos A}{\\sin A}\\right) = 4 \\csc A \\cot A$."
     },
     {
         "id": "long_2",

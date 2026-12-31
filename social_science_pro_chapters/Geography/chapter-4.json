@@ -840,6 +840,29 @@
         "C": "मणिपुर",
         "D": "मेघालय"
       }
+    },
+    {
+      "id": "obj_66",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "4",
+      "chapter_name": "Transport, Communication and Trade",
+      "confidence": 0.85,
+      "raw_choice": "Geography - 4. Transport, Communication and Trade (परिवहन, संचार एवं व्यापार)",
+      "question": "When was air transport nationalized?",
+      "prashna": "वायु परिवहन का राष्ट्रीयकरण कब किया गया था ?",
+      "options": {
+        "A": "1950",
+        "B": "1951",
+        "C": "1953",
+        "D": "1964"
+      },
+      "vikalpa": {
+        "A": "1950",
+        "B": "1951",
+        "C": "1953",
+        "D": "1964"
+      }
     }
   ],
   "2023": [
@@ -1156,15 +1179,63 @@
       "prashna": "भारत के प्रमुख राष्ट्रीय जलमार्गों की व्याख्या कीजिए।"
     },
     {
-      "id": "obj_33",
+      "id": "obj_7",
       "type": "objective",
       "section": "Geography",
       "chapter": "4",
       "chapter_name": "Transport, Communication and Trade",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which is the longest National waterway?",
-      "prashna": "सबसे लंबा राष्ट्रीय जलमार्ग कौन है?",
+      "confidence": 0.98,
+      "raw_choice": "Geography - 4. Transport, Communication and Trade (परिवहन, संचार एवं व्यापार)",
+      "question": "Which port has been renamed as Deendayal Port ?",
+      "prashna": "किस बंदरगाह का नाम दीनदयाल बंदरगाह कर दिया गया है ?",
+      "options": {
+        "A": "Tuticorin",
+        "B": "New Mangalore",
+        "C": "Kandla",
+        "D": "Mumbai"
+      },
+      "vikalpa": {
+        "A": "तूतीकोरिन",
+        "B": "न्यू मंगलोर",
+        "C": "कांडला",
+        "D": "मुंबई"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_8",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "4",
+      "chapter_name": "Transport, Communication and Trade",
+      "confidence": 1.0,
+      "raw_choice": "Geography - 4. Transport, Communication and Trade (परिवहन, संचार एवं व्यापार)",
+      "question": "Where is the headquarters of Inland Waterways Authority of India ?",
+      "prashna": "भारतीय अंतर्देशीय जलमार्ग प्राधिकरण का मुख्यालय कहाँ है ?",
+      "options": {
+        "A": "Patna",
+        "B": "Noida",
+        "C": "Farakka",
+        "D": "Kolkata"
+      },
+      "vikalpa": {
+        "A": "पटना",
+        "B": "नोएडा",
+        "C": "फरक्का",
+        "D": "कोलकाता"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_9",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "4",
+      "chapter_name": "Transport, Communication and Trade",
+      "confidence": 1.0,
+      "raw_choice": "Geography - 4. Transport, Communication and Trade (परिवहन, संचार एवं व्यापार)",
+      "question": "Which of the following National waterways has the shortest length ?",
+      "prashna": "निम्नलिखित राष्ट्रीय जलमार्गों में किसकी लंबाई सबसे कम है ?",
       "options": {
         "A": "National Waterway-1",
         "B": "National Waterway-2",
@@ -1176,7 +1247,32 @@
         "B": "राष्ट्रीय जलमार्ग-2",
         "C": "राष्ट्रीय जलमार्ग-3",
         "D": "राष्ट्रीय जलमार्ग-4"
-      }
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_16",
+      "type": "objective",
+      "section": "Geography",
+      "chapter": "4",
+      "chapter_name": "Transport, Communication and Trade",
+      "confidence": 1.0,
+      "raw_choice": "Geography - 4. Transport, Communication and Trade (परिवहन, संचार एवं व्यापार)",
+      "question": "Konkan Railway connects which two states ?",
+      "prashna": "कोंकण रेलवे किन दो राज्यों को जोड़ती है ?",
+      "options": {
+        "A": "Maharashtra and Gujarat",
+        "B": "Maharashtra and Karnataka",
+        "C": "Karnataka and Andhra Pradesh",
+        "D": "Maharashtra and Madhya Pradesh"
+      },
+      "vikalpa": {
+        "A": "महाराष्ट्र एवं गुजरात",
+        "B": "महाराष्ट्र एवं कर्नाटक",
+        "C": "कर्नाटक एवं आंध्र प्रदेश",
+        "D": "महाराष्ट्र एवं मध्य प्रदेश"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
       "id": "long_7",
@@ -1184,10 +1280,11 @@
       "section": "Geography",
       "chapter": "4",
       "chapter_name": "Transport, Communication and Trade",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Explain the major National waterways of India.",
-      "prashna": "भारत के प्रमुख राष्ट्रीय जलमार्गों की व्याख्या कीजिए।"
+      "confidence": 0.93,
+      "raw_choice": "Geography - 4. Transport, Communication and Trade (परिवहन, संचार एवं व्यापार)",
+      "question": "Explain the importance of the means of transportation and communication in the development of Indian economy.",
+      "prashna": "भारतीय अर्थव्यवस्था के विकास में परिवहन एवं संचार साधनों की महत्ता की व्याख्या करें।",
+      "instructions": "Question Nos. 27 and 28 are Long Answer Type. Answer any one of them. Each question carries 4 marks."
     }
   ],
   "2026": [

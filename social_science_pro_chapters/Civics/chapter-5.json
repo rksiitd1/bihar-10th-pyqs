@@ -39,6 +39,29 @@
   ],
   "2014": [
     {
+      "id": "obj_3",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "Popular Struggles and Movements",
+      "confidence": 0.54,
+      "raw_choice": "Civics - 5. Popular Struggles and Movements (जन-संघर्ष और आंदोलन)",
+      "question": "Who called the dams of the country the 'Temple of India'?",
+      "prashna": "देश के बाँधों को किसने 'भारत का मंदिर' कहा था?",
+      "options": {
+        "A": "Mahatma Gandhi",
+        "B": "Dr. Rajendra Prasad",
+        "C": "Pandit Nehru",
+        "D": "Swami Vivekananda"
+      },
+      "vikalpa": {
+        "A": "महात्मा गाँधी",
+        "B": "डॉ० राजेन्द्र प्रसाद",
+        "C": "पंडित नेहरू",
+        "D": "स्वामी विवेकानन्द"
+      }
+    },
+    {
       "id": "short_18",
       "type": "short_answer",
       "section": "Civics",
@@ -333,6 +356,19 @@
       "prashna": "चिपको आन्दोलन के मुख्य उद्देश्य क्या हैं?"
     }
   ],
+  "2020": [
+    {
+      "id": "short_8",
+      "type": "short_answer",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "Popular Struggles and Movements",
+      "confidence": 0.5,
+      "raw_choice": "Civics - 5. Popular Struggles and Movements (जन-संघर्ष और आंदोलन)",
+      "question": "What were the main reasons for the students' movement in Bihar ?",
+      "prashna": "बिहार में हुए छात्र आंदोलन के प्रमुख कारण क्या थे ?"
+    }
+  ],
   "2021": [
     {
       "id": "obj_12",
@@ -382,6 +418,29 @@
     }
   ],
   "2022": [
+    {
+      "id": "obj_30",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "Popular Struggles and Movements",
+      "confidence": 0.5,
+      "raw_choice": "Civics - 5. Popular Struggles and Movements (जन-संघर्ष और आंदोलन)",
+      "question": "Who called dams as the temple of modern India?",
+      "prashna": "बाँध को आधुनिक भारत का मन्दिर किसने कहा?",
+      "options": {
+        "A": "Mahatma Gandhi",
+        "B": "Pandit Nehru",
+        "C": "Dadabhai Naoroji",
+        "D": "Lal Bahadur Shastri"
+      },
+      "vikalpa": {
+        "A": "महात्मा गाँधी",
+        "B": "पंडित नेहरू",
+        "C": "दादाभाई नौरोजी",
+        "D": "लाल बहादुर शास्त्री"
+      }
+    },
     {
       "id": "short_8",
       "type": "short_answer",
@@ -709,38 +768,88 @@
       "prashna": "सूचना का अधिकार किस प्रकार उत्तरदायी लोकतंत्र के लिए लाभदायक है ?"
     },
     {
-      "id": "obj_79",
+      "id": "obj_70",
       "type": "objective",
       "section": "Civics",
       "chapter": "5",
       "chapter_name": "Popular Struggles and Movements",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is not a pressure group?",
-      "prashna": "निम्न में कौन दबाव समूह नहीं है?",
+      "confidence": 0.98,
+      "raw_choice": "Civics - 5. Popular Struggles and Movements (जन-संघर्ष और आंदोलन)",
+      "question": "Where was the seven-party alliance formed ?",
+      "prashna": "सप्तदलीय गठबंधन कहाँ बनाया गया था ?",
       "options": {
-        "A": "Akhil Bharatiya Vidyarthi Parishad (ABVP)",
-        "B": "All India Trade Union Congress",
-        "C": "Indian National Congress",
-        "D": "Rashtriya Swayamsevak Sangh"
+        "A": "Bangladesh",
+        "B": "India",
+        "C": "Nepal",
+        "D": "China"
       },
       "vikalpa": {
-        "A": "अखिल भारतीय विद्यार्थी परिषद् (ABVP)",
-        "B": "ऑल इण्डिया ट्रेड यूनियन कांग्रेस",
-        "C": "भारतीय राष्ट्रीय कांग्रेस",
-        "D": "राष्ट्रीय स्वयं सेवक संघ"
-      }
+        "A": "बांग्लादेश",
+        "B": "भारत",
+        "C": "नेपाल",
+        "D": "चीन"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "short_8",
+      "id": "obj_72",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "Popular Struggles and Movements",
+      "confidence": 0.99,
+      "raw_choice": "Civics - 5. Popular Struggles and Movements (जन-संघर्ष और आंदोलन)",
+      "question": "When did Nepal establish democracy ?",
+      "prashna": "नेपाल में लोकतंत्र की स्थापना कब हुई ?",
+      "options": {
+        "A": "2002",
+        "B": "2004",
+        "C": "2006",
+        "D": "2008"
+      },
+      "vikalpa": {
+        "A": "2002",
+        "B": "2004",
+        "C": "2006",
+        "D": "2008"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_74",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "Popular Struggles and Movements",
+      "confidence": 0.76,
+      "raw_choice": "Civics - 5. Popular Struggles and Movements (जन-संघर्ष और आंदोलन)",
+      "question": "Against which of the following was the mass struggle in Chile occurred ?",
+      "prashna": "निम्न में से किसके विरुद्ध चिली में जनसंघर्ष हुआ था ?",
+      "options": {
+        "A": "Monarchy",
+        "B": "Military dictatorship",
+        "C": "Socialism",
+        "D": "Communism"
+      },
+      "vikalpa": {
+        "A": "राजतंत्र",
+        "B": "सैनिक तानाशाही",
+        "C": "समाजवाद",
+        "D": "साम्यवाद"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "short_7",
       "type": "short_answer",
       "section": "Civics",
       "chapter": "5",
       "chapter_name": "Popular Struggles and Movements",
-      "confidence": 0.68,
+      "confidence": 1.0,
       "raw_choice": "Civics - 5. Popular Struggles and Movements (जन-संघर्ष और आंदोलन)",
-      "question": "How is the Right to Information beneficial for accountable democracy?",
-      "prashna": "सूचना का अधिकार किस प्रकार उत्तरदायी लोकतंत्र के लिए लाभदायक है?"
+      "question": "Who started Narmada Bachao Andolan and Why ?",
+      "prashna": "नर्मदा बचाओ आंदोलन किसने और क्यों प्रारंभ किया ?",
+      "instructions": "Question Nos. 9 to 12 are Short Answer Type. Answer any 2 questions. Each question carries 2 marks."
     }
   ],
   "2026": [
@@ -802,6 +911,17 @@
         "C": "कृष्णा",
         "D": "कावेरी"
       }
+    },
+    {
+      "id": "long_7",
+      "type": "long_answer",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "Popular Struggles and Movements",
+      "confidence": 0.5,
+      "raw_choice": "Civics - 5. Popular Struggles and Movements (जन-संघर्ष और आंदोलन)",
+      "question": "Describe the importance of the role of local communities in the management and restoration of forests.",
+      "prashna": "वनों के प्रबंधन एवं पुनर्निर्माण में स्थानीय समुदायों की भूमिका के महत्व का वर्णन करें।"
     }
   ]
 }

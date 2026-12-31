@@ -54,14 +54,14 @@
         "prashna": "बहुपद $4x^2 + 5\\sqrt{2}x - 3$ के शून्यक कौन-से हैं ?",
         "options": {
             "A": "$-3\\sqrt{2}, \\sqrt{2}$",
-            "B": "$-3\\sqrt{2}, \\frac{\\sqrt{2}}, {2}$",
-            "C": "$\\frac{-3\\sqrt{2}}, {2}, \\frac{\\sqrt{2}}, {4}$",
+            "B": "$-3\\sqrt{2}, \\frac{\\sqrt{2}}{2}$",
+            "C": "$\\frac{-3\\sqrt{2}}{2}, \\frac{\\sqrt{2}}{4}$",
             "D": "None of these"
         },
         "vikalpa": {
             "A": "$-3\\sqrt{2}, \\sqrt{2}$",
-            "B": "$-3\\sqrt{2}, \\frac{\\sqrt{2}}, {2}$",
-            "C": "$\\frac{-3\\sqrt{2}}, {2}, \\frac{\\sqrt{2}}, {4}$",
+            "B": "$-3\\sqrt{2}, \\frac{\\sqrt{2}}{2}$",
+            "C": "$\\frac{-3\\sqrt{2}}{2}, \\frac{\\sqrt{2}}{4}$",
             "D": "इनमें से कोई नहीं"
         }
     },
@@ -94,8 +94,8 @@
         "chapter_name": "Real Numbers",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $a = (2^2 \times 3^3 \times 5^4)$ and $b = (2^3 \times 3^2 \times 5)$, then $HCF(a, b)$ is",
-        "prashna": "यदि $a = (2^2 \times 3^3 \times 5^4)$ और $b = (2^3 \times 3^2 \times 5)$, तब म०स० $(a, b)$ होगा",
+        "question": "If $a = (2^2 \\times 3^3 \\times 5^4)$ and $b = (2^3 \\times 3^2 \\times 5)$, then $HCF(a, b)$ is",
+        "prashna": "यदि $a = (2^2 \\times 3^3 \\times 5^4)$ और $b = (2^3 \\times 3^2 \\times 5)$, तब म०स० $(a, b)$ होगा",
         "options": {
             "A": "90",
             "B": "180",
@@ -186,14 +186,14 @@
         "prashna": "यदि समीकरण निकायों $4x + ky + 8 = 0$ एवं $2x + 2y + 2 = 0$ का एक अद्वितीय हल हो, तो",
         "options": {
             "A": "$k = 4$",
-            "B": "$k \neq 4$",
-            "C": "$k \neq -4$",
+            "B": "$k \\neq 4$",
+            "C": "$k \\neq -4$",
             "D": "None of these"
         },
         "vikalpa": {
             "A": "$k = 4$",
-            "B": "$k \neq 4$",
-            "C": "$k \neq -4$",
+            "B": "$k \\neq 4$",
+            "C": "$k \\neq -4$",
             "D": "इनमें से कोई नहीं"
         }
     },
@@ -540,13 +540,13 @@
             "A": "0",
             "B": "1",
             "C": "$\\frac{1}{2}$",
-            "D": "$\\frac{\\sqrt{3}}, {2}$"
+            "D": "$\\frac{\\sqrt{3}}{2}$"
         },
         "vikalpa": {
             "A": "0",
             "B": "1",
             "C": "$\\frac{1}{2}$",
-            "D": "$\\frac{\\sqrt{3}}, {2}$"
+            "D": "$\\frac{\\sqrt{3}}{2}$"
         }
     },
     {
@@ -600,8 +600,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The value of $\tan\theta \times \\cot\theta$ is",
-        "prashna": "$\tan\theta \times \\cot\theta$ का मान है",
+        "question": "The value of $\\tan\\theta \\times \\cot\\theta$ is",
+        "prashna": "$\\tan\\theta \\times \\cot\\theta$ का मान है",
         "options": {
             "A": "0",
             "B": "1",
@@ -622,8 +622,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\frac{\tan 35^\\circ}{\\cot 55^\\circ} + \\frac{\\cot 78^\\circ}{\tan 12^\\circ}$ is equal to",
-        "prashna": "$\\frac{\tan 35^\\circ}{\\cot 55^\\circ} + \\frac{\\cot 78^\\circ}{\tan 12^\\circ}$ बराबर है",
+        "question": "$\\frac{\\tan 35^\\circ}{\\cot 55^\\circ} + \\frac{\\cot 78^\\circ}{\\tan 12^\\circ}$ is equal to",
+        "prashna": "$\\frac{\\tan 35^\\circ}{\\cot 55^\\circ} + \\frac{\\cot 78^\\circ}{\\tan 12^\\circ}$ बराबर है",
         "options": {
             "A": "0",
             "B": "1",
@@ -644,17 +644,17 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sin\theta = \\frac{a}{b}$, then the value of $\\cos\theta$ is",
-        "prashna": "यदि $\\sin\theta = \\frac{a}{b}$, तब $\\cos\theta$ का मान होगा",
+        "question": "If $\\sin\\theta = \\frac{a}{b}$, then the value of $\\cos\\theta$ is",
+        "prashna": "यदि $\\sin\\theta = \\frac{a}{b}$, तब $\\cos\\theta$ का मान होगा",
         "options": {
             "A": "$\\frac{b}{\\sqrt{b^2 - a^2}}$",
-            "B": "$\\frac{\\sqrt{b^2 - a^2}}, {b}$",
+            "B": "$\\frac{\\sqrt{b^2 - a^2}}{b}$",
             "C": "$\\frac{a}{\\sqrt{b^2 - a^2}}$",
             "D": "$\\frac{b}{a}$"
         },
         "vikalpa": {
             "A": "$\\frac{b}{\\sqrt{b^2 - a^2}}$",
-            "B": "$\\frac{\\sqrt{b^2 - a^2}}, {b}$",
+            "B": "$\\frac{\\sqrt{b^2 - a^2}}{b}$",
             "C": "$\\frac{a}{\\sqrt{b^2 - a^2}}$",
             "D": "$\\frac{b}{a}$"
         }
@@ -666,18 +666,18 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sin\theta = \\frac{1}{2}$, then $\\cot\theta$ is",
-        "prashna": "यदि $\\sin\theta = \\frac{1}{2}$, तो $\\cot\theta$ होगा",
+        "question": "If $\\sin\\theta = \\frac{1}{2}$, then $\\cot\\theta$ is",
+        "prashna": "यदि $\\sin\\theta = \\frac{1}{2}$, तो $\\cot\\theta$ होगा",
         "options": {
             "A": "$\\frac{1}{\\sqrt{3}}$",
             "B": "$\\sqrt{3}$",
-            "C": "$\\frac{\\sqrt{3}}, {2}$",
+            "C": "$\\frac{\\sqrt{3}}{2}$",
             "D": "1"
         },
         "vikalpa": {
             "A": "$\\frac{1}{\\sqrt{3}}$",
             "B": "$\\sqrt{3}$",
-            "C": "$\\frac{\\sqrt{3}}, {2}$",
+            "C": "$\\frac{\\sqrt{3}}{2}$",
             "D": "1"
         }
     },
@@ -688,8 +688,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sqrt{3} \tan 2\theta = 3$, then the value of $\theta$ will be",
-        "prashna": "यदि $\\sqrt{3} \tan 2\theta = 3$, तब $\theta$ का मान होगा",
+        "question": "If $\\sqrt{3} \\tan 2\\theta = 3$, then the value of $\\theta$ will be",
+        "prashna": "यदि $\\sqrt{3} \\tan 2\\theta = 3$, तब $\\theta$ का मान होगा",
         "options": {
             "A": "$15^\\circ$",
             "B": "$30^\\circ$",
@@ -710,19 +710,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\sec(90^\\circ - \theta) =$",
-        "prashna": "$\\sec(90^\\circ - \theta) =$",
+        "question": "$\\sec(90^\\circ - \\theta) =$",
+        "prashna": "$\\sec(90^\\circ - \\theta) =$",
         "options": {
-            "A": "$\tan\theta$",
-            "B": "$\\csc\theta$",
-            "C": "$\\sin\theta$",
-            "D": "$\\cos\theta$"
+            "A": "$\\tan\\theta$",
+            "B": "$\\csc\\theta$",
+            "C": "$\\sin\\theta$",
+            "D": "$\\cos\\theta$"
         },
         "vikalpa": {
-            "A": "$\tan\theta$",
-            "B": "$\\csc\theta$",
-            "C": "$\\sin\theta$",
-            "D": "$\\cos\theta$"
+            "A": "$\\tan\\theta$",
+            "B": "$\\csc\\theta$",
+            "C": "$\\sin\\theta$",
+            "D": "$\\cos\\theta$"
         }
     },
     {
@@ -732,19 +732,19 @@
         "chapter_name": "Areas Related to Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The area of a sector of an angle $\theta^\\circ$ in the circle with radius $R$ is",
-        "prashna": "$R$ त्रिज्या वाले वृत्त में $\theta^\\circ$ के त्रिज्यखंड का क्षेत्रफल होगा",
+        "question": "The area of a sector of an angle $\\theta^\\circ$ in the circle with radius $R$ is",
+        "prashna": "$R$ त्रिज्या वाले वृत्त में $\\theta^\\circ$ के त्रिज्यखंड का क्षेत्रफल होगा",
         "options": {
-            "A": "$\\frac{2\\pi R\theta}{180}$",
-            "B": "$\\frac{\\pi R^2 \theta}{180}$",
-            "C": "$\\frac{2\\pi R\theta}{360}$",
-            "D": "$\\frac{\\pi R^2 \theta}{360}$"
+            "A": "$\\frac{2\\pi R\\theta}{180}$",
+            "B": "$\\frac{\\pi R^2 \\theta}{180}$",
+            "C": "$\\frac{2\\pi R\\theta}{360}$",
+            "D": "$\\frac{\\pi R^2 \\theta}{360}$"
         },
         "vikalpa": {
-            "A": "$\\frac{2\\pi R\theta}{180}$",
-            "B": "$\\frac{\\pi R^2 \theta}{180}$",
-            "C": "$\\frac{2\\pi R\theta}{360}$",
-            "D": "$\\frac{\\pi R^2 \theta}{360}$"
+            "A": "$\\frac{2\\pi R\\theta}{180}$",
+            "B": "$\\frac{\\pi R^2 \\theta}{180}$",
+            "C": "$\\frac{2\\pi R\\theta}{360}$",
+            "D": "$\\frac{\\pi R^2 \\theta}{360}$"
         }
     },
     {
@@ -1150,18 +1150,18 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $3\theta = 90^\\circ$, then value of $\\cos\theta$ is",
-        "prashna": "यदि $3\theta = 90^\\circ$, तो $\\cos\theta$ का मान होगा",
+        "question": "If $3\\theta = 90^\\circ$, then value of $\\cos\\theta$ is",
+        "prashna": "यदि $3\\theta = 90^\\circ$, तो $\\cos\\theta$ का मान होगा",
         "options": {
             "A": "1",
             "B": "$\\frac{1}{3}$",
-            "C": "$\\frac{\\sqrt{3}}, {2}$",
+            "C": "$\\frac{\\sqrt{3}}{2}$",
             "D": "$\\frac{1}{\\sqrt{2}}$"
         },
         "vikalpa": {
             "A": "1",
             "B": "$\\frac{1}{3}$",
-            "C": "$\\frac{\\sqrt{3}}, {2}$",
+            "C": "$\\frac{\\sqrt{3}}{2}$",
             "D": "$\\frac{1}{\\sqrt{2}}$"
         }
     },
@@ -1923,13 +1923,13 @@
         "question": "Which of the following has value equal to $\\frac{1}{\\sqrt{2}}$ ?",
         "prashna": "निम्नलिखित में किसका मान $\\frac{1}{\\sqrt{2}}$ के बराबर है ?",
         "options": {
-            "A": "$\tan 60^\\circ$",
+            "A": "$\\tan 60^\\circ$",
             "B": "$\\cos 45^\\circ$",
             "C": "$\\sin 30^\\circ$",
             "D": "$\\csc 45^\\circ$"
         },
         "vikalpa": {
-            "A": "$\tan 60^\\circ$",
+            "A": "$\\tan 60^\\circ$",
             "B": "$\\cos 45^\\circ$",
             "C": "$\\sin 30^\\circ$",
             "D": "$\\csc 45^\\circ$"
@@ -1942,8 +1942,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\sin^2 90^\\circ - \tan^2 45^\\circ =$",
-        "prashna": "$\\sin^2 90^\\circ - \tan^2 45^\\circ =$",
+        "question": "$\\sin^2 90^\\circ - \\tan^2 45^\\circ =$",
+        "prashna": "$\\sin^2 90^\\circ - \\tan^2 45^\\circ =$",
         "options": {
             "A": "1",
             "B": "0",
@@ -1964,8 +1964,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\theta = 45^\\circ$, then the value of $\tan^2 \theta + \\csc^2 \theta$ is",
-        "prashna": "यदि $\theta = 45^\\circ$, तो $\tan^2 \theta + \\csc^2 \theta$ का मान होगा",
+        "question": "If $\\theta = 45^\\circ$, then the value of $\\tan^2 \\theta + \\csc^2 \\theta$ is",
+        "prashna": "यदि $\\theta = 45^\\circ$, तो $\\tan^2 \\theta + \\csc^2 \\theta$ का मान होगा",
         "options": {
             "A": "1",
             "B": "2",
@@ -2008,8 +2008,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sec^2 \theta (1 + \\sin \theta) (1 - \\sin \theta) = k$ then the value of $k$ is",
-        "prashna": "यदि $\\sec^2 \theta (1 + \\sin \theta) (1 - \\sin \theta) = k$ तो $k$ का मान होगा",
+        "question": "If $\\sec^2 \\theta (1 + \\sin \\theta) (1 - \\sin \\theta) = k$ then the value of $k$ is",
+        "prashna": "यदि $\\sec^2 \\theta (1 + \\sin \\theta) (1 - \\sin \\theta) = k$ तो $k$ का मान होगा",
         "options": {
             "A": "0",
             "B": "1",
@@ -2306,8 +2306,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan\theta = \\frac{x}{y}$, then find the value of $x \\sin\theta + y \\cos\theta$.",
-        "prashna": "यदि $\tan\theta = \\frac{x}{y}$, तो $x \\sin\theta + y \\cos\theta$ का मान बताएँ।"
+        "question": "If $\\tan\\theta = \\frac{x}{y}$, then find the value of $x \\sin\\theta + y \\cos\\theta$.",
+        "prashna": "यदि $\\tan\\theta = \\frac{x}{y}$, तो $x \\sin\\theta + y \\cos\\theta$ का मान बताएँ।"
     },
     {
         "id": "short_12",
@@ -2316,8 +2316,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Evaluate : $\\frac{\\sin 30^\\circ + \tan 45^\\circ - \\csc 60^\\circ}{\\sec 30^\\circ + \\cos 60^\\circ + \\cot 45^\\circ}$",
-        "prashna": "मान निकालें : $\\frac{\\sin 30^\\circ + \tan 45^\\circ - \\csc 60^\\circ}{\\sec 30^\\circ + \\cos 60^\\circ + \\cot 45^\\circ}$"
+        "question": "Evaluate : $\\frac{\\sin 30^\\circ + \\tan 45^\\circ - \\csc 60^\\circ}{\\sec 30^\\circ + \\cos 60^\\circ + \\cot 45^\\circ}$",
+        "prashna": "मान निकालें : $\\frac{\\sin 30^\\circ + \\tan 45^\\circ - \\csc 60^\\circ}{\\sec 30^\\circ + \\cos 60^\\circ + \\cot 45^\\circ}$"
     },
     {
         "id": "short_13",
@@ -2346,8 +2346,8 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "In $\\Delta ABC$, $D$ is a point on the side $BC$ such that $\\angle ADC = \\angle BAC$. Prove that $CA^2 = CB \times CD$.",
-        "prashna": "त्रिभुज ABC की भुजा BC पर $D$ एक बिन्दु इस प्रकार से है कि $\\angle ADC = \\angle BAC$. सिद्ध करें कि $CA^2 = CB \times CD$."
+        "question": "In $\\Delta ABC$, $D$ is a point on the side $BC$ such that $\\angle ADC = \\angle BAC$. Prove that $CA^2 = CB \\times CD$.",
+        "prashna": "त्रिभुज ABC की भुजा BC पर $D$ एक बिन्दु इस प्रकार से है कि $\\angle ADC = \\angle BAC$. सिद्ध करें कि $CA^2 = CB \\times CD$."
     },
     {
         "id": "short_16",
@@ -2446,8 +2446,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that $(1 + \tan^2 \theta) (1 - \\sin \theta) (1 + \\sin \theta) = 1$.",
-        "prashna": "सिद्ध करें कि $(1 + \tan^2 \theta) (1 - \\sin \theta) (1 + \\sin \theta) = 1$।"
+        "question": "Prove that $(1 + \\tan^2 \\theta) (1 - \\sin \\theta) (1 + \\sin \\theta) = 1$.",
+        "prashna": "सिद्ध करें कि $(1 + \\tan^2 \\theta) (1 - \\sin \\theta) (1 + \\sin \\theta) = 1$।"
     },
     {
         "id": "short_26",
@@ -2504,8 +2504,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Show that $(\\sec A + \tan A) (1 - \\sin A) = \\cos A$.",
-        "prashna": "दिखाएँ कि $(\\sec A + \tan A) (1 - \\sin A) = \\cos A$।"
+        "question": "Show that $(\\sec A + \\tan A) (1 - \\sin A) = \\cos A$.",
+        "prashna": "दिखाएँ कि $(\\sec A + \\tan A) (1 - \\sin A) = \\cos A$।"
     },
     {
         "id": "long_1",

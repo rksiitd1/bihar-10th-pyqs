@@ -173,91 +173,51 @@
     {
       "id": "long_1",
       "type": "long_answer",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The radius of curvature of a convex mirror used for rear view in an automobile is $5\text{ metres}$. If a bus is located at $5\text{ m}$ from this mirror, find the position, nature, and size of the image.",
-      "prashna": "किसी ऑटोमोबाइल में पीछे का दृश्य देखने के लिए उपयोग होने वाले उत्तर दर्पण की वक्रता त्रिज्या $5$ मीटर है। यदि एक बस इस दर्पण से $5$ मी की दूरी पर स्थित है तो प्रतिबिंब की स्थिति, प्रकृति तथा आकार ज्ञात करें।"
+      "chapter": "8",
+      "chapter_name": "How do Organisms Reproduce?",
+      "confidence": 1.0,
+      "raw_choice": "8. How do Organisms Reproduce? (जीव जनन कैसे करते हैं?)",
+      "question": "Draw a labeled diagram of the longitudinal section of a complete flower.",
+      "prashna": "किसी पूर्ण पुष्प के अनुदैर्ध्य काट का नामांकित चित्र बनाइए।"
     },
     {
       "id": "long_2",
       "type": "long_answer",
-      "chapter": "12",
-      "chapter_name": "Electricity",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is called parallel combination of resistors? Obtain the expression for equivalent resistance when resistors $R_1, R_2$ and $R_3$ are connected in parallel.",
-      "prashna": "प्रतिरोधों का पार्श्वक्रम संयोजन किसे कहते हैं? प्रतिरोध $R_1, R_2$ तथा $R_3$ को पार्श्वक्रम में संयोजित करने पर समतुल्य प्रतिरोध का व्यंजक प्राप्त करें।"
+      "chapter": "6",
+      "chapter_name": "Life Processes",
+      "confidence": 1.0,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "Explain the process of nutrition in Amoeba with a diagram.",
+      "prashna": "अमीबा में पोषण की प्रक्रिया को चित्र के साथ समझाइए।"
     },
     {
       "id": "long_3",
       "type": "long_answer",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Describe the method of preparing methane gas in the laboratory and write its chemical reaction with chlorine.",
-      "prashna": "प्रयोगशाला में मिथेन गैस बनाने की विधि एवं क्लोरीन के साथ उसकी रासायनिक अभिक्रिया को लिखें।"
+      "chapter": "8",
+      "chapter_name": "How do Organisms Reproduce?",
+      "confidence": 1.0,
+      "raw_choice": "8. How do Organisms Reproduce? (जीव जनन कैसे करते हैं?)",
+      "question": "Write five differences between sexual and asexual reproduction.",
+      "prashna": "लैंगिक तथा अलैंगिक जनन में पाँच अन्तर लिखें।"
     },
     {
-      "id": "long_4",
-      "type": "long_answer",
-      "chapter": "3",
-      "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "How is aluminum metal extracted from its ore?",
-      "prashna": "एल्युमिनियम धातु का निष्कर्षण उसके अयस्क से कैसे किया जाता है?"
-    },
-    {
-      "id": "long_5",
+      "id": "long_1_1",
       "type": "long_answer",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Describe the process of photosynthesis in plants with diagram and labeling.",
-      "prashna": "पौधों में प्रकाश संश्लेषण की प्रक्रिया का सचित्र वर्णन नामांकन के साथ करें।"
+      "confidence": 1.0,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "Explain the process of digestion in humans with a labeled diagram of the digestive system.",
+      "prashna": "मनुष्यों में पाचन क्रिया को पाचन तंत्र के नामांकित चित्र के साथ समझाइए।"
     },
     {
-      "id": "long_6",
+      "id": "long_1_2",
       "type": "long_answer",
       "chapter": "6",
       "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "How are oxygen and carbon dioxide transported in humans?",
-      "prashna": "मनुष्य में ऑक्सीजन तथा कार्बन डाइऑक्साइड का परिवहन कैसे होता है?"
-    },
-    {
-      "id": "long_1",
-      "type": "long_answer",
-      "chapter": "13",
-      "chapter_name": "Magnetic Effects of Electric Current",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "A magnetic field is produced around a current-carrying conducting wire. Describe Oersted's experiment to show this.",
-      "prashna": "धारावाही चालक तार के इर्द-गिर्द चुंबकीय क्षेत्र उत्पन्न होता है। उसे दिखाने के लिए ओस्टैड के प्रयोग का वर्णन करें।"
-    },
-    {
-      "id": "long_2_1",
-      "type": "long_answer",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Explain the digestion process in humans with a labeled diagram of the digestive system.",
-      "prashna": "मनुष्यों में पाचन क्रिया को पाचन तंत्र के नामांकित चित्र के साथ समझाएँ।"
-    },
-    {
-      "id": "long_2_2",
-      "type": "long_answer",
-      "chapter": "6",
-      "chapter_name": "Life Processes",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Plants require sunlight for photosynthesis. Explain with an experiment.",
+      "confidence": 1.0,
+      "raw_choice": "6. Life Processes (जैव प्रक्रम)",
+      "question": "Plants need sunlight for photosynthesis. Explain through an experiment.",
       "prashna": "प्रकाश संश्लेषण के लिए पौधों को सूर्य की रोशनी की आवश्यकता होती है। प्रयोग द्वारा समझाइए।"
     }
   ],
@@ -740,12 +700,12 @@
       "sub_questions": {
         "A": "What is electric power?",
         "B": "Derive $H = I^2Rt$, where $H$ is the amount of Heat produced by steady current ($I$) through a resistor ($R$) in time $t$.",
-        "C": "How much energy is given to each Coulomb of charge passing through a $6\text{V}$ battery?"
+        "C": "How much energy is given to each Coulomb of charge passing through a $6\\text{V}$ battery?"
       },
       "anuprashna": {
         "A": "विद्युत शक्ति क्या है?",
         "B": "निगमन करें $H = I^2Rt$ जहाँ $H$, किसी प्रतिरोधक ($R$) में विद्युत धारा ($I$) द्वारा $t$ समय में उत्पन्न ऊष्मा की मात्रा है।",
-        "C": "$6\text{V}$ बैटरी से गुजरने वाले हर एक कूलॉम आवेश को कितनी ऊर्जा दी जाती है?"
+        "C": "$6\\text{V}$ बैटरी से गुजरने वाले हर एक कूलॉम आवेश को कितनी ऊर्जा दी जाती है?"
       }
     },
     {
@@ -855,11 +815,11 @@
       "prashna": "निम्नलिखित मामलों में कुल प्रतिरोध के सूत्रों को व्युत्पन्न करें:",
       "sub_questions": {
         "A": "Prove that $R = R_1 + R_2$ where $R$ is the equivalent resistance of resistors $R_1$ and $R_2$ connected in series.",
-        "B": "Prove that $\frac{1}, {R} = \frac{1}, {R_1} + \frac{1}, {R_2}$ where $R$ is the equivalent resistance of resistors $R_1$ and $R_2$ connected in parallel."
+        "B": "Prove that $\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2}$ where $R$ is the equivalent resistance of resistors $R_1$ and $R_2$ connected in parallel."
       },
       "anuprashna": {
         "A": "सिद्ध करें, $R = R_1 + R_2$ जहाँ R, श्रेणीक्रम में संयोजित प्रतिरोधों $R_1$ और $R_2$ का समतुल्य प्रतिरोध है।",
-        "B": "सिद्ध करें, $\frac{1}, {R} = \frac{1}, {R_1} + \frac{1}, {R_2}$ जहाँ R, पार्श्वक्रम में संयोजित प्रतिरोधों $R_1$ और $R_2$ का समतुल्य प्रतिरोध है।"
+        "B": "सिद्ध करें, $\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2}$ जहाँ R, पार्श्वक्रम में संयोजित प्रतिरोधों $R_1$ और $R_2$ का समतुल्य प्रतिरोध है।"
       }
     },
     {
@@ -1049,7 +1009,7 @@
       "type": "long_answer",
       "chapter": "10",
       "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Light – Reflection and Refraction",
       "question": "Explain the reasons of the following :",
       "prashna": "निम्न का कारण बतायें :",

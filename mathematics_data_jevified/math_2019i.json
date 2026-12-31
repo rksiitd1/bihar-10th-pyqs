@@ -72,16 +72,16 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If A, B, C are angles of a triangle, then $\\sin \\left( \\frac{B+C}{2} \right)$ is equal to -",
-        "prashna": "यदि A, B, C किसी त्रिभुज के कोण हों, तो $\\sin \\left( \\frac{B+C}{2} \right)$ बराबर है-",
+        "question": "If A, B, C are angles of a triangle, then $\\sin \\left( \\frac{B+C}{2} \\right)$ is equal to -",
+        "prashna": "यदि A, B, C किसी त्रिभुज के कोण हों, तो $\\sin \\left( \\frac{B+C}{2} \\right)$ बराबर है-",
         "options": {
-            "A": "$\tan \\frac{A}{2}$",
+            "A": "$\\tan \\frac{A}{2}$",
             "B": "$\\sin \\frac{A}{2}$",
             "C": "$\\cos \\frac{A}{2}$",
             "D": "$\\sec \\frac{A}{2}$"
         },
         "vikalpa": {
-            "A": "$\tan \\frac{A}{2}$",
+            "A": "$\\tan \\frac{A}{2}$",
             "B": "$\\sin \\frac{A}{2}$",
             "C": "$\\cos \\frac{A}{2}$",
             "D": "$\\sec \\frac{A}{2}$"
@@ -270,8 +270,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan \theta = \\frac{3}{4}$, then the value of $\\sin \theta$ is -",
-        "prashna": "यदि $\tan \theta = \\frac{3}{4}$ हो, तो $\\sin \theta$ का मान है -",
+        "question": "If $\\tan \\theta = \\frac{3}{4}$, then the value of $\\sin \\theta$ is -",
+        "prashna": "यदि $\\tan \\theta = \\frac{3}{4}$ हो, तो $\\sin \\theta$ का मान है -",
         "options": {
             "A": "$\\frac{4}{5}$",
             "B": "$\\frac{2}{3}$",
@@ -342,13 +342,13 @@
             "A": "3a",
             "B": "$\\sqrt{3} a$",
             "C": "$\\sqrt{3} a^2$",
-            "D": "$\\frac{\\sqrt{3}}, {2} a$"
+            "D": "$\\frac{\\sqrt{3}}{2} a$"
         },
         "vikalpa": {
             "A": "3a",
             "B": "$\\sqrt{3} a$",
             "C": "$\\sqrt{3} a^2$",
-            "D": "$\\frac{\\sqrt{3}}, {2} a$"
+            "D": "$\\frac{\\sqrt{3}}{2} a$"
         }
     },
     {
@@ -424,8 +424,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $5\\cos \theta = 3$, then the value of $3\tan \theta$ will be -",
-        "prashna": "यदि $5\\cos \theta = 3$, तो $3\tan \theta$ का मान होगा-",
+        "question": "If $5\\cos \\theta = 3$, then the value of $3\\tan \\theta$ will be -",
+        "prashna": "यदि $5\\cos \\theta = 3$, तो $3\\tan \\theta$ का मान होगा-",
         "options": {
             "A": "3",
             "B": "5",
@@ -627,13 +627,13 @@
         "options": {
             "A": "$\\cot A$",
             "B": "$\\sin A$",
-            "C": "$\tan A$",
+            "C": "$\\tan A$",
             "D": "$\\sec A$"
         },
         "vikalpa": {
             "A": "$\\cot A$",
             "B": "$\\sin A$",
-            "C": "$\tan A$",
+            "C": "$\\tan A$",
             "D": "$\\sec A$"
         }
     },
@@ -776,8 +776,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sin \theta = \\cos \theta$, then $\theta$ is equal to-",
-        "prashna": "यदि $\\sin \theta = \\cos \theta$, तो $\theta$ किसके बराबर है?",
+        "question": "If $\\sin \\theta = \\cos \\theta$, then $\\theta$ is equal to-",
+        "prashna": "यदि $\\sin \\theta = \\cos \\theta$, तो $\\theta$ किसके बराबर है?",
         "options": {
             "A": "$45^\\circ$",
             "B": "$30^\\circ$",
@@ -798,8 +798,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\sin^2 \theta + \\cos^2 \theta =$",
-        "prashna": "$\\sin^2 \theta + \\cos^2 \theta =$",
+        "question": "$\\sin^2 \\theta + \\cos^2 \\theta =$",
+        "prashna": "$\\sin^2 \\theta + \\cos^2 \\theta =$",
         "options": {
             "A": "1",
             "B": "2",
@@ -908,19 +908,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Which of the following is equal to $\\cot \theta$?",
-        "prashna": "निम्न में से कौन $\\cot \theta$ के बराबर है?",
+        "question": "Which of the following is equal to $\\cot \\theta$?",
+        "prashna": "निम्न में से कौन $\\cot \\theta$ के बराबर है?",
         "options": {
-            "A": "$\\frac{\\sin \theta}{\\cos \theta}$",
-            "B": "$\\frac{\\cos \theta}{\\sin \theta}$",
-            "C": "$\\frac{1}{\\sec \theta}$",
-            "D": "$\\frac{1}{\\sin \theta}$"
+            "A": "$\\frac{\\sin \\theta}{\\cos \\theta}$",
+            "B": "$\\frac{\\cos \\theta}{\\sin \\theta}$",
+            "C": "$\\frac{1}{\\sec \\theta}$",
+            "D": "$\\frac{1}{\\sin \\theta}$"
         },
         "vikalpa": {
-            "A": "$\\frac{\\sin \theta}{\\cos \theta}$",
-            "B": "$\\frac{\\cos \theta}{\\sin \theta}$",
-            "C": "$\\frac{1}{\\sec \theta}$",
-            "D": "$\\frac{1}{\\sin \theta}$"
+            "A": "$\\frac{\\sin \\theta}{\\cos \\theta}$",
+            "B": "$\\frac{\\cos \\theta}{\\sin \\theta}$",
+            "C": "$\\frac{1}{\\sec \\theta}$",
+            "D": "$\\frac{1}{\\sin \\theta}$"
         }
     },
     {
@@ -1062,8 +1062,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Value of $\tan^2 60^\\circ$ is-",
-        "prashna": "$\tan^2 60^\\circ$ का मान है -",
+        "question": "Value of $\\tan^2 60^\\circ$ is-",
+        "prashna": "$\\tan^2 60^\\circ$ का मान है -",
         "options": {
             "A": "1",
             "B": "3",
@@ -1176,8 +1176,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan \theta = \\frac{4}{3}$, then find the value of $\\frac{3\\sin\theta + 2\\cos\theta}{3\\sin\theta - 2\\cos\theta}$.",
-        "prashna": "यदि $\tan \theta = \\frac{4}{3}$, तो $\\frac{3\\sin\theta + 2\\cos\theta}{3\\sin\theta - 2\\cos\theta}$ का मान ज्ञात करें।"
+        "question": "If $\\tan \\theta = \\frac{4}{3}$, then find the value of $\\frac{3\\sin\\theta + 2\\cos\\theta}{3\\sin\\theta - 2\\cos\\theta}$.",
+        "prashna": "यदि $\\tan \\theta = \\frac{4}{3}$, तो $\\frac{3\\sin\\theta + 2\\cos\\theta}{3\\sin\\theta - 2\\cos\\theta}$ का मान ज्ञात करें।"
     },
     {
         "id": "short_9",
@@ -1236,8 +1236,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that - $\\frac{\\sec \theta + \tan \theta}{\\sec \theta - \tan \theta} = \\left( \\frac{1+\\sin \theta}{\\cos \theta} \right)^2$",
-        "prashna": "सिद्ध करें कि - $\\frac{\\sec \theta + \tan \theta}{\\sec \theta - \tan \theta} = \\left( \\frac{1+\\sin \theta}{\\cos \theta} \right)^2$"
+        "question": "Prove that - $\\frac{\\sec \\theta + \\tan \\theta}{\\sec \\theta - \\tan \\theta} = \\left( \\frac{1+\\sin \\theta}{\\cos \\theta} \\right)^2$",
+        "prashna": "सिद्ध करें कि - $\\frac{\\sec \\theta + \\tan \\theta}{\\sec \\theta - \\tan \\theta} = \\left( \\frac{1+\\sin \\theta}{\\cos \\theta} \\right)^2$"
     },
     {
         "id": "short_15",
@@ -1276,8 +1276,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Evaluate the following - $\\frac{5\\sin^2 30^\\circ + \\cos^2 45^\\circ + 4\tan^2 60^\\circ}{2\\sin 30^\\circ \\cos 60^\\circ + \tan 45^\\circ}$",
-        "prashna": "निम्न का मान ज्ञात करें - $\\frac{5\\sin^2 30^\\circ + \\cos^2 45^\\circ + 4\tan^2 60^\\circ}{2\\sin 30^\\circ \\cos 60^\\circ + \tan 45^\\circ}$"
+        "question": "Evaluate the following - $\\frac{5\\sin^2 30^\\circ + \\cos^2 45^\\circ + 4\\tan^2 60^\\circ}{2\\sin 30^\\circ \\cos 60^\\circ + \\tan 45^\\circ}$",
+        "prashna": "निम्न का मान ज्ञात करें - $\\frac{5\\sin^2 30^\\circ + \\cos^2 45^\\circ + 4\\tan^2 60^\\circ}{2\\sin 30^\\circ \\cos 60^\\circ + \\tan 45^\\circ}$"
     },
     {
         "id": "short_19",
@@ -1396,8 +1396,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \tan^2 A + \\cot^2 A$",
-        "prashna": "सिद्ध करें कि - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \tan^2 A + \\cot^2 A$"
+        "question": "Prove that - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \\tan^2 A + \\cot^2 A$",
+        "prashna": "सिद्ध करें कि - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \\tan^2 A + \\cot^2 A$"
     },
     {
         "id": "long_6",

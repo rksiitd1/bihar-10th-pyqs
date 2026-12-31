@@ -12,13 +12,13 @@
       "options": {
         "A": "$\\sin r / \\sin i$",
         "B": "$\\sin i / \\sin r$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       },
       "vikalpa": {
         "A": "$\\sin r / \\sin i$",
         "B": "$\\sin i / \\sin r$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       }
     },
@@ -137,228 +137,6 @@
       }
     }
   ],
-  "2014": [
-    {
-      "id": "obj_57",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 1.0,
-      "raw_choice": "manual_review::Light – Reflection and Refraction",
-      "question": "Oily paper is",
-      "prashna": "तैलीय कागज होता है",
-      "options": {
-        "A": "Transparent",
-        "B": "Opaque",
-        "C": "Translucent",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "पारदर्शक",
-        "B": "अपारदर्शक",
-        "C": "पारभासक",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_58",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is the S.I. unit of magnification produced by a lens?",
-      "prashna": "लेंस द्वारा उत्पन्न आवर्धन की S.I. इकाई क्या है?",
-      "options": {
-        "A": "m",
-        "B": "cm",
-        "C": "mm",
-        "D": "Unitless"
-      },
-      "vikalpa": {
-        "A": "मी",
-        "B": "सेमी",
-        "C": "मिमी",
-        "D": "मात्रक विहीन"
-      }
-    },
-    {
-      "id": "obj_59",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Speed of light in different media is",
-      "prashna": "प्रकाश की चाल विभिन्न माध्यमों में",
-      "options": {
-        "A": "Same",
-        "B": "Different",
-        "C": "Both (A) and (B)",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "समान होती है",
-        "B": "भिन्न-भिन्न होती है",
-        "C": "(A) और (B) दोनों",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_60",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Speed of light in air compared to vacuum is",
-      "prashna": "वायु में प्रकाश की चाल निर्वात की अपेक्षा होती है",
-      "options": {
-        "A": "Less",
-        "B": "More",
-        "C": "Same",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "कम",
-        "B": "ज्यादा",
-        "C": "समान",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_61",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The number of principal foci in a lens is",
-      "prashna": "लेंस में मुख्य फोकस की संख्या होती है",
-      "options": {
-        "A": "1",
-        "B": "2",
-        "C": "3",
-        "D": "4"
-      },
-      "vikalpa": {
-        "A": "1",
-        "B": "2",
-        "C": "3",
-        "D": "4"
-      }
-    },
-    {
-      "id": "obj_73",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which mirror is used for shaving?",
-      "prashna": "दाढ़ी बनाने के लिए कौन-सा दर्पण प्रयुक्त होता है",
-      "options": {
-        "A": "Convex mirror",
-        "B": "Plane mirror",
-        "C": "Concave mirror",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "उत्तर दर्पण",
-        "B": "समतल दर्पण",
-        "C": "अवतल दर्पण",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_75",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Focal length of a plane mirror is",
-      "prashna": "समतल दर्पण की फोकस दूरी होती है",
-      "options": {
-        "A": "Infinite",
-        "B": "Zero",
-        "C": "100 cm",
-        "D": "50 cm"
-      },
-      "vikalpa": {
-        "A": "अनंत",
-        "B": "शून्य",
-        "C": "100 cm",
-        "D": "50 cm"
-      }
-    },
-    {
-      "id": "obj_76",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Where should an object be placed in front of a concave mirror so that the image formed is inverted, real and of same size?",
-      "prashna": "अवतल दर्पण के सामने वस्तु को कहाँ रखा जाय ताकि प्रतिबिम्ब उल्टा, वास्तविक और समान आकार बने ?",
-      "options": {
-        "A": "At pole",
-        "B": "At infinity",
-        "C": "At centre of curvature",
-        "D": "At focus"
-      },
-      "vikalpa": {
-        "A": "ध्रुव पर",
-        "B": "अनंत पर",
-        "C": "वक्रता केन्द्र पर",
-        "D": "फोकस पर"
-      }
-    },
-    {
-      "id": "obj_79",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Virtual image formed by a convex mirror is",
-      "prashna": "उत्तर दर्पण से बना काल्पनिक प्रतिबिम्ब होता है",
-      "options": {
-        "A": "Erect and magnified",
-        "B": "Inverted and magnified",
-        "C": "Erect and diminished",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "सीधा एवं आवर्धित",
-        "B": "अल्टा एवं आवर्धित",
-        "C": "सीधा एवं हासित",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_80",
-      "type": "objective",
-      "chapter": "10",
-      "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Magnification (m) of a concave lens is equal to",
-      "prashna": "अवतल लेंस का आवर्धन (m) बराबर होता है",
-      "options": {
-        "A": "$v/u$",
-        "B": "$uv$",
-        "C": "$u/v$",
-        "D": "$u + v$"
-      },
-      "vikalpa": {
-        "A": "$v/u$",
-        "B": "$uv$",
-        "C": "$u/v$",
-        "D": "$u + v$"
-      }
-    }
-  ],
   "2015": [
     {
       "id": "obj_2",
@@ -394,13 +172,13 @@
       "options": {
         "A": "$\\frac{\\sin i}{\\sin r}$",
         "B": "$\\frac{\\sin r}{\\sin i}$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       },
       "vikalpa": {
         "A": "$\\frac{\\sin i}{\\sin r}$",
         "B": "$\\frac{\\sin r}{\\sin i}$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       }
     },
@@ -460,13 +238,13 @@
       "options": {
         "A": "$\\sin i / \\sin r$",
         "B": "$\\sin r / \\sin i$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       },
       "vikalpa": {
         "A": "$\\sin i / \\sin r$",
         "B": "$\\sin r / \\sin i$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       }
     },
@@ -853,19 +631,19 @@
       "chapter_name": "Light – Reflection and Refraction",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Which one of the following is focal length of the convex mirror whose radius of curvature is $32\text{ cm}$?",
-      "prashna": "निम्नलिखित में से कौन उत्तल दर्पण की फोकस दूरी है जिसकी वक्रता त्रिज्या $32\text{ cm}$ है?",
+      "question": "Which one of the following is focal length of the convex mirror whose radius of curvature is $32\\text{ cm}$?",
+      "prashna": "निम्नलिखित में से कौन उत्तल दर्पण की फोकस दूरी है जिसकी वक्रता त्रिज्या $32\\text{ cm}$ है?",
       "options": {
-        "A": "$+8\text{ cm}$",
-        "B": "$-8\text{ cm}$",
-        "C": "$+16\text{ cm}$",
-        "D": "$-16\text{ cm}$"
+        "A": "$+8\\text{ cm}$",
+        "B": "$-8\\text{ cm}$",
+        "C": "$+16\\text{ cm}$",
+        "D": "$-16\\text{ cm}$"
       },
       "vikalpa": {
-        "A": "$+8\text{ cm}$",
-        "B": "$-8\text{ cm}$",
-        "C": "$+16\text{ cm}$",
-        "D": "$-16\text{ cm}$"
+        "A": "$+8\\text{ cm}$",
+        "B": "$-8\\text{ cm}$",
+        "C": "$+16\\text{ cm}$",
+        "D": "$-16\\text{ cm}$"
       }
     },
     {
@@ -1168,16 +946,16 @@
       "question": "Mirror's formula is",
       "prashna": "दर्पण का सूत्र है",
       "options": {
-        "A": "$\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}$",
-        "B": "$\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$",
-        "C": "$\\frac{1}{f} + \\frac{1}{u} = \\frac{1}{v}$",
-        "D": "$\\frac{1}{f} + \\frac{1}{v} = \\frac{1}{u}$"
+        "A": "$\\frac{1}{v} + \frac{1}{u} = \frac{1}{f}$",
+        "B": "$\\frac{1}{v} - \frac{1}{u} = \frac{1}{f}$",
+        "C": "$\\frac{1}{f} + \frac{1}{u} = \frac{1}{v}$",
+        "D": "$\\frac{1}{f} + \frac{1}{v} = \frac{1}{u}$"
       },
       "vikalpa": {
-        "A": "$\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}$",
-        "B": "$\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$",
-        "C": "$\\frac{1}{f} + \\frac{1}{u} = \\frac{1}{v}$",
-        "D": "$\\frac{1}{f} + \\frac{1}{v} = \\frac{1}{u}$"
+        "A": "$\\frac{1}{v} + \frac{1}{u} = \frac{1}{f}$",
+        "B": "$\\frac{1}{v} - \frac{1}{u} = \frac{1}{f}$",
+        "C": "$\\frac{1}{f} + \frac{1}{u} = \frac{1}{v}$",
+        "D": "$\\frac{1}{f} + \frac{1}{v} = \frac{1}{u}$"
       }
     },
     {
@@ -1546,13 +1324,13 @@
       "options": {
         "A": "$\\sin r / \\sin i$",
         "B": "$\\sin i / \\sin r$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       },
       "vikalpa": {
         "A": "$\\sin r / \\sin i$",
         "B": "$\\sin i / \\sin r$",
-        "C": "$\\sin i \times \\sin r$",
+        "C": "$\\sin i \\times \\sin r$",
         "D": "$\\sin i + \\sin r$"
       }
     },
@@ -1563,8 +1341,8 @@
       "chapter_name": "Light – Reflection and Refraction",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "If the focal length of a spherical mirror is $+20\text{ cm}$, then what kind of spherical mirror is it?",
-      "prashna": "एक गोलीय दर्पण की फोकस दूरी $+20\text{ cm}$ है, तो यह गोलीय दर्पण कैसा है?",
+      "question": "If the focal length of a spherical mirror is $+20\\text{ cm}$, then what kind of spherical mirror is it?",
+      "prashna": "एक गोलीय दर्पण की फोकस दूरी $+20\\text{ cm}$ है, तो यह गोलीय दर्पण कैसा है?",
       "options": {
         "A": "Convex",
         "B": "Concave",
@@ -1783,7 +1561,7 @@
       "type": "objective",
       "chapter": "10",
       "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Light – Reflection and Refraction",
       "question": "Wavelength is commonly expressed in",
       "prashna": "तरंगदैर्ध्य को सामान्यतः व्यक्त किया जाता है",
@@ -2255,13 +2033,13 @@
         "A": "$\\frac{\\sin i}{\\sin r}$",
         "B": "$\\frac{\\sin r}{\\sin i}$",
         "C": "$\\sin i + \\sin r$",
-        "D": "$\\sin i \times \\sin r$"
+        "D": "$\\sin i \\times \\sin r$"
       },
       "vikalpa": {
         "A": "$\\frac{\\sin i}{\\sin r}$",
         "B": "$\\frac{\\sin r}{\\sin i}$",
         "C": "$\\sin i + \\sin r$",
-        "D": "$\\sin i \times \\sin r$"
+        "D": "$\\sin i \\times \\sin r$"
       }
     },
     {
@@ -2559,18 +2337,18 @@
       "chapter_name": "Light – Reflection and Refraction",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "The magnification produced by a concave mirror of focal length $10\text{ cm}$ is positive, if the value of object distance is",
-      "prashna": "फोकस दूरी $10\text{ cm}$ के अवतल दर्पण द्वारा उत्पन्न आवर्धन धनात्मक होगा यदि वस्तु दूरी का मान है",
+      "question": "The magnification produced by a concave mirror of focal length $10\\text{ cm}$ is positive, if the value of object distance is",
+      "prashna": "फोकस दूरी $10\\text{ cm}$ के अवतल दर्पण द्वारा उत्पन्न आवर्धन धनात्मक होगा यदि वस्तु दूरी का मान है",
       "options": {
-        "A": "more than $10\text{ cm}$",
-        "B": "more than $20\text{ cm}$",
-        "C": "less than $10\text{ cm}$",
+        "A": "more than $10\\text{ cm}$",
+        "B": "more than $20\\text{ cm}$",
+        "C": "less than $10\\text{ cm}$",
         "D": "none of these"
       },
       "vikalpa": {
-        "A": "$10\text{ cm}$ से अधिक",
-        "B": "$20\text{ cm}$ से अधिक",
-        "C": "$10\text{ cm}$ से कम",
+        "A": "$10\\text{ cm}$ से अधिक",
+        "B": "$20\\text{ cm}$ से अधिक",
+        "C": "$10\\text{ cm}$ से कम",
         "D": "इनमें से कोई नहीं"
       }
     },
@@ -2785,13 +2563,13 @@
       "prashna": "लेंस की फोकस दूरी $f$ एवं क्षमता $P$ हो, तो",
       "options": {
         "A": "$f + P = 0.5$",
-        "B": "$f \times P = 1$",
+        "B": "$f \\times P = 1$",
         "C": "$P + f = 1$",
         "D": "$P + f = 2$"
       },
       "vikalpa": {
         "A": "$f + P = 0.5$",
-        "B": "$f \times P = 1$",
+        "B": "$f \\times P = 1$",
         "C": "$P + f = 1$",
         "D": "$P + f = 2$"
       }
@@ -2955,7 +2733,7 @@
       "type": "objective",
       "chapter": "10",
       "chapter_name": "Light – Reflection and Refraction",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Light – Reflection and Refraction",
       "question": "Oiled paper is",
       "prashna": "तेल लगा कागज होता है",

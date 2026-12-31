@@ -254,6 +254,29 @@
       }
     },
     {
+      "id": "obj_45",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "3",
+      "chapter_name": "The Bet",
+      "confidence": 0.8,
+      "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)",
+      "question": "The banker hid the lawyer's note in his",
+      "prashna": "बैंकर ने वकील के नोट को अपने कहाँ छिपाया?",
+      "options": {
+        "A": "safe",
+        "B": "cupboard",
+        "C": "drawer",
+        "D": "box"
+      },
+      "vikalpa": {
+        "A": "तिजोरी",
+        "B": "अलमारी",
+        "C": "दराज",
+        "D": "डिब्बा"
+      }
+    },
+    {
       "id": "obj_46",
       "type": "objective",
       "section": "Panorama_Reader",
@@ -339,7 +362,7 @@
         "C": "live",
         "D": "poison"
       },
-      "prashna": "वकिल के अनुसार, बिल्कुल भी नहीं रहने से बेहतर है ... somehow।",
+      "prashna": "वकील के अनुसार, बिल्कुल भी नहीं रहने से बेहतर है ... somehow।",
       "vikalpa": {
         "A": "मरना",
         "B": "मारना",
@@ -368,6 +391,29 @@
         "B": "नौकर",
         "C": "डॉक्टर",
         "D": "नौकरानी"
+      }
+    },
+    {
+      "id": "obj_6",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "3",
+      "chapter_name": "The Bet",
+      "confidence": 0.58,
+      "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)",
+      "question": "The lawyer in the first year rejected",
+      "prashna": "पहले साल में वकील ने अस्वीकार कर दिया",
+      "options": {
+        "A": "food",
+        "B": "juices",
+        "C": "wine",
+        "D": "proteins"
+      },
+      "vikalpa": {
+        "A": "भोजन",
+        "B": "रस",
+        "C": "शराब",
+        "D": "प्रोटीन"
       }
     },
     {
@@ -451,6 +497,29 @@
         "B": "पानी",
         "C": "खाना",
         "D": "शराब"
+      }
+    },
+    {
+      "id": "obj_30",
+      "type": "objective",
+      "section": "Panorama_Reader",
+      "chapter": "3",
+      "chapter_name": "The Bet",
+      "confidence": 0.76,
+      "raw_choice": "Panorama_Reader - 3. The Bet (शर्त)",
+      "question": "The banker had given a party………….years ago.",
+      "prashna": "बैंकर ने .............. साल पहले एक पार्टी दी थी।",
+      "options": {
+        "A": "20",
+        "B": "15",
+        "C": "17",
+        "D": "18"
+      },
+      "vikalpa": {
+        "A": "20",
+        "B": "15",
+        "C": "17",
+        "D": "18"
       }
     }
   ],

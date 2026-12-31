@@ -113,89 +113,109 @@
   ],
   "2014": [
     {
-      "id": "obj_74",
-      "type": "objective",
-      "chapter": "11",
-      "chapter_name": "The Human Eye and the Colourful World",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "In white light spectrum, which color ray has maximum deviation?",
-      "prashna": "श्वेत प्रकाश वर्णक्रम में किस रंग की किरण का विचलन अधिक होता है?",
-      "options": {
-        "A": "Red",
-        "B": "Green",
-        "C": "Yellow",
-        "D": "Violet"
-      },
-      "vikalpa": {
-        "A": "लाल",
-        "B": "हरा",
-        "C": "पीला",
-        "D": "बैंगनी"
-      }
-    },
-    {
-      "id": "obj_77",
-      "type": "objective",
-      "chapter": "11",
-      "chapter_name": "The Human Eye and the Colourful World",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Twinkling of stars is due to",
-      "prashna": "तारे के टिमटिमाने का कारण है।",
-      "options": {
-        "A": "Atmospheric reflection",
-        "B": "Total reflection",
-        "C": "Atmospheric refraction",
-        "D": "Total refraction"
-      },
-      "vikalpa": {
-        "A": "वायुमंडलीय परावर्तन",
-        "B": "कुल परावर्तन",
-        "C": "वायुमंडलीय अपवर्तन",
-        "D": "कुल अपवर्तन"
-      }
-    },
-    {
-      "id": "obj_78",
-      "type": "objective",
-      "chapter": "11",
-      "chapter_name": "The Human Eye and the Colourful World",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The persistence of vision for human eye is",
-      "prashna": "मानव नेत्र के लिए दृष्टि का स्थायित्व होता है।",
-      "options": {
-        "A": "1/10 sec",
-        "B": "1/16 sec",
-        "C": "1/6 sec",
-        "D": "1/18 sec"
-      },
-      "vikalpa": {
-        "A": "1/10 sec",
-        "B": "1/16 sec",
-        "C": "1/6 sec",
-        "D": "1/18 sec"
-      }
-    },
-    {
-      "id": "short_3",
+      "id": "short_2",
       "type": "short_answer",
       "chapter": "11",
       "chapter_name": "The Human Eye and the Colourful World",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is defect of vision in the human eye? How many types are there?",
-      "prashna": "मानव आँख में दृष्टि दोष क्या है? यह कितने प्रकार के होते हैं?"
+      "confidence": 0.98,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "What is the approximate value of the least distance of distinct vision?",
+      "prashna": "स्पष्ट दृष्टि की न्यूनतम दूरी का मान लगभग कितना होता है ?"
+    },
+    {
+      "id": "short_8",
+      "type": "short_answer",
+      "chapter": "11",
+      "chapter_name": "The Human Eye and the Colourful World",
+      "confidence": 0.99,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "What is myopia? Which lens do we use to correct it?",
+      "prashna": "निकट दृष्टि दोष क्या है ? इसे दूर करने के लिए हम किस लेंस का व्यवहार करते हैं ?"
+    },
+    {
+      "id": "obj_3",
+      "type": "objective",
+      "chapter": "11",
+      "chapter_name": "The Human Eye and the Colourful World",
+      "confidence": 0.99,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "The part of the eye on which the image of an object is formed is-",
+      "prashna": "किसी वस्तु का प्रतिबिम्ब आँख के जिस भाग पर पड़ता है, वह है-",
+      "options": {
+        "A": "Cornea",
+        "B": "Retina",
+        "C": "Pupil",
+        "D": "Iris"
+      },
+      "vikalpa": {
+        "A": "कॉर्निया",
+        "B": "रेटिना",
+        "C": "पुतली",
+        "D": "आइरिस"
+      }
+    },
+    {
+      "id": "obj_4",
+      "type": "objective",
+      "chapter": "11",
+      "chapter_name": "The Human Eye and the Colourful World",
+      "confidence": 0.98,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "The far point for a healthy eye is-",
+      "prashna": "एक स्वस्थ आँख के लिए दूर बिन्दु होता है-",
+      "options": {
+        "A": "$25$ cm",
+        "B": "Zero",
+        "C": "$250$ cm",
+        "D": "Infinity"
+      },
+      "vikalpa": {
+        "A": "$25$ सेमी",
+        "B": "शून्य",
+        "C": "$250$ सेमी",
+        "D": "अनन्त"
+      }
+    },
+    {
+      "id": "obj_7",
+      "type": "objective",
+      "chapter": "11",
+      "chapter_name": "The Human Eye and the Colourful World",
+      "confidence": 0.99,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "The eye which cannot see nearby objects clearly has-",
+      "prashna": "जो नेत्र निकट स्थित वस्तु को साफ नहीं देख सकता उस नेत्र में होता है-",
+      "options": {
+        "A": "Hypermetropia",
+        "B": "Myopia",
+        "C": "Presbyopia",
+        "D": "Color blindness"
+      },
+      "vikalpa": {
+        "A": "दूर दृष्टि दोष",
+        "B": "निकट दृष्टि दोष",
+        "C": "जरादृष्टि दोष",
+        "D": "वर्णांधता"
+      }
     },
     {
       "id": "short_2",
       "type": "short_answer",
       "chapter": "11",
       "chapter_name": "The Human Eye and the Colourful World",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Why is the color of railway signal light always red?",
+      "confidence": 0.99,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "Which color of light has the maximum wavelength?",
+      "prashna": "किस वर्ण के प्रकाश का तरंगदैर्घ्य अधिकतम होता है?"
+    },
+    {
+      "id": "short_7",
+      "type": "short_answer",
+      "chapter": "11",
+      "chapter_name": "The Human Eye and the Colourful World",
+      "confidence": 0.97,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "Why is the color of railway signal light only red?",
       "prashna": "रेलवे के सिग्नल का प्रकाश लाल रंग का ही क्यों होता है?"
     }
   ],
@@ -1188,7 +1208,7 @@
       "confidence": 0.95,
       "raw_choice": "",
       "question": "Twinkling of stars shows which phenomenon of light?",
-      "prashna": "तायों का दैटभदटभाना, प्रकाश की ककस घटना को दशाथता है ?",
+      "prashna": "तायों का दटभदटभाना, प्रकाश की ककस घटना को दशाथता है ?",
       "options": {
         "A": "Refraction of light",
         "B": "Dispersion of light",
@@ -1520,15 +1540,15 @@
       "question": "The far point for the normal vision is",
       "prashna": "सामान्य नेत्र के लिए दूर बिन्दु है",
       "options": {
-        "A": "$25\text{ mm}$",
-        "B": "$25\text{ cm}$",
-        "C": "$25\text{ m}$",
+        "A": "$25\\text{ mm}$",
+        "B": "$25\\text{ cm}$",
+        "C": "$25\\text{ m}$",
         "D": "infinity"
       },
       "vikalpa": {
-        "A": "$25\text{ मिमी}$",
-        "B": "$25\text{ सेमी}$",
-        "C": "$25\text{ मी}$",
+        "A": "$25\\text{ मिमी}$",
+        "B": "$25\\text{ सेमी}$",
+        "C": "$25\\text{ मी}$",
         "D": "अनंत"
       }
     },
@@ -1609,15 +1629,15 @@
       "prashna": "एक स्वस्थ मानव नेत्र के लिए निकट-बिन्दु तथा दूर-बिन्दु क्रमशः होते हैं",
       "options": {
         "A": "$0$ and infinity",
-        "B": "$25 \text{ cm}$ and $250 \text{ cm}$",
-        "C": "$25 \text{ cm}$ and infinity",
-        "D": "$0$ and $25 \text{ cm}$"
+        "B": "$25 \\text{ cm}$ and $250 \\text{ cm}$",
+        "C": "$25 \\text{ cm}$ and infinity",
+        "D": "$0$ and $25 \\text{ cm}$"
       },
       "vikalpa": {
         "A": "$0$ एवं अनंत",
-        "B": "$25 \text{ cm}$ एवं $250 \text{ cm}$",
-        "C": "$25 \text{ cm}$ एवं अनंत",
-        "D": "$0$ एवं $25 \text{ cm}$"
+        "B": "$25 \\text{ cm}$ एवं $250 \\text{ cm}$",
+        "C": "$25 \\text{ cm}$ एवं अनंत",
+        "D": "$0$ एवं $25 \\text{ cm}$"
       }
     },
     {

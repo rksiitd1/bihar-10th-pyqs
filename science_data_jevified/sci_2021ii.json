@@ -77,13 +77,13 @@
         "options": {
             "A": "$\\sin r / \\sin i$",
             "B": "$\\sin i / \\sin r$",
-            "C": "$\\sin i \times \\sin r$",
+            "C": "$\\sin i \\times \\sin r$",
             "D": "$\\sin i + \\sin r$"
         },
         "vikalpa": {
             "A": "$\\sin r / \\sin i$",
             "B": "$\\sin i / \\sin r$",
-            "C": "$\\sin i \times \\sin r$",
+            "C": "$\\sin i \\times \\sin r$",
             "D": "$\\sin i + \\sin r$"
         }
     },
@@ -94,8 +94,8 @@
         "chapter_name": "Light – Reflection and Refraction",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If the focal length of a spherical mirror is $+20\text{ cm}$, then what kind of spherical mirror is it?",
-        "prashna": "एक गोलीय दर्पण की फोकस दूरी $+20\text{ cm}$ है, तो यह गोलीय दर्पण कैसा है?",
+        "question": "If the focal length of a spherical mirror is $+20\\text{ cm}$, then what kind of spherical mirror is it?",
+        "prashna": "एक गोलीय दर्पण की फोकस दूरी $+20\\text{ cm}$ है, तो यह गोलीय दर्पण कैसा है?",
         "options": {
             "A": "Convex",
             "B": "Concave",
@@ -207,16 +207,16 @@
         "question": "The value of one unit of electrical energy is",
         "prashna": "एक यूनिट विद्युत ऊर्जा का मान है,",
         "options": {
-            "A": "$3.6 \times 10^3\text{ J}$",
-            "B": "$3.6 \times 10^5\text{ J}$",
-            "C": "$3.6 \times 10^4\text{ J}$",
-            "D": "$3.6 \times 10^6\text{ J}$"
+            "A": "$3.6 \\times 10^3\\text{ J}$",
+            "B": "$3.6 \\times 10^5\\text{ J}$",
+            "C": "$3.6 \\times 10^4\\text{ J}$",
+            "D": "$3.6 \\times 10^6\\text{ J}$"
         },
         "vikalpa": {
-            "A": "$3.6 \times 10^3\text{ J}$",
-            "B": "$3.6 \times 10^5\text{ J}$",
-            "C": "$3.6 \times 10^4\text{ J}$",
-            "D": "$3.6 \times 10^6\text{ J}$"
+            "A": "$3.6 \\times 10^3\\text{ J}$",
+            "B": "$3.6 \\times 10^5\\text{ J}$",
+            "C": "$3.6 \\times 10^4\\text{ J}$",
+            "D": "$3.6 \\times 10^6\\text{ J}$"
         }
     },
     {
@@ -383,16 +383,16 @@
         "question": "What is the molecular formula of Benzene?",
         "prashna": "बेंजीन का अणुसूत्र क्या है?",
         "options": {
-            "A": "$\text{CH}_4$",
-            "B": "$\text{C}_2\text{H}_6$",
-            "C": "$\text{C}_6\text{H}_6$",
-            "D": "$\text{C}_2\text{H}_4$"
+            "A": "$\\text{CH}_4$",
+            "B": "$\\text{C}_2\\text{H}_6$",
+            "C": "$\\text{C}_6\\text{H}_6$",
+            "D": "$\\text{C}_2\\text{H}_4$"
         },
         "vikalpa": {
-            "A": "$\text{CH}_4$",
-            "B": "$\text{C}_2\text{H}_6$",
-            "C": "$\text{C}_6\text{H}_6$",
-            "D": "$\text{C}_2\text{H}_4$"
+            "A": "$\\text{CH}_4$",
+            "B": "$\\text{C}_2\\text{H}_6$",
+            "C": "$\\text{C}_6\\text{H}_6$",
+            "D": "$\\text{C}_2\\text{H}_4$"
         }
     },
     {
@@ -424,8 +424,8 @@
         "chapter_name": "Carbon and its Compounds",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\text{C}_n\text{H}_{2n}$ is the general formula of which of the following?",
-        "prashna": "$\text{C}_n\text{H}_{2n}$ निम्नलिखित में किसका सामान्य सूत्र है?",
+        "question": "$\\text{C}_n\\text{H}_{2n}$ is the general formula of which of the following?",
+        "prashna": "$\\text{C}_n\\text{H}_{2n}$ निम्नलिखित में किसका सामान्य सूत्र है?",
         "options": {
             "A": "Alkane",
             "B": "Alkene",
@@ -515,16 +515,16 @@
         "question": "Which of the following compounds is an acid?",
         "prashna": "निम्नांकित यौगिकों में कौन अम्ल है?",
         "options": {
-            "A": "$\text{CuO}$",
-            "B": "$\text{H}_2\text{SO}_4$",
-            "C": "$\text{Na}_2\text{O}$",
-            "D": "$\text{Ca(OH)}_2$"
+            "A": "$\\text{CuO}$",
+            "B": "$\\text{H}_2\\text{SO}_4$",
+            "C": "$\\text{Na}_2\\text{O}$",
+            "D": "$\\text{Ca(OH)}_2$"
         },
         "vikalpa": {
-            "A": "$\text{CuO}$",
-            "B": "$\text{H}_2\text{SO}_4$",
-            "C": "$\text{Na}_2\text{O}$",
-            "D": "$\text{Ca(OH)}_2$"
+            "A": "$\\text{CuO}$",
+            "B": "$\\text{H}_2\\text{SO}_4$",
+            "C": "$\\text{Na}_2\\text{O}$",
+            "D": "$\\text{Ca(OH)}_2$"
         }
     },
     {
@@ -556,8 +556,8 @@
         "chapter_name": "Carbon and its Compounds",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "What is the name of the compound with the $-\text{OH}$ functional group?",
-        "prashna": "$-\text{OH}$ अभिक्रियाशील मूलक वाले यौगिक का नाम क्या है?",
+        "question": "What is the name of the compound with the $-\\text{OH}$ functional group?",
+        "prashna": "$-\\text{OH}$ अभिक्रियाशील मूलक वाले यौगिक का नाम क्या है?",
         "options": {
             "A": "Ketone",
             "B": "Alcohol",
@@ -669,16 +669,16 @@
         "question": "Which of the following is a basic oxide?",
         "prashna": "निम्नाकिंत में कौन क्षारीय आक्साइड है?",
         "options": {
-            "A": "$\text{SO}_2$",
-            "B": "$\text{NO}_2$",
-            "C": "$\text{P}_2\text{O}_5$",
-            "D": "$\text{Na}_2\text{O}$"
+            "A": "$\\text{SO}_2$",
+            "B": "$\\text{NO}_2$",
+            "C": "$\\text{P}_2\\text{O}_5$",
+            "D": "$\\text{Na}_2\\text{O}$"
         },
         "vikalpa": {
-            "A": "$\text{SO}_2$",
-            "B": "$\text{NO}_2$",
-            "C": "$\text{P}_2\text{O}_5$",
-            "D": "$\text{Na}_2\text{O}$"
+            "A": "$\\text{SO}_2$",
+            "B": "$\\text{NO}_2$",
+            "C": "$\\text{P}_2\\text{O}_5$",
+            "D": "$\\text{Na}_2\\text{O}$"
         }
     },
     {
@@ -691,16 +691,16 @@
         "question": "Baking powder is a mixture of",
         "prashna": "बेकिंग पाउडर एक मिश्रण है।",
         "options": {
-            "A": "$\text{Na}_2\text{CO}_3$ and $\text{CaO}$",
-            "B": "$\text{NaHCO}_3$ and Acetic acid",
-            "C": "$\text{Ca(OH)}_2$ and $\text{Na}_2\text{O}$",
-            "D": "$\text{NaHCO}_3$ and Tartaric acid"
+            "A": "$\\text{Na}_2\\text{CO}_3$ and $\\text{CaO}$",
+            "B": "$\\text{NaHCO}_3$ and Acetic acid",
+            "C": "$\\text{Ca(OH)}_2$ and $\\text{Na}_2\\text{O}$",
+            "D": "$\\text{NaHCO}_3$ and Tartaric acid"
         },
         "vikalpa": {
-            "A": "$\text{Na}_2\text{CO}_3$ एवं $\text{CaO}$ का",
-            "B": "$\text{NaHCO}_3$ एवं ऐसीटिक अम्ल का",
-            "C": "$\text{Ca(OH)}_2$ एवं $\text{Na}_2\text{O}$ का",
-            "D": "$\text{NaHCO}_3$ एवं टार्टरिक अम्ल का"
+            "A": "$\\text{Na}_2\\text{CO}_3$ एवं $\\text{CaO}$ का",
+            "B": "$\\text{NaHCO}_3$ एवं ऐसीटिक अम्ल का",
+            "C": "$\\text{Ca(OH)}_2$ एवं $\\text{Na}_2\\text{O}$ का",
+            "D": "$\\text{NaHCO}_3$ एवं टार्टरिक अम्ल का"
         }
     },
     {
@@ -708,7 +708,7 @@
         "type": "objective",
         "chapter": "6",
         "chapter_name": "Life Processes",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "manual_review::Life Processes",
         "question": "The word 'nucleus' was given by whom?",
         "prashna": "'न्यूक्लियस' शब्द किनके द्वारा दी गई है ?",
@@ -752,7 +752,7 @@
         "type": "objective",
         "chapter": "9",
         "chapter_name": "Heredity and Evolution",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "manual_review::Heredity and Evolution",
         "question": "By whom was the famous book 'Micrographia' written?",
         "prashna": "प्रसिद्ध पुस्तक 'द माइक्रोग्राफिया' किनके द्वारा लिखी गई थी ?",
@@ -1241,16 +1241,16 @@
         "question": "The charge on an electron is",
         "prashna": "इलेक्ट्रॉन पर आवेश होता है",
         "options": {
-            "A": "$-1.6 \times 10^{20}\text{ Coulomb}$",
-            "B": "$-1.6 \times 10^{-27}\text{ Coulomb}$",
-            "C": "$-1.6 \times 10^{-19}\text{ Coulomb}$",
-            "D": "$-1.6 \times 10^{-19}\text{ Coulomb}$"
+            "A": "$-1.6 \\times 10^{20}\\text{ Coulomb}$",
+            "B": "$-1.6 \\times 10^{-27}\\text{ Coulomb}$",
+            "C": "$-1.6 \\times 10^{-19}\\text{ Coulomb}$",
+            "D": "$-1.6 \\times 10^{-19}\\text{ Coulomb}$"
         },
         "vikalpa": {
-            "A": "$-1.6 \times 10^{20}$ कूलम्ब",
-            "B": "$-1.6 \times 10^{-27}$ कूलम्ब",
-            "C": "$-1.6 \times 10^{-19}$ कूलम्ब",
-            "D": "$-1.6 \times 10^{-19}$ कूलम्ब"
+            "A": "$-1.6 \\times 10^{20}$ कूलम्ब",
+            "B": "$-1.6 \\times 10^{-27}$ कूलम्ब",
+            "C": "$-1.6 \\times 10^{-19}$ कूलम्ब",
+            "D": "$-1.6 \\times 10^{-19}$ कूलम्ब"
         }
     },
     {
@@ -1307,16 +1307,16 @@
         "question": "Which of the following is an example of a displacement reaction?",
         "prashna": "निम्न में से कौन विस्थापन अभिक्रिया का एक उदाहरण है?",
         "options": {
-            "A": "$\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$",
-            "B": "$\text{CaO} + \text{H}_2\text{O} \rightarrow \text{Ca(OH)}_2$",
-            "C": "$\text{Fe} + \text{CuSO}_4 \rightarrow \text{FeSO}_4 + \text{Cu}$",
-            "D": "$\text{NaOH} + \text{HCl} \rightarrow \text{NaCl} + \text{H}_2\text{O}$"
+            "A": "$\\text{CaCO}_3 \\rightarrow \\text{CaO} + \\text{CO}_2$",
+            "B": "$\\text{CaO} + \\text{H}_2\\text{O} \\rightarrow \\text{Ca(OH)}_2$",
+            "C": "$\\text{Fe} + \\text{CuSO}_4 \\rightarrow \\text{FeSO}_4 + \\text{Cu}$",
+            "D": "$\\text{NaOH} + \\text{HCl} \\rightarrow \\text{NaCl} + \\text{H}_2\\text{O}$"
         },
         "vikalpa": {
-            "A": "$\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$",
-            "B": "$\text{CaO} + \text{H}_2\text{O} \rightarrow \text{Ca(OH)}_2$",
-            "C": "$\text{Fe} + \text{CuSO}_4 \rightarrow \text{FeSO}_4 + \text{Cu}$",
-            "D": "$\text{NaOH} + \text{HCl} \rightarrow \text{NaCl} + \text{H}_2\text{O}$"
+            "A": "$\\text{CaCO}_3 \\rightarrow \\text{CaO} + \\text{CO}_2$",
+            "B": "$\\text{CaO} + \\text{H}_2\\text{O} \\rightarrow \\text{Ca(OH)}_2$",
+            "C": "$\\text{Fe} + \\text{CuSO}_4 \\rightarrow \\text{FeSO}_4 + \\text{Cu}$",
+            "D": "$\\text{NaOH} + \\text{HCl} \\rightarrow \\text{NaCl} + \\text{H}_2\\text{O}$"
         }
     },
     {
@@ -1351,16 +1351,16 @@
         "question": "Which of the following is a salt?",
         "prashna": "निम्नलिखित में लवण कौन है?",
         "options": {
-            "A": "$\text{NaOH}$",
-            "B": "$\text{NaCl}$",
-            "C": "$\text{HCl}$",
-            "D": "$\text{KOH}$"
+            "A": "$\\text{NaOH}$",
+            "B": "$\\text{NaCl}$",
+            "C": "$\\text{HCl}$",
+            "D": "$\\text{KOH}$"
         },
         "vikalpa": {
-            "A": "$\text{NaOH}$",
-            "B": "$\text{NaCl}$",
-            "C": "$\text{HCl}$",
-            "D": "$\text{KOH}$"
+            "A": "$\\text{NaOH}$",
+            "B": "$\\text{NaCl}$",
+            "C": "$\\text{HCl}$",
+            "D": "$\\text{KOH}$"
         }
     },
     {
@@ -1373,16 +1373,16 @@
         "question": "The molecular formula of Tutiya (blue vitriol) is",
         "prashna": "तुतीया (नीला थोथा) का अणुसूत्र है।",
         "options": {
-            "A": "$\text{CuSO}_4 \\cdot 5\text{H}_2\text{O}$",
-            "B": "$\text{Na}_2\text{B}_4\text{O}_7 \\cdot 10\text{H}_2\text{O}$",
-            "C": "$\text{CHCl}_3$",
-            "D": "$\text{KOH}$"
+            "A": "$\\text{CuSO}_4 \\cdot 5\\text{H}_2\\text{O}$",
+            "B": "$\\text{Na}_2\\text{B}_4\\text{O}_7 \\cdot 10\\text{H}_2\\text{O}$",
+            "C": "$\\text{CHCl}_3$",
+            "D": "$\\text{KOH}$"
         },
         "vikalpa": {
-            "A": "$\text{CuSO}_4 \\cdot 5\text{H}_2\text{O}$",
-            "B": "$\text{Na}_2\text{B}_4\text{O}_7 \\cdot 10\text{H}_2\text{O}$",
-            "C": "$\text{CHCl}_3$",
-            "D": "$\text{KOH}$"
+            "A": "$\\text{CuSO}_4 \\cdot 5\\text{H}_2\\text{O}$",
+            "B": "$\\text{Na}_2\\text{B}_4\\text{O}_7 \\cdot 10\\text{H}_2\\text{O}$",
+            "C": "$\\text{CHCl}_3$",
+            "D": "$\\text{KOH}$"
         }
     },
     {
@@ -1434,7 +1434,7 @@
         "type": "objective",
         "chapter": "4",
         "chapter_name": "Carbon and its Compounds",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "manual_review::Carbon and its Compounds",
         "question": "Carbon is a",
         "prashna": "कार्बन है",
@@ -1461,15 +1461,15 @@
         "question": "Which of the following is an unsaturated hydrocarbon?",
         "prashna": "निम्न में से कौन-सा असंतृप्त हाइड्रोकार्बन है ?",
         "options": {
-            "A": "$\text{CH}_4$",
-            "B": "$\text{C}_2\text{H}_6$",
-            "C": "$\text{C}_2\text{H}_4$",
+            "A": "$\\text{CH}_4$",
+            "B": "$\\text{C}_2\\text{H}_6$",
+            "C": "$\\text{C}_2\\text{H}_4$",
             "D": "All of these"
         },
         "vikalpa": {
-            "A": "$\text{CH}_4$",
-            "B": "$\text{C}_2\text{H}_6$",
-            "C": "$\text{C}_2\text{H}_4$",
+            "A": "$\\text{CH}_4$",
+            "B": "$\\text{C}_2\\text{H}_6$",
+            "C": "$\\text{C}_2\\text{H}_4$",
             "D": "इनमें से सभी"
         }
     },
@@ -1483,16 +1483,16 @@
         "question": "Which is an aromatic hydrocarbon?",
         "prashna": "ऐरोमेटिक हाइड्रोकार्बन है।",
         "options": {
-            "A": "$\text{CH}_4$",
-            "B": "$\text{C}_2\text{H}_4$",
-            "C": "$\text{C}_6\text{H}_6$",
-            "D": "$\text{C}_3\text{H}_8$"
+            "A": "$\\text{CH}_4$",
+            "B": "$\\text{C}_2\\text{H}_4$",
+            "C": "$\\text{C}_6\\text{H}_6$",
+            "D": "$\\text{C}_3\\text{H}_8$"
         },
         "vikalpa": {
-            "A": "$\text{CH}_4$",
-            "B": "$\text{C}_2\text{H}_4$",
-            "C": "$\text{C}_6\text{H}_6$",
-            "D": "$\text{C}_3\text{H}_8$"
+            "A": "$\\text{CH}_4$",
+            "B": "$\\text{C}_2\\text{H}_4$",
+            "C": "$\\text{C}_6\\text{H}_6$",
+            "D": "$\\text{C}_3\\text{H}_8$"
         }
     },
     {
@@ -1527,16 +1527,16 @@
         "question": "Which of the following is a metalloid?",
         "prashna": "निम्नाकिंत में कौन उपधातु है ?",
         "options": {
-            "A": "$\text{Cu}$",
-            "B": "$\text{Ni}$",
-            "C": "$\text{Sb}$",
-            "D": "$\text{Fe}$"
+            "A": "$\\text{Cu}$",
+            "B": "$\\text{Ni}$",
+            "C": "$\\text{Sb}$",
+            "D": "$\\text{Fe}$"
         },
         "vikalpa": {
-            "A": "$\text{Cu}$",
-            "B": "$\text{Ni}$",
-            "C": "$\text{Sb}$",
-            "D": "$\text{Fe}$"
+            "A": "$\\text{Cu}$",
+            "B": "$\\text{Ni}$",
+            "C": "$\\text{Sb}$",
+            "D": "$\\text{Fe}$"
         }
     },
     {
@@ -1747,15 +1747,15 @@
         "question": "The average weight of the human brain is",
         "prashna": "मानव मस्तिष्क का औसत भार है",
         "options": {
-            "A": "$1\text{ kg}$",
-            "B": "$2\text{ kg}$",
-            "C": "$1.4\text{ kg}$",
+            "A": "$1\\text{ kg}$",
+            "B": "$2\\text{ kg}$",
+            "C": "$1.4\\text{ kg}$",
             "D": "None of these"
         },
         "vikalpa": {
-            "A": "$1\text{ kg}$",
-            "B": "$2\text{ kg}$",
-            "C": "$1.4\text{ kg}$",
+            "A": "$1\\text{ kg}$",
+            "B": "$2\\text{ kg}$",
+            "C": "$1.4\\text{ kg}$",
             "D": "इनमें से कोई नहीं"
         }
     },
@@ -1766,8 +1766,8 @@
         "chapter_name": "Light – Reflection and Refraction",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Find the power of a concave lens having a focal length of $2\text{m}$.",
-        "prashna": "$2\text{m}$ फोकस दूरी वाले किस अवतल लेंस की क्षमता ज्ञात करें।"
+        "question": "Find the power of a concave lens having a focal length of $2\\text{m}$.",
+        "prashna": "$2\\text{m}$ फोकस दूरी वाले किस अवतल लेंस की क्षमता ज्ञात करें।"
     },
     {
         "id": "short_2",

@@ -37,79 +37,23 @@
   ],
   "2014": [
     {
-      "id": "obj_16",
-      "type": "objective",
-      "chapter": "9",
-      "chapter_name": "Heredity and Evolution",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Who presented the word 'Gene'?",
-      "prashna": "'जीन' शब्द किसने प्रस्तुत किया ?",
-      "options": {
-        "A": "Mendel",
-        "B": "Darwin",
-        "C": "Johannsen",
-        "D": "Lamarck"
-      },
-      "vikalpa": {
-        "A": "मेंडल",
-        "B": "डार्विन",
-        "C": "जोहनसन",
-        "D": "लैमार्क"
-      }
-    },
-    {
-      "id": "obj_37",
-      "type": "objective",
-      "chapter": "9",
-      "chapter_name": "Heredity and Evolution",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is called 'Father of Genetics'?",
-      "prashna": "निम्नलिखित में से किसे 'आनुवंशिकी का पिता' कहा जाता है?",
-      "options": {
-        "A": "Charles Darwin",
-        "B": "Gregor Johann Mendel",
-        "C": "Lamarck",
-        "D": "Weismann"
-      },
-      "vikalpa": {
-        "A": "चार्ल्स डार्विन",
-        "B": "ग्रेगर जॉन मेंडल",
-        "C": "लामार्क",
-        "D": "वाइसमान"
-      }
-    },
-    {
-      "id": "obj_39",
-      "type": "objective",
-      "chapter": "9",
-      "chapter_name": "Heredity and Evolution",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The number of chromosomes in male gamete is",
-      "prashna": "नर- युग्मक में गुणसूत्र की संख्या होती है",
-      "options": {
-        "A": "22",
-        "B": "23",
-        "C": "24",
-        "D": "11"
-      },
-      "vikalpa": {
-        "A": "22",
-        "B": "23",
-        "C": "24",
-        "D": "11"
-      }
-    },
-    {
-      "id": "short_15",
+      "id": "short_22",
       "type": "short_answer",
       "chapter": "9",
       "chapter_name": "Heredity and Evolution",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Draw a clean labeled diagram of a chromosome.",
+      "confidence": 1.0,
+      "raw_choice": "9. Heredity and Evolution (आनुवंशिकता एवं जैव विकास)",
+      "question": "Who is the 'Father of Genetics'?",
+      "prashna": "'आनुवंशिकी के जनक' कौन हैं ?"
+    },
+    {
+      "id": "short_26",
+      "type": "short_answer",
+      "chapter": "9",
+      "chapter_name": "Heredity and Evolution",
+      "confidence": 0.99,
+      "raw_choice": "9. Heredity and Evolution (आनुवंशिकता एवं जैव विकास)",
+      "question": "Draw a neat labeled diagram of a chromosome.",
       "prashna": "गुणसूत्र का स्वच्छ नामांकित चित्र बनाइए।"
     },
     {
@@ -117,10 +61,10 @@
       "type": "objective",
       "chapter": "9",
       "chapter_name": "Heredity and Evolution",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What type of organs are the wings of insects and the wings of bats?",
-      "prashna": "कीटों के पंख और चमगादड़ के पंख किस तरह के अंग है?",
+      "confidence": 1.0,
+      "raw_choice": "9. Heredity and Evolution (आनुवंशिकता एवं जैव विकास)",
+      "question": "What kind of organs are the wings of insects and the wings of bats?",
+      "prashna": "कीटों के पंख और चमगादड़ के पंख किस तरह के अंग हैं?",
       "options": {
         "A": "Homologous organs",
         "B": "Vestigial organs",
@@ -130,7 +74,7 @@
       "vikalpa": {
         "A": "समजात अंग",
         "B": "अवशेषी अंग",
-        "C": "समवृत्ति अंग",
+        "C": "संवृत्ति अंग",
         "D": "इनमें से कोई नहीं"
       }
     }
@@ -541,7 +485,7 @@
       "type": "objective",
       "chapter": "9",
       "chapter_name": "Heredity and Evolution",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Heredity and Evolution",
       "question": "By whom was the famous book 'Micrographia' written?",
       "prashna": "प्रसिद्ध पुस्तक 'द माइक्रोग्राफिया' किनके द्वारा लिखी गई थी ?",

@@ -182,19 +182,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The value of $1 + \\cot^2 \theta$ will be-",
-        "prashna": "$1 + \\cot^2 \theta$ का मान होगा-",
+        "question": "The value of $1 + \\cot^2 \\theta$ will be-",
+        "prashna": "$1 + \\cot^2 \\theta$ का मान होगा-",
         "options": {
-            "A": "$\\sec^2 \theta$",
-            "B": "$\\csc^2 \theta$",
-            "C": "$\tan^2 \theta$",
-            "D": "$\\cot^2 \theta$"
+            "A": "$\\sec^2 \\theta$",
+            "B": "$\\csc^2 \\theta$",
+            "C": "$\\tan^2 \\theta$",
+            "D": "$\\cot^2 \\theta$"
         },
         "vikalpa": {
-            "A": "$\\sec^2 \theta$",
-            "B": "$\\csc^2 \theta$",
-            "C": "$\tan^2 \theta$",
-            "D": "$\\cot^2 \theta$"
+            "A": "$\\sec^2 \\theta$",
+            "B": "$\\csc^2 \\theta$",
+            "C": "$\\tan^2 \\theta$",
+            "D": "$\\cot^2 \\theta$"
         }
     },
     {
@@ -296,8 +296,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\cos A = \\frac{4}{5}$ then the value of $\tan A$ will be ................",
-        "prashna": "यदि $\\cos A = \\frac{4}{5}$ तो $\tan A$ का मान ................ होगा ।"
+        "question": "If $\\cos A = \\frac{4}{5}$ then the value of $\\tan A$ will be ................",
+        "prashna": "यदि $\\cos A = \\frac{4}{5}$ तो $\\tan A$ का मान ................ होगा ।"
     },
     {
         "id": "short_9",
@@ -306,8 +306,8 @@
         "chapter_name": "Real Numbers",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "True or False - The product of two numbers is equal to $H.C.F. \times L.C.M.$",
-        "prashna": "सही या गलत - दो संख्याओं का गुणनफल $= H.C.F. \times L.C.M.$"
+        "question": "True or False - The product of two numbers is equal to $H.C.F. \\times L.C.M.$",
+        "prashna": "सही या गलत - दो संख्याओं का गुणनफल $= H.C.F. \\times L.C.M.$"
     },
     {
         "id": "short_10",
@@ -386,8 +386,8 @@
         "chapter_name": "Surface Areas and Volumes",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Two cubes each of volume $64\text{ cm}^3$ are joint end to end. Find the surface area of the resulting cuboid.",
-        "prashna": "दो घनों जिनमें से प्रत्येक का आयतन $64\text{ cm}^3$ है के संलग्न फलकों को जोड़कर एक घनाभ बनाया जाता है । घनाभ का पृष्ठीय क्षेत्रफल ज्ञात करें ।"
+        "question": "Two cubes each of volume $64\\text{ cm}^3$ are joint end to end. Find the surface area of the resulting cuboid.",
+        "prashna": "दो घनों जिनमें से प्रत्येक का आयतन $64\\text{ cm}^3$ है के संलग्न फलकों को जोड़कर एक घनाभ बनाया जाता है । घनाभ का पृष्ठीय क्षेत्रफल ज्ञात करें ।"
     },
     {
         "id": "short_18",
@@ -406,8 +406,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan A = \\cot A$ then prove that - $A + B = 90^\\circ$",
-        "prashna": "यदि $\tan A = \\cot A$ तो सिद्ध करें - $A + B = 90^\\circ$"
+        "question": "If $\\tan A = \\cot A$ then prove that - $A + B = 90^\\circ$",
+        "prashna": "यदि $\\tan A = \\cot A$ तो सिद्ध करें - $A + B = 90^\\circ$"
     },
     {
         "id": "short_20",
@@ -476,8 +476,8 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Each side of an equilateral triangle ABC is $a$ units. Prove that the altitude of the triangle will be $\\frac{\\sqrt{3}}, {2}a$.",
-        "prashna": "समबाहु $\\Delta ABC$ की प्रत्येक भुजा $a$ इकाई है तो सिद्ध करें कि त्रिभुज का शीर्ष लम्ब $\\frac{\\sqrt{3}}, {2}a$ होगा ।"
+        "question": "Each side of an equilateral triangle ABC is $a$ units. Prove that the altitude of the triangle will be $\\frac{\\sqrt{3}}{2}a$.",
+        "prashna": "समबाहु $\\Delta ABC$ की प्रत्येक भुजा $a$ इकाई है तो सिद्ध करें कि त्रिभुज का शीर्ष लम्ब $\\frac{\\sqrt{3}}{2}a$ होगा ।"
     },
     {
         "id": "short_27",
@@ -514,8 +514,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan(A + B) = \\sqrt{3}$ and $\tan(A - B) = \\frac{1}{\\sqrt{3}}$, $0 < A + B < 90^\\circ$, $A > B$, then find the value of $A$ and $B$.",
-        "prashna": "यदि $\tan(A + B) = \\sqrt{3}$ और $\tan(A - B) = \\frac{1}{\\sqrt{3}}$, $0 < A + B < 90^\\circ$, $A > B$, तो $A$ और $B$ का मान ज्ञात करें ।"
+        "question": "If $\\tan(A + B) = \\sqrt{3}$ and $\\tan(A - B) = \\frac{1}{\\sqrt{3}}$, $0 < A + B < 90^\\circ$, $A > B$, then find the value of $A$ and $B$.",
+        "prashna": "यदि $\\tan(A + B) = \\sqrt{3}$ और $\\tan(A - B) = \\frac{1}{\\sqrt{3}}$, $0 < A + B < 90^\\circ$, $A > B$, तो $A$ और $B$ का मान ज्ञात करें ।"
     },
     {
         "id": "short_30",
@@ -524,8 +524,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that $\\sqrt{\\frac{1 + \\sin A}{1 - \\sin A}} = \\sec A + \tan A$",
-        "prashna": "सिद्ध करें $\\sqrt{\\frac{1 + \\sin A}{1 - \\sin A}} = \\sec A + \tan A$"
+        "question": "Prove that $\\sqrt{\\frac{1 + \\sin A}{1 - \\sin A}} = \\sec A + \\tan A$",
+        "prashna": "सिद्ध करें $\\sqrt{\\frac{1 + \\sin A}{1 - \\sin A}} = \\sec A + \\tan A$"
     },
     {
         "id": "short_31",

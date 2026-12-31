@@ -55,14 +55,14 @@
         "options": {
             "A": "$2 + \\sqrt{3}$",
             "B": "$5 - \\sqrt{3}$",
-            "C": "$\\frac{\\sqrt{3}}, {\\sqrt{5}}$",
-            "D": "$\\frac{\\sqrt{12}}, {\\sqrt{3}}$"
+            "C": "$\\frac{\\sqrt{3}}{\\sqrt{5}}$",
+            "D": "$\\frac{\\sqrt{12}}{\\sqrt{3}}$"
         },
         "vikalpa": {
             "A": "$2 + \\sqrt{3}$",
             "B": "$5 - \\sqrt{3}$",
-            "C": "$\\frac{\\sqrt{3}}, {\\sqrt{5}}$",
-            "D": "$\\frac{\\sqrt{12}}, {\\sqrt{3}}$"
+            "C": "$\\frac{\\sqrt{3}}{\\sqrt{5}}$",
+            "D": "$\\frac{\\sqrt{12}}{\\sqrt{3}}$"
         }
     },
     {
@@ -72,18 +72,18 @@
         "chapter_name": "Real Numbers",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Which of the following is $\\frac{p}{2^n \times 5^m}$ form of 0.105?",
-        "prashna": "0.105 का $\\frac{p}{2^n \times 5^m}$ रूप निम्नलिखित में कौन है?",
+        "question": "Which of the following is $\\frac{p}{2^n \\times 5^m}$ form of 0.105?",
+        "prashna": "0.105 का $\\frac{p}{2^n \\times 5^m}$ रूप निम्नलिखित में कौन है?",
         "options": {
-            "A": "$\\frac{12}{2^4 \times 5^0}$",
-            "B": "$\\frac{21}{2^3 \times 5^2}$",
-            "C": "$\\frac{21}{2^3 \times 5^3}$",
+            "A": "$\\frac{12}{2^4 \\times 5^0}$",
+            "B": "$\\frac{21}{2^3 \\times 5^2}$",
+            "C": "$\\frac{21}{2^3 \\times 5^3}$",
             "D": "none of these"
         },
         "vikalpa": {
-            "A": "$\\frac{12}{2^4 \times 5^0}$",
-            "B": "$\\frac{21}{2^3 \times 5^2}$",
-            "C": "$\\frac{21}{2^3 \times 5^3}$",
+            "A": "$\\frac{12}{2^4 \\times 5^0}$",
+            "B": "$\\frac{21}{2^3 \\times 5^2}$",
+            "C": "$\\frac{21}{2^3 \\times 5^3}$",
             "D": "इनमें से कोई नहीं"
         }
     },
@@ -138,8 +138,8 @@
         "chapter_name": "Real Numbers",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "For two positive integers $a$ and $b$, $\\frac{HCF(a, b) \times LCM(a, b)}{ab}$ is equal to",
-        "prashna": "दो धन पूर्णांकों $a$ और $b$ के लिए $\\frac{म० स० (a, b) \times ल० स० (a, b)}{ab}$ बराबर है",
+        "question": "For two positive integers $a$ and $b$, $\\frac{HCF(a, b) \\times LCM(a, b)}{ab}$ is equal to",
+        "prashna": "दो धन पूर्णांकों $a$ और $b$ के लिए $\\frac{म० स० (a, b) \\times ल० स० (a, b)}{ab}$ बराबर है",
         "options": {
             "A": "1",
             "B": "2",
@@ -560,14 +560,14 @@
         "prashna": "$k$ के किस मान के लिए समीकरण $kx + 2y = 5$ तथा $3x + y = 1$ का एक अद्वितीय हल होगा?",
         "options": {
             "A": "$k = 6$",
-            "B": "$k \neq 6$",
-            "C": "$k \neq 12$",
+            "B": "$k \\neq 6$",
+            "C": "$k \\neq 12$",
             "D": "none of these"
         },
         "vikalpa": {
             "A": "$k = 6$",
-            "B": "$k \neq 6$",
-            "C": "$k \neq 12$",
+            "B": "$k \\neq 6$",
+            "C": "$k \\neq 12$",
             "D": "इनमें से कोई नहीं"
         }
     },
@@ -889,15 +889,15 @@
         "question": "The system of a pair of linear equations $a_1x + b_1y = c_1, a_2x + b_2y = c_2$ has infinitely many solutions if",
         "prashna": "युगपत रैखिक समीकरणों के निकाय $a_1x + b_1y = c_1, a_2x + b_2y = c_2$ के अनगिनत हल प्राप्त होते हैं यदि",
         "options": {
-            "A": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \neq \\frac{c_1}{c_2}$",
-            "B": "$\\frac{a_1}{a_2} \neq \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$",
-            "C": "$\\frac{a_1}{a_2} \neq \\frac{b_1}{b_2} \neq \\frac{c_1}{c_2}$",
+            "A": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$",
+            "B": "$\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$",
+            "C": "$\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$",
             "D": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$"
         },
         "vikalpa": {
-            "A": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \neq \\frac{c_1}{c_2}$",
-            "B": "$\\frac{a_1}{a_2} \neq \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$",
-            "C": "$\\frac{a_1}{a_2} \neq \\frac{b_1}{b_2} \neq \\frac{c_1}{c_2}$",
+            "A": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$",
+            "B": "$\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$",
+            "C": "$\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$",
             "D": "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$"
         }
     },
@@ -930,19 +930,19 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Areas of two similar triangles $ABC$ and $PQR$ are $81 \text{ cm}^2$ and $49 \text{ cm}^2$ respectively. If the height of $\\Delta ABC$ is $4.5 \text{ cm}$ then what is the height of $\\Delta PQR$?",
-        "prashna": "दो समरूप त्रिभुजों $ABC$ एवं $PQR$ के क्षेत्रफल क्रमशः $81 \text{ सेमी}^2$ और $49 \text{ सेमी}^2$ हैं। यदि $\\Delta ABC$ की ऊँचाई $4.5 \text{ सेमी}$ हो तो $\\Delta PQR$ की ऊँचाई क्या होगी?",
+        "question": "Areas of two similar triangles $ABC$ and $PQR$ are $81 \\text{ cm}^2$ and $49 \\text{ cm}^2$ respectively. If the height of $\\Delta ABC$ is $4.5 \\text{ cm}$ then what is the height of $\\Delta PQR$?",
+        "prashna": "दो समरूप त्रिभुजों $ABC$ एवं $PQR$ के क्षेत्रफल क्रमशः $81 \\text{ सेमी}^2$ और $49 \\text{ सेमी}^2$ हैं। यदि $\\Delta ABC$ की ऊँचाई $4.5 \\text{ सेमी}$ हो तो $\\Delta PQR$ की ऊँचाई क्या होगी?",
         "options": {
-            "A": "$4 \text{ cm}$",
-            "B": "$3.5 \text{ cm}$",
-            "C": "$2.5 \text{ cm}$",
-            "D": "$1.5 \text{ cm}$"
+            "A": "$4 \\text{ cm}$",
+            "B": "$3.5 \\text{ cm}$",
+            "C": "$2.5 \\text{ cm}$",
+            "D": "$1.5 \\text{ cm}$"
         },
         "vikalpa": {
-            "A": "$4 \text{ सेमी}$",
-            "B": "$3.5 \text{ सेमी}$",
-            "C": "$2.5 \text{ सेमी}$",
-            "D": "$1.5 \text{ सेमी}$"
+            "A": "$4 \\text{ सेमी}$",
+            "B": "$3.5 \\text{ सेमी}$",
+            "C": "$2.5 \\text{ सेमी}$",
+            "D": "$1.5 \\text{ सेमी}$"
         }
     },
     {
@@ -952,19 +952,19 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The diagonals of a rhombus are $6 \text{ cm}$ and $8 \text{ cm}$. Its each side is equal to which of the following?",
-        "prashna": "एक समचतुर्भुज के विकर्ण $6 \text{ सेमी}$ और $8 \text{ सेमी}$ हैं। इसकी प्रत्येक भुजा निम्नलिखित में किसके बराबर है?",
+        "question": "The diagonals of a rhombus are $6 \\text{ cm}$ and $8 \\text{ cm}$. Its each side is equal to which of the following?",
+        "prashna": "एक समचतुर्भुज के विकर्ण $6 \\text{ सेमी}$ और $8 \\text{ सेमी}$ हैं। इसकी प्रत्येक भुजा निम्नलिखित में किसके बराबर है?",
         "options": {
-            "A": "$3 \text{ cm}$",
-            "B": "$4 \text{ cm}$",
-            "C": "$5 \text{ cm}$",
-            "D": "$7 \text{ cm}$"
+            "A": "$3 \\text{ cm}$",
+            "B": "$4 \\text{ cm}$",
+            "C": "$5 \\text{ cm}$",
+            "D": "$7 \\text{ cm}$"
         },
         "vikalpa": {
-            "A": "$3 \text{ सेमी}$",
-            "B": "$4 \text{ सेमी}$",
-            "C": "$5 \text{ सेमी}$",
-            "D": "$7 \text{ सेमी}$"
+            "A": "$3 \\text{ सेमी}$",
+            "B": "$4 \\text{ सेमी}$",
+            "C": "$5 \\text{ सेमी}$",
+            "D": "$7 \\text{ सेमी}$"
         }
     },
     {
@@ -974,19 +974,19 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The perimeter of two similar triangles $ABC$ and $PQR$ are $36 \text{ cm}$ and $24 \text{ cm}$ respectively. If $PQ = 10 \text{ cm}$ then $AB$ is equal to",
-        "prashna": "दो समरूप त्रिभुज $ABC$ और $PQR$ के परिमाप क्रमशः $36 \text{ सेमी}$ और $24 \text{ सेमी}$ हैं। यदि $PQ = 10 \text{ सेमी}$ तो $AB$ बराबर है",
+        "question": "The perimeter of two similar triangles $ABC$ and $PQR$ are $36 \\text{ cm}$ and $24 \\text{ cm}$ respectively. If $PQ = 10 \\text{ cm}$ then $AB$ is equal to",
+        "prashna": "दो समरूप त्रिभुज $ABC$ और $PQR$ के परिमाप क्रमशः $36 \\text{ सेमी}$ और $24 \\text{ सेमी}$ हैं। यदि $PQ = 10 \\text{ सेमी}$ तो $AB$ बराबर है",
         "options": {
-            "A": "$16 \text{ cm}$",
-            "B": "$15 \text{ cm}$",
-            "C": "$20 \text{ cm}$",
-            "D": "$25 \text{ cm}$"
+            "A": "$16 \\text{ cm}$",
+            "B": "$15 \\text{ cm}$",
+            "C": "$20 \\text{ cm}$",
+            "D": "$25 \\text{ cm}$"
         },
         "vikalpa": {
-            "A": "$16 \text{ सेमी}$",
-            "B": "$15 \text{ सेमी}$",
-            "C": "$20 \text{ सेमी}$",
-            "D": "$25 \text{ सेमी}$"
+            "A": "$16 \\text{ सेमी}$",
+            "B": "$15 \\text{ सेमी}$",
+            "C": "$20 \\text{ सेमी}$",
+            "D": "$25 \\text{ सेमी}$"
         }
     },
     {
@@ -996,19 +996,19 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The area of an equilateral triangle is $4\\sqrt{3} \text{ cm}^2$. What is its perimeter?",
-        "prashna": "एक समबाहु त्रिभुज का क्षेत्रफल $4\\sqrt{3} \text{ सेमी}^2$ है तो इसकी परिमिति क्या होगी?",
+        "question": "The area of an equilateral triangle is $4\\sqrt{3} \\text{ cm}^2$. What is its perimeter?",
+        "prashna": "एक समबाहु त्रिभुज का क्षेत्रफल $4\\sqrt{3} \\text{ सेमी}^2$ है तो इसकी परिमिति क्या होगी?",
         "options": {
-            "A": "$9 \text{ cm}$",
-            "B": "$12 \text{ cm}$",
-            "C": "$12\\sqrt{3} \text{ cm}$",
-            "D": "$6\\sqrt{3} \text{ cm}$"
+            "A": "$9 \\text{ cm}$",
+            "B": "$12 \\text{ cm}$",
+            "C": "$12\\sqrt{3} \\text{ cm}$",
+            "D": "$6\\sqrt{3} \\text{ cm}$"
         },
         "vikalpa": {
-            "A": "$9 \text{ सेमी}$",
-            "B": "$12 \text{ सेमी}$",
-            "C": "$12\\sqrt{3} \text{ सेमी}$",
-            "D": "$6\\sqrt{3} \text{ सेमी}$"
+            "A": "$9 \\text{ सेमी}$",
+            "B": "$12 \\text{ सेमी}$",
+            "C": "$12\\sqrt{3} \\text{ सेमी}$",
+            "D": "$6\\sqrt{3} \\text{ सेमी}$"
         }
     },
     {
@@ -1018,19 +1018,19 @@
         "chapter_name": "Areas Related to Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Total perimeter of a semicircle of radius $12 \text{ cm}$ is",
-        "prashna": "$12 \text{ सेमी}$ त्रिज्या वाले अर्धवृत्त की कुल परिमिति होगी",
+        "question": "Total perimeter of a semicircle of radius $12 \\text{ cm}$ is",
+        "prashna": "$12 \\text{ सेमी}$ त्रिज्या वाले अर्धवृत्त की कुल परिमिति होगी",
         "options": {
-            "A": "$(\\pi + 1)12 \text{ cm}$",
-            "B": "$(\\pi + 2)12 \text{ cm}$",
-            "C": "$(\\pi + 3)12 \text{ cm}$",
-            "D": "$6\\pi \text{ cm}$"
+            "A": "$(\\pi + 1)12 \\text{ cm}$",
+            "B": "$(\\pi + 2)12 \\text{ cm}$",
+            "C": "$(\\pi + 3)12 \\text{ cm}$",
+            "D": "$6\\pi \\text{ cm}$"
         },
         "vikalpa": {
-            "A": "$(\\pi + 1)12 \text{ सेमी}$",
-            "B": "$(\\pi + 2)12 \text{ सेमी}$",
-            "C": "$(\\pi + 3)12 \text{ सेमी}$",
-            "D": "$6\\pi \text{ सेमी}$"
+            "A": "$(\\pi + 1)12 \\text{ सेमी}$",
+            "B": "$(\\pi + 2)12 \\text{ सेमी}$",
+            "C": "$(\\pi + 3)12 \\text{ सेमी}$",
+            "D": "$6\\pi \\text{ सेमी}$"
         }
     },
     {
@@ -1062,19 +1062,19 @@
         "chapter_name": "Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The minimum distance of a $8 \text{ cm}$ long chord of a circle from the centre of circle is $3 \text{ cm}$; then the diameter of the circle is",
-        "prashna": "किसी वृत्त के केन्द्र से $8 \text{ सेमी}$ लम्बी जीवा की न्यूनतम दूरी $3 \text{ सेमी}$ है तो वृत्त का व्यास होगा",
+        "question": "The minimum distance of a $8 \\text{ cm}$ long chord of a circle from the centre of circle is $3 \\text{ cm}$; then the diameter of the circle is",
+        "prashna": "किसी वृत्त के केन्द्र से $8 \\text{ सेमी}$ लम्बी जीवा की न्यूनतम दूरी $3 \\text{ सेमी}$ है तो वृत्त का व्यास होगा",
         "options": {
-            "A": "$4 \text{ cm}$",
-            "B": "$5 \text{ cm}$",
-            "C": "$10 \text{ cm}$",
-            "D": "$8 \text{ cm}$"
+            "A": "$4 \\text{ cm}$",
+            "B": "$5 \\text{ cm}$",
+            "C": "$10 \\text{ cm}$",
+            "D": "$8 \\text{ cm}$"
         },
         "vikalpa": {
-            "A": "$4 \text{ सेमी}$",
-            "B": "$5 \text{ सेमी}$",
-            "C": "$10 \text{ सेमी}$",
-            "D": "$8 \text{ सेमी}$"
+            "A": "$4 \\text{ सेमी}$",
+            "B": "$5 \\text{ सेमी}$",
+            "C": "$10 \\text{ सेमी}$",
+            "D": "$8 \\text{ सेमी}$"
         }
     },
     {
@@ -1106,13 +1106,13 @@
         "chapter_name": "Areas Related to Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "In making 1000 revolutions, a wheel covers $88 \text{ km}$. The diameter of the wheel is",
+        "question": "In making 1000 revolutions, a wheel covers $88 \\text{ km}$. The diameter of the wheel is",
         "prashna": "1000 चक्कर लगाने में एक पहिया $88$ किमी तय करता है। पहिए का व्यास है",
         "options": {
-            "A": "$14 \text{ m}$",
-            "B": "$24 \text{ m}$",
-            "C": "$28 \text{ m}$",
-            "D": "$40 \text{ m}$"
+            "A": "$14 \\text{ m}$",
+            "B": "$24 \\text{ m}$",
+            "C": "$28 \\text{ m}$",
+            "D": "$40 \\text{ m}$"
         },
         "vikalpa": {
             "A": "$14$ मी",
@@ -1128,19 +1128,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\cos(90^\\circ - \theta) =$",
-        "prashna": "$\\cos(90^\\circ - \theta) =$",
+        "question": "$\\cos(90^\\circ - \\theta) =$",
+        "prashna": "$\\cos(90^\\circ - \\theta) =$",
         "options": {
-            "A": "$\\cos 90^\\circ + \\cos \theta$",
-            "B": "$\\sin \theta$",
-            "C": "$-\\sin \theta$",
-            "D": "$-\\cos \theta$"
+            "A": "$\\cos 90^\\circ + \\cos \\theta$",
+            "B": "$\\sin \\theta$",
+            "C": "$-\\sin \\theta$",
+            "D": "$-\\cos \\theta$"
         },
         "vikalpa": {
-            "A": "$\\cos 90^\\circ + \\cos \theta$",
-            "B": "$\\sin \theta$",
-            "C": "$-\\sin \theta$",
-            "D": "$-\\cos \theta$"
+            "A": "$\\cos 90^\\circ + \\cos \\theta$",
+            "B": "$\\sin \\theta$",
+            "C": "$-\\sin \\theta$",
+            "D": "$-\\cos \\theta$"
         }
     },
     {
@@ -1150,8 +1150,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\theta = 45^\\circ$ then the value of $\\cos^2 \theta - \\sin^2 \theta$ is",
-        "prashna": "यदि $\theta = 45^\\circ$ तो $\\cos^2 \theta - \\sin^2 \theta$ का मान होगा",
+        "question": "If $\\theta = 45^\\circ$ then the value of $\\cos^2 \\theta - \\sin^2 \\theta$ is",
+        "prashna": "यदि $\\theta = 45^\\circ$ तो $\\cos^2 \\theta - \\sin^2 \\theta$ का मान होगा",
         "options": {
             "A": "1",
             "B": "$\\frac{1}{2}$",
@@ -1175,16 +1175,16 @@
         "question": "Which of the following has the value equal to $\\sqrt{2}$?",
         "prashna": "निम्नलिखित में किसका मान $\\sqrt{2}$ के बराबर है?",
         "options": {
-            "A": "$\tan 60^\\circ$",
+            "A": "$\\tan 60^\\circ$",
             "B": "$\\cos 45^\\circ$",
             "C": "$\\sin 30^\\circ$",
-            "D": "$\text{cosec } 45^\\circ$"
+            "D": "$\\text{cosec } 45^\\circ$"
         },
         "vikalpa": {
-            "A": "$\tan 60^\\circ$",
+            "A": "$\\tan 60^\\circ$",
             "B": "$\\cos 45^\\circ$",
             "C": "$\\sin 30^\\circ$",
-            "D": "$\text{cosec } 45^\\circ$"
+            "D": "$\\text{cosec } 45^\\circ$"
         }
     },
     {
@@ -1216,8 +1216,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\theta = 45^\\circ$ then what is the value of $\tan^2 \theta + \\frac{1}{\\sin^2 \theta}$?",
-        "prashna": "यदि $\theta = 45^\\circ$ तो $\tan^2 \theta + \\frac{1}{\\sin^2 \theta}$ का मान क्या होगा?",
+        "question": "If $\\theta = 45^\\circ$ then what is the value of $\\tan^2 \\theta + \\frac{1}{\\sin^2 \\theta}$?",
+        "prashna": "यदि $\\theta = 45^\\circ$ तो $\\tan^2 \\theta + \\frac{1}{\\sin^2 \\theta}$ का मान क्या होगा?",
         "options": {
             "A": "1",
             "B": "2",
@@ -1260,8 +1260,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan \theta = \\frac{12}{5}$ then the value of $\\sin \theta$ is",
-        "prashna": "यदि $\tan \theta = \\frac{12}{5}$ तो $\\sin \theta$ का मान होगा",
+        "question": "If $\\tan \\theta = \\frac{12}{5}$ then the value of $\\sin \\theta$ is",
+        "prashna": "यदि $\\tan \\theta = \\frac{12}{5}$ तो $\\sin \\theta$ का मान होगा",
         "options": {
             "A": "$\\frac{5}{12}$",
             "B": "$\\frac{12}{13}$",
@@ -1282,8 +1282,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan \theta = \\frac{p}{q}$ then the value of $\\frac{p\\sin \theta - q\\cos \theta}{p\\sin \theta + q\\cos \theta}$ is",
-        "prashna": "यदि $\tan \theta = \\frac{p}{q}$ तो $\\frac{p\\sin \theta - q\\cos \theta}{p\\sin \theta + q\\cos \theta}$ का मान होगा",
+        "question": "If $\\tan \\theta = \\frac{p}{q}$ then the value of $\\frac{p\\sin \\theta - q\\cos \\theta}{p\\sin \\theta + q\\cos \\theta}$ is",
+        "prashna": "यदि $\\tan \\theta = \\frac{p}{q}$ तो $\\frac{p\\sin \\theta - q\\cos \\theta}{p\\sin \\theta + q\\cos \\theta}$ का मान होगा",
         "options": {
             "A": "$p^2 - q^2$",
             "B": "$\\frac{p^2 + q^2}{p^2 - q^2}$",
@@ -1304,18 +1304,18 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$(1 + \\cot^2 \theta)(1 - \\cos^2 \theta) =$",
-        "prashna": "$(1 + \\cot^2 \theta)(1 - \\cos^2 \theta) =$",
+        "question": "$(1 + \\cot^2 \\theta)(1 - \\cos^2 \\theta) =$",
+        "prashna": "$(1 + \\cot^2 \\theta)(1 - \\cos^2 \\theta) =$",
         "options": {
-            "A": "$\\sin^2 \theta$",
-            "B": "$\tan^2 \theta$",
-            "C": "$\\cos^2 \theta$",
+            "A": "$\\sin^2 \\theta$",
+            "B": "$\\tan^2 \\theta$",
+            "C": "$\\cos^2 \\theta$",
             "D": "1"
         },
         "vikalpa": {
-            "A": "$\\sin^2 \theta$",
-            "B": "$\tan^2 \theta$",
-            "C": "$\\cos^2 \theta$",
+            "A": "$\\sin^2 \\theta$",
+            "B": "$\\tan^2 \\theta$",
+            "C": "$\\cos^2 \\theta$",
             "D": "1"
         }
     },
@@ -1326,19 +1326,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\sqrt{\\frac{1 - \\cos \theta}{1 + \\cos \theta}} =$",
-        "prashna": "$\\sqrt{\\frac{1 - \\cos \theta}{1 + \\cos \theta}} =$",
+        "question": "$\\sqrt{\\frac{1 - \\cos \\theta}{1 + \\cos \\theta}} =$",
+        "prashna": "$\\sqrt{\\frac{1 - \\cos \\theta}{1 + \\cos \\theta}} =$",
         "options": {
-            "A": "$\\sec \theta - \tan \theta$",
-            "B": "$\\cos \theta - \\sin \theta$",
-            "C": "$\text{cosec } \theta - \\cot \theta$",
-            "D": "$\tan \theta - \\cot \theta$"
+            "A": "$\\sec \\theta - \\tan \\theta$",
+            "B": "$\\cos \\theta - \\sin \\theta$",
+            "C": "$\\text{cosec } \\theta - \\cot \\theta$",
+            "D": "$\\tan \\theta - \\cot \\theta$"
         },
         "vikalpa": {
-            "A": "$\\sec \theta - \tan \theta$",
-            "B": "$\\cos \theta - \\sin \theta$",
-            "C": "$\text{cosec } \theta - \\cot \theta$",
-            "D": "$\tan \theta - \\cot \theta$"
+            "A": "$\\sec \\theta - \\tan \\theta$",
+            "B": "$\\cos \\theta - \\sin \\theta$",
+            "C": "$\\text{cosec } \\theta - \\cot \\theta$",
+            "D": "$\\tan \\theta - \\cot \\theta$"
         }
     },
     {
@@ -1370,17 +1370,17 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\frac{\\sec 30^\\circ}{\text{cosec } 60^\\circ} =$",
-        "prashna": "$\\frac{\\sec 30^\\circ}{\text{cosec } 60^\\circ} =$",
+        "question": "$\\frac{\\sec 30^\\circ}{\\text{cosec } 60^\\circ} =$",
+        "prashna": "$\\frac{\\sec 30^\\circ}{\\text{cosec } 60^\\circ} =$",
         "options": {
             "A": "$\\frac{2}{\\sqrt{3}}$",
-            "B": "$\\frac{\\sqrt{3}}, {2}$",
+            "B": "$\\frac{\\sqrt{3}}{2}$",
             "C": "$\\sqrt{3}$",
             "D": "1"
         },
         "vikalpa": {
             "A": "$\\frac{2}{\\sqrt{3}}$",
-            "B": "$\\frac{\\sqrt{3}}, {2}$",
+            "B": "$\\frac{\\sqrt{3}}{2}$",
             "C": "$\\sqrt{3}$",
             "D": "1"
         }
@@ -1656,19 +1656,19 @@
         "chapter_name": "Surface Areas and Volumes",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If curved surface area of a cone is $880 \text{ cm}^2$ and its radius is $14 \text{ cm}$ then its slant height is",
-        "prashna": "यदि किसी शंकु के वक्रपृष्ठ का क्षेत्रफल $880 \text{ सेमी}^2$ और त्रिज्या $14 \text{ सेमी}$ हो तो उसकी तिर्यक ऊँचाई होगी",
+        "question": "If curved surface area of a cone is $880 \\text{ cm}^2$ and its radius is $14 \\text{ cm}$ then its slant height is",
+        "prashna": "यदि किसी शंकु के वक्रपृष्ठ का क्षेत्रफल $880 \\text{ सेमी}^2$ और त्रिज्या $14 \\text{ सेमी}$ हो तो उसकी तिर्यक ऊँचाई होगी",
         "options": {
-            "A": "$40 \text{ cm}$",
-            "B": "$20 \text{ cm}$",
-            "C": "$80 \text{ cm}$",
-            "D": "$10 \text{ cm}$"
+            "A": "$40 \\text{ cm}$",
+            "B": "$20 \\text{ cm}$",
+            "C": "$80 \\text{ cm}$",
+            "D": "$10 \\text{ cm}$"
         },
         "vikalpa": {
-            "A": "$40 \text{ सेमी}$",
-            "B": "$20 \text{ सेमी}$",
-            "C": "$80 \text{ सेमी}$",
-            "D": "$10 \text{ सेमी}$"
+            "A": "$40 \\text{ सेमी}$",
+            "B": "$20 \\text{ सेमी}$",
+            "C": "$80 \\text{ सेमी}$",
+            "D": "$10 \\text{ सेमी}$"
         }
     },
     {
@@ -1700,19 +1700,19 @@
         "chapter_name": "Surface Areas and Volumes",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The total surface area of a cone is $18 \text{ m}^2$ and its slant height is twice the radius of base of the cone. Then the area of the base of cone is",
-        "prashna": "एक शंकु की पूर्ण सतह का क्षेत्रफल $18 \text{ मी}^2$ है और उसकी तिर्यक ऊँचाई, शंकु के आधार की त्रिज्या की दुगुनी है, तो शंकु के आधार का क्षेत्रफल है",
+        "question": "The total surface area of a cone is $18 \\text{ m}^2$ and its slant height is twice the radius of base of the cone. Then the area of the base of cone is",
+        "prashna": "एक शंकु की पूर्ण सतह का क्षेत्रफल $18 \\text{ मी}^2$ है और उसकी तिर्यक ऊँचाई, शंकु के आधार की त्रिज्या की दुगुनी है, तो शंकु के आधार का क्षेत्रफल है",
         "options": {
-            "A": "$6 \text{ m}^2$",
-            "B": "$12 \text{ m}^2$",
-            "C": "$18 \text{ m}^2$",
-            "D": "$24 \text{ m}^2$"
+            "A": "$6 \\text{ m}^2$",
+            "B": "$12 \\text{ m}^2$",
+            "C": "$18 \\text{ m}^2$",
+            "D": "$24 \\text{ m}^2$"
         },
         "vikalpa": {
-            "A": "$6 \text{ मी}^2$",
-            "B": "$12 \text{ मी}^2$",
-            "C": "$18 \text{ मी}^2$",
-            "D": "$24 \text{ मी}^2$"
+            "A": "$6 \\text{ मी}^2$",
+            "B": "$12 \\text{ मी}^2$",
+            "C": "$18 \\text{ मी}^2$",
+            "D": "$24 \\text{ मी}^2$"
         }
     },
     {
@@ -1744,19 +1744,19 @@
         "chapter_name": "Surface Areas and Volumes",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If the total surface area of a sphere is $616 \text{ cm}^2$, then the diameter of the sphere is",
-        "prashna": "किसी गोले का सम्पूर्ण पृष्ठ का क्षेत्रफल $616 \text{ सेमी}^2$ है तो गोले का व्यास होगा",
+        "question": "If the total surface area of a sphere is $616 \\text{ cm}^2$, then the diameter of the sphere is",
+        "prashna": "किसी गोले का सम्पूर्ण पृष्ठ का क्षेत्रफल $616 \\text{ सेमी}^2$ है तो गोले का व्यास होगा",
         "options": {
-            "A": "$7 \text{ cm}$",
-            "B": "$14 \text{ cm}$",
-            "C": "$28 \text{ cm}$",
-            "D": "$56 \text{ cm}$"
+            "A": "$7 \\text{ cm}$",
+            "B": "$14 \\text{ cm}$",
+            "C": "$28 \\text{ cm}$",
+            "D": "$56 \\text{ cm}$"
         },
         "vikalpa": {
-            "A": "$7 \text{ सेमी}$",
-            "B": "$14 \text{ सेमी}$",
-            "C": "$28 \text{ सेमी}$",
-            "D": "$56 \text{ सेमी}$"
+            "A": "$7 \\text{ सेमी}$",
+            "B": "$14 \\text{ सेमी}$",
+            "C": "$28 \\text{ सेमी}$",
+            "D": "$56 \\text{ सेमी}$"
         }
     },
     {
@@ -2138,7 +2138,7 @@
         "type": "objective",
         "chapter": "2",
         "chapter_name": "Polynomials",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "manual_review::Polynomials",
         "question": "If $x^2 + \\frac{1}{x^2} = 14$, then the value of $x + \\frac{1}{x}$ is",
         "prashna": "यदि $x^2 + \\frac{1}{x^2} = 14$ हो तो $x + \\frac{1}{x}$ का मान होगा",
@@ -2346,8 +2346,8 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that in an equilateral triangle of side $a$, area of triangle is $\\frac{\\sqrt{3}}, {4}a^2$.",
-        "prashna": "भुजा $a$ वाले समबाहु त्रिभुज में सिद्ध करें कि त्रिभुज का क्षेत्रफल $\\frac{\\sqrt{3}}, {4}a^2$ है।"
+        "question": "Prove that in an equilateral triangle of side $a$, area of triangle is $\\frac{\\sqrt{3}}{4}a^2$.",
+        "prashna": "भुजा $a$ वाले समबाहु त्रिभुज में सिद्ध करें कि त्रिभुज का क्षेत्रफल $\\frac{\\sqrt{3}}{4}a^2$ है।"
     },
     {
         "id": "short_16",
@@ -2376,7 +2376,7 @@
         "chapter_name": "Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "What is the length of a tangent drawn from a point $Q$, which is at a distance of $13 \text{ cm}$ from the centre $O$ of a circle, if radius of the circle is $5 \text{ cm}$?",
+        "question": "What is the length of a tangent drawn from a point $Q$, which is at a distance of $13 \\text{ cm}$ from the centre $O$ of a circle, if radius of the circle is $5 \\text{ cm}$?",
         "prashna": "किसी वृत्त के केंद्र $O$ से $13$ सेमी की दूरी पर किसी बिन्दु $Q$ से खींची गई स्पर्श रेखा की लम्बाई क्या होगी यदि वृत्त की त्रिज्या $5$ सेमी हो?"
     },
     {
@@ -2416,8 +2416,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that $\tan 1^\\circ \tan 2^\\circ \tan 3^\\circ \\dots \tan 89^\\circ = 1$.",
-        "prashna": "सिद्ध करें कि $\tan 1^\\circ \tan 2^\\circ \tan 3^\\circ \\dots \tan 89^\\circ = 1$।"
+        "question": "Prove that $\\tan 1^\\circ \\tan 2^\\circ \\tan 3^\\circ \\dots \\tan 89^\\circ = 1$.",
+        "prashna": "सिद्ध करें कि $\\tan 1^\\circ \\tan 2^\\circ \\tan 3^\\circ \\dots \\tan 89^\\circ = 1$।"
     },
     {
         "id": "short_23",
@@ -2426,8 +2426,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that $(\\sec^4 \theta - \\sec^2 \theta) = (\tan^2 \theta + \tan^4 \theta)$.",
-        "prashna": "सिद्ध करें कि $(\\sec^4 \theta - \\sec^2 \theta) = (\tan^2 \theta + \tan^4 \theta)$।"
+        "question": "Prove that $(\\sec^4 \\theta - \\sec^2 \\theta) = (\\tan^2 \\theta + \\tan^4 \\theta)$.",
+        "prashna": "सिद्ध करें कि $(\\sec^4 \\theta - \\sec^2 \\theta) = (\\tan^2 \\theta + \\tan^4 \\theta)$।"
     },
     {
         "id": "short_24",
@@ -2436,8 +2436,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Find the value of $\\frac{5\\cos^2 60^\\circ + 4\\sec^2 30^\\circ - \tan^2 45^\\circ}{\\sin^2 30^\\circ + \\cos^2 30^\\circ}$.",
-        "prashna": "$\\frac{5\\cos^2 60^\\circ + 4\\sec^2 30^\\circ - \tan^2 45^\\circ}{\\sin^2 30^\\circ + \\cos^2 30^\\circ}$ का मान निकालें।"
+        "question": "Find the value of $\\frac{5\\cos^2 60^\\circ + 4\\sec^2 30^\\circ - \\tan^2 45^\\circ}{\\sin^2 30^\\circ + \\cos^2 30^\\circ}$.",
+        "prashna": "$\\frac{5\\cos^2 60^\\circ + 4\\sec^2 30^\\circ - \\tan^2 45^\\circ}{\\sin^2 30^\\circ + \\cos^2 30^\\circ}$ का मान निकालें।"
     },
     {
         "id": "short_25",
@@ -2446,7 +2446,7 @@
         "chapter_name": "Areas Related to Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Find the perimeter of a semicircular field whose diameter is $24 \text{ cm}$.",
+        "question": "Find the perimeter of a semicircular field whose diameter is $24 \\text{ cm}$.",
         "prashna": "एक अर्द्धवृत्ताकार खेत की परिमिति निकालें यदि इसका व्यास $24$ सेमी है।"
     },
     {
@@ -2456,7 +2456,7 @@
         "chapter_name": "Surface Areas and Volumes",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Two cubes of $8 \text{ cm}$ side are joined equally. Find the total surface area of resulting cuboid.",
+        "question": "Two cubes of $8 \\text{ cm}$ side are joined equally. Find the total surface area of resulting cuboid.",
         "prashna": "$8$ सेमी भुजा वाले दो घन बराबर से जोड़ दिए गए हैं। परिणामी घनाभ का कुल पृष्ठ क्षेत्रफल ज्ञात करें।"
     },
     {
@@ -2466,7 +2466,7 @@
         "chapter_name": "Areas Related to Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Find the area of a ring whose outer and inner radii are $23 \text{ cm}$ and $21 \text{ cm}$ respectively.",
+        "question": "Find the area of a ring whose outer and inner radii are $23 \\text{ cm}$ and $21 \\text{ cm}$ respectively.",
         "prashna": "किसी वलय की बाहरी और भीतरी त्रिज्याएँ क्रमशः $23$ सेमी एवं $21$ सेमी हैं तो इसका क्षेत्रफल निकालें।"
     },
     {
@@ -2486,7 +2486,7 @@
         "chapter_name": "Areas Related to Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "In a circle of radius $42 \text{ cm}$ find the area of a sector whose central angle is $30^\\circ$.",
+        "question": "In a circle of radius $42 \\text{ cm}$ find the area of a sector whose central angle is $30^\\circ$.",
         "prashna": "$42$ सेमी त्रिज्या वाले वृत्त के उस त्रिज्यखंड का क्षेत्रफल निकालें जिसका केन्द्रीय कोण $30^\\circ$ है।"
     },
     {
@@ -2516,7 +2516,7 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The perpendicular of a right angled triangle is $7 \text{ cm}$ less than its base and its hypotenuse is $13 \text{ cm}$. Find the base of the triangle.",
+        "question": "The perpendicular of a right angled triangle is $7 \\text{ cm}$ less than its base and its hypotenuse is $13 \\text{ cm}$. Find the base of the triangle.",
         "prashna": "एक समकोण त्रिभुज का लम्ब उसके आधार से $7$ सेमी कम है तथा कर्ण $13$ सेमी है। त्रिभुज का आधार ज्ञात करें।"
     },
     {
@@ -2536,7 +2536,7 @@
         "chapter_name": "Constructions",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Construct a triangle $ABC$ in which $BC = 6 \text{ cm}, AB = 5 \text{ cm}$ and $\\angle ABC = 60^\\circ$; then construct a similar triangle whose sides are $\\frac{3}{4}$ times the corresponding sides of $\\Delta ABC$.",
+        "question": "Construct a triangle $ABC$ in which $BC = 6 \\text{ cm}, AB = 5 \\text{ cm}$ and $\\angle ABC = 60^\\circ$; then construct a similar triangle whose sides are $\\frac{3}{4}$ times the corresponding sides of $\\Delta ABC$.",
         "prashna": "एक त्रिभुज $ABC$ की रचना करें जिसकी भुजा $BC = 6$ सेमी, $AB = 5$ सेमी एवं $\\angle ABC = 60^\\circ$, फिर एक समरूप त्रिभुज की रचना करें जिसकी भुजाएँ $\\Delta ABC$ की संगत भुजाओं की $\\frac{3}{4}$ है।"
     },
     {
@@ -2546,8 +2546,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that $(\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\tan A + \\cot A}$.",
-        "prashna": "सिद्ध करें कि $(\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\tan A + \\cot A}$।"
+        "question": "Prove that $(\\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\\tan A + \\cot A}$.",
+        "prashna": "सिद्ध करें कि $(\\text{cosec } A - \\sin A)(\\sec A - \\cos A) = \\frac{1}{\\tan A + \\cot A}$।"
     },
     {
         "id": "long_6",
@@ -2556,7 +2556,7 @@
         "chapter_name": "Some Applications of Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Two ships are approaching a lighthouse from opposite directions. The angles of depression of the two ships from the top of lighthouse are $60^\\circ$ and $45^\\circ$. If the distance between two ships is $100 \text{ m}$, find the height of the lighthouse.",
+        "question": "Two ships are approaching a lighthouse from opposite directions. The angles of depression of the two ships from the top of lighthouse are $60^\\circ$ and $45^\\circ$. If the distance between two ships is $100 \\text{ m}$, find the height of the lighthouse.",
         "prashna": "दो जहाज विपरीत दिशा से एक लाईटहाउस की तरफ बढ़ रही हैं। दोनों जहाजों का अवनमन कोण लाईटहाउस के शीर्ष से $60^\\circ$ एवं $45^\\circ$ हैं। यदि दोनों जहाजों के बीच की दूरी $100$ मीटर है तो लाईटहाउस की ऊँचाई ज्ञात करें।"
     },
     {
@@ -2566,7 +2566,7 @@
         "chapter_name": "Surface Areas and Volumes",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "A solid cube of edge $22 \text{ cm}$ is melted to form a circular cylinder of length $7 \text{ cm}$. Find the radius of cylinder.",
+        "question": "A solid cube of edge $22 \\text{ cm}$ is melted to form a circular cylinder of length $7 \\text{ cm}$. Find the radius of cylinder.",
         "prashna": "$22$ सेमी किनारे वाले एक ठोस घन को पिघलाकर एक $7$ सेमी लम्बा वृत्ताकार बेलन बनाया जाता है। बेलन की त्रिज्या ज्ञात करें।"
     },
     {

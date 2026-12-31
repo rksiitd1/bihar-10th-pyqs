@@ -882,107 +882,76 @@
       "prashna": "दोहरी गणना से आप क्या समझते हैं ?"
     },
     {
-      "id": "obj_25",
+      "id": "obj_45",
       "type": "objective",
       "section": "Economics",
       "chapter": "2",
       "chapter_name": "State and National Income",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "National income in India is calculated by which of the following?",
-      "prashna": "भारत में राष्ट्रीय आय की गणना किसके द्वारा की जाती है?",
-      "options": {
-        "A": "Central statistical office",
-        "B": "Planning Commission",
-        "C": "NITI Aayog",
-        "D": "National Development Council"
-      },
-      "vikalpa": {
-        "A": "केन्द्रीय सांख्यिकी कार्यालय",
-        "B": "योजना आयोग",
-        "C": "नीति आयोग",
-        "D": "राष्ट्रीय विकास परिषद्"
-      }
-    },
-    {
-      "id": "obj_49",
-      "type": "objective",
-      "section": "Economics",
-      "chapter": "2",
-      "chapter_name": "State and National Income",
-      "confidence": 0.52,
+      "confidence": 0.99,
       "raw_choice": "Economics - 2. State and National Income (राज्य एवं राष्ट्र की आय)",
-      "question": "Which sector contributes the most to Gross Domestic Product?",
-      "prashna": "सकल घरेलू उत्पाद में किस क्षेत्र का योगदान सर्वाधिक है?",
+      "question": "Which of the following includes the values of depreciation ?",
+      "prashna": "निम्न में से किसमें मूल्यह्रास का मूल्य शामिल है ?",
       "options": {
-        "A": "Primary sector",
-        "B": "Secondary sector",
-        "C": "Tertiary sector",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "प्राथमिक क्षेत्र",
-        "B": "द्वितीयक क्षेत्र",
-        "C": "तृतीयक क्षेत्र",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_51",
-      "type": "objective",
-      "section": "Economics",
-      "chapter": "2",
-      "chapter_name": "State and National Income",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following does not include the value of depreciation?",
-      "prashna": "निम्नलिखित में किसमें मूल्यह्रास का मान शामिल नहीं है?",
-      "options": {
-        "A": "GDP",
-        "B": "GNP",
-        "C": "NNP",
+        "A": "NDP",
+        "B": "NNP",
+        "C": "GDP",
         "D": "All of these"
       },
       "vikalpa": {
-        "A": "GDP",
-        "B": "GNP",
-        "C": "NNP",
+        "A": "NDP",
+        "B": "NNP",
+        "C": "GDP",
         "D": "इनमें से सभी"
-      }
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "obj_53",
+      "id": "obj_47",
       "type": "objective",
       "section": "Economics",
       "chapter": "2",
       "chapter_name": "State and National Income",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is the remuneration of capital?",
-      "prashna": "पूँजी का पारिश्रमिक क्या है?",
+      "confidence": 0.88,
+      "raw_choice": "Economics - 2. State and National Income (राज्य एवं राष्ट्र की आय)",
+      "question": "Who was the Chairman of the National Income Committee constituted by the Government of India in 1949 ?",
+      "prashna": "1949 में भारत सरकार द्वारा गठित राष्ट्रीय आय समिति के अध्यक्ष कौन थे ?",
       "options": {
-        "A": "Rent",
-        "B": "Wages",
-        "C": "Interest",
-        "D": "Mixed income"
+        "A": "P. C. Mahalanobis",
+        "B": "Dadabhai Naoroji",
+        "C": "M. S. Swaminathan",
+        "D": "Siman Kuznets"
       },
       "vikalpa": {
-        "A": "लगान",
-        "B": "मजदूरी",
-        "C": "ब्याज",
-        "D": "मिश्रित आय"
-      }
+        "A": "पी. सी. महालनोबिस",
+        "B": "दादाभाई नौरोजी",
+        "C": "एम. एस. स्वामीनाथन",
+        "D": "साइमन कुजनेट्स"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "short_14",
-      "type": "short_answer",
+      "id": "obj_62",
+      "type": "objective",
       "section": "Economics",
       "chapter": "2",
       "chapter_name": "State and National Income",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What do you understand by double counting?",
-      "prashna": "दोहरी गणना से आप क्या समझते हैं?"
+      "confidence": 0.99,
+      "raw_choice": "Economics - 2. State and National Income (राज्य एवं राष्ट्र की आय)",
+      "question": "What is obtained on dividing national income by total population ?",
+      "prashna": "राष्ट्रीय आय को कुल जनसंख्या से भाग देने पर क्या प्राप्त होगा ?",
+      "options": {
+        "A": "Marginal Income",
+        "B": "Total Income",
+        "C": "Total Savings",
+        "D": "Per Capita Income"
+      },
+      "vikalpa": {
+        "A": "सीमान्त आय",
+        "B": "कुल आय",
+        "C": "कुल बचत",
+        "D": "प्रति व्यक्ति आय"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     }
   ],
   "2026": [
@@ -1055,6 +1024,30 @@
         "B": "प्रति व्यक्ति आय",
         "C": "राष्ट्रीय आय",
         "D": "उपभोग व्यय"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
+    },
+    {
+      "id": "obj_42",
+      "type": "objective",
+      "section": "Economics",
+      "chapter": "2",
+      "chapter_name": "State and National Income",
+      "confidence": 0.6,
+      "raw_choice": "Economics - 2. State and National Income (राज्य एवं राष्ट्र की आय)",
+      "question": "What is required for the equilibrium of the economy ?",
+      "prashna": "अर्थव्यवस्था के संतुलन के लिए क्या आवश्यक है ?",
+      "options": {
+        "A": "Consumption = Investment",
+        "B": "Saving = Investment",
+        "C": "Income = Saving",
+        "D": "Income = Investment"
+      },
+      "vikalpa": {
+        "A": "उपभोग = निवेश",
+        "B": "बचत = निवेश",
+        "C": "आय = बचत",
+        "D": "आय = निवेश"
       },
       "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },

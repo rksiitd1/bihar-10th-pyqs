@@ -35,23 +35,43 @@
   ],
   "2014": [
     {
-      "id": "short_3",
+      "id": "short_2",
       "type": "short_answer",
       "chapter": "11",
       "chapter_name": "The Human Eye and the Colourful World",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is defect of vision in the human eye? How many types are there?",
-      "prashna": "मानव आँख में दृष्टि दोष क्या है? यह कितने प्रकार के होते हैं?"
+      "confidence": 0.98,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "What is the approximate value of the least distance of distinct vision?",
+      "prashna": "स्पष्ट दृष्टि की न्यूनतम दूरी का मान लगभग कितना होता है ?"
+    },
+    {
+      "id": "short_8",
+      "type": "short_answer",
+      "chapter": "11",
+      "chapter_name": "The Human Eye and the Colourful World",
+      "confidence": 0.99,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "What is myopia? Which lens do we use to correct it?",
+      "prashna": "निकट दृष्टि दोष क्या है ? इसे दूर करने के लिए हम किस लेंस का व्यवहार करते हैं ?"
     },
     {
       "id": "short_2",
       "type": "short_answer",
       "chapter": "11",
       "chapter_name": "The Human Eye and the Colourful World",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Why is the color of railway signal light always red?",
+      "confidence": 0.99,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "Which color of light has the maximum wavelength?",
+      "prashna": "किस वर्ण के प्रकाश का तरंगदैर्घ्य अधिकतम होता है?"
+    },
+    {
+      "id": "short_7",
+      "type": "short_answer",
+      "chapter": "11",
+      "chapter_name": "The Human Eye and the Colourful World",
+      "confidence": 0.97,
+      "raw_choice": "11. The Human Eye and the Colourful World (मानव नेत्र तथा रंगबिरंगा संसार)",
+      "question": "Why is the color of railway signal light only red?",
       "prashna": "रेलवे के सिग्नल का प्रकाश लाल रंग का ही क्यों होता है?"
     }
   ],

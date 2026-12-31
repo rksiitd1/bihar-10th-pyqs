@@ -89,6 +89,18 @@
       "instructions": "उत्तर दें-",
       "question": "21. 'महत्तरां भिक्षां याचे'-\n(i) यह उक्ति किस पाठ से उद्धृत है?\n(ii) यह किसकी उक्ति है?\n(iii) यह किससे कहा जा रहा है?",
       "prashna": "21. 'महत्तरां भिक्षां याचे'-\n(i) यह उक्ति किस पाठ से उद्धृत है?\n(ii) यह किसकी उक्ति है?\n(iii) यह किससे कहा जा रहा है?"
+    },
+    {
+      "id": "short_35",
+      "type": "short_answer",
+      "section": "Piyusham",
+      "chapter": "12",
+      "chapter_name": "Karnasya-danavirata",
+      "confidence": 0.95,
+      "raw_choice": "Gemini model classification",
+      "instructions": "अधोलिखित प्रश्नों के उत्तर संस्कृत में लिखें-",
+      "question": "22. (ग) कालसर्पात् का क्षयं गच्छति?",
+      "prashna": "22. (ग) कालसर्पात् का क्षयं गच्छति?"
     }
   ],
   "2018": [
@@ -164,9 +176,9 @@
       "chapter_name": "Karnasya-danavirata",
       "confidence": 0.64,
       "raw_choice": "Piyusham - 12. Karnasya-danavirata (कर्णस्य दानवीरता)",
-      "question": "किसको दान देना चाहिए?",
-      "prashna": "किसको दान देना चाहिए?",
-      "instructions": "निम्नलिखित में किन्हीं आठ प्रश्नों के उत्तर दें-"
+      "question": "(ठ) किसको दान देना चाहिए?",
+      "prashna": "(ठ) किसको दान देना चाहिए?",
+      "instructions": "लघुउत्तरीय प्रश्ना (16 अङ्का). निम्नलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें-"
     }
   ],
   "2022": [
@@ -249,16 +261,16 @@
       "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
     },
     {
-      "id": "short_11",
+      "id": "short_9",
       "type": "short_answer",
       "section": "Piyusham",
       "chapter": "12",
       "chapter_name": "Karnasya-danavirata",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "दानवीर कर्ण का चरित्र-चित्रण करें |",
-      "prashna": "दानवीर कर्ण का चरित्र-चित्रण करें |",
-      "instructions": "अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
+      "confidence": 1.0,
+      "raw_choice": "Piyusham - 12. Karnasya-danavirata (कर्णस्य दानवीरता)",
+      "question": "कर्ण किसका पुत्र था ? उन्होंने इन्द्र को दान में क्या दिया ?",
+      "prashna": "कर्ण किसका पुत्र था ? उन्होंने इन्द्र को दान में क्या दिया ?",
+      "instructions": "लघु-उत्तरीय प्रश्न (16 अंक), अधोलिखित में से किन्हीं आठ प्रश्नों के उत्तर दें :"
     }
   ],
   "2026": [

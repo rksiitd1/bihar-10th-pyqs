@@ -296,7 +296,7 @@
       "chapter_name": "Nationalist Movement in Indo-China",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "When did the Geneva Accord signed?",
+      "question": "When was the Geneva Accord signed?",
       "prashna": "जेनेवा संधि कब हुई ?",
       "options": {
         "A": "1954",
@@ -525,50 +525,52 @@
       }
     },
     {
-      "id": "obj_8",
+      "id": "obj_21",
       "type": "objective",
       "section": "History",
       "chapter": "3",
       "chapter_name": "Nationalist Movement in Indo-China",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Ho Chi Minh was the ruler of which country?",
-      "prashna": "हो-ची-मिन्ह कहाँ का शासक था?",
+      "confidence": 1.0,
+      "raw_choice": "History - 3. Nationalist Movement in Indo-China (हिंद-चीन में राष्ट्रवादी आंदोलन)",
+      "question": "When did the unification of North and South Vietnam occur ?",
+      "prashna": "उत्तर और दक्षिण वियतनाम का एकीकरण कब हुआ ?",
       "options": {
-        "A": "North Vietnam",
-        "B": "South Vietnam",
-        "C": "Laos",
-        "D": "Cambodia"
+        "A": "April 1975",
+        "B": "May 1970",
+        "C": "July 1965",
+        "D": "June 1960"
       },
       "vikalpa": {
-        "A": "उत्तरी वियतनाम",
-        "B": "दक्षिणी वियतनाम",
-        "C": "लाओस",
-        "D": "कम्बोडिया"
-      }
+        "A": "अप्रैल 1975",
+        "B": "मई 1970",
+        "C": "जुलाई 1965",
+        "D": "जून 1960"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "obj_31",
+      "id": "obj_24",
       "type": "objective",
       "section": "History",
       "chapter": "3",
       "chapter_name": "Nationalist Movement in Indo-China",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The government of Bao Dai in South Vietnam was a supporter of which of the following?",
-      "prashna": "दक्षिण वियतनाम में बाओदाई की सरकार निम्न में से किसकी समर्थक थी?",
+      "confidence": 1.0,
+      "raw_choice": "History - 3. Nationalist Movement in Indo-China (हिंद-चीन में राष्ट्रवादी आंदोलन)",
+      "question": "Who among the following was not a member of the three-member International Monitoring Commission formed to look after the implementation of the Geneva Agreement of 1954 ?",
+      "prashna": "1954 का जेनेवा समझौते के क्रियान्वयन की देखभाल हेतु गठित त्रिसदस्यीय अंतरराष्ट्रीय निगरानी आयोग का सदस्य निम्न में से कौन नहीं था ?",
       "options": {
-        "A": "China",
-        "B": "Spain",
-        "C": "France",
-        "D": "Portugal"
+        "A": "India",
+        "B": "Canada",
+        "C": "Poland",
+        "D": "France"
       },
       "vikalpa": {
-        "A": "चीन",
-        "B": "स्पेन",
-        "C": "फ्रांस",
-        "D": "पुर्तगाल"
-      }
+        "A": "भारत",
+        "B": "कनाडा",
+        "C": "पोलैण्ड",
+        "D": "फ्रांस"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     }
   ],
   "2026": [

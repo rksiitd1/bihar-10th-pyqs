@@ -1,4 +1,29 @@
 {
+  "2018": [
+    {
+      "id": "obj_13",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "7",
+      "chapter_name": "Outcomes of Democracy",
+      "confidence": 0.51,
+      "raw_choice": "Civics - 7. Outcomes of Democracy (लोकतंत्र के परिणाम)",
+      "question": "Article $21$ of the Indian Constitution relates to which of the following?",
+      "prashna": "संविधान की धारा $21$ का संबंध है-",
+      "options": {
+        "A": "Conservation of wild life and natural resources.",
+        "B": "Conservation of soil.",
+        "C": "Conservation of water resources.",
+        "D": "Conservation of mineral resources."
+      },
+      "vikalpa": {
+        "A": "वन्य जीवों तथा प्राकृतिक संसाधनों के संरक्षण से",
+        "B": "मृदा संरक्षण से",
+        "C": "जल संसाधन संरक्षण से",
+        "D": "खनिज सम्पदा संरक्षण से"
+      }
+    }
+  ],
   "2019": [
     {
       "id": "obj_20",
@@ -92,6 +117,29 @@
         "B": "अशिक्षा",
         "C": "विषमता",
         "D": "विकास"
+      }
+    },
+    {
+      "id": "obj_35",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "7",
+      "chapter_name": "Outcomes of Democracy",
+      "confidence": 0.5,
+      "raw_choice": "Civics - 7. Outcomes of Democracy (लोकतंत्र के परिणाम)",
+      "question": "When was the Human Rights Protection Act passed in India?",
+      "prashna": "भारत में मानव अधिकार सुरक्षा अधिनियम कब पारित हुआ?",
+      "options": {
+        "A": "1991",
+        "B": "1993",
+        "C": "1995",
+        "D": "1997"
+      },
+      "vikalpa": {
+        "A": "$1991$ ई०",
+        "B": "$1993$ ई०",
+        "C": "$1995$ ई०",
+        "D": "$1997$ ई०"
       }
     }
   ],

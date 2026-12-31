@@ -714,13 +714,13 @@
         "prashna": "लेंस की फोकस दूरी $f$ एवं क्षमता $P$ हो, तो",
         "options": {
             "A": "$f + P = 0.5$",
-            "B": "$f \times P = 1$",
+            "B": "$f \\times P = 1$",
             "C": "$P + f = 1$",
             "D": "$P + f = 2$"
         },
         "vikalpa": {
             "A": "$f + P = 0.5$",
-            "B": "$f \times P = 1$",
+            "B": "$f \\times P = 1$",
             "C": "$P + f = 1$",
             "D": "$P + f = 2$"
         }
@@ -758,15 +758,15 @@
         "prashna": "एक स्वस्थ मानव नेत्र के लिए निकट-बिन्दु तथा दूर-बिन्दु क्रमशः होते हैं",
         "options": {
             "A": "$0$ and infinity",
-            "B": "$25 \text{ cm}$ and $250 \text{ cm}$",
-            "C": "$25 \text{ cm}$ and infinity",
-            "D": "$0$ and $25 \text{ cm}$"
+            "B": "$25 \\text{ cm}$ and $250 \\text{ cm}$",
+            "C": "$25 \\text{ cm}$ and infinity",
+            "D": "$0$ and $25 \\text{ cm}$"
         },
         "vikalpa": {
             "A": "$0$ एवं अनंत",
-            "B": "$25 \text{ cm}$ एवं $250 \text{ cm}$",
-            "C": "$25 \text{ cm}$ एवं अनंत",
-            "D": "$0$ एवं $25 \text{ cm}$"
+            "B": "$25 \\text{ cm}$ एवं $250 \\text{ cm}$",
+            "C": "$25 \\text{ cm}$ एवं अनंत",
+            "D": "$0$ एवं $25 \\text{ cm}$"
         }
     },
     {
@@ -823,14 +823,14 @@
         "question": "The unit of resistivity in a conductor is",
         "prashna": "किसी चालक की प्रतिरोधकता का मात्रक है",
         "options": {
-            "A": "$\\Omega \text{ m}$",
-            "B": "$\\Omega / \text{m}$",
+            "A": "$\\Omega \\text{ m}$",
+            "B": "$\\Omega / \\text{m}$",
             "C": "$\\Omega^{-1}$",
             "D": "None of these"
         },
         "vikalpa": {
-            "A": "$\\Omega \text{ m}$",
-            "B": "$\\Omega / \text{m}$",
+            "A": "$\\Omega \\text{ m}$",
+            "B": "$\\Omega / \\text{m}$",
             "C": "$\\Omega^{-1}$",
             "D": "इनमें से कोई नहीं"
         }
@@ -840,7 +840,7 @@
         "type": "objective",
         "chapter": "12",
         "chapter_name": "Electricity",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "manual_review::Electricity",
         "question": "How many calories are there in 1 joule?",
         "prashna": "1 जूल में कितनी कैलोरी होती है ?",
@@ -1214,7 +1214,7 @@
         "type": "objective",
         "chapter": "2",
         "chapter_name": "Acids, Bases and Salts",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "manual_review::Acids, Bases and Salts",
         "question": "Which of the following compounds would be the most basic?",
         "prashna": "निम्नलिखित में से कौन यौगिक सबसे अधिक क्षारकीय होगा ?",
@@ -1527,16 +1527,16 @@
         "question": "Which of the following reactions is an example of decomposition reaction?",
         "prashna": "निम्नलिखित अभिक्रियाओं में से कौन अपघटन की अभिक्रिया का एक उदाहरण है ?",
         "options": {
-            "A": "$H_2 + I_2 \rightarrow 2HI$",
-            "B": "$NH_4CNO \rightarrow H_2NCONH_2$",
-            "C": "$NaOH + HCl \rightarrow NaCl + H_2O$",
-            "D": "$2KClO_3 \rightarrow KCl + 3O_2$"
+            "A": "$H_2 + I_2 \\rightarrow 2HI$",
+            "B": "$NH_4CNO \\rightarrow H_2NCONH_2$",
+            "C": "$NaOH + HCl \\rightarrow NaCl + H_2O$",
+            "D": "$2KClO_3 \\rightarrow KCl + 3O_2$"
         },
         "vikalpa": {
-            "A": "$H_2 + I_2 \rightarrow 2HI$",
-            "B": "$NH_4CNO \rightarrow H_2NCONH_2$",
-            "C": "$NaOH + HCl \rightarrow NaCl + H_2O$",
-            "D": "$2KClO_3 \rightarrow KCl + 3O_2$"
+            "A": "$H_2 + I_2 \\rightarrow 2HI$",
+            "B": "$NH_4CNO \\rightarrow H_2NCONH_2$",
+            "C": "$NaOH + HCl \\rightarrow NaCl + H_2O$",
+            "D": "$2KClO_3 \\rightarrow KCl + 3O_2$"
         }
     },
     {
@@ -1632,7 +1632,7 @@
         "type": "objective",
         "chapter": "16",
         "chapter_name": "Our Environment",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "manual_review::Our Environment",
         "question": "Which of the following is not an ancient method of water harvesting?",
         "prashna": "निम्नलिखित में कौन जल संचयन की प्राचीन विधि नहीं है ?",
@@ -1804,7 +1804,7 @@
         "type": "short_answer",
         "chapter": "12",
         "chapter_name": "Electricity",
-        "confidence": 1.0,
+        "confidence": 1,
         "raw_choice": "manual_review::Electricity",
         "question": "Why is inert gas filled in electric bulb?",
         "prashna": "विद्युत बल्ब में निष्क्रिय गैस क्यों भरी जाती है ?"

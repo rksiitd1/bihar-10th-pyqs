@@ -25,34 +25,82 @@
   ],
   "2014": [
     {
-      "id": "short_11",
+      "id": "short_17",
+      "type": "short_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 0.99,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "Give an example each of a metal which is:",
+      "prashna": "ऐसे धातु का एक-एक उदाहरण दें जो :",
+      "sub_questions": {
+        "A": "Liquid at room temperature",
+        "B": "A poor conductor of heat"
+      },
+      "anuprashna": {
+        "A": "कमरे के ताप पर द्रव हो",
+        "B": "ऊष्मा का कुचालक हो"
+      }
+    },
+    {
+      "id": "short_18",
       "type": "short_answer",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
       "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is called ductility?",
-      "prashna": "तन्यता किसे कहते हैं?"
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "Give a reason why sodium is kept immersed in kerosene oil.",
+      "prashna": "कारण दें कि सोडियम को केरोसीन तेल में डुबाकर क्यों रखा जाता है।"
+    },
+    {
+      "id": "short_19",
+      "type": "short_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "Ionic compounds have high melting points. Why?",
+      "prashna": "आयनिक यौगिकों का गलनांक उच्च होता है। क्यों ?"
+    },
+    {
+      "id": "short_11",
+      "type": "short_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 1.0,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "What is malleability?",
+      "prashna": "आघातवर्धता किसे कहते हैं?"
+    },
+    {
+      "id": "short_13",
+      "type": "short_answer",
+      "chapter": "3",
+      "chapter_name": "Metals and Non-metals",
+      "confidence": 0.57,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "Give an example of an amphoteric oxide.",
+      "prashna": "उभयधर्मी ऑक्साइड का एक उदाहरण दें।"
     },
     {
       "id": "short_14",
       "type": "short_answer",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Why is the galvanization of iron objects done?",
-      "prashna": "लोहा की वस्तुओं का जस्तीकरण क्यों किया जाता है?"
+      "confidence": 0.99,
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
+      "question": "Between calcium and zinc, which is more reactive?",
+      "prashna": "कैल्सियम और जिंक में कौन अधिक अभिक्रियाशील है?"
     },
     {
-      "id": "short_9",
+      "id": "short_20",
       "type": "short_answer",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
       "confidence": 0.95,
-      "raw_choice": "",
+      "raw_choice": "3. Metals and Non-metals (धातु एवं अधातु)",
       "question": "Copper is used to make hot water tanks, but steel is not. Why? Give reasons.",
-      "prashna": "गर्म जल का टैंक बनाने में ताँबे का उपयोग होता है, परंतु इस्पात का नहीं क्यों? कारण दें।"
+      "prashna": "गर्म जल का टैंक बनाने में ताँबे का उपयोग होता है, परन्तु इस्पात का नहीं। क्यों? कारण दें।"
     }
   ],
   "2015": [
@@ -61,7 +109,7 @@
       "type": "short_answer",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Metals and Non-metals",
       "question": "What is the colour of $Na$ in the flame test?",
       "prashna": "लौ परीक्षण में सोडियम का रंग कैसा होता है ?"
@@ -175,7 +223,7 @@
       "type": "short_answer",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Metals and Non-metals",
       "question": "Draw the electron dot structure for - (a) $H_2S$, (b) $F_2$",
       "prashna": "इलेक्ट्रॉन बिंदु संरचना बनाइए: (a) $H_2S$, (b) $F_2$",
@@ -341,7 +389,7 @@
       "type": "short_answer",
       "chapter": "3",
       "chapter_name": "Metals and Non-metals",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Metals and Non-metals",
       "question": "Give any two examples of amphoteric oxides. Write their chemical equations for the reaction with acid and base.",
       "prashna": "उबमधभी ऑक्साइड के कोई दो उदाहयर् दें। इनकी अम्र एिॊ ऺायक से अमबकक्रमा यासामननक सभीकयर् मरखी"

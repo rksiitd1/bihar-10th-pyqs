@@ -542,6 +542,29 @@
       }
     },
     {
+      "id": "obj_54",
+      "type": "objective",
+      "section": "History",
+      "chapter": "1",
+      "chapter_name": "Nationalism in Europe",
+      "confidence": 0.52,
+      "raw_choice": "History - 1. Nationalism in Europe (यूरोप में राष्ट्रवाद)",
+      "question": "In which of the following conferences Germany's compensation amount was reduced?",
+      "prashna": "निम्न में से किस सम्मेलन में जर्मनी की क्षतिपूर्ति राशि को कम कर दिया गया ?",
+      "options": {
+        "A": "Kyoto conference",
+        "B": "Vienna conference",
+        "C": "Rio-de-Janeiro conference",
+        "D": "Lausanne conference"
+      },
+      "vikalpa": {
+        "A": "क्योतो सम्मेलन",
+        "B": "वियना सम्मेलन",
+        "C": "रियो-डी-जेनेरो सम्मेलन",
+        "D": "लौसने सम्मेलन"
+      }
+    },
+    {
       "id": "obj_61",
       "type": "objective",
       "section": "History",
@@ -610,6 +633,29 @@
         "B": "पुर्तगाल",
         "C": "इंग्लैण्ड",
         "D": "पोलैंड"
+      }
+    },
+    {
+      "id": "obj_10",
+      "type": "objective",
+      "section": "History",
+      "chapter": "1",
+      "chapter_name": "Nationalism in Europe",
+      "confidence": 0.54,
+      "raw_choice": "History - 1. Nationalism in Europe (यूरोप में राष्ट्रवाद)",
+      "question": "When was the first Geneva Convention held?",
+      "prashna": "प्रथम जेनेवा कन्वेंशन कब हुआ था ?",
+      "options": {
+        "A": "1854",
+        "B": "1864",
+        "C": "1874",
+        "D": "1884"
+      },
+      "vikalpa": {
+        "A": "$1854$",
+        "B": "$1864$",
+        "C": "$1874$",
+        "D": "$1884$"
       }
     },
     {
@@ -914,119 +960,52 @@
       }
     },
     {
-      "id": "obj_1",
+      "id": "obj_38",
       "type": "objective",
       "section": "History",
       "chapter": "1",
       "chapter_name": "Nationalism in Europe",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Who was defeated in the battle of Sedan?",
-      "prashna": "सेडान के युद्ध में किसकी पराजय हुई?",
+      "confidence": 1.0,
+      "raw_choice": "History - 1. Nationalism in Europe (यूरोप में राष्ट्रवाद)",
+      "question": "In the Crimean War of 1853-54, on behalf of which country did Cavour announce his participation in the war ?",
+      "prashna": "1853-54 के क्रीमिया युद्ध में कावूर ने किस देश की ओर से युद्ध में सम्मिलित होने की घोषणा की ?",
       "options": {
         "A": "France",
-        "B": "Germany",
-        "C": "Austria",
-        "D": "Prussia"
+        "B": "Austria",
+        "C": "Germany",
+        "D": "Poland"
       },
       "vikalpa": {
         "A": "फ्रांस",
-        "B": "जर्मनी",
-        "C": "ऑस्ट्रिया",
-        "D": "प्रशा"
-      }
+        "B": "ऑस्ट्रिया",
+        "C": "जर्मनी",
+        "D": "पोलैण्ड"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     },
     {
-      "id": "obj_2",
+      "id": "obj_40",
       "type": "objective",
       "section": "History",
       "chapter": "1",
       "chapter_name": "Nationalism in Europe",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Who among the following introduced compulsory military service in his country?",
-      "prashna": "निम्न में किसने अपने देश में अनिवार्य सैन्य सेवा लागू की थी?",
+      "confidence": 1.0,
+      "raw_choice": "History - 1. Nationalism in Europe (यूरोप में राष्ट्रवाद)",
+      "question": "Who supported Turkey during the Greek War of Independence ?",
+      "prashna": "यूनानी स्वतंत्रता संग्राम के दौरान तुर्की के समर्थन में कौन था ?",
       "options": {
-        "A": "Mazzini",
-        "B": "Metternich",
-        "C": "Bismarck",
-        "D": "Lenin"
+        "A": "England",
+        "B": "France",
+        "C": "Egypt",
+        "D": "Russia"
       },
       "vikalpa": {
-        "A": "मेजिनी",
-        "B": "मेटरनिख",
-        "C": "बिस्मार्क",
-        "D": "लेनिन"
-      }
-    },
-    {
-      "id": "obj_3",
-      "type": "objective",
-      "section": "History",
-      "chapter": "1",
-      "chapter_name": "Nationalism in Europe",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which ruling dynasty in France was restored by the Congress of Vienna?",
-      "prashna": "फ्रांस में किस शासक वंश की पुनर्स्थापना वियना कांग्रेस द्वारा की गई थी?",
-      "options": {
-        "A": "Habsburg",
-        "B": "Romanov",
-        "C": "Slavic",
-        "D": "Bourbon"
+        "A": "इंग्लैण्ड",
+        "B": "फ्रांस",
+        "C": "मिस्र",
+        "D": "रूस"
       },
-      "vikalpa": {
-        "A": "हैब्सबर्ग",
-        "B": "रोमानोव",
-        "C": "स्लाव",
-        "D": "बूर्बो"
-      }
-    },
-    {
-      "id": "obj_57",
-      "type": "objective",
-      "section": "History",
-      "chapter": "1",
-      "chapter_name": "Nationalism in Europe",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Who among the following was the German Chancellor?",
-      "prashna": "निम्नलिखित में से कौन जर्मन चांसलर था?",
-      "options": {
-        "A": "Mazzini",
-        "B": "Hegel",
-        "C": "Bismarck",
-        "D": "Victor Emmanuel"
-      },
-      "vikalpa": {
-        "A": "मेजिनी",
-        "B": "हीगेल",
-        "C": "बिस्मार्क",
-        "D": "विक्टर इमैनुएल"
-      }
-    },
-    {
-      "id": "obj_58",
-      "type": "objective",
-      "section": "History",
-      "chapter": "1",
-      "chapter_name": "Nationalism in Europe",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "When did the Naples Revolution happen?",
-      "prashna": "नेपल्स की क्रांति कब हुई थी?",
-      "options": {
-        "A": "1789",
-        "B": "1821",
-        "C": "1839",
-        "D": "1917"
-      },
-      "vikalpa": {
-        "A": "1789",
-        "B": "1821",
-        "C": "1839",
-        "D": "1917"
-      }
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     }
   ],
   "2026": [

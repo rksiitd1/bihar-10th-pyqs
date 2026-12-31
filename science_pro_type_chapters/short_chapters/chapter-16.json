@@ -65,6 +65,18 @@
       "prashna": "ओजोन परत के क्षय का कारण लिखें।"
     }
   ],
+  "2014": [
+    {
+      "id": "short_24",
+      "type": "short_answer",
+      "chapter": "16",
+      "chapter_name": "Our Environment",
+      "confidence": 1.0,
+      "raw_choice": "16. Our Environment (हमारा पर्यावरण)",
+      "question": "Name any one man-made biodegradable substance.",
+      "prashna": "मानव-निर्मित किसी एक जैव निम्नीकरणीय पदार्थ का नाम लिखें।"
+    }
+  ],
   "2015": [
     {
       "id": "short_21",
@@ -275,7 +287,7 @@
       "type": "short_answer",
       "chapter": "16",
       "chapter_name": "Our Environment",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Our Environment",
       "question": "Mention any two advantages of underground water.",
       "prashna": "भूमिगत जल के किन्हीं दो लाभों का उल्लेख करें।"

@@ -133,69 +133,57 @@
   ],
   "2014": [
     {
-      "id": "obj_36",
+      "id": "short_24",
+      "type": "short_answer",
+      "chapter": "16",
+      "chapter_name": "Our Environment",
+      "confidence": 1.0,
+      "raw_choice": "16. Our Environment (हमारा पर्यावरण)",
+      "question": "Name any one man-made biodegradable substance.",
+      "prashna": "मानव-निर्मित किसी एक जैव निम्नीकरणीय पदार्थ का नाम लिखें।"
+    },
+    {
+      "id": "obj_15",
       "type": "objective",
       "chapter": "16",
       "chapter_name": "Our Environment",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "The source of energy in an ecosystem is",
-      "prashna": "पारिस्थितिकी तंत्र में ऊर्जा का स्रोत है",
+      "confidence": 1.0,
+      "raw_choice": "16. Our Environment (हमारा पर्यावरण)",
+      "question": "Which of the following would you place in the category of 'consumer'?",
+      "prashna": "निम्नलिखित में से किसे आप 'उपभोक्ता' की श्रेणी में रखेंगे ?",
       "options": {
-        "A": "Air",
-        "B": "Sunlight",
-        "C": "Rain water",
-        "D": "Soil"
+        "A": "Green plants",
+        "B": "Blue green algae",
+        "C": "Wild animals",
+        "D": "Flowers and leaves"
       },
       "vikalpa": {
-        "A": "वायु",
-        "B": "सूर्य प्रकाश",
-        "C": "वर्षा जल",
-        "D": "मिट्टी"
+        "A": "हरे पौधे",
+        "B": "नील हरित शैवाल",
+        "C": "जंगली जानवर",
+        "D": "फूल और पत्ते"
       }
     },
     {
-      "id": "obj_38",
+      "id": "obj_20",
       "type": "objective",
       "chapter": "16",
       "chapter_name": "Our Environment",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Green plants are called",
-      "prashna": "हरे पौधे कहलाते हैं",
+      "confidence": 1.0,
+      "raw_choice": "16. Our Environment (हमारा पर्यावरण)",
+      "question": "Which of the following is a substance decomposed by a biological process?",
+      "prashna": "निम्न में से कौन एक जैविक प्रक्रम द्वारा अपघटित होने वाला पदार्थ है ?",
       "options": {
-        "A": "Producers",
-        "B": "Consumers",
-        "C": "Decomposers",
-        "D": "None of these"
+        "A": "Dry grass and leaves",
+        "B": "Polythene bags",
+        "C": "Rubber",
+        "D": "Plastic bottles"
       },
       "vikalpa": {
-        "A": "उत्पादक",
-        "B": "उपभोक्ता",
-        "C": "अपघटक",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_40",
-      "type": "objective",
-      "chapter": "16",
-      "chapter_name": "Our Environment",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Ozone layer is found in",
-      "prashna": "ओजोन परत पायी जाती है",
-      "options": {
-        "A": "In Stratosphere",
-        "B": "In Exosphere",
-        "C": "In Ionosphere",
-        "D": "In Troposphere"
-      },
-      "vikalpa": {
-        "A": "स्ट्रेटोस्फियर में",
-        "B": "एक्सोस्फियर में",
-        "C": "आयनोस्फियर में",
-        "D": "ट्रोपोस्फियर में"
+        "A": "सूखे घास-पत्ते",
+        "B": "पॉलीथीन बैग",
+        "C": "रबर",
+        "D": "प्लास्टिक की बोतलें"
       }
     },
     {
@@ -203,10 +191,10 @@
       "type": "objective",
       "chapter": "16",
       "chapter_name": "Our Environment",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Green plants are called",
-      "prashna": "हरे पौधे कहलाते हैं",
+      "confidence": 0.98,
+      "raw_choice": "16. Our Environment (हमारा पर्यावरण)",
+      "question": "Green plants are called-",
+      "prashna": "हरे पौधे कहलाते हैं-",
       "options": {
         "A": "Producers",
         "B": "Decomposers",
@@ -217,29 +205,7 @@
         "A": "उत्पादक",
         "B": "अपघटक",
         "C": "उपभोक्ता",
-        "D": "आहार शृंखला"
-      }
-    },
-    {
-      "id": "obj_20",
-      "type": "objective",
-      "chapter": "16",
-      "chapter_name": "Our Environment",
-      "confidence": 0.5,
-      "raw_choice": "16. Our Environment (हमारा पर्यावरण)",
-      "question": "Which of the following is an example of 'ground water'?",
-      "prashna": "निम्नलिखित में से कौन एक 'भूमिगत जल' का उदाहरण है?",
-      "options": {
-        "A": "River",
-        "B": "Well",
-        "C": "Pond",
-        "D": "Sea"
-      },
-      "vikalpa": {
-        "A": "नदी",
-        "B": "कुआँ",
-        "C": "तालाब",
-        "D": "समुद्र"
+        "D": "आहार-शृंखला"
       }
     }
   ],
@@ -627,7 +593,7 @@
       "type": "objective",
       "chapter": "16",
       "chapter_name": "Our Environment",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Our Environment",
       "question": "Which state has 'Surangam' water harvesting system?",
       "prashna": "सुरंगम किस राज्य की जल संग्रहण व्यवस्था है?",
@@ -1109,7 +1075,7 @@
       "type": "short_answer",
       "chapter": "16",
       "chapter_name": "Our Environment",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Our Environment",
       "question": "Mention any two advantages of underground water.",
       "prashna": "भूमिगत जल के किन्हीं दो लाभों का उल्लेख करें।"
@@ -1447,7 +1413,7 @@
       "type": "objective",
       "chapter": "16",
       "chapter_name": "Our Environment",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Our Environment",
       "question": "Hydrilla is found",
       "prashna": "हाइड्रिला पाया जाता है",
@@ -1665,7 +1631,7 @@
       "type": "objective",
       "chapter": "16",
       "chapter_name": "Our Environment",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Our Environment",
       "question": "Which of the following is not an ancient method of water harvesting?",
       "prashna": "निम्नलिखित में कौन जल संचयन की प्राचीन विधि नहीं है ?",
@@ -1778,16 +1744,16 @@
       "question": "The correct food chain is",
       "prashna": "सही आहार श्रृंखला है",
       "options": {
-        "A": "Fish $\rightarrow$ Grass $\rightarrow$ Cow",
-        "B": "Goat $\rightarrow$ Grass $\rightarrow$ Deer",
-        "C": "Grass $\rightarrow$ Deer $\rightarrow$ Lion",
-        "D": "Bird $\rightarrow$ Snake $\rightarrow$ Grass"
+        "A": "Fish $\\rightarrow$ Grass $\\rightarrow$ Cow",
+        "B": "Goat $\\rightarrow$ Grass $\\rightarrow$ Deer",
+        "C": "Grass $\\rightarrow$ Deer $\\rightarrow$ Lion",
+        "D": "Bird $\\rightarrow$ Snake $\\rightarrow$ Grass"
       },
       "vikalpa": {
-        "A": "मछली $\rightarrow$ घास $\rightarrow$ गाय",
-        "B": "बकरी $\rightarrow$ घास $\rightarrow$ हिरण",
-        "C": "घास $\rightarrow$ हिरण $\rightarrow$ शेर",
-        "D": "चिड़िया $\rightarrow$ साँप $\rightarrow$ घास"
+        "A": "मछली $\\rightarrow$ घास $\\rightarrow$ गाय",
+        "B": "बकरी $\\rightarrow$ घास $\\rightarrow$ हिरण",
+        "C": "घास $\\rightarrow$ हिरण $\\rightarrow$ शेर",
+        "D": "चिड़िया $\\rightarrow$ साँप $\\rightarrow$ घास"
       }
     },
     {

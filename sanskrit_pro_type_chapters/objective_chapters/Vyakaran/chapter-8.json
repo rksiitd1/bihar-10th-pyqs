@@ -1,76 +1,54 @@
 {
-  "2019": [
+  "2024": [
     {
-      "id": "obj_26",
+      "id": "obj_53",
       "type": "objective",
       "section": "Vyakaran",
       "chapter": "8",
       "chapter_name": "Vachya Parivartan (Voice Change)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Passive voice of 'She gave me a gift'",
-      "prashna": "Passive voice of 'She gave me a gift'",
-      "instructions": "Direction (31 - 33) - Choose the correct option of the following :",
+      "confidence": 0.92,
+      "raw_choice": "Gemini model classification",
+      "question": "'त्वया पाठः .........' - रिक्त स्थान को सही विकल्प से भरें।",
+      "prashna": "'त्वया पाठः .........' - रिक्त स्थान को सही विकल्प से भरें।",
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है। इन 100 प्रश्नों में से किन्हीं 50 प्रश्नों के अपने द्वारा चुने गए सही विकल्प को OMR उत्तर-पत्रक पर चिह्नित करें।",
       "options": {
-        "A": "I was given a gift by her",
-        "B": "I am given a gift by her",
-        "C": "She was given a gift by me",
-        "D": "She is given a gift by me"
+        "A": "स्मर्तव्यः",
+        "B": "स्मर्तव्यम्",
+        "C": "स्मर्तव्या",
+        "D": "स्मर्तव्यौ"
       },
       "vikalpa": {
-        "A": "I was given a gift by her",
-        "B": "I am given a gift by her",
-        "C": "She was given a gift by me",
-        "D": "She is given a gift by me"
+        "A": "स्मर्तव्यः",
+        "B": "स्मर्तव्यम्",
+        "C": "स्मर्तव्या",
+        "D": "स्मर्तव्यौ"
       }
-    },
+    }
+  ],
+  "2025": [
     {
-      "id": "obj_27",
+      "id": "obj_37",
       "type": "objective",
       "section": "Vyakaran",
       "chapter": "8",
       "chapter_name": "Vachya Parivartan (Voice Change)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Active Voice of 'The garden has been watered by the gardener'",
-      "prashna": "Active Voice of 'The garden has been watered by the gardener'",
-      "instructions": "Direction (31 - 33) - Choose the correct option of the following :",
+      "confidence": 0.67,
+      "raw_choice": "Vyakaran - 8. Vachya Parivartan (Voice Change) (वाच्य परिवर्तनम्)",
+      "question": "'कर्मवाच्य' के कर्म में कौन-सी विभक्ति होती है ?",
+      "prashna": "'कर्मवाच्य' के कर्म में कौन-सी विभक्ति होती है ?",
       "options": {
-        "A": "The gardener is watering the garden",
-        "B": "The gardener was watering the garden",
-        "C": "The gardener has watered the garden",
-        "D": "The gardener had watered the garden"
+        "A": "द्वितीया",
+        "B": "प्रथमा",
+        "C": "षष्ठी",
+        "D": "चतुर्थी"
       },
       "vikalpa": {
-        "A": "The gardener is watering the garden",
-        "B": "The gardener was watering the garden",
-        "C": "The gardener has watered the garden",
-        "D": "The gardener had watered the garden"
-      }
-    },
-    {
-      "id": "obj_28",
-      "type": "objective",
-      "section": "Vyakaran",
-      "chapter": "8",
-      "chapter_name": "Vachya Parivartan (Voice Change)",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Active Voice of 'He was scolded by the teacher'",
-      "prashna": "Active Voice of 'He was scolded by the teacher'",
-      "instructions": "Direction (31 - 33) - Choose the correct option of the following :",
-      "options": {
-        "A": "The teacher scolds him",
-        "B": "The teacher was scolding him",
-        "C": "The teacher is scolding him",
-        "D": "The teacher scolded him"
+        "A": "द्वितीया",
+        "B": "प्रथमा",
+        "C": "षष्ठी",
+        "D": "चतुर्थी"
       },
-      "vikalpa": {
-        "A": "The teacher scolds him",
-        "B": "The teacher was scolding him",
-        "C": "The teacher is scolding him",
-        "D": "The teacher scolded him"
-      }
+      "instructions": "प्रश्न संख्या 1 से 100 तक के प्रत्येक वस्तुनिष्ठ प्रश्न के साथ चार विकल्प दिए गए हैं, जिनमें से कोई एक सही है।"
     }
   ]
 }

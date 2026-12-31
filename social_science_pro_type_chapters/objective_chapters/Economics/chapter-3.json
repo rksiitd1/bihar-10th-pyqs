@@ -379,50 +379,28 @@
       }
     },
     {
-      "id": "obj_43",
+      "id": "obj_50",
       "type": "objective",
       "section": "Economics",
       "chapter": "3",
       "chapter_name": "Money, Savings and Credit",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "What is the primary function of money?",
-      "prashna": "मुद्रा का प्राथमिक कार्य क्या है?",
+      "confidence": 0.67,
+      "raw_choice": "Economics - 3. Money, Savings and Credit (मुद्रा, बचत एवं साख)",
+      "question": "What is the maturity period of loans obtained from capital market ?",
+      "prashna": "पूँजी बाजार से प्राप्त ऋणों की परिपक्वता अवधि क्या होती है ?",
       "options": {
-        "A": "Store of value",
-        "B": "Transfer of value",
-        "C": "Medium of exchange",
-        "D": "Both (A) and (C)"
+        "A": "Short term",
+        "B": "Long term",
+        "C": "Both (A) and (B)",
+        "D": "None of these"
       },
       "vikalpa": {
-        "A": "मूल्य का संचय",
-        "B": "मूल्य का हस्तांतरण",
-        "C": "विनिमय का माध्यम",
-        "D": "(A) और (C) दोनों"
-      }
-    },
-    {
-      "id": "obj_54",
-      "type": "objective",
-      "section": "Economics",
-      "chapter": "3",
-      "chapter_name": "Money, Savings and Credit",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following assets has the least liquidity?",
-      "prashna": "निम्नलिखित में से किस संपत्ति की तरलता सबसे कम है?",
-      "options": {
-        "A": "Currency",
-        "B": "Bond",
-        "C": "Real estate",
-        "D": "Bank deposit"
+        "A": "अल्पकालीन",
+        "B": "दीर्घकालीन",
+        "C": "(A) और (B) दोनों",
+        "D": "इनमें से कोई नहीं"
       },
-      "vikalpa": {
-        "A": "मुद्रा",
-        "B": "बॉण्ड",
-        "C": "अचल संपत्ति",
-        "D": "बैंक जमा"
-      }
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     }
   ],
   "2026": [

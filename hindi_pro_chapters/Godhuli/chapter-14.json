@@ -368,6 +368,18 @@
         "C": "घनानंद",
         "D": "रसखान"
       }
+    },
+    {
+      "id": "short_5",
+      "type": "short_answer",
+      "section": "Godhuli",
+      "chapter": "14",
+      "chapter_name": "Prem Ayani Shri Radhika",
+      "confidence": 0.55,
+      "raw_choice": "Godhuli - 14. Prem Ayani Shri Radhika (प्रेम अयनि श्री राधिका)",
+      "question": "'हरिरस' से कवि का अभिप्राय क्या है? पठित कविता के अनुसार लिखें।",
+      "prashna": "'हरिरस' से कवि का अभिप्राय क्या है? पठित कविता के अनुसार लिखें।",
+      "instructions": "किन्हीं पाँच का उत्तर दें।"
     }
   ],
   "2025": [
@@ -405,6 +417,29 @@
       "raw_choice": "",
       "question": "'प्रेमवाटिका' किसकी रचना है ?",
       "prashna": "'प्रेमवाटिका' किसकी रचना है ?",
+      "options": {
+        "A": "गुरु नानक",
+        "B": "रसखान",
+        "C": "घनानंद",
+        "D": "सुमित्रानंदन पंत"
+      },
+      "vikalpa": {
+        "A": "गुरु नानक",
+        "B": "रसखान",
+        "C": "घनानंद",
+        "D": "सुमित्रानंदन पंत"
+      }
+    },
+    {
+      "id": "obj_69",
+      "type": "objective",
+      "section": "Godhuli",
+      "chapter": "14",
+      "chapter_name": "Prem Ayani Shri Radhika",
+      "confidence": 0.51,
+      "raw_choice": "Godhuli - 14. Prem Ayani Shri Radhika (प्रेम अयनि श्री राधिका)",
+      "question": "निम्न में कौन 'प्रेम की पीर' के कवि हैं ?",
+      "prashna": "निम्न में कौन 'प्रेम की पीर' के कवि हैं ?",
       "options": {
         "A": "गुरु नानक",
         "B": "रसखान",

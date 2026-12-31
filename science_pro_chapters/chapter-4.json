@@ -181,219 +181,75 @@
   ],
   "2014": [
     {
-      "id": "obj_43",
-      "type": "objective",
+      "id": "short_11",
+      "type": "short_answer",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.72,
+      "confidence": 1.0,
       "raw_choice": "4. Carbon and its Compounds (कार्बन एवं उसके यौगिक)",
-      "question": "Which of the following is a covalent compound?",
-      "prashna": "निम्न में कौन सहसंयोजी यौगिक है?",
-      "options": {
-        "A": "$\text{NaCl}$",
-        "B": "$\text{CaCl}_2$",
-        "C": "$\text{CH}_4$",
-        "D": "$\text{Na}_2\text{O}$"
-      },
-      "vikalpa": {
-        "A": "$\text{NaCl}$",
-        "B": "$\text{CaCl}_2$",
-        "C": "$\text{CH}_4$",
-        "D": "$\text{Na}_2\text{O}$"
-      }
-    },
-    {
-      "id": "obj_53",
-      "type": "objective",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which element is present in alcohol?",
-      "prashna": "एल्कोहोल में कौन-सा तत्त्व उपस्थित है?",
-      "options": {
-        "A": "Carbon",
-        "B": "Oxygen",
-        "C": "Hydrogen",
-        "D": "Nitrogen"
-      },
-      "vikalpa": {
-        "A": "कार्बन",
-        "B": "ऑक्सीजन",
-        "C": "हाइड्रोजन",
-        "D": "नाइट्रोजन"
-      }
-    },
-    {
-      "id": "obj_54",
-      "type": "objective",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Common name of methanoic acid is",
-      "prashna": "मेथनॉइक अम्ल का सामान्य नाम है",
-      "options": {
-        "A": "Formic acid",
-        "B": "Acetic acid",
-        "C": "Lactic acid",
-        "D": "Lactic acid"
-      },
-      "vikalpa": {
-        "A": "फॉर्मिक अम्ल",
-        "B": "एसीटीक अम्ल",
-        "C": "लैक्टिक अम्ल",
-        "D": "लैक्टिक अम्ल"
-      }
-    },
-    {
-      "id": "obj_65",
-      "type": "objective",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Vegetable oils contain",
-      "prashna": "वनस्पति तेलों में होती है",
-      "options": {
-        "A": "Long saturated hydrocarbon chains",
-        "B": "Long unsaturated hydrocarbon chains",
-        "C": "Short unsaturated hydrocarbon chains",
-        "D": "Short saturated hydrocarbon chains"
-      },
-      "vikalpa": {
-        "A": "लंबी संतृप्त हाइड्रोकार्बन श्रृंखलाएँ",
-        "B": "लंबी असंतृप्त हाइड्रोकार्बन श्रृंखलाएँ",
-        "C": "लघु असंतृप्त हाइड्रोकार्बन श्रृंखलाएँ",
-        "D": "लघु संतृप्त हाइड्रोकार्बन श्रृंखलाएँ"
-      }
-    },
-    {
-      "id": "obj_66",
-      "type": "objective",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "How many isomers of butane are possible?",
-      "prashna": "ब्यूटेन के कितने समावयवी संभव हैं?",
-      "options": {
-        "A": "5",
-        "B": "2",
-        "C": "3",
-        "D": "4"
-      },
-      "vikalpa": {
-        "A": "5",
-        "B": "2",
-        "C": "3",
-        "D": "4"
-      }
-    },
-    {
-      "id": "obj_69",
-      "type": "objective",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following is liquid at room temperature?",
-      "prashna": "निम्न में कौन कमरे के तापक्रम पर द्रव है",
-      "options": {
-        "A": "Ethane",
-        "B": "Ethyne",
-        "C": "Ethanol",
-        "D": "Methane"
-      },
-      "vikalpa": {
-        "A": "एथेन",
-        "B": "एथाइन",
-        "C": "एथनॉल",
-        "D": "मिथेन"
-      }
-    },
-    {
-      "id": "obj_71",
-      "type": "objective",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following are allotropes of carbon?",
-      "prashna": "निम्न में कौन कार्बन के अपररूप हैं?",
-      "options": {
-        "A": "Graphite",
-        "B": "Diamond",
-        "C": "Fullerene",
-        "D": "None of these"
-      },
-      "vikalpa": {
-        "A": "ग्रेफाइट",
-        "B": "हीरा",
-        "C": "फुलेरिन",
-        "D": "इनमें से कोई नहीं"
-      }
-    },
-    {
-      "id": "obj_72",
-      "type": "objective",
-      "chapter": "4",
-      "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Compounds having same molecular formula but different structural formula are called",
-      "prashna": "एक अणुसूत्र परन्तु विभिन्न सूत्र वाले यौगिक कहलाते हैं।",
-      "options": {
-        "A": "Isomers",
-        "B": "Allotropes",
-        "C": "Catalyst",
-        "D": "Polymer"
-      },
-      "vikalpa": {
-        "A": "समावयवी",
-        "B": "अपररूप",
-        "C": "उत्प्रेरक",
-        "D": "बहुलक"
-      }
+      "question": "$C_n H_{2n}$ is the structural formula of which hydrocarbon group?",
+      "prashna": "$C_n H_{2n}$ किस हाइड्रोकार्बन ग्रुप का संरचनात्मक सूत्र है ?"
     },
     {
       "id": "short_12",
       "type": "short_answer",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Write the structural formula of ethyl alcohol.",
-      "prashna": "एथाइल एल्कोहल का संरचना सूत्र लिखे।"
+      "confidence": 1.0,
+      "raw_choice": "4. Carbon and its Compounds (कार्बन एवं उसके यौगिक)",
+      "question": "Write the IUPAC name of $CH_3Cl$.",
+      "prashna": "$CH_3Cl$ का IUPAC नाम लिखें।"
     },
     {
-      "id": "short_13",
+      "id": "short_20",
       "type": "short_answer",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Write the structural formulas of butanone and ethanoic acid.",
-      "prashna": "ब्यूटेनोन एवं एथेनोइक अम्ल के संरचना सूत्र लिखें।"
+      "confidence": 0.98,
+      "raw_choice": "4. Carbon and its Compounds (कार्बन एवं उसके यौगिक)",
+      "question": "Can you tell if water is hard or not using detergent? Give reason.",
+      "prashna": "क्या आप डिटर्जेंट का उपयोग कर बता सकते हैं कि कोई जल कठोर है या नहीं ? कारण दें।"
     },
     {
-      "id": "long_3",
-      "type": "long_answer",
+      "id": "obj_14",
+      "type": "objective",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Describe the method of preparing methane gas in the laboratory and write its chemical reaction with chlorine.",
-      "prashna": "प्रयोगशाला में मिथेन गैस बनाने की विधि एवं क्लोरीन के साथ उसकी रासायनिक अभिक्रिया को लिखें।"
+      "confidence": 0.67,
+      "raw_choice": "4. Carbon and its Compounds (कार्बन एवं उसके यौगिक)",
+      "question": "How many bonds are found between two atoms of oxygen?",
+      "prashna": "ऑक्सीजन के दो परमाणुओं के बीच कितने आबंध पाए जाते हैं ?",
+      "options": {
+        "A": "One",
+        "B": "Two",
+        "C": "Three",
+        "D": "No bond"
+      },
+      "vikalpa": {
+        "A": "एक",
+        "B": "दो",
+        "C": "तीन",
+        "D": "कोई आबंध नहीं"
+      }
+    },
+    {
+      "id": "short_15",
+      "type": "short_answer",
+      "chapter": "4",
+      "chapter_name": "Carbon and its Compounds",
+      "confidence": 1.0,
+      "raw_choice": "4. Carbon and its Compounds (कार्बन एवं उसके यौगिक)",
+      "question": "Write the structural formula of ethene.",
+      "prashna": "एथीन का संरचनात्मक सूत्र लिखें।"
     },
     {
       "id": "obj_12",
       "type": "objective",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
-      "question": "Which of the following hydrocarbons contains a triple bond?",
+      "confidence": 1.0,
+      "raw_choice": "4. Carbon and its Compounds (कार्बन एवं उसके यौगिक)",
+      "question": "Which of the following hydrocarbons has triple bonds?",
       "prashna": "निम्न में से किस हाइड्रोकार्बन में तीन आबंध होते हैं?",
       "options": {
         "A": "$CH_4$",
@@ -413,21 +269,21 @@
       "type": "objective",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 0.95,
-      "raw_choice": "",
+      "confidence": 1.0,
+      "raw_choice": "4. Carbon and its Compounds (कार्बन एवं उसके यौगिक)",
       "question": "Which is the carbonyl group functional group?",
       "prashna": "कार्बोनिल ग्रुप प्रतिकारक कौन है?",
       "options": {
-        "A": "$-CHO$",
-        "B": "$>CO$",
-        "C": "$-COOH$",
-        "D": "$-O-$"
+        "A": "$\text{-CHO}$",
+        "B": "$>\text{CO}$",
+        "C": "$\text{-COOH}$",
+        "D": "$\text{-O-}$"
       },
       "vikalpa": {
-        "A": "$-CHO$",
-        "B": "$>CO$",
-        "C": "$-COOH$",
-        "D": "$-O-$"
+        "A": "$\text{-CHO}$",
+        "B": "$>\text{CO}$",
+        "C": "$\text{-COOH}$",
+        "D": "$\text{-O-}$"
       }
     }
   ],
@@ -925,8 +781,8 @@
       "chapter_name": "Carbon and its Compounds",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "Which one of the following is the functional group of $-\text{CHO}$?",
-      "prashna": "$-\text{CHO}$ का प्रकार्यात्मक समूह निम्नलिखित में कौन है?",
+      "question": "Which one of the following is the functional group of $-\\text{CHO}$?",
+      "prashna": "$-\\text{CHO}$ का प्रकार्यात्मक समूह निम्नलिखित में कौन है?",
       "options": {
         "A": "Ketone",
         "B": "Carboxylic acid",
@@ -1254,16 +1110,16 @@
       "question": "Which of the following is a carboxyl group ?",
       "prashna": "निम्नलिखित में कौन कार्बोक्सिल समूह है ?",
       "options": {
-        "A": "$-\text{CHO}$",
-        "B": "$>\text{CO}$",
-        "C": "$-\text{COOH}$",
-        "D": "$-\text{O}-$"
+        "A": "$-\\text{CHO}$",
+        "B": "$>\\text{CO}$",
+        "C": "$-\\text{COOH}$",
+        "D": "$-\\text{O}-$"
       },
       "vikalpa": {
-        "A": "$-\text{CHO}$",
-        "B": "$>\text{CO}$",
-        "C": "$-\text{COOH}$",
-        "D": "$-\text{O}-$"
+        "A": "$-\\text{CHO}$",
+        "B": "$>\\text{CO}$",
+        "C": "$-\\text{COOH}$",
+        "D": "$-\\text{O}-$"
       }
     },
     {
@@ -1548,16 +1404,16 @@
       "question": "What is the molecular formula of Benzene?",
       "prashna": "बेंजीन का अणुसूत्र क्या है?",
       "options": {
-        "A": "$\text{CH}_4$",
-        "B": "$\text{C}_2\text{H}_6$",
-        "C": "$\text{C}_6\text{H}_6$",
-        "D": "$\text{C}_2\text{H}_4$"
+        "A": "$\\text{CH}_4$",
+        "B": "$\\text{C}_2\\text{H}_6$",
+        "C": "$\\text{C}_6\\text{H}_6$",
+        "D": "$\\text{C}_2\\text{H}_4$"
       },
       "vikalpa": {
-        "A": "$\text{CH}_4$",
-        "B": "$\text{C}_2\text{H}_6$",
-        "C": "$\text{C}_6\text{H}_6$",
-        "D": "$\text{C}_2\text{H}_4$"
+        "A": "$\\text{CH}_4$",
+        "B": "$\\text{C}_2\\text{H}_6$",
+        "C": "$\\text{C}_6\\text{H}_6$",
+        "D": "$\\text{C}_2\\text{H}_4$"
       }
     },
     {
@@ -1589,8 +1445,8 @@
       "chapter_name": "Carbon and its Compounds",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "$\text{C}_n\text{H}_{2n}$ is the general formula of which of the following?",
-      "prashna": "$\text{C}_n\text{H}_{2n}$ निम्नलिखित में किसका सामान्य सूत्र है?",
+      "question": "$\\text{C}_n\\text{H}_{2n}$ is the general formula of which of the following?",
+      "prashna": "$\\text{C}_n\\text{H}_{2n}$ निम्नलिखित में किसका सामान्य सूत्र है?",
       "options": {
         "A": "Alkane",
         "B": "Alkene",
@@ -1611,8 +1467,8 @@
       "chapter_name": "Carbon and its Compounds",
       "confidence": 0.95,
       "raw_choice": "",
-      "question": "What is the name of the compound with the $-\text{OH}$ functional group?",
-      "prashna": "$-\text{OH}$ अभिक्रियाशील मूलक वाले यौगिक का नाम क्या है?",
+      "question": "What is the name of the compound with the $-\\text{OH}$ functional group?",
+      "prashna": "$-\\text{OH}$ अभिक्रियाशील मूलक वाले यौगिक का नाम क्या है?",
       "options": {
         "A": "Ketone",
         "B": "Alcohol",
@@ -1675,7 +1531,7 @@
       "type": "objective",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Carbon and its Compounds",
       "question": "Carbon is a",
       "prashna": "कार्बन है",
@@ -1702,15 +1558,15 @@
       "question": "Which of the following is an unsaturated hydrocarbon?",
       "prashna": "निम्न में से कौन-सा असंतृप्त हाइड्रोकार्बन है ?",
       "options": {
-        "A": "$\text{CH}_4$",
-        "B": "$\text{C}_2\text{H}_6$",
-        "C": "$\text{C}_2\text{H}_4$",
+        "A": "$\\text{CH}_4$",
+        "B": "$\\text{C}_2\\text{H}_6$",
+        "C": "$\\text{C}_2\\text{H}_4$",
         "D": "All of these"
       },
       "vikalpa": {
-        "A": "$\text{CH}_4$",
-        "B": "$\text{C}_2\text{H}_6$",
-        "C": "$\text{C}_2\text{H}_4$",
+        "A": "$\\text{CH}_4$",
+        "B": "$\\text{C}_2\\text{H}_6$",
+        "C": "$\\text{C}_2\\text{H}_4$",
         "D": "इनमें से सभी"
       }
     },
@@ -1724,16 +1580,16 @@
       "question": "Which is an aromatic hydrocarbon?",
       "prashna": "ऐरोमेटिक हाइड्रोकार्बन है।",
       "options": {
-        "A": "$\text{CH}_4$",
-        "B": "$\text{C}_2\text{H}_4$",
-        "C": "$\text{C}_6\text{H}_6$",
-        "D": "$\text{C}_3\text{H}_8$"
+        "A": "$\\text{CH}_4$",
+        "B": "$\\text{C}_2\\text{H}_4$",
+        "C": "$\\text{C}_6\\text{H}_6$",
+        "D": "$\\text{C}_3\\text{H}_8$"
       },
       "vikalpa": {
-        "A": "$\text{CH}_4$",
-        "B": "$\text{C}_2\text{H}_4$",
-        "C": "$\text{C}_6\text{H}_6$",
-        "D": "$\text{C}_3\text{H}_8$"
+        "A": "$\\text{CH}_4$",
+        "B": "$\\text{C}_2\\text{H}_4$",
+        "C": "$\\text{C}_6\\text{H}_6$",
+        "D": "$\\text{C}_3\\text{H}_8$"
       }
     }
   ],
@@ -1873,7 +1729,7 @@
       "type": "objective",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Carbon and its Compounds",
       "question": "Tincture iodine is made by dissolving iodine in which of the following liquids?",
       "prashna": "आमोडीन को ननम्नमरखखत भें ककस द्रि भें घोरने से दटक्ॊ चय आमोडीन फनता ह?ै",
@@ -2469,7 +2325,7 @@
       "type": "objective",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Carbon and its Compounds",
       "question": "How many bonds are there between two atoms in a nitrogen?",
       "prashna": "नाइट्रोजन के अणु में दो परमाणुओं के बीच कितने आबंध हैं ?",
@@ -2699,7 +2555,7 @@
       "type": "objective",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Carbon and its Compounds",
       "question": "Tincture iodine solution is prepared in",
       "prashna": "टिंचर आयोडीन विलयन बना होता है",
@@ -2809,7 +2665,7 @@
       "type": "objective",
       "chapter": "4",
       "chapter_name": "Carbon and its Compounds",
-      "confidence": 1.0,
+      "confidence": 1,
       "raw_choice": "manual_review::Carbon and its Compounds",
       "question": "How many bonds are found between the two atoms of a molecule of oxygen gas ?",
       "prashna": "ऑक्सीजन गैस के एक अणु के दो परमाणुओं के बीच कितने आबंध पाए जाते हैं ?",

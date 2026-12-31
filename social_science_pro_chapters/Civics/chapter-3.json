@@ -62,6 +62,31 @@
       "prashna": "सामाजिक विभाजन से आप क्या समझते हैं?"
     }
   ],
+  "2022": [
+    {
+      "id": "obj_17",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "3",
+      "chapter_name": "Democracy and Diversity",
+      "confidence": 0.59,
+      "raw_choice": "Civics - 3. Democracy and Diversity (लोकतंत्र और विविधता)",
+      "question": "Who was the first Black President of South Africa?",
+      "prashna": "दक्षिण अफ्रीका के प्रथम अश्वेत राष्ट्रपति कौन थे?",
+      "options": {
+        "A": "Nkrumah",
+        "B": "General Pinochet",
+        "C": "Nelson Mandela",
+        "D": "Abraham Lincoln"
+      },
+      "vikalpa": {
+        "A": "एनक्रूमा",
+        "B": "जनरल पिनोशे",
+        "C": "नेल्सन मंडेला",
+        "D": "अब्राहम लिंकन"
+      }
+    }
+  ],
   "2023": [
     {
       "id": "short_7",
@@ -73,6 +98,32 @@
       "raw_choice": "",
       "question": "What do you mean by social division?",
       "prashna": "सामाजिक विभाजन से आपका क्या अभिप्राय है ?"
+    }
+  ],
+  "2025": [
+    {
+      "id": "obj_77",
+      "type": "objective",
+      "section": "Civics",
+      "chapter": "3",
+      "chapter_name": "Democracy and Diversity",
+      "confidence": 0.64,
+      "raw_choice": "Civics - 3. Democracy and Diversity (लोकतंत्र और विविधता)",
+      "question": "What is the best way to solve social divisions ?",
+      "prashna": "सामाजिक विभाजनों को हल करने का सबसे अच्छा तरीका क्या है ?",
+      "options": {
+        "A": "Monarchy",
+        "B": "Democracy",
+        "C": "Military dictatorship",
+        "D": "Mass struggle"
+      },
+      "vikalpa": {
+        "A": "राजतंत्र",
+        "B": "लोकतंत्र",
+        "C": "सैनिक तानाशाही",
+        "D": "जन संघर्ष"
+      },
+      "instructions": "Question Nos. 1 to 80 have four options each, out of which only one is correct. Mark your selected option on the OMR sheet. Answer any 40 questions."
     }
   ]
 }

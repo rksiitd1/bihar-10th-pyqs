@@ -88,6 +88,19 @@
       "prashna": "चिपको आन्दोलन के मुख्य उद्देश्य क्या हैं?"
     }
   ],
+  "2020": [
+    {
+      "id": "short_8",
+      "type": "short_answer",
+      "section": "Civics",
+      "chapter": "5",
+      "chapter_name": "Popular Struggles and Movements",
+      "confidence": 0.5,
+      "raw_choice": "Civics - 5. Popular Struggles and Movements (जन-संघर्ष और आंदोलन)",
+      "question": "What were the main reasons for the students' movement in Bihar ?",
+      "prashna": "बिहार में हुए छात्र आंदोलन के प्रमुख कारण क्या थे ?"
+    }
+  ],
   "2022": [
     {
       "id": "short_8",
@@ -138,15 +151,16 @@
       "prashna": "सूचना का अधिकार किस प्रकार उत्तरदायी लोकतंत्र के लिए लाभदायक है ?"
     },
     {
-      "id": "short_8",
+      "id": "short_7",
       "type": "short_answer",
       "section": "Civics",
       "chapter": "5",
       "chapter_name": "Popular Struggles and Movements",
-      "confidence": 0.68,
+      "confidence": 1.0,
       "raw_choice": "Civics - 5. Popular Struggles and Movements (जन-संघर्ष और आंदोलन)",
-      "question": "How is the Right to Information beneficial for accountable democracy?",
-      "prashna": "सूचना का अधिकार किस प्रकार उत्तरदायी लोकतंत्र के लिए लाभदायक है?"
+      "question": "Who started Narmada Bachao Andolan and Why ?",
+      "prashna": "नर्मदा बचाओ आंदोलन किसने और क्यों प्रारंभ किया ?",
+      "instructions": "Question Nos. 9 to 12 are Short Answer Type. Answer any 2 questions. Each question carries 2 marks."
     }
   ],
   "2026": [

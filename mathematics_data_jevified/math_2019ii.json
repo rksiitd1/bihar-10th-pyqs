@@ -119,9 +119,9 @@
         "question": "From a solid cube of edge 14 cm, a sphere of largest volume is cut. Approximate volume of sphere is -",
         "prashna": "एक ठोस घन जिसका एक किनारा 14 सेमी है, में से एक अधिकतम आयतन का गोला काटा जाता है, तो गोले का आयतन लगभग है -",
         "options": {
-            "A": "$359 \text{ cm}^3$",
-            "B": "$1437 \text{ cm}^3$",
-            "C": "$2874 \text{ cm}^3$",
+            "A": "$359 \\text{ cm}^3$",
+            "B": "$1437 \\text{ cm}^3$",
+            "C": "$2874 \\text{ cm}^3$",
             "D": "None of these"
         },
         "vikalpa": {
@@ -187,13 +187,13 @@
         "options": {
             "A": "$\\cot A$",
             "B": "$\\sin A$",
-            "C": "$\tan A$",
+            "C": "$\\tan A$",
             "D": "$\\sec A$"
         },
         "vikalpa": {
             "A": "$\\cot A$",
             "B": "$\\sin A$",
-            "C": "$\tan A$",
+            "C": "$\\tan A$",
             "D": "$\\sec A$"
         }
     },
@@ -226,8 +226,8 @@
         "chapter_name": "Areas Related to Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "The radius of a circle with area $38.5 \text{ cm}^2$ is -",
-        "prashna": "$38.5 \text{ सेमी}^2$ क्षेत्रफल वाले वृत्त की त्रिज्या है -",
+        "question": "The radius of a circle with area $38.5 \\text{ cm}^2$ is -",
+        "prashna": "$38.5 \\text{ सेमी}^2$ क्षेत्रफल वाले वृत्त की त्रिज्या है -",
         "options": {
             "A": "7 cm",
             "B": "3.5 cm",
@@ -358,8 +358,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\\sin^2 \theta + \\cos^2 \theta =$",
-        "prashna": "$\\sin^2 \theta + \\cos^2 \theta =$",
+        "question": "$\\sin^2 \\theta + \\cos^2 \\theta =$",
+        "prashna": "$\\sin^2 \\theta + \\cos^2 \\theta =$",
         "options": {
             "A": "1",
             "B": "2",
@@ -427,16 +427,16 @@
         "question": "If in two triangles ABC and PQR, $\\angle A = \\angle P, \\angle B = \\angle Q, \\angle C = \\angle R$, then -",
         "prashna": "यदि दो त्रिभुजों ABC तथा PQR में $\\angle A = \\angle P, \\angle B = \\angle Q, \\angle C = \\angle R$, तो -",
         "options": {
-            "A": "$\triangle PQR \\sim \triangle CAB$",
-            "B": "$\triangle PQR \\sim \triangle BCA$",
-            "C": "$\triangle CBA \\sim \triangle PQR$",
-            "D": "$\triangle ABC \\sim \triangle PQR$"
+            "A": "$\\triangle PQR \\sim \\triangle CAB$",
+            "B": "$\\triangle PQR \\sim \\triangle BCA$",
+            "C": "$\\triangle CBA \\sim \\triangle PQR$",
+            "D": "$\\triangle ABC \\sim \\triangle PQR$"
         },
         "vikalpa": {
-            "A": "$\triangle PQR \\sim \triangle CAB$",
-            "B": "$\triangle PQR \\sim \triangle BCA$",
-            "C": "$\triangle CBA \\sim \triangle PQR$",
-            "D": "$\triangle ABC \\sim \triangle PQR$"
+            "A": "$\\triangle PQR \\sim \\triangle CAB$",
+            "B": "$\\triangle PQR \\sim \\triangle BCA$",
+            "C": "$\\triangle CBA \\sim \\triangle PQR$",
+            "D": "$\\triangle ABC \\sim \\triangle PQR$"
         }
     },
     {
@@ -490,8 +490,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $5\\cos \theta = 3$, then the value of $3\tan \theta$ will be -",
-        "prashna": "यदि $5\\cos \theta = 3$, तो $3\tan \theta$ का मान होगा -",
+        "question": "If $5\\cos \\theta = 3$, then the value of $3\\tan \\theta$ will be -",
+        "prashna": "यदि $5\\cos \\theta = 3$, तो $3\\tan \\theta$ का मान होगा -",
         "options": {
             "A": "3",
             "B": "5",
@@ -556,8 +556,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\\sin \theta = \\cos \theta$, then $\theta$ is equal to -",
-        "prashna": "यदि $\\sin \theta = \\cos \theta$, तो $\theta$ किसके बराबर है?",
+        "question": "If $\\sin \\theta = \\cos \\theta$, then $\\theta$ is equal to -",
+        "prashna": "यदि $\\sin \\theta = \\cos \\theta$, तो $\\theta$ किसके बराबर है?",
         "options": {
             "A": "$45^\\circ$",
             "B": "$30^\\circ$",
@@ -776,19 +776,19 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Which of the following is equal to $\\cot \theta$?",
-        "prashna": "निम्न में से कौन $\\cot \theta$ के बराबर है?",
+        "question": "Which of the following is equal to $\\cot \\theta$?",
+        "prashna": "निम्न में से कौन $\\cot \\theta$ के बराबर है?",
         "options": {
-            "A": "$\\frac{\\sin \theta}{\\cos \theta}$",
-            "B": "$\\frac{\\cos \theta}{\\sin \theta}$",
-            "C": "$\\frac{1}{\\sec \theta}$",
-            "D": "$\\frac{1}{\\sin \theta}$"
+            "A": "$\\frac{\\sin \\theta}{\\cos \\theta}$",
+            "B": "$\\frac{\\cos \\theta}{\\sin \\theta}$",
+            "C": "$\\frac{1}{\\sec \\theta}$",
+            "D": "$\\frac{1}{\\sin \\theta}$"
         },
         "vikalpa": {
-            "A": "$\\frac{\\sin \theta}{\\cos \theta}$",
-            "B": "$\\frac{\\cos \theta}{\\sin \theta}$",
-            "C": "$\\frac{1}{\\sec \theta}$",
-            "D": "$\\frac{1}{\\sin \theta}$"
+            "A": "$\\frac{\\sin \\theta}{\\cos \\theta}$",
+            "B": "$\\frac{\\cos \\theta}{\\sin \\theta}$",
+            "C": "$\\frac{1}{\\sec \\theta}$",
+            "D": "$\\frac{1}{\\sin \\theta}$"
         }
     },
     {
@@ -952,8 +952,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan \theta = \\frac{3}{4}$, then the value of $\\sin \theta$ is -",
-        "prashna": "यदि $\tan \theta = \\frac{3}{4}$ हो, तो $\\sin \theta$ का मान है -",
+        "question": "If $\\tan \\theta = \\frac{3}{4}$, then the value of $\\sin \\theta$ is -",
+        "prashna": "यदि $\\tan \\theta = \\frac{3}{4}$ हो, तो $\\sin \\theta$ का मान है -",
         "options": {
             "A": "$\\frac{4}{5}$",
             "B": "$\\frac{2}{3}$",
@@ -1040,8 +1040,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Value of $\tan^2 60^\\circ$ is-",
-        "prashna": "$\tan^2 60^\\circ$ का मान है -",
+        "question": "Value of $\\tan^2 60^\\circ$ is-",
+        "prashna": "$\\tan^2 60^\\circ$ का मान है -",
         "options": {
             "A": "1",
             "B": "3",
@@ -1084,16 +1084,16 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $A, B, C$ are angles of a triangle, then $\\sin\\left(\\frac{B+C}{2}\right)$ is equal to -",
-        "prashna": "यदि $A, B, C$ किसी त्रिभुज के कोण हों, तो $\\sin\\left(\\frac{B+C}{2}\right)$ बराबर है -",
+        "question": "If $A, B, C$ are angles of a triangle, then $\\sin\\left(\\frac{B+C}{2}\\right)$ is equal to -",
+        "prashna": "यदि $A, B, C$ किसी त्रिभुज के कोण हों, तो $\\sin\\left(\\frac{B+C}{2}\\right)$ बराबर है -",
         "options": {
-            "A": "$\tan \\frac{A}{2}$",
+            "A": "$\\tan \\frac{A}{2}$",
             "B": "$\\sin \\frac{A}{2}$",
             "C": "$\\cos \\frac{A}{2}$",
             "D": "$\\sec \\frac{A}{2}$"
         },
         "vikalpa": {
-            "A": "$\tan \\frac{A}{2}$",
+            "A": "$\\tan \\frac{A}{2}$",
             "B": "$\\sin \\frac{A}{2}$",
             "C": "$\\cos \\frac{A}{2}$",
             "D": "$\\sec \\frac{A}{2}$"
@@ -1166,7 +1166,7 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "In a $\triangle ABC$ whose $\\angle C$ is right angled, two points $D$ and $E$ are on sides $CA$ and $CB$ respectively. Prove that - $AE^2 + BD^2 = AB^2 + DE^2$",
+        "question": "In a $\\triangle ABC$ whose $\\angle C$ is right angled, two points $D$ and $E$ are on sides $CA$ and $CB$ respectively. Prove that - $AE^2 + BD^2 = AB^2 + DE^2$",
         "prashna": "एक त्रिभुज $ABC$ जिसका कोण $C$ समकोण है, की भुजाओं $CA$ और $CB$ पर क्रमशः बिन्दु $D$ और $E$ स्थित हैं। सिद्ध करें कि - $AE^2 + BD^2 = AB^2 + DE^2$"
     },
     {
@@ -1176,8 +1176,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "If $\tan \theta = \\frac{4}{3}$, then find the value of $\\frac{3\\sin \theta + 2\\cos \theta}{3\\sin \theta - 2\\cos \theta}$.",
-        "prashna": "यदि $\tan \theta = \\frac{4}{3}$, तो $\\frac{3\\sin \theta + 2\\cos \theta}{3\\sin \theta - 2\\cos \theta}$ का मान ज्ञात करें।"
+        "question": "If $\\tan \\theta = \\frac{4}{3}$, then find the value of $\\frac{3\\sin \\theta + 2\\cos \\theta}{3\\sin \\theta - 2\\cos \\theta}$.",
+        "prashna": "यदि $\\tan \\theta = \\frac{4}{3}$, तो $\\frac{3\\sin \\theta + 2\\cos \\theta}{3\\sin \\theta - 2\\cos \\theta}$ का मान ज्ञात करें।"
     },
     {
         "id": "short_9",
@@ -1226,7 +1226,7 @@
         "chapter_name": "Triangles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "In $\triangle ABC$, $D$ and $E$ are points on the sides $AB$ and $AC$ respectively such that $DE \\parallel BC$. If $AD = x, DB = x - 2, AE = x + 2$ and $EC = x - 1$, then find the value of $x$.",
+        "question": "In $\\triangle ABC$, $D$ and $E$ are points on the sides $AB$ and $AC$ respectively such that $DE \\parallel BC$. If $AD = x, DB = x - 2, AE = x + 2$ and $EC = x - 1$, then find the value of $x$.",
         "prashna": "त्रिभुज $ABC$ में भुजाओं $AB$ तथा $AC$ पर दो बिन्दु $D$ और $E$ क्रमशः इस प्रकार हैं कि $DE \\parallel BC$. यदि $AD = x, DB = x - 2, AE = x + 2$ तथा $EC = x - 1$, तो $x$ का मान निकालें।"
     },
     {
@@ -1236,8 +1236,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that - $\\frac{\\sec \theta + \tan \theta}{\\sec \theta - \tan \theta} = \\left(\\frac{1 + \\sin \theta}{\\cos \theta}\right)^2$",
-        "prashna": "सिद्ध करें कि - $\\frac{\\sec \theta + \tan \theta}{\\sec \theta - \tan \theta} = \\left(\\frac{1 + \\sin \theta}{\\cos \theta}\right)^2$"
+        "question": "Prove that - $\\frac{\\sec \\theta + \\tan \\theta}{\\sec \\theta - \\tan \\theta} = \\left(\\frac{1 + \\sin \\theta}{\\cos \\theta}\\right)^2$",
+        "prashna": "सिद्ध करें कि - $\\frac{\\sec \\theta + \\tan \\theta}{\\sec \\theta - \\tan \\theta} = \\left(\\frac{1 + \\sin \\theta}{\\cos \\theta}\\right)^2$"
     },
     {
         "id": "short_15",
@@ -1276,8 +1276,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Evaluate the following - $\\frac{5\\sin^2 30^\\circ + \\cos^2 45^\\circ + 4\tan^2 60^\\circ}{2\\sin 30^\\circ \\cos 60^\\circ + \tan 45^\\circ}$",
-        "prashna": "निम्न का मान ज्ञात करें - $\\frac{5\\sin^2 30^\\circ + \\cos^2 45^\\circ + 4\tan^2 60^\\circ}{2\\sin 30^\\circ \\cos 60^\\circ + \tan 45^\\circ}$"
+        "question": "Evaluate the following - $\\frac{5\\sin^2 30^\\circ + \\cos^2 45^\\circ + 4\\tan^2 60^\\circ}{2\\sin 30^\\circ \\cos 60^\\circ + \\tan 45^\\circ}$",
+        "prashna": "निम्न का मान ज्ञात करें - $\\frac{5\\sin^2 30^\\circ + \\cos^2 45^\\circ + 4\\tan^2 60^\\circ}{2\\sin 30^\\circ \\cos 60^\\circ + \\tan 45^\\circ}$"
     },
     {
         "id": "short_19",
@@ -1286,8 +1286,8 @@
         "chapter_name": "Circles",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "$\triangle ABC$ is an isosceles triangle in which $AB = AC$. A circle is drawn inside the triangle such that it touches $AB$ at $E$, $BC$ at $D$ and $AC$ at $F$. Show that $D$ is the mid-point of $BC$.",
-        "prashna": "$\triangle ABC$ एक समद्विबाहु त्रिभुज है जिसमें $AB = AC$ । त्रिभुज के अन्दर एक वृत्त इस प्रकार खींच गया है कि यह भुजा $AB$ को $E$ पर, $BC$ को $D$ पर तथा $AC$ को $F$ पर स्पर्श करती है। दिखाएँ कि भुजा $BC$ का मध्य बिन्दु $D$ है।"
+        "question": "$\\triangle ABC$ is an isosceles triangle in which $AB = AC$. A circle is drawn inside the triangle such that it touches $AB$ at $E$, $BC$ at $D$ and $AC$ at $F$. Show that $D$ is the mid-point of $BC$.",
+        "prashna": "$\\triangle ABC$ एक समद्विबाहु त्रिभुज है जिसमें $AB = AC$ । त्रिभुज के अन्दर एक वृत्त इस प्रकार खींच गया है कि यह भुजा $AB$ को $E$ पर, $BC$ को $D$ पर तथा $AC$ को $F$ पर स्पर्श करती है। दिखाएँ कि भुजा $BC$ का मध्य बिन्दु $D$ है।"
     },
     {
         "id": "short_20",
@@ -1412,8 +1412,8 @@
         "chapter_name": "Introduction to Trigonometry",
         "confidence": 0.95,
         "raw_choice": "",
-        "question": "Prove that - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \tan^2 A + \\cot^2 A$",
-        "prashna": "सिद्ध करें कि - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \tan^2 A + \\cot^2 A$"
+        "question": "Prove that - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \\tan^2 A + \\cot^2 A$",
+        "prashna": "सिद्ध करें कि - $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 = 7 + \\tan^2 A + \\cot^2 A$"
     },
     {
         "id": "long_6",
