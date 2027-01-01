@@ -1,6 +1,6 @@
 # Bihar 10th PYQs - Question Paper Processing System
 
-A comprehensive Python-based pipeline for extracting, annotating, and organizing Class 10 Previous Year Question (PYQs) papers from the Bihar Board (BSEB), spanning from 2011 to 2026.
+A Python pipeline for extracting, annotating, and organizing collected Bihar Board (BSEB) Class 10 previous-year question papers from 2011 to 2026. Coverage varies by subject; see the current coverage audit in `source_strategy.md`.
 
 ## 📊 Data Pipeline Overview
 
@@ -56,10 +56,11 @@ The pipeline supports the following subjects with complete Bihar Board chapter m
 - `run_jev_pipeline.py`: Master runner to classify all unclassified/newly added papers across all 6 subjects using 16 parallel workers.
 
 ### 3. Duplication Audit
-- `scratch/all_pairs_audit.py`: Performs a rigorous N×N matrix comparison across all 151 papers (11,325 pairs) to detect cross-year, cross-subject, and cross-sitting duplicates. 
+- `all_pairs_overlap_audit.json`: Saved results from a previous cross-paper overlap audit. Its former generator (`scratch/all_pairs_audit.py`) is not included in this checkout, so the report cannot currently be regenerated here.
 
 ### 4. Processing & Organization
 - `run_final_merge_split.py`: A unified master script that automatically executes all merges and splits sequentially.
+- `pipeline_audit.py`: Checks paper coverage, processing, Jevification, merge, and nested split outputs.
 - `merge_{subject}.py`: Combines all annual JSON files into a single master "Pro" file.
 - `split_{subject}_by_chapter.py`: Splits the data into individual chapter files.
 - `split_{subject}_by_type.py`: Groups questions into categories (e.g., Objective, Essay, Letter Writing).
@@ -117,10 +118,10 @@ Copy `.env.example` to `.env` in the root directory and fill in your keys:
 
 ## 📝 Status
 - ✅ Project Structure & Folder Schema Cleaned (6 Subjects)
-- ✅ Core Extraction Engine (Gemini 3.8/3.5/2.0 Flash) Complete (2011-2026)
-- ✅ High-Accuracy Jev Classification Complete (93.3% Overall Classification Rate @ >= 0.50 confidence)
-- ✅ Full N×N Duplicate and Imposter Audit Completed
-- ✅ Final Organized Data Generation (`*_pro` folders) Complete (151 files, 11,662 questions)
+- ✅ Current processed corpus: 151 paper files and 11,629 question records; subject coverage gaps are listed in `source_strategy.md`.
+- ✅ Current manual-review and model-review queues are empty. English grouped questions have 160 individually classified child questions; 39 mixed-chapter parent containers remain unassigned at parent level.
+- ✅ Saved question-match audit: all 11,629 source records match by file/index, ID, and raw question content.
+- ✅ Merge and nested split datasets generated for all 6 subjects.
 - ✅ Manual Review Web UI & Workflow (`manual_review.html` + `apply_manual_classifications.py`)
 
 ---

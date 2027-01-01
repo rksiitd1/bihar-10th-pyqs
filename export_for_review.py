@@ -147,6 +147,23 @@ def main():
         export["subjects"][subj] = subj_questions
         total_unclass += len(subj_questions)
         print(f"{subj}: {len(subj_questions)} unclassified questions")
+
+        # Keep the model-review batch in sync with the same live queue that
+        # feeds the manual review UI. These files are inputs to the subject
+        # classification prompts and must not retain questions classified
+        # since the last export.
+        batch_path = f"{subj}_unclassified_batch.json"
+        if subj_questions or os.path.exists(batch_path):
+            batch = []
+            for item in subj_questions:
+                batch_item = {key: value for key, value in item.items() if key != "raw_q"}
+                key = f"{item['file']}#{item['index']}"
+                if item.get("subquestion_key") is not None:
+                    key += f"::{item['subquestion_key']}"
+                batch_item["key"] = key
+                batch.append(batch_item)
+            with open(batch_path, 'w', encoding='utf-8') as f:
+                json.dump(batch, f, ensure_ascii=False, indent=2)
     
     out_path = "manual_review_data.json"
     with open(out_path, 'w', encoding='utf-8') as f:

@@ -4,6 +4,22 @@
 
 This document details the comprehensive collection of Bihar Board (BSEB) Class 10 Previous Year Question Papers (2011-2025) including sources, collection methodology, and gap analysis.
 
+## Current Repository Coverage
+
+The collection totals and subject lists below are a historical 2011-2025 snapshot. The current repository also includes 2026 papers. `pipeline_audit.py` reports this current state:
+
+| Subject | PDFs on disk | Processed/jevified papers | Expected papers absent | PDFs present but not processed |
+|---------|-------------:|-------------------------:|------------------------|--------------------------------|
+| Mathematics | 22 | 22 | 2011i, 2012i, 2013i, 2014i, 2014ii, 2015ii, 2016ii | — |
+| Science | 28 | 28 | 2023ii | — |
+| Social Science | 28 | 28 | 2023ii | — |
+| English | 28 | 28 | 2023ii | — |
+| Hindi | 28 | 17 | 2023ii | 11 files prefixed `noise_` or `sil_` |
+| Sanskrit | 28 | 28 | 2023ii | — |
+| **Total** | **162** | **151** | **12 expected papers** | **11 Hindi scans** |
+
+The four Hindi PDFs prefixed `low_` do have matching processed JSON files. The 11 `noise_`/`sil_` Hindi PDFs do not. Recovering those papers and obtaining the 12 absent papers are the remaining source-collection tasks; all 151 currently processed paper files have Jevified JSON.
+
 **Collection Stats:**
 - **Total Papers:** 150 PDFs
 - **Total Size:** ~440 MB
@@ -74,6 +90,8 @@ This document details the comprehensive collection of Bihar Board (BSEB) Class 1
 ---
 
 ## Collection Scripts
+
+The download scripts listed below describe the historical collection workflow. They are not included in the current checkout; use the current `*_papers/` inventory and the coverage table above to see what remains.
 
 ### 1. `scripts/download_pyqs.py`
 **Purpose:** Main bulk downloader from bsebresult.in

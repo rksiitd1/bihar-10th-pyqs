@@ -13,6 +13,12 @@ Pipeline Stages:
 
 import pathlib
 import os
+import sys
+
+# Keep the audit readable in Windows terminals whose default code page is not
+# UTF-8 (the report includes box-drawing and status characters).
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
 
 # ANSI color codes for terminal output
 class Colors:
@@ -38,7 +44,7 @@ SUBJECTS = {
         "prefix": "math",
         "papers_folder": "mathematics_papers",
         "data_folder": "mathematics_data",
-        "annotated_folder": "mathematics_data_annotated",
+        "annotated_folder": "mathematics_data_jevified",
         "pro_folder": "mathematics_pro",
         "merged_filename": "mathematics_all_years.json",
         "pro_types": "mathematics_pro_types",
@@ -50,7 +56,7 @@ SUBJECTS = {
         "prefix": "sci",
         "papers_folder": "science_papers",
         "data_folder": "science_data",
-        "annotated_folder": "science_data_annotated",
+        "annotated_folder": "science_data_jevified",
         "pro_folder": "science_pro",
         "merged_filename": "science_all_years.json",
         "pro_types": "science_pro_types",
@@ -62,7 +68,7 @@ SUBJECTS = {
         "prefix": "soc",
         "papers_folder": "social_science_papers",
         "data_folder": "social_science_data",
-        "annotated_folder": "social_science_data_annotated",
+        "annotated_folder": "social_science_data_jevified",
         "pro_folder": "social_science_pro",
         "merged_filename": "social_science_all_years.json",
         "pro_types": "social_science_pro_types",
@@ -74,7 +80,7 @@ SUBJECTS = {
         "prefix": "hin",
         "papers_folder": "hindi_papers",
         "data_folder": "hindi_data",
-        "annotated_folder": "hindi_data_annotated",
+        "annotated_folder": "hindi_data_jevified",
         "pro_folder": "hindi_pro",
         "merged_filename": "hindi_all_years.json",
         "pro_types": "hindi_pro_types",
@@ -86,7 +92,7 @@ SUBJECTS = {
         "prefix": "eng",
         "papers_folder": "english_papers",
         "data_folder": "english_data",
-        "annotated_folder": "english_data_annotated",
+        "annotated_folder": "english_data_jevified",
         "pro_folder": "english_pro",
         "merged_filename": "english_all_years.json",
         "pro_types": "english_pro_types",
@@ -98,7 +104,7 @@ SUBJECTS = {
         "prefix": "san",
         "papers_folder": "sanskrit_papers",
         "data_folder": "sanskrit_data",
-        "annotated_folder": "sanskrit_data_annotated",
+        "annotated_folder": "sanskrit_data_jevified",
         "pro_folder": "sanskrit_pro",
         "merged_filename": "sanskrit_all_years.json",
         "pro_types": "sanskrit_pro_types",
@@ -109,7 +115,7 @@ SUBJECTS = {
 
 # Expected years and sittings
 EXPECTED_PAPERS = []
-for year in range(2011, 2026):
+for year in range(2011, 2027):
     EXPECTED_PAPERS.append(f"{year}i")
     if year >= 2014:
         EXPECTED_PAPERS.append(f"{year}ii")
@@ -126,6 +132,13 @@ def get_file_stems(folder_path, extension):
 def extract_year_sitting(filename, prefix):
     """Extract year+sitting from filename."""
     name = filename.replace(f"{prefix}_", "").replace(".json", "").replace(".pdf", "")
+    # Hindi source folders also contain alternate scans with a quality marker
+    # before the subject code. Treat those as the same paper key so coverage
+    # and processing gaps are reported separately and accurately.
+    for marker in ("noise_", "sil_", "low_"):
+        if name.startswith(marker):
+            name = name[len(marker):]
+            break
     return name
 
 
@@ -151,15 +164,11 @@ def audit_subject(subject_name, config, base_path):
     def count_data_files(folder):
         if not folder.exists():
             return 0
-        return len([f for f in folder.glob("*.json") if f.name != "manifest.json"])
+        return len([f for f in folder.rglob("*.json") if f.name != "manifest.json"])
     
     types_count = count_data_files(pro_types)
     chapters_count = count_data_files(pro_chapters)
-    type_chapters_count = sum(
-        count_data_files(subfolder) 
-        for subfolder in pro_type_chapters.iterdir() 
-        if subfolder.is_dir()
-    ) if pro_type_chapters.exists() else 0
+    type_chapters_count = count_data_files(pro_type_chapters)
     
     papers_normalized = {extract_year_sitting(p, prefix) for p in papers}
     data_normalized = {extract_year_sitting(d, prefix) for d in data}
