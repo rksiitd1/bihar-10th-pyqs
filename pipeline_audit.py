@@ -120,6 +120,16 @@ for year in range(2011, 2027):
     if year >= 2014:
         EXPECTED_PAPERS.append(f"{year}ii")
 
+# These Hindi PDFs were explicitly removed from the usable Class 10 corpus:
+# noisy source copies and unrelated SIL/Urdu-school papers. Keep them visible
+# in the audit without reporting them as processing failures.
+INTENTIONALLY_EXCLUDED_PAPERS = {
+    "hindi": {
+        "2011i", "2012i", "2013i", "2014i", "2014ii", "2015i", "2015ii",
+        "2017ii", "2018ii", "2019ii", "2024ii",
+    }
+}
+
 
 def get_file_stems(folder_path, extension):
     """Get all file stems from a folder."""
@@ -173,10 +183,15 @@ def audit_subject(subject_name, config, base_path):
     papers_normalized = {extract_year_sitting(p, prefix) for p in papers}
     data_normalized = {extract_year_sitting(d, prefix) for d in data}
     annotated_normalized = {extract_year_sitting(a, prefix) for a in annotated}
+    intentionally_excluded = INTENTIONALLY_EXCLUDED_PAPERS.get(subject_name, set())
     
     gaps = {
         "1_papers_missing": sorted([e for e in EXPECTED_PAPERS if e not in papers_normalized]),
-        "2_not_processed": sorted([p for p in papers_normalized if p not in data_normalized]),
+        "2_not_processed": sorted([
+            p for p in papers_normalized
+            if p not in data_normalized and p not in intentionally_excluded
+        ]),
+        "6_intentionally_excluded": sorted(p for p in papers_normalized if p in intentionally_excluded),
         "3_not_annotated": sorted([d for d in data_normalized if d not in annotated_normalized]),
         "4_not_merged": len(annotated_normalized) > 0 and not merged_exists,
         "5_not_split": {
@@ -310,6 +325,10 @@ def print_subject_report(subject_name, config, gaps, stats):
             split_pending.append("types_by_chapters")
         if split_pending:
             print(f"    {Colors.RED}• Split Pending:{Colors.RESET} {', '.join(split_pending)}")
+
+    if gaps.get("6_intentionally_excluded"):
+        print(f"    {Colors.DIM}Intentionally excluded by scope/quality:{Colors.RESET} "
+              f"{', '.join(gaps['6_intentionally_excluded'])}")
 
 
 def print_summary(all_gaps, all_stats):

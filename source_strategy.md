@@ -8,17 +8,19 @@ This document details the comprehensive collection of Bihar Board (BSEB) Class 1
 
 The collection totals and subject lists below are a historical 2011-2025 snapshot. The current repository also includes 2026 papers. `pipeline_audit.py` reports this current state:
 
-| Subject | PDFs on disk | Processed/jevified papers | Expected papers absent | PDFs present but not processed |
+| Subject | PDFs on disk | Processed/jevified papers | Expected papers absent locally | Intentional exclusions |
 |---------|-------------:|-------------------------:|------------------------|--------------------------------|
 | Mathematics | 22 | 22 | 2011i, 2012i, 2013i, 2014i, 2014ii, 2015ii, 2016ii | — |
 | Science | 28 | 28 | 2023ii | — |
 | Social Science | 28 | 28 | 2023ii | — |
 | English | 28 | 28 | 2023ii | — |
-| Hindi | 28 | 17 | 2023ii | 11 files prefixed `noise_` or `sil_` |
+| Hindi | 28 | 17 | 2023ii | 7 noisy copies; 4 unrelated SIL/Urdu-school papers |
 | Sanskrit | 28 | 28 | 2023ii | — |
-| **Total** | **162** | **151** | **12 expected papers** | **11 Hindi scans** |
+| **Total** | **162** | **151** | **12 expected slots** | **11 out-of-scope/excluded PDFs** |
 
-The four Hindi PDFs prefixed `low_` do have matching processed JSON files. The 11 `noise_`/`sil_` Hindi PDFs do not. Recovering those papers and obtaining the 12 absent papers are the remaining source-collection tasks; all 151 currently processed paper files have Jevified JSON.
+The four Hindi PDFs prefixed `low_` have matching processed JSON files. The seven `noise_` PDFs were deliberately removed from the usable dataset because they are noisy copies; the four `sil_` PDFs are unrelated Urdu-school/Class 8 English papers. These 11 files are intentional exclusions, not pending Class 10 processing work. All 151 in-scope processed paper files have Jevified JSON.
+
+“Expected papers absent locally” is a schedule-based inventory check, not proof that every slot was an officially held or recoverable exam. The older source notes below record availability as of February 2026 and need rechecking before treating any item as unavailable; newer online listings show 2023 second-sitting papers for multiple subjects.
 
 **Collection Stats:**
 - **Total Papers:** 150 PDFs
